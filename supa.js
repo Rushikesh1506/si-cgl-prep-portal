@@ -29,7 +29,7 @@ window.Supa = (function () {
     return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
   }
 
-  /* name: a real profile name (e.g. "KrishnaChetan", "Rushikesh"), pin: 4-digit
+  /* name: a real profile name (e.g. "KrishnaChetan", "Rushikesh"), pin: 6-digit
      string, defaultRole: used only the FIRST time this name signs in (creates
      the profile). First login for a name creates that profile with the given
      PIN; later logins must match regardless of defaultRole. This is "family-

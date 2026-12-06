@@ -73,12 +73,12 @@
 
       <div class="step2" id="step2">
         <p class="sub" id="whoLabel"></p>
-        <label class="pin-label" for="pin">Enter your 4-digit access PIN</label>
+        <label class="pin-label" for="pin">Enter your 6-digit access PIN</label>
         <div class="stones-wrap" id="stonesWrap">
           <div class="stones" id="stones" aria-hidden="true">
-            <span class="stone s1"><i></i></span><span class="stone s2"><i></i></span><span class="stone s3"><i></i></span><span class="stone s4"><i></i></span>
+            <span class="stone s1"><i></i></span><span class="stone s2"><i></i></span><span class="stone s3"><i></i></span><span class="stone s4"><i></i></span><span class="stone s5"><i></i></span><span class="stone s6"><i></i></span>
           </div>
-          <input id="pin" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4"
+          <input id="pin" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6"
                  autocomplete="off" spellcheck="false" aria-describedby="whoLabel" />
         </div>
         <button type="button" class="btn" id="goBtn" disabled>Continue securely <span aria-hidden="true">→</span></button>
@@ -103,7 +103,7 @@
 <script src="supa.js"></script>
 <script>
 "use strict";
-const PIN_LEN = 4;
+const PIN_LEN = 6;
 let chosen = null, chosenRole = null, submitting = false;
 const step1El = document.getElementById("step1");
 const profilesEl = document.getElementById("profiles");
