@@ -1,0 +1,66 @@
+[
+  {
+    "phrase": "58–83–03–13",
+    "factualMeaning": "1958 science capacity; 1983 indigenous technology; 2003 S&T-development link; 2013 innovation/delivery.",
+    "whyMemorable": "The four spaced dates make a compact chronological retrieval cue.",
+    "telugu": "“58 పునాది; 83 సాంకేతిక సామర్థ్యం; 03 అభివృద్ధి అనుసంధానం; 13 innovation/చేరిక.”",
+    "limits": "This is a retrieval aid, not a complete statement of each policy.",
+    "closedBookRecall": "Without notes, match each year to one distinguishing emphasis."
+  },
+  {
+    "phrase": "D-B-C-I",
+    "factualMeaning": "DST broad S&T; DBT biotech; CSIR research labs; IndiaAI IBD implements IndiaAI.",
+    "whyMemorable": "Initials cue four different institutional roles.",
+    "telugu": "“DST దిశ/సమన్వయం; DBT జీవసాంకేతికం; CSIR పరిశోధన; IBD IndiaAI అమలు.”",
+    "limits": "ANRF, MoES, MNRE and specialist agencies are not covered by this cue.",
+    "closedBookRecall": "Given a task verb, identify which body is best matched and why."
+  },
+  {
+    "phrase": "Draft needs a decision record",
+    "factualMeaning": "A consultation draft is not an adopted policy absent an adoption instrument.",
+    "whyMemorable": "It encodes the evidence gap students must notice.",
+    "telugu": "“Draft కనిపిస్తే—ఆమోద ఉత్తర్వు ఎక్కడ?”",
+    "limits": "A targeted search cannot prove universal absence of a later instrument.",
+    "closedBookRecall": "State what the 2020 source proves and what remains unproven."
+  },
+  {
+    "phrase": "Q-C-S-M",
+    "factualMeaning": "NQM: computing, communication, sensing/metrology, materials/devices.",
+    "whyMemorable": "Four headings group related but distinct quantum technologies.",
+    "telugu": "“కంప్యూట్–కమ్యూనికేట్–సెన్స్–మెటీరియల్స్.”",
+    "limits": "Does not mean all domains have identical maturity.",
+    "closedBookRecall": "Match magnetometry and QKD to different domains."
+  },
+  {
+    "phrase": "Train–Test–Use",
+    "factualMeaning": "Train model; evaluate on relevant held-out data; use via inference and monitor.",
+    "whyMemorable": "A three-step verb chain stops training accuracy from becoming a universal claim.",
+    "telugu": "“నేర్పు–పరీక్ష–వాడకం; వాడిన తర్వాత కూడా గమనించు.”",
+    "limits": "Not a complete AI lifecycle or full risk framework.",
+    "closedBookRecall": "Why cannot training accuracy alone establish rural performance?"
+  },
+  {
+    "phrase": "H₂ requires E",
+    "factualMeaning": "Hydrogen production by electrolysis needs electrical input; green status depends on pathway emissions.",
+    "whyMemorable": "The letter E cues both electricity and evidence.",
+    "telugu": "“Hydrogenకు Electricity అవసరం; green అని చెప్పడానికి emissions Evidence అవసరం.”",
+    "limits": "Not every green-hydrogen route is electrolysis; standard also covers biomass routes.",
+    "closedBookRecall": "Name the official threshold and its boundary."
+  },
+  {
+    "phrase": "Pressure rises with depth",
+    "factualMeaning": "Greater water column raises external pressure; hull, life support and testing follow.",
+    "whyMemorable": "A physical cause leads directly to engineering requirements.",
+    "telugu": "“లోతు పెరిగితే నీటి పీడనం పెరుగుతుంది.”",
+    "limits": "Pressure alone does not describe every submersible design challenge.",
+    "closedBookRecall": "Name two systems besides the hull that a crewed vehicle needs."
+  },
+  {
+    "phrase": "Goal–Spend–Do–Measure",
+    "factualMeaning": "Separate target, expenditure, activity, technical milestone and outcome.",
+    "whyMemorable": "A verb-based status audit prevents headline overclaiming.",
+    "telugu": "“లక్ష్యం–ఖర్చు–పని–కొలత; ఫలితం వేరుగా నిరూపించాలి.”",
+    "limits": "Exact public-sector reporting stages can vary by scheme.",
+    "closedBookRecall": "Given an award notice, what evidence would prove production?"
+  }
+]

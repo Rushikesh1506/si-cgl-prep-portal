@@ -1,0 +1,1739 @@
+{
+  "id": "ap-prehistory-expanded",
+  "conceptIds": [
+    "concept.ap-history.prehistory"
+  ],
+  "title": "Prehistoric Cultures of Andhra Pradesh — Archaeological Sources and Chronology",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+  "applicability": [
+    {
+      "exam": "GROUP2",
+      "stage": "MAINS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "apx-s01",
+      "title": "What Is Prehistory?",
+      "hook": "A quarry exposes a shaped stone, a cave trench contains burnt bone, and a field has a ring of boulders. These objects are evidence, but they do not automatically belong to one period or tell the same kind of story.",
+      "telugu": "ముందుగా “ఏ వస్తువు దొరికింది?” అని అడగాలి. తర్వాత “ఎక్కడ, ఏ layerలో, దేనితో కలిసి దొరికింది?” అని చూడాలి. పేరు తెలిసినంత మాత్రాన exact date, makers భాష, beliefs అన్నీ తెలిసినట్లు కాదు.",
+      "groups": [
+        {
+          "title": "1.1 Prehistory, protohistory and history",
+          "points": [
+            "Prehistory is reconstructed principally through material evidence where usable contemporary written records are unavailable for that regional context. It does not mean people lacked speech, intelligence or social life. A region can be prehistoric while a different region has readable records.",
+            "Protohistory can describe uneven access to writing—for example, an undeciphered script or a society known partly through others’ records. This is an evidence category, not a compulsory worldwide date interval. History combines readable written evidence with archaeology; written records do not make material evidence unnecessary."
+          ],
+          "sources": [
+            "A-INTRO",
+            "A-METHOD"
+          ],
+          "application": "A site has signs but no secure reading: describe the limitation before deciding whether protohistoric is a useful label.",
+          "trap": "Do not use a universal year or an intelligence judgment to define prehistory."
+        },
+        {
+          "title": "1.2 Archaeological sources: object, assemblage and site",
+          "points": [
+            "An artefact is an object made or modified through human activity. An ecofact, such as an identified plant seed or animal remain, may illuminate past environments or food use without being a manufactured tool. A natural stone fracture is not automatically an artefact.",
+            "An assemblage is a contextually related group of finds. Tools, pottery, plant remains, animal bones, structures and sediments answer different questions. A habitation context concerns living activities; a funerary context concerns treatment of the dead. One locality can preserve both, at different times."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-UPPER"
+          ],
+          "application": "Cores with refitting removals support a manufacturing activity more strongly than one portable finished tool.",
+          "trap": "An object’s attractive shape does not establish deliberate manufacture by itself."
+        },
+        {
+          "title": "1.3 Material versus literary evidence",
+          "points": [
+            "An excavation report records observations and context; a museum synthesises regional evidence; a literary work has an author, date and purpose of its own. Compare what each source can actually establish. A later story set in an ancient age is not automatically a contemporary eyewitness account.",
+            "Material evidence is also interpreted. Recording a layer is an observation; identifying a repeated activity from the assemblage is an interpretation. A source may preserve an important observation while its original explanation is later revised."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-NAGAR"
+          ],
+          "application": "A later text mentions a burial custom. Ask when that text was composed and what independent archaeological evidence supports the comparison.",
+          "trap": "Archaeological and written sources are not interchangeable clocks."
+        },
+        {
+          "title": "1.4 What can we infer?",
+          "points": [
+            "Use the chain object → context → method → supported inference → limit. A ground-stone tool may show a technology; a plant assemblage can help identify cultivated species; neither alone identifies a named language or a complete religion.",
+            "A strong conclusion can be narrow. “Manufacturing occurred here” can be well supported while the makers’ names remain unknown. Greater certainty comes from converging evidence and explicit alternative explanations, not from replacing uncertainty with an elaborate imagined scene."
+          ],
+          "sources": [
+            "A-METHOD"
+          ],
+          "application": "For each photographed object, distinguish what is visible from what would require excavation, laboratory work or another source.",
+          "trap": "Unknown is not the same as unimportant or impossible."
+        }
+      ]
+    },
+    {
+      "id": "apx-s02",
+      "title": "Archaeological Investigation and Dating",
+      "hook": "Two objects lie at the same depth. One is inside a later pit, the other outside it in an older deposit. Their vertical level matches; their depositional histories do not.",
+      "telugu": "కింద దొరికిందంటే ఎప్పుడూ పాతదే అని చెప్పలేం. Later pit పాత layerని cuts చేసి కొత్త వస్తువును లోతుకు తీసుకురావచ్చు. Date కన్నా ముందు contextని సరిగా గుర్తించాలి.",
+      "groups": [
+        {
+          "title": "2.1 Exploration, survey and excavation",
+          "points": [
+            "Exploration and systematic survey locate and record occurrences across a landscape. Excavation investigates selected deposits and relationships through controlled removal and documentation. Neither a chance find nor a large trench automatically guarantees good interpretation.",
+            "Record the locality, find coordinates/accuracy, layer, feature, association and sampling procedure. A village reference point is not an exact trench coordinate. A report year is not automatically an excavation season."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-NAGAR"
+          ],
+          "application": "A finished tool found in a ploughed field gives a useful research lead, but not the same association as a recorded sealed layer.",
+          "trap": "Discovery, publication and laboratory dates are different entries on a site card."
+        },
+        {
+          "title": "2.2 Stratigraphy, cuts and sealing relationships",
+          "points": [
+            "Under undisturbed deposition, a lower layer precedes the layer over it. A feature cutting another deposit is later than what it cuts; a new surface sealing a filled feature is later than that fill. These relative relationships establish order, not exact durations.",
+            "An intrusive pit, burrow, root, erosion or later building can disturb the sequence. Work through every relationship. If grave G cuts layer L, floor F seals G, and pit P cuts F, the order is L → G → F → P. Depth alone would miss the cuts."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-NAGAR"
+          ],
+          "application": "AP02 is a hypothetical teaching section: identify the cut before comparing the metal object’s depth with the older tools.",
+          "trap": "A feature below another object need not be older if it intrudes through an earlier layer."
+        },
+        {
+          "title": "2.3 Surface finds versus stratified finds",
+          "points": [
+            "A surface assemblage establishes that material occurs in an area, but ploughing, erosion and redeposition may mix ages and move objects. Surface research is valuable; its evidential scope must be stated.",
+            "A documented undisturbed context can support stronger associations among finds and dated materials. Excavation still requires interpretation: “excavated” is not a guarantee that the deposit was undisturbed or that every neighbouring object belonged to one activity."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-MIDDLE"
+          ],
+          "application": "Rushikonda’s reported eroded-surface lithic occurrence should not be rewritten as an intact excavated burial.",
+          "trap": "Do not upgrade the source’s context while summarising it."
+        },
+        {
+          "title": "2.4 Relative dating and typology",
+          "points": [
+            "Stratigraphy and comparison of forms/technologies can help establish earlier/later relationships. Typology compares diagnostic attributes, not merely overall resemblance. A tool type may span long periods and may persist alongside newer techniques.",
+            "A relative relationship does not supply a calendar year. To relate an assemblage to another site, compare context, manufacturing details and the reliability of the reference chronology rather than treating a familiar name as an exact date."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-LOWER"
+          ],
+          "application": "An undated handaxe resembles a dated comparison. The comparison is useful, but it does not directly measure that handaxe’s manufacture.",
+          "trap": "“Same type” is not automatically “same year”."
+        },
+        {
+          "title": "2.5 Radiocarbon: choose the sample and the event",
+          "points": [
+            "Radiocarbon dating estimates the age of suitable once-living carbon-bearing material, subject to preservation, contamination, laboratory treatment and calibration. Securely associated charcoal may be suitable; a clean bare stone or copper blade is not directly an organic carbon sample.",
+            "Association is a separate test. Charcoal near a tool could belong to the same activity, an older piece of wood burnt later, a redeposited fragment or a later pit. A technically good date can still answer the wrong archaeological question if the contextual link is unsound."
+          ],
+          "sources": [
+            "A-C14",
+            "A-METHOD"
+          ],
+          "application": "For an old-wood discrepancy, compare the wood’s growth history with a short-lived seed rather than immediately blaming the laboratory.",
+          "trap": "The age of sampled carbon is not automatically the exact time every nearby object was made."
+        },
+        {
+          "title": "2.6 Thermoluminescence, OSL and valid conditions",
+          "points": [
+            "Thermoluminescence can investigate the heating history of suitable mineral-bearing material. Optically stimulated luminescence can investigate the last adequate light exposure of suitable sediment grains. Sample properties, signal resetting and laboratory/context checks control their application.",
+            "Neither is a universal object clock. A sediment date is not automatically the manufacture date of an artefact in it. For Muchchatla Chintamanu Gavi, the reported17,390 BP determination concerns TL on burnt clay from a specified context, not direct radiocarbon dating of every bone tool."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-OSL",
+            "A-MCG"
+          ],
+          "application": "A fired ceramic and a light-exposed sediment grain require different event questions even when both involve luminescence methods.",
+          "trap": "Do not interchange TL, radiocarbon and OSL simply because all can provide age estimates."
+        },
+        {
+          "title": "2.7 Dating limitations: uncertainty is part of the result",
+          "points": [
+            "Keep five fields together: sampled material, method, context, reported age/unit and uncertainty/calibration. “Absolute” or chronometric does not mean perfectly exact. A laboratory determination is interpreted in relation to the archaeological event being investigated.",
+            "An age from a later pit does not automatically date the earlier burial that pit cuts. A series of converging determinations and well-recorded contexts is stronger than one detached number copied from a table."
+          ],
+          "sources": [
+            "A-C14",
+            "A-METHOD"
+          ],
+          "application": "State which event is directly measured before saying what the date suggests about occupation.",
+          "trap": "Never erase a qualifier such as approximate, reported, uncalibrated or associated."
+        }
+      ]
+    },
+    {
+      "id": "apx-s03",
+      "title": "Chronology of Prehistoric Andhra",
+      "hook": "Learn the sequence first, then attach carefully sourced local anchors. Dates from one cave, valley or museum account are not a timetable followed by every Andhra community.",
+      "telugu": "Period order ఒక learning framework. కానీ ప్రతి ప్రాంతం ఒకే dateలో మారలేదు. BP, BCE వేరు units; approximate site dateని statewide boundaryగా మార్చకండి.",
+      "groups": [
+        {
+          "title": "3.1 Palaeolithic subdivisions and later traditions",
+          "points": [
+            "Palaeolithic means Old Stone Age. Lower, Middle and Upper subdivisions organise broad technological traditions: large cutting tools, flake-based assemblages and blade/burin traditions are useful comparative anchors. These are tendencies and contextual classifications, not a rule that only one tool exists in each period.",
+            "Mesolithic contexts commonly emphasise microliths; Neolithic contexts in many regions include ground-stone technologies and food production. Microliths can be earlier than the Holocene, and ground tools cannot alone prove every feature of a farming village."
+          ],
+          "sources": [
+            "A-LOWER",
+            "A-MIDDLE",
+            "A-UPPER",
+            "A-JWAL"
+          ],
+          "application": "Compare an assemblage rather than assigning an age from one small object.",
+          "trap": "Technology and period are related concepts, not identical labels."
+        },
+        {
+          "title": "3.2 BP, BCE and calendar reading",
+          "points": [
+            "BCE years get smaller as time approaches the Common Era:2500 BCE is earlier than1500 BCE. Archaeological/radiocarbon BP convention uses1950 as “present”, not the current year or report publication date.",
+            "An uncalibrated or method-specific BP estimate must not be silently relabelled as a precise BCE date. Reported17,390 BP is kept with its method/context; no calendar conversion is invented here."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-MCG"
+          ],
+          "application": "A2008 article and a2026 summary quoting the same BP value do not have different BP reference years.",
+          "trap": "A new publication date does not reset an archaeological clock."
+        },
+        {
+          "title": "3.3 Approximate anchors: region and source attached",
+          "points": [
+            "The institutional Upper Palaeolithic survey uses a broad Indian range around 40,000–10,000 BP and notes regional variation; its Andhra dated examples are narrower. Such survey bands are not exact ages for every tool. Jwalapuram 9’s published microlithic sequence begins roughly35,000 years ago, demonstrating technological overlap.",
+            "For later prehistory, the retained IGNOU overview uses an approximate southern/Deccan Neolithic survey band2500–1000 BCE. ASI’s Nagarjunakonda museum account describes Neolithic rural life around the third millennium BCE and a megalithic phase around 1500 BCE. Those different scales of description can coexist; neither is a statewide boundary."
+          ],
+          "sources": [
+            "A-UPPER",
+            "A-JWAL",
+            "A-CHRONO",
+            "A-MUSEUM"
+          ],
+          "application": "AP01 separates the broad learning sequence from selected dated anchors; it is not a continuous excavation section or a uniform-scale deep-time graph.",
+          "trap": "Do not mix BP and BCE values on one supposedly exact axis."
+        },
+        {
+          "title": "3.4 Chalcolithic, Iron Age and regional overlap",
+          "points": [
+            "Chalcolithic highlights copper-and-stone technologies; Iron Age terminology concerns iron in its wider material/cultural setting. In southern India megalithic mortuary traditions are often discussed with Iron Age contexts, but the terms do not describe exactly the same thing.",
+            "Foraging, herding, cultivation, stone working and metal use can overlap. A local sequence may not contain a separately defined Chalcolithic phase. An archaeological region, a modern district and a cultural period should not be treated as interchangeable boundaries."
+          ],
+          "sources": [
+            "A-NEOLITHIC",
+            "A-METAL",
+            "A-TYPES"
+          ],
+          "application": "Find the overlap between a broad Neolithic survey band and one museum’s approximate megalithic anchor without claiming simultaneous universal transitions.",
+          "trap": "A change in dominant technology does not erase older materials immediately."
+        }
+      ]
+    },
+    {
+      "id": "apx-s04",
+      "title": "Lower Palaeolithic Cultures",
+      "hook": "Look at a shaped stone’s surfaces and edge before naming it. The distinctive evidence is manufacturing work, not a story invented around its appearance.",
+      "telugu": "Handaxe, cleaver పేర్లు తెలుసుకోవడం మొదటి step మాత్రమే. Flake scars, working edge, raw material, context కలిపి చూడాలి. “Axe” అనే English పదం ఉందని అన్ని tools ఒకే techniqueతో చేశారని అనుకోకండి.",
+      "groups": [
+        {
+          "title": "4.1 Environment and subsistence",
+          "points": [
+            "Lower Palaeolithic research places material in river gravels, exposed surfaces, raw-material sources and other landscapes. Water, stone availability and geomorphology help explain where evidence is found, but preservation and survey intensity also shape the distribution we see.",
+            "Hunting and gathering are broad subsistence interpretations. A handaxe alone cannot tell us the exact animal hunted, a particular maker’s identity or an entire seasonal routine. Faunal remains, wear, residues and depositional study can strengthen particular activity interpretations."
+          ],
+          "sources": [
+            "A-LOWER"
+          ],
+          "application": "A cluster near a stone source may indicate manufacture; first test whether the scatter is redeposited.",
+          "trap": "Distribution of surviving finds is not automatically the complete distribution of prehistoric people."
+        },
+        {
+          "title": "4.2 Cores, flakes and manufacture",
+          "points": [
+            "A core is a piece from which removals are detached; a flake is the detached piece. Either may become a useful tool. Handaxes may be shaped from nodules or large flake blanks, so “Lower Palaeolithic core tools” is a broad teaching anchor, not a claim that every implement is a whole unflaked core.",
+            "Follow the production chain: raw stone → preparation → removals → selection/retouch → use → discard. Refitting flakes, failed blanks and cores can support local manufacturing more strongly than one finished portable implement."
+          ],
+          "sources": [
+            "A-LOWER",
+            "A-UPPER"
+          ],
+          "application": "AP03 shows the parent core and removal separately; the flake is not automatically useless waste.",
+          "trap": "Do not confuse the remaining parent piece with the detached blank."
+        },
+        {
+          "title": "4.3 Handaxes and cleavers",
+          "points": [
+            "A handaxe commonly has bifacial shaping and an extended cutting perimeter, often with a pointed or rounded end. A cleaver’s broad transverse working edge is an important diagnostic contrast. Real forms vary, and neither word supplies a unique activity or exact calendar date.",
+            "Compare flaking and edge form with a ground/polished axe: grinding is a different manufacturing treatment. The licensed handaxe photograph here is a comparative Egyptian museum specimen, not an Andhra excavation find; the diagram explains general morphology, not provenance."
+          ],
+          "sources": [
+            "A-LOWER",
+            "A-TOOLPHOTO"
+          ],
+          "application": "Given a broad transverse edge, test cleaver before choosing a label from size alone.",
+          "trap": "The modern English word axe does not make all prehistoric axes Neolithic or polished."
+        },
+        {
+          "title": "4.4 Raw materials and Andhra evidence",
+          "points": [
+            "Quartzite is important in many southern lithic assemblages, but raw materials vary with locality and technology. The Andhra river valleys and Nagarjunakonda research preserve evidence beyond caves; open-air occurrences must be read with their geomorphic contexts.",
+            "The retained ASI Nagarjunakonda report documents lithic occurrences and stratigraphic relations. Use those recorded deposits to ask how the tools occurred, not merely to announce one uninterrupted valley-wide Stone Age layer."
+          ],
+          "sources": [
+            "A-LOWER",
+            "A-NAGAR"
+          ],
+          "application": "A tool’s rock can be identified without assuming its findspot is where the rock was quarried or the tool made.",
+          "trap": "A raw material is not an exact period stamp."
+        }
+      ]
+    },
+    {
+      "id": "apx-s05",
+      "title": "Middle and Upper Palaeolithic",
+      "hook": "A flake, a long blade and a pointed bone need different diagnostic questions. A change in technology is recognised through assemblages and contexts, not one isolated name.",
+      "telugu": "Flake అన్ని periodsలో ఉండొచ్చు. Blade elongated flake; bone toolకి deliberate modification evidence కావాలి. Tool shape చూసి exact date, exact use రెండూ ఆటోమేటిక్‌గా రావు.",
+      "groups": [
+        {
+          "title": "5.1 Middle Palaeolithic flake-based industries",
+          "points": [
+            "Middle Palaeolithic assemblages often emphasise flakes, scrapers, points and prepared-core technologies. Since flakes also occur earlier and later, their separate contextual association and assemblage attributes matter.",
+            "The institutional regional survey reports examples in Andhra basins and the Visakhapatnam coastal area, including an eroded-surface occurrence at Rushikonda. That observation supports a coastal lithic occurrence; it does not describe a sealed dated burial or every later structure in the district."
+          ],
+          "sources": [
+            "A-MIDDLE"
+          ],
+          "application": "Classify the recorded technology and context together rather than equating every flake with the Middle Palaeolithic.",
+          "trap": "A surface occurrence must not become an excavated layer in your notes."
+        },
+        {
+          "title": "5.2 Blades, burins and technological change",
+          "points": [
+            "A blade is an elongated flake form; a burin has a particular chisel-like working edge produced by flaking. Backing and retouch alter edges and handling/use possibilities. A stone blade is not a metal knife merely because both are called blades.",
+            "Upper Palaeolithic discussions emphasise blade/burin technologies while documenting regional variation. Core, flake and blade are not mutually exclusive phases of one universal production history. The assemblage, manufacture and context explain the classification."
+          ],
+          "sources": [
+            "A-UPPER"
+          ],
+          "application": "A detached piece without elongation evidence is safely called a flake before a more specific blade identification.",
+          "trap": "An inferred function needs more than a familiar modern tool name."
+        },
+        {
+          "title": "5.3 Bone artefacts, fauna and cave formation processes",
+          "points": [
+            "Kurnool research has long reported bone implements. Deliberate shaping, working traces, use and context must be distinguished from breakage, weathering, carnivore action and porcupine gnawing. Historical identifications of some bones have been debated.",
+            "Faunal remains can illuminate past animals and environments, but bones may accumulate through several processes. Some bones being naturally modified does not prove all were natural; some reported implements do not make every broken bone an artefact. Keep specimen-level observations and interpretations separate."
+          ],
+          "sources": [
+            "A-BILLA",
+            "A-MCG"
+          ],
+          "application": "A pointed specimen with possible gnaw marks is a test case, not automatically an arrowhead.",
+          "trap": "Neither uncritical repetition nor blanket denial is a substitute for taphonomic analysis."
+        },
+        {
+          "title": "5.4 Andhra examples without conflating localities",
+          "points": [
+            "Regional studies discuss quartz and black lydianite in the Renigunta area and quartz in the Gunjana valley under historical district terminology. These are raw-material/technology associations, not proof that all finds came from one trench or one exact year.",
+            "Jwalapuram is a multi-locality landscape. Its microlithic Locality9 sequence must not be merged with every Toba-bearing deposit studied elsewhere in the valley. Locality numbers, layers and dating methods are part of the evidence."
+          ],
+          "sources": [
+            "A-UPPER",
+            "A-JWAL",
+            "A-JURRERU"
+          ],
+          "application": "In a matching question, verify Renigunta’s lithic association, Nagarjunakonda’s valley sequence and Belum’s location independently.",
+          "trap": "Similar regional labels do not make archaeological contexts identical."
+        }
+      ]
+    },
+    {
+      "id": "apx-s06",
+      "title": "Mesolithic Life",
+      "hook": "A very small stone component can belong to sophisticated equipment. Small does not mean simple, and small does not supply one exclusive date.",
+      "telugu": "Microlith చిన్నదైనా composite toolలో ముఖ్యమైన insert కావచ్చు. Sizeతో sophisticationని కొలవకండి. Period పేరు పెట్టేటప్పుడు context, dating evidence కూడా కావాలి. Coastal ring stonesని possible net sinkersగా interpret చేశారు; possible functionని ప్రత్యక్షంగా నిరూపితమైన ఉపయోగంగా మార్చకండి.",
+      "groups": [
+        {
+          "title": "6.1 Microliths and technological classification",
+          "points": [
+            "Microliths are small worked stone components; backed and geometric forms can help identify technological choices. Size alone is insufficient: natural small chips also exist. Examine manufacture and modification.",
+            "Mesolithic assemblages commonly emphasise microlithic technologies, but the technology can precede or outlast that label. Jwalapuram 9’s published Late Pleistocene sequence makes the danger of automatic Holocene dating especially clear."
+          ],
+          "sources": [
+            "A-MESOLITHIC",
+            "A-JWAL"
+          ],
+          "application": "Explain why a worked backed insert is stronger evidence than an unmodified tiny chip.",
+          "trap": "Every small tool is neither automatically a toy nor automatically one exact Mesolithic date."
+        },
+        {
+          "title": "6.2 Composite equipment",
+          "points": [
+            "Several inserts may be mounted in a handle or shaft to create an implement. Replacement of individual small components can be technologically useful. A schematic hafting drawing shows a possible arrangement, not a claim that a particular Andhra handle was excavated.",
+            "An original application may provide inserts aligned in grooves of a handle. That association supports composite equipment more strongly than one loose flake, while the precise task still benefits from wear/residue/context analysis."
+          ],
+          "sources": [
+            "A-MESOLITHIC"
+          ],
+          "application": "AP03 distinguishes an individual insert from a possible composite arrangement.",
+          "trap": "A plausible reconstruction is not a recovered object unless its context is documented."
+        },
+        {
+          "title": "6.3 Subsistence and habitation patterns",
+          "points": [
+            "Hunting, fishing and gathering can combine in different ways depending on locality, season and available resources. A tool or grinding surface may support a processing activity without identifying all foods or proving cultivation.",
+            "Rock shelters, caves and open-air locations preserve different activities and preservation conditions. Do not assume every cave was a permanent home or every open-air scatter a single-season camp."
+          ],
+          "sources": [
+            "A-UPPER",
+            "A-MESOLITHIC"
+          ],
+          "application": "A grinding implement prompts residue/plant-remain questions; it is not alone a complete crop list.",
+          "trap": "An ethnographic analogy can suggest a hypothesis but does not by itself prove an ancient routine."
+        },
+        {
+          "title": "6.4 Regional archaeological evidence",
+          "points": [
+            "The institutional survey includes microlithic occurrences in Andhra river-valley settings, including Giddaluru/Nagarjunakonda discussions, while older broad Andhra lists may also include localities now in Telangana. Preserve that geographic frame rather than silently moving them into the present state.",
+            "For a well-defined dated example, distinguish Jwalapuram 9’s long microlithic sequence from a blanket “Mesolithic began everywhere then” claim. The value of the site is the documented sequence, not an invented nationwide oldest ranking.",
+            "The institutional Mesolithic survey reports ring stones and stone tablets on the Visakhapatnam coast at Chandrampalem, Paradesipalem and Rushikonda, interpreting them as possible net sinkers. This is a regional functional hypothesis: shape and setting suggest fishing equipment, but an isolated ring stone does not directly demonstrate its use, establish a sealed burial assemblage or give an exact occupation date."
+          ],
+          "sources": [
+            "A-INTRO",
+            "A-JWAL",
+            "A-MESOLITHIC"
+          ],
+          "application": "Use the dated local sequence to test a universal age shortcut, not to invent a universal replacement date.",
+          "trap": "A new example should narrow a hypothesis, not encourage another unqualified absolute."
+        }
+      ]
+    },
+    {
+      "id": "apx-s07",
+      "title": "Neolithic Cultures of Andhra",
+      "hook": "A polished tool, a pot, identified plant remains and cattle evidence can form a richer reconstruction than any single object. Food production developed through varied local combinations.",
+      "telugu": "Cultivation, herding వచ్చినా gathering వెంటనే పోదు. Polished axe ఒక్కటే village, అన్ని crops, ఒకే lifestyleకి proof కాదు. Assemblageలో independent clues కలిపి చూడాలి.",
+      "groups": [
+        {
+          "title": "7.1 Cultivation, domestication and continuing foraging",
+          "points": [
+            "Cultivation involves growing plants; domestication concerns long-term changes and management relationships, supported by appropriate botanical/zoological evidence. Animal bones alone are not automatically domestic stock, and grinding equipment alone does not identify a cultivated species.",
+            "Foraging, cultivation, herding and hunting can coexist. A farmer can gather wild foods. Avoid treating food production as an instant universal switch or assuming one uniform Andhra Neolithic economy."
+          ],
+          "sources": [
+            "A-NEOLITHIC"
+          ],
+          "application": "Ask what plant/animal identification and context would strengthen a specific food-production claim.",
+          "trap": "Mixed subsistence is not necessarily a contradiction."
+        },
+        {
+          "title": "7.2 Ground tools, pottery and habitation",
+          "points": [
+            "Grinding and polishing change stone surfaces and edges; pottery records forming, firing and use practices. Structures and occupation deposits help assess settlement. None independently supplies every part of a village economy.",
+            "The comparative polished-axe photograph is a British museum-recorded specimen. It illustrates a ground surface/edge; it is not Andhra evidence and its specimen date is not imported into Andhra chronology. Local identifications rely on the regional archaeological sources."
+          ],
+          "sources": [
+            "A-NEOLITHIC",
+            "A-TOOLPHOTO"
+          ],
+          "application": "A polished surface can be described confidently even when a disturbed findspot prevents a full village reconstruction.",
+          "trap": "Do not attach all Neolithic attributes to one isolated polished object."
+        },
+        {
+          "title": "7.3 Cattle and ashmounds",
+          "points": [
+            "Ashmounds are a distinctive southern Deccan research category, often interpreted through accumulated burnt cattle dung and pastoral activity. Composition, burning traces, repeated episodes and associated contexts support that interpretation; grey colour alone does not.",
+            "The purpose and social significance of particular burning episodes require argument. Not every Andhra Neolithic settlement had an ashmound, and not every ash deposit belongs to one period. Region, deposit and source must remain attached to the interpretation."
+          ],
+          "sources": [
+            "A-NEOLITHIC"
+          ],
+          "application": "AP04 keeps foraging visible alongside cultivation/herding instead of drawing a compulsory one-way progress ladder.",
+          "trap": "Do not invent a festival or ritual calendar from an ash heap alone."
+        },
+        {
+          "title": "7.4 Palavoy: a documented regional example",
+          "points": [
+            "The ASI1966–67 report describes Palavoy in historical Anantapur district, about 8 km southeast of Kalyandrug. It records several ashmounds and Neolithic habitation. This is an excavation/report association, not a claim that its publication year was the start of prehistoric occupation.",
+            "Use Palavoy to connect deposit, occupation and pastoral interpretation. Its historical district wording is retained; a precise current village/trench identity is not fabricated here. The evidence supports a regional example, not the presence of ashmounds at every village."
+          ],
+          "sources": [
+            "A-PALAVOY",
+            "A-NEOLITHIC"
+          ],
+          "application": "Compare a new ash deposit with analysed/contextual evidence rather than calling it cattle dung from appearance.",
+          "trap": "Do not turn one excavation into a statewide census."
+        },
+        {
+          "title": "7.5 Hulikallu/Mallappakonda: technology plus location",
+          "points": [
+            "The official district page locates Hulikallu in Kalyandurgam mandal, Ananthapuramu. It describes Mallappakonda about 1 km east of the village, habitation deposits, blade-industry stone material and pottery, and Neolithic–Chalcolithic antiquities/urns from1976–78 investigations.",
+            "Its coordinate is explicitly a village reference, not an urn’s exact GPS. The combination of tools, pottery, habitation and burial-related finds is more informative than naming one technology. A blade is not automatically exclusively Upper Palaeolithic."
+          ],
+          "sources": [
+            "A-HULI"
+          ],
+          "application": "On the map, explain why the village marker and archaeological hill are not an identical point claim.",
+          "trap": "A source can supply good location context without exact excavation coordinates."
+        },
+        {
+          "title": "7.6 Regional comparison with Nagarjunakonda",
+          "points": [
+            "Nagarjunakonda’s museum synthesis describes rural Neolithic life around the third millennium BCE, including cultivation, animal domestication and crafts. Keep this local/valley summary separate from general Deccan survey bands and from later Buddhist remains.",
+            "Wider southern Neolithic examples can be useful comparisons, but sites in present Karnataka or Telangana are labelled external/legacy comparisons rather than silently becoming present-day Andhra sites."
+          ],
+          "sources": [
+            "A-MUSEUM",
+            "A-CHRONO"
+          ],
+          "application": "Relate the museum’s Neolithic evidence to the site sequence in Section10, then compare its scale with Palavoy’s excavation record.",
+          "trap": "One valley synthesis is not an uninterrupted layer at every trench."
+        }
+      ]
+    },
+    {
+      "id": "apx-s08",
+      "title": "Chalcolithic and Early Metal Use",
+      "hook": "A copper object lies beside stone tools in a secure assemblage. The useful question is how technologies were combined, not which material must be dismissed as impossible.",
+      "telugu": "Metal వచ్చిందంటే stone tools వెంటనే పోవు. Copper object ఉందని local smelting కూడా prove కాదు. Use, production, period label అనే మూడు claimsని విడిగా చూడాలి.",
+      "groups": [
+        {
+          "title": "8.1 Stone and copper can coexist",
+          "points": [
+            "Chalcolithic literally highlights copper and stone. Mixed technologies can be economically practical: different materials suit different tasks, and access to metal can vary. A secure mixed assemblage is not automatically a contaminated one.",
+            "The occurrence of copper in some southern food-producing contexts does not require a separately uniform Chalcolithic stage at every Andhra settlement. Use the site’s stratigraphy and assemblage rather than imposing a rigid period ladder."
+          ],
+          "sources": [
+            "A-NEOLITHIC",
+            "A-METAL"
+          ],
+          "application": "A copper object and ground stone in one reliable context support coexistence; ask additional questions before assigning an entire cultural phase.",
+          "trap": "Do not force one material to exclude the other."
+        },
+        {
+          "title": "8.2 Craft, settlement and regional variation",
+          "points": [
+            "Pottery production, stone manufacture, exchange and animal/plant use can change at different rates. An imported copper object shows access/use, not necessarily production at its findspot. Furnaces, slag, crucibles, raw materials and related context would strengthen a local-metallurgy interpretation.",
+            "For Andhra examples, Hulikallu’s official Neolithic–Chalcolithic description is retained as a site-specific report. Wider regional comparisons do not prove identical settlement organisation or craft specialisation in every locality."
+          ],
+          "sources": [
+            "A-HULI",
+            "A-NEOLITHIC"
+          ],
+          "application": "Distinguish “metal present” from “metal made here”; show what further evidence each claim requires.",
+          "trap": "A finished product can travel farther than its workshop."
+        },
+        {
+          "title": "8.3 Transition to iron: context, not total replacement",
+          "points": [
+            "Iron tools and associated materials are studied with habitation and funerary contexts. Iron Age and megalithic are related in many southern discussions, but one is not an exact synonym for the other: stone monuments describe forms/traditions, while iron use describes part of material culture.",
+            "Stone, pottery, bone and metal can continue together. Chronology must be assessed by secure contexts and dating, not by assuming that an iron find instantly ends all older technology."
+          ],
+          "sources": [
+            "A-METAL",
+            "A-TYPES"
+          ],
+          "application": "A burial with iron goods supplies an association; it does not date every nearby surface stone by itself.",
+          "trap": "Megalithic is not another name for all Stone Age communities."
+        },
+        {
+          "title": "8.4 Limits of reconstructing change",
+          "points": [
+            "A sequence can have gaps, disturbed contexts or unevenly sampled phases. Absence of one material in a small excavation is not automatically absence from the whole society. Different sites may preserve habitation, production and burial evidence with different visibility.",
+            "A careful answer describes what the available assemblage supports, names the scale of comparison and leaves unsupported statewide transition dates unresolved."
+          ],
+          "sources": [
+            "A-NAGAR",
+            "A-METAL"
+          ],
+          "application": "Compare a settlement assemblage with a cemetery assemblage without assuming both preserve the same daily activities.",
+          "trap": "Archaeological visibility is not identical to total cultural behaviour."
+        }
+      ]
+    },
+    {
+      "id": "apx-s09",
+      "title": "Kurnool Caves — Detailed Archaeological Study",
+      "hook": "Billa Surgam, Muchchatla Chintamanu Gavi and Belum are not interchangeable cave names. Site identity, research history, sampled deposit and administrative date must travel together.",
+      "telugu": "ఒక caveలో bone దొరికిందని అది tool అని నిర్ణయించలేం. ఏ cave, ఏ layer, ఏ modification, ఏ method అనే వివరాలు కావాలి. దగ్గర ప్రాంతంలో ఉన్న పేర్లని కలిపేస్తే archaeological evidence కూడా తప్పిపోతుంది.",
+      "groups": [
+        {
+          "title": "9.1 Locate the sites and preserve aliases",
+          "points": [
+            "Billa Surgam/Billasurgam/Billasurgum are research spelling variants. The cave complex is near Betamcherla in the historical Kurnool region; current district records place Betamcherla in Nandyal. The NMMA record retains Kurnool, while dated modern administration is separately checked.",
+            "Muchchatla Chintamanu Gavi is distinct from Billa Surgam, not an alternative spelling for it. The2025 paper spells it “Muchatla Chintamani Gavi”. Haslam and colleagues discuss its relative position several kilometres southwest of Billa Surgam; this lesson does not invent exact MCG coordinates or merge the excavation records."
+          ],
+          "sources": [
+            "A-BILLA",
+            "A-MCG",
+            "A-NMMA",
+            "A-NANDYAL"
+          ],
+          "application": "AP05 plots verified complex/entrance locators and uses a clearly schematic relative-locator note for MCG.",
+          "trap": "Similar names, regional proximity and spelling variants do not establish identical sites."
+        },
+        {
+          "title": "9.2 Discovery, investigation and report dates",
+          "points": [
+            "Haslam and colleagues’ historical study identifies Newbold’s1844 publication on fossiliferous cave deposits; this is not presented as proof that Newbold established a stone-tool industry. Robert Bruce Foote began exploration in late1883, and reports followed in 1884/1885. Henry Bruce Foote participated in the early investigations.",
+            "Separate fieldwork, reporting and later reassessment. Murty’s1974/1975 references concern MCG investigations/publications; do not convert those cited years into a complete verified excavation-season calendar. Modern research, including Haslam and colleagues’2003–08 work, revisited the significance and deposits rather than merely repeating a discovery story."
+          ],
+          "sources": [
+            "A-BILLA",
+            "A-MCG"
+          ],
+          "application": "A statement saying “1884 was the publication year” and one saying “all fieldwork began in 1884” are not equivalent.",
+          "trap": "A bibliographic date is not automatically the date of every excavated find."
+        },
+        {
+          "title": "9.3 Billa Surgam: reported bone implements and taphonomy",
+          "points": [
+            "Early investigations are historically associated with reported bone implements and fauna. That association is important for the history of Indian prehistory, but individual identifications require scrutiny. Bone breakage and porcupine gnawing can imitate some features once interpreted as manufacture.",
+            "Taphonomy studies how remains were modified, accumulated and preserved. Deliberate working, repeated technical patterns, use traces, context and competing natural processes should be examined. Neither “every pointed bone is a tool” nor “every reported implement was natural” is justified as a blanket rule.",
+            "The learner should be able to explain both the reported discovery and its interpretative limits. A later reassessment does not erase the existence of an earlier report, and an old authoritative report does not make every specimen immune to re-examination."
+          ],
+          "sources": [
+            "A-BILLA"
+          ],
+          "application": "Fresh practice uses an ambiguously pointed bone rather than asking the student simply to recall Foote’s name.",
+          "trap": "Historical importance and certainty of every artefact identification are different claims."
+        },
+        {
+          "title": "9.4 Muchchatla Chintamanu Gavi: context and dated material",
+          "points": [
+            "Research discussions report lithic/bone material, fauna and fire-related evidence from MCG deposits. Features described as a hearth/fireplace, burnt material and associated stone material provide a contextual argument for activity; interpretation still requires checking formation processes and association.",
+            "The2008 research account cites burnt clay from TrenchE at165–185 cm with a reported TL determination of 17,390yearsBP. That number belongs to its material, method and specified context. It is not direct carbon dating of a bone tool, not the geological age of the cave and not a precise BCE date for every Kurnool object.",
+            "Faunal assemblages have been used to infer past environmental conditions. Species accumulation, transport and preservation need to be considered; a complete hunting routine or one sole cause of later animal disappearance is not automatically established."
+          ],
+          "sources": [
+            "A-MCG",
+            "A-UPPER"
+          ],
+          "application": "Build a date card:MCG / burnt clay / TL / reported17,390 BP / specified deposit / inference and uncertainty.",
+          "trap": "Removing the sample and method from the number creates several plausible examination traps."
+        },
+        {
+          "title": "9.5 Belum: a separate cave and a separate question",
+          "points": [
+            "The Nandyal district page places Belum near Belum village in Kolimigundla mandal. Its licensed photograph shows a modern illuminated interior, not Billa Surgam and not an excavated prehistoric layer. A natural cave’s size or tourist route is not a measure of its first human occupation.",
+            "The2025 examination included a national cave-ranking claim. This lesson preserves the official historical key but does not turn a ranking into an unchanging scientific law. Any current superlative needs a comparison category, survey/measurement date and appropriate authority."
+          ],
+          "sources": [
+            "A-BELUM",
+            "A-PYQ",
+            "A-KARST"
+          ],
+          "application": "Use the visible modern Belum photograph to practise separating place identity from claims about archaeological deposits.",
+          "trap": "Do not identify a cave from whichever attractive cave photograph is available."
+        },
+        {
+          "title": "9.6 Historical versus present administrative geography",
+          "points": [
+            "Source card1:Haslam2010 uses Kurnool district for Billa Surgam; NMMA also retains Kurnool. Source card2:current Nandyal administration lists Betamcherla. These statements can both be accurate within their documentary/administrative frames. The cave did not move.",
+            "When asked for a report’s historical heading, answer that dated heading. When asked for current administration, use a current official source. Do not replace words inside an old quotation or infer a current boundary from an undated older map."
+          ],
+          "sources": [
+            "A-BILLA",
+            "A-NMMA",
+            "A-NANDYAL"
+          ],
+          "application": "A current location question and a question about the wording of an old report may legitimately have different district answers.",
+          "trap": "The state/district label needs a date and a source role."
+        },
+        {
+          "title": "9.7 Work the 2025 cave-statement trap",
+          "points": [
+            "The paraphrased historical item attaches Billa Surgam to Anantapuramu, places Belum in Nandyal with a cave-ranking description, and makes an exclusivity claim about Upper Palaeolithic bone tools in the Kurnool/MCG context. The retained final key selects option3:the first statement only is incorrect.",
+            "For that paper, identify the securely misplaced Billa Surgam district and then respect the recorded keyed combination. Separately, teaching today must qualify ranking/exclusivity: other reported bone-tool localities and changing surveys prevent treating an exam key as independent proof of an unchanging nationwide universal. The worked case in Section14 explains this distinction explicitly."
+          ],
+          "sources": [
+            "A-PYQ",
+            "A-BILLA",
+            "A-UPPER",
+            "A-BELUM"
+          ],
+          "application": "Underline “incorrect”, determine each claim’s components and avoid allowing a familiar cave name to validate a wrong district.",
+          "trap": "Historical answer-key accuracy is not the same as fresh verification of every broad statement as a universal fact."
+        }
+      ]
+    },
+    {
+      "id": "apx-s10",
+      "title": "Nagarjunakonda and Other Andhra Sites",
+      "hook": "The Buddhist fame of Nagarjunakonda is one part of a much longer regional record. A valley-scale sequence is assembled from locations and contexts; it is not one magical trench containing everything.",
+      "telugu": "Museumలో later Buddhist sculpture ఉందని prehistory లేదనుకోకండి. Valleyలో చాలాకాలాల evidence ఉండటం, ప్రతి trenchలో uninterrupted sequence ఉండటం వేరు claims.",
+      "groups": [
+        {
+          "title": "10.1 Locate the valley and separate kinds of investigation",
+          "points": [
+            "Nagarjunakonda belongs to the Krishna valley/reservoir setting. The ASI museum page retains an older Guntur district description; a Government of India account independently places it in present Palnadu. The museum’s minute-level coordinate is used as a regional locator, not an exact prehistoric trench GPS.",
+            "ASI’s museum account describes major rescue/salvage work during1954–60 before submergence, plus reconstructed/relocated monuments and displayed antiquities. A museum display location and an original excavation/findspot are not automatically identical."
+          ],
+          "sources": [
+            "A-MUSEUM",
+            "A-PALNADU"
+          ],
+          "application": "A map of finds should preserve their archaeological origin, even if the objects are displayed elsewhere.",
+          "trap": "Do not confuse an island museum, a relocated monument and every original valley findspot."
+        },
+        {
+          "title": "10.2 Early, Middle and Late Stone Age evidence",
+          "points": [
+            "The museum synthesis describes Early, Middle and Late Stone Age cultural evidence. Historical terminology should be read with the actual assemblages and context rather than silently equated to one exact modern date range.",
+            "The1959–60 ASI report records particular lithic occurrences, including Palaeolithic and blade/flake contexts and their stratigraphic relationships. The regional sequence and a particular section drawing describe different scales. A composite valley history does not prove uninterrupted superposition at every trench."
+          ],
+          "sources": [
+            "A-MUSEUM",
+            "A-NAGAR"
+          ],
+          "application": "AP06 uses separate contextual rows and gaps rather than a fabricated single continuous archaeological section.",
+          "trap": "A list of periods is not automatically one unbroken stratigraphic stack."
+        },
+        {
+          "title": "10.3 Neolithic occupation and later megalithic evidence",
+          "points": [
+            "The museum describes Neolithic rural life around the third millennium BCE, including cultivation, animal management and crafts; it then places an iron-using megalithic phase around 1500 BCE. These are approximate anchors from that account, not an exact universal beginning for those practices across Andhra.",
+            "Keep habitation, burials and later monuments distinct. Pottery and ground tools, funerary structures and Buddhist sculpture answer different period/context questions. Their presence within one regional museum collection does not make them contemporary."
+          ],
+          "sources": [
+            "A-MUSEUM",
+            "A-CHRONO"
+          ],
+          "application": "Sort a mixed museum catalogue by original context/period before constructing a chronological explanation.",
+          "trap": "Later fame cannot erase earlier phases, and shared display space cannot merge their dates."
+        },
+        {
+          "title": "10.4 Verified additional regional anchors",
+          "points": [
+            "Renigunta:the Upper Palaeolithic synthesis records lithic raw-material associations under historical Chittoor; the current official table lists Renigunta in Tirupati district. Gunjana valley appears in the same regional technological discussion, but no invented precise trench coordinate is assigned here.",
+            "Jwalapuram 9:a documented rockshelter microlithic sequence, distinct from other localities studied around Toba-bearing deposits. Palavoy:a reported ashmound/habitation excavation with historical Anantapur wording. Hulikallu/Mallappakonda:an official current Ananthapuramu site account with Neolithic–Chalcolithic finds. Each is a source–period/evidence–region card, not a universal one-line type assignment."
+          ],
+          "sources": [
+            "A-UPPER",
+            "A-TIRUPATI",
+            "A-JWAL",
+            "A-JURRERU",
+            "A-PALAVOY",
+            "A-HULI"
+          ],
+          "application": "Use AP10 to verify all parts of a matching option rather than identifying only one familiar site.",
+          "trap": "Do not move places between states or districts merely to make a memorised table look uniform."
+        },
+        {
+          "title": "10.5 Coastal and northern Andhra: preserve the kind of evidence",
+          "points": [
+            "The regional Middle Palaeolithic account reports a Rushikonda eroded-surface lithic occurrence. The licensed Dannanapeta photograph documents a northern Andhra dolmen form; the Srikakulam district portal also identifies Dannanapeta as a megalithic site. Neither fact establishes a complete district-wide burial census.",
+            "The Tirupati archaeology page records Venkatapuram stone circles and describes damage to a burial through a modern installation. This illustrates why location, plans, context and conservation matter. A generic monument photograph cannot reconstruct unrecorded evidence lost at another site."
+          ],
+          "sources": [
+            "A-MIDDLE",
+            "A-SRIKAKULAM",
+            "A-TIRUPATI"
+          ],
+          "application": "Explain why a surface lithic site, a dolmen photograph and a documented stone circle are three different evidence categories.",
+          "trap": "A region can contain several technologies and burial forms; one example does not create exclusive regional ownership."
+        }
+      ]
+    },
+    {
+      "id": "apx-s11",
+      "title": "Megalithic Cultures",
+      "hook": "Start by asking which part is visible:marker, chamber, container or associated deposit. The largest stone is not necessarily the whole archaeological story.",
+      "telugu": "Megalithic అన్న పదం large stonesని గుర్తు చేసినా అన్ని monuments ఒకే form కాదు. పై marker, కింద chamber, లోపలి container వేరు components. వాటిని కలిపి evidenceగా చదవాలి.",
+      "groups": [
+        {
+          "title": "11.1 Meaning and Iron Age association",
+          "points": [
+            "Megalithic discussion concerns varied monumental burial and commemorative traditions, not only enormous stones or one ethnic group. Some associated burial forms need not have a spectacular visible stone marker.",
+            "In southern Indian archaeology these traditions are often studied with Iron Age material, but megalithic form and iron technology are not identical definitions. Regional phases and continuities require their own evidence."
+          ],
+          "sources": [
+            "A-TYPES",
+            "A-METAL"
+          ],
+          "application": "Compare a buried receptacle with its visible marker before deciding which label is being asked for.",
+          "trap": "Do not call every prehistoric occupation megalithic."
+        },
+        {
+          "title": "11.2 Burial, secondary deposition and commemoration",
+          "points": [
+            "A primary interment places the body in its initial burial context; secondary deposition involves remains moved or selected after an earlier stage. Multiple people or repeated use may occur in some monuments. The observed context must establish the particular practice.",
+            "An empty monument today may reflect preservation, disturbance, robbery or a commemorative function. A memorial interpretation may be investigated, but absence of surviving bones alone proves neither “never funerary” nor one precise ritual."
+          ],
+          "sources": [
+            "A-TYPES"
+          ],
+          "application": "A robbed chamber and an intact unexcavated marker pose different evidence questions.",
+          "trap": "Absence now is not always absence originally."
+        },
+        {
+          "title": "11.3 Grave goods and material culture",
+          "points": [
+            "Grave goods are objects associated with deposition/treatment of the dead:pottery, ornaments or implements may occur according to context. An object’s presence can illuminate practice, material access and comparison among burials.",
+            "A richer-looking grave does not automatically establish a named caste, a king or a complete doctrine. Differences can reflect chronology, social roles, preservation, robbery or ritual choices. Compare multiple well-recorded contexts before preferring one explanation."
+          ],
+          "sources": [
+            "A-TYPES",
+            "A-METAL"
+          ],
+          "application": "A burial with fewer surviving objects is a research question, not proof that its occupant was socially inferior.",
+          "trap": "Quantities are observations; their social cause is an interpretation."
+        },
+        {
+          "title": "11.4 What monuments reveal—and cannot prove",
+          "points": [
+            "Architecture can reveal construction choices, materials and relationships among components. Human remains and objects can be studied with suitable methods. A monument’s plan may suggest repeated access, but a suggested function must be tested.",
+            "Shape alone does not name a language, ethnicity, political ruler or exact belief system. An animal-shaped container is a representation, not direct anatomical evidence that a real animal had the container’s number of support legs."
+          ],
+          "sources": [
+            "A-TYPES",
+            "A-CHENNAI"
+          ],
+          "application": "Apply observation → interpretation → limit to both a stone marker and the Sankavaram ram-shaped sarcophagus.",
+          "trap": "The most elaborate story is not necessarily the best-supported conclusion."
+        }
+      ]
+    },
+    {
+      "id": "apx-s12",
+      "title": "Types of Megalithic Burials",
+      "hook": "Use AP07 as a component-recognition board. Ground level, stone slabs, vessel form and marker arrangement matter; names do not always exclude one another.",
+      "telugu": "చిత్రంలో ముందుగా ground line చూడండి. Marker పైకి కనిపించేది; chamber కింద ఉండవచ్చు; container దానిలో ఉండవచ్చు. ఒక label తెలిసిందని ఇంకో component లేదని అనుకోకండి.",
+      "groups": [
+        {
+          "title": "12.1 Cist: a stone-lined chamber",
+          "points": [
+            "A cist is a slab-lined box-like chamber, usually underground in this comparison. Upright slabs form walls; a covering slab/capstone may close it. Some have a porthole, but neither that feature nor one orientation is universal.",
+            "Possible porthole functions include later access/deposition or offerings; these are interpretations requiring support. A circle, cairn or another marker can accompany the chamber. Identify the chamber from its lining, not from the surface marker alone."
+          ],
+          "sources": [
+            "A-TYPES"
+          ],
+          "application": "A rectangular slab-lined chamber under a boulder circle is coherently described as a cist with a circle marker.",
+          "trap": "Cist does not mean clay coffin or any circle of stones."
+        },
+        {
+          "title": "12.2 Dolmen: supports and capstone above ground",
+          "points": [
+            "A dolmen has stone supports and a capstone forming an above-ground chamber in the schematic distinction used here. Inspect the architecture and its ground relationship; a large solitary boulder is not automatically a dolmen.",
+            "The Dannanapeta photograph provides an actual Andhra monument for comparison with the schematic. The photograph illustrates visible form; no unverified world-largest ranking, exact burial date or unseen contents are inferred from it."
+          ],
+          "sources": [
+            "A-TYPES",
+            "A-SRIKAKULAM"
+          ],
+          "application": "Trace supports, capstone and ground line on an unfamiliar drawing before naming the form.",
+          "trap": "Photographic size alone does not establish an exact date or ranking."
+        },
+        {
+          "title": "12.3 Dolmenoid cist: the ground relationship matters",
+          "points": [
+            "Dolmenoid-cist terminology describes forms intermediate in ground relationship, often partly buried, with slab-built chamber architecture resembling cists/dolmens. Usage and surviving ground levels can vary in reports.",
+            "In an exam schematic explicitly showing partial burial, compare that relation with the fully underground cist and the above-ground dolmen. For a real eroded monument, do not assume that today’s visible height reproduces its original burial depth."
+          ],
+          "sources": [
+            "A-TYPES"
+          ],
+          "application": "AP07 labels a schematic intermediate form; the caption does not claim to reproduce a named excavated monument.",
+          "trap": "Erosion and later disturbance can alter apparent ground level."
+        },
+        {
+          "title": "12.4 Cairn and12.5 stone circle: surface components",
+          "points": [
+            "A cairn is a heap/packing of stones; a stone/boulder circle is a circular arrangement. Either may relate to a buried feature. They describe arrangements rather than uniquely identifying the receptacle below.",
+            "A stone circle may mark a cist, an unlined pit or a burial involving a container. The marker and chamber are separate classification axes. A cairn, circle and cist may occur as combined components; do not force them into exclusive single-word answers."
+          ],
+          "sources": [
+            "A-TYPES"
+          ],
+          "application": "If only boulders are visible, state the surface form and keep the subterranean component unresolved.",
+          "trap": "“Circle visible” does not mean “cist proven”."
+        },
+        {
+          "title": "12.6 Menhir and12.7 urn burial",
+          "points": [
+            "A menhir is an upright standing stone. It may function as a marker/commemorative feature, but an uninvestigated standing stone does not prove a particular chamber, individual or exact date below it.",
+            "An urn burial uses a ceramic vessel as a receptacle for remains. A container can occur within another structure, and a surface marker may or may not accompany it. Distinguish the vessel from the chamber enclosing it."
+          ],
+          "sources": [
+            "A-TYPES"
+          ],
+          "application": "An urn inside a slab-lined chamber does not make either description logically impossible.",
+          "trap": "Standing stone, vessel and slab chamber are not interchangeable terms."
+        },
+        {
+          "title": "12.8 Sarcophagus and the Sankavaram example",
+          "points": [
+            "A sarcophagus is a coffin-like receptacle, often terracotta in these southern comparisons, sometimes with a lid and legs. It may occur in an unlined pit or a stone chamber. It is not synonymous with the cist’s stone lining.",
+            "The Chennai Museum records a ram-shaped earthenware sarcophagus from Sankavaram in historical Cuddapah. Its six support legs and animal form belong to a manufactured container, not a recovered animal skeleton. Museum display location, archaeological findspot and historical district wording must remain separate."
+          ],
+          "sources": [
+            "A-TYPES",
+            "A-CHENNAI",
+            "A-VARIANTS"
+          ],
+          "application": "Classify an animal-shaped container by material and construction before inferring anything about animal anatomy or belief.",
+          "trap": "A museum object’s present location is not automatically its findspot."
+        },
+        {
+          "title": "12.9 Anthropomorphic figures and qualified regional examples",
+          "points": [
+            "Anthropomorphic means human-shaped. A marker may schematically evoke a body without being a portrait of an identified person. Its shape does not establish a named language, ethnicity or complete religious doctrine.",
+            "A2024 parliamentary reply acknowledges anthropomorphic burial-site concerns near Mallayyagaripalle between Chandragiri and Dornakambala near Tirupati and places relevant sites under the state archaeology department rather than ASI central protection. This is a verified Andhra example without inventing a national ranking.",
+            "The institutional regional module also names Tottigutta under an older Andhra heading. Its precise modern identification is unresolved in this bounded source pass. Retain it as a qualified legacy-geography comparison; no invented present-Andhra map pin is supplied."
+          ],
+          "sources": [
+            "A-PARLIAMENT",
+            "A-VARIANTS"
+          ],
+          "application": "For an unfamiliar human-shaped stone, describe the form, then ask what its context actually establishes.",
+          "trap": "An undivided-Andhra source heading is not sufficient to assign a precise current-state location."
+        },
+        {
+          "title": "12.10 Regional distribution and the 2025 burial item",
+          "points": [
+            "The2025 historical item combines a Tirupati anthropomorphic-collection claim, a Visakhapatnam cist-abundance claim, sarcophagus associations with Chittoor/Anantapuramu, and dolmen associations with Krishna/Chittoor. The final key selects the second option as incorrect.",
+            "Treat those as the paper’s keyed associations, not an independently verified timeless census. Government and archaeological sources establish real regional examples; they do not prove every ranking, count or exclusive distribution implied by an abbreviated exam statement. Rejecting abundance does not prove that no cist ever existed anywhere in that region."
+          ],
+          "sources": [
+            "A-PYQ",
+            "A-PARLIAMENT",
+            "A-TYPES",
+            "A-CHENNAI"
+          ],
+          "application": "In Section14, compare the keyed choice with what can safely be taught as a broader archaeological conclusion.",
+          "trap": "A region can have several burial forms, and a form can occur in several regions."
+        }
+      ]
+    },
+    {
+      "id": "apx-s13",
+      "title": "Archaeological Geography of Andhra Pradesh",
+      "hook": "A useful map tells you what was located, from which source and at what precision. It does not become better by adding unverified dots.",
+      "telugu": "Mapలో point ఉందంటే exact trench GPS అని అనుకోకండి. Village reference, cave-complex point, regional location వేరు. Historical district labelకి date ఉండాలి; sourceలో లేని precisionని మనమే జోడించకండి.",
+      "groups": [
+        {
+          "title": "13.1 Rayalaseema and the Kurnool/Nandyal region",
+          "points": [
+            "Billa Surgam’s historical Kurnool context and current Betamcherla/Nandyal administration are shown together. Belum belongs to the verified Kolimigundla/Nandyal locator. MCG remains a distinct site with a qualified relative regional description, not a fabricated precise pin.",
+            "Palavoy retains its ASI historical Anantapur label; Hulikallu has a current Ananthapuramu government account. Neither an approximate distance nor a village name should be promoted into an exact excavated-object coordinate."
+          ],
+          "sources": [
+            "A-BILLA",
+            "A-NANDYAL",
+            "A-BELUM",
+            "A-PALAVOY",
+            "A-HULI"
+          ],
+          "application": "Use a site card with two district fields:source wording/date and present verified administration.",
+          "trap": "“Kurnool caves” is a historical/regional research expression, not proof that all locations are within today’s Kurnool district boundary."
+        },
+        {
+          "title": "13.2 Krishna valley and southern lithic regions",
+          "points": [
+            "Nagarjunakonda is a Krishna-valley cultural landscape with an older Guntur source label and current Palnadu verification. The museum/reservoir reference is not the coordinate of every submerged or relocated feature.",
+            "Renigunta’s historical Chittoor/current Tirupati distinction accompanies its lithic evidence. The Gunjana valley is a regional research anchor, not a single accurately plotted trench. Study evidence and scale alongside the name."
+          ],
+          "sources": [
+            "A-MUSEUM",
+            "A-PALNADU",
+            "A-UPPER",
+            "A-TIRUPATI"
+          ],
+          "application": "Match site → region → evidence → source rather than memorising one undated district name.",
+          "trap": "A regional centre’s map point cannot represent every findspot described under that name."
+        },
+        {
+          "title": "13.3 Coastal and northern Andhra",
+          "points": [
+            "The coastal Middle Palaeolithic discussion includes Rushikonda’s reported surface context. Dannanapeta supplies a photographed northern Andhra megalithic form, corroborated as a named site on the Srikakulam portal. These examples prevent an exclusively cave-centred picture of Andhra prehistory.",
+            "A broad regional locator is used when exact verified excavation coordinates are absent. No archaeological type is assigned exclusive ownership of an entire modern district on the strength of one example."
+          ],
+          "sources": [
+            "A-MIDDLE",
+            "A-SRIKAKULAM"
+          ],
+          "application": "Compare the kinds of evidence at a coastal lithic occurrence and a northern dolmen without treating them as one phase.",
+          "trap": "Modern district boundaries do not define prehistoric cultural boundaries."
+        },
+        {
+          "title": "13.4 Reading AP05 and AP08 honestly",
+          "points": [
+            "The educational state outline separates Andhra Pradesh and Telangana. Its source metadata has a legacy-year inconsistency despite the separate polygons; it is not claimed as an official2026 district-boundary survey. District labels are dated text fields, not invented district polygons.",
+            "Plotted locations have source/accuracy labels:cave-complex/entrance point, coarse regional museum locator or village reference. Exact MCG, unresolved Tottigutta and unverified findspots are not manufactured. AP05’s MCG note is schematic relative geography, not a surveyed cave plan."
+          ],
+          "sources": [
+            "A-MAPS",
+            "A-BILLA",
+            "A-MUSEUM",
+            "A-HULI",
+            "A-KARST"
+          ],
+          "application": "Use the blank-map recall prompt to reconstruct regions, then check against source-qualified markers.",
+          "trap": "A simplified map should disclose its simplification rather than imitate survey precision."
+        },
+        {
+          "title": "13.5 Site–tool–period–location matching",
+          "points": [
+            "For each association record four independent fields:site identity, evidence/artefact, reported period/context, and dated geographical locator. Add the source and confidence. One correct field does not validate the whole row.",
+            "AP10 and the site-to-source/map manifest preserve this chain. When an option swaps Renigunta’s lithic association with Belum’s cave locator, reject that pair specifically rather than guessing from which name seems most prehistoric."
+          ],
+          "sources": [
+            "A-UPPER",
+            "A-MUSEUM",
+            "A-BELUM",
+            "A-HULI"
+          ],
+          "application": "Explain every wrong row in a matching option; a familiar site can be paired with a false district or period.",
+          "trap": "Source role matters:administrative pages locate, excavation reports contextualise, photographs show visible form."
+        }
+      ]
+    },
+    {
+      "id": "apx-s14",
+      "title": "APPSC Exam Masterclass and Revision",
+      "hook": "A good answer is not just the correct option letter. Explain the evidence for it, the exact fault in each alternative and what would change if the source or context changed.",
+      "telugu": "Questionలో “incorrect”, “current”, “historical”, “only” వంటి పదాలను ముందే గుర్తించండి. ప్రతి statementని విడిగా test చేయాలి. Key గుర్తున్నా ఎందుకు మిగిలిన options తప్పో చెప్పగలగాలి.",
+      "groups": [
+        {
+          "title": "14.1 Chronology and material-culture comparison",
+          "points": [
+            "Recall the relative sequence and selected local dated anchors without inventing uniform boundaries. Separate BP from BCE and publication year from occupation age. Contrast core/flake/blade, flaked handaxe/ground axe, and a small insert/composite equipment.",
+            "A technology can persist and several materials can coexist. An isolated object cannot establish an entire economy or a precise year. Give the strongest justified conclusion, not the most dramatic one."
+          ],
+          "sources": [
+            "A-LOWER",
+            "A-UPPER",
+            "A-NEOLITHIC",
+            "A-MCG"
+          ],
+          "application": "Sort five unfamiliar descriptions by manufacture/context before looking at period labels.",
+          "trap": "Do not allow a single memorised period name to answer every material question."
+        },
+        {
+          "title": "14.2 Burial identification and site matching",
+          "points": [
+            "For architecture first ask:above or below ground? Slab chamber, single marker, heap, circle or container? Then compare the verified regional example. A stone circle can be the marker above a cist; an urn or sarcophagus can be contained within a chamber.",
+            "For site statements split name, district/date, evidence and interpretation into separate checks. Betamcherla/Nandyal, Renigunta/Tirupati and Nagarjunakonda/Palnadu have current sources; historical labels remain visible for old reports."
+          ],
+          "sources": [
+            "A-TYPES",
+            "A-NANDYAL",
+            "A-TIRUPATI",
+            "A-PALNADU"
+          ],
+          "application": "A partly correct compound option still fails if its location or component relationship is wrong.",
+          "trap": "Never treat all burial names as mutually exclusive alternatives."
+        },
+        {
+          "title": "14.3 Authentic PYQs: history of a key versus present fact",
+          "points": [
+            "Worked caseA:the 2025 burial item asks for the incorrect association. The retained official final key marks option2. Learn the four associations in their paper context and distinguish a rejected abundance claim from a universal claim of zero occurrences.",
+            "Worked caseB:the cave item asks which statements are incorrect. The retained final key marks option3, the first statement alone. Billa Surgam’s Anantapuramu assignment is the secure district trap. Preserve the historical key while independently qualifying the broad ranking/exclusivity language.",
+            "These are paraphrased study accounts, not replacement official transcripts. The original PDF pages4–5 were freshly inspected. Two matches in the first eight inspected positions are not annual weightage or a census of the entire paper. No AP SI canonical membership is manufactured from this regional topic."
+          ],
+          "sources": [
+            "A-PYQ",
+            "A-BILLA",
+            "A-TYPES"
+          ],
+          "application": "Use the expanded worked PYQ panels to see what each statement tests and which stronger inference is not warranted.",
+          "trap": "An exam key is authoritative about its recorded answer, not automatically about every present scientific universal."
+        },
+        {
+          "title": "14.4 A repeatable elimination method",
+          "points": [
+            "Underline the instruction. For each statement test identity → location/date → material/form → context → scope. Mark secure truths/falsities first, eliminate incompatible combinations, then investigate uncertain parts. Read “not/incorrect” again before selecting.",
+            "A single weak step can spoil an otherwise plausible sentence:TL changed to radiocarbon, BP to BCE, a village locator to exact trench GPS, a reported specimen to every bone, or a local association to all India. AP09 rehearses those observation-to-inference boundaries."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-MCG",
+            "A-TYPES"
+          ],
+          "application": "In a fresh hypothetical urn/cist/pit description, identify the chamber/container and relative events separately before choosing a combined option.",
+          "trap": "A correct conclusion for the wrong reason may fail the changed-condition repair."
+        },
+        {
+          "title": "14.5 Active recall, correction and later revision",
+          "points": [
+            "On paper draw a cist with a separate surface marker, label three stone-manufacturing categories, reconstruct the Billa/MCG/Belum distinction and write one current/historical district pair with a source date. Then compare with the diagrams and site table.",
+            "After an error use its exact anchor and the changed-condition prompt, not the same answer again. Suggested revisits after a day and a week are study routines, not a built-in scheduling/tracking feature. Proposed workload and difficulty labels are not measured student outcomes."
+          ],
+          "sources": [
+            "A-METHOD",
+            "A-TYPES"
+          ],
+          "application": "Classify your error as form confusion, district drift, chronology/unit, sample-method mismatch, context or compound-statement logic.",
+          "trap": "Opening a page is not evidence of mastery."
+        },
+        {
+          "title": "14.6 Independent assessment and evidence limits",
+          "points": [
+            "The package contains60 original practice items:20 retained pilot cores, enriched and source-checked, plus40 new applications. The frozen55-item allocation and its25 representative core items remain distinct from five supplementary originals. Two authentic worked PYQs are separate from the original bank.",
+            "The full chapter supports the mapped questions before independent assessment. Unresolved exact coordinates, universal rankings and an exhaustive multi-year paper census remain disclosed limitations; no original question treats those unresolved claims as a proven true premise."
+          ],
+          "sources": [
+            "A-PYQ",
+            "A-METHOD"
+          ],
+          "application": "Attempt unfamiliar items before submitting, then explain all four options and redo the changed-condition case.",
+          "trap": "A browser pass establishes local interface behaviour, not archaeological truth or learner improvement."
+        }
+      ]
+    }
+  ],
+  "questionCount": 60,
+  "poolCounts": {
+    "mandatory": 25,
+    "optional": 12,
+    "corrective": 7,
+    "spaced": 7,
+    "mixed_revision": 4,
+    "supplementary": 5
+  },
+  "legacyPilot": "task-008b1/subjects/ap-prehistory",
+  "canonicalIntegration": "Not registered or published; data remains draft-only.",
+  "comparisons": {
+    "2": {
+      "caption": "Choose the dating event before choosing the method",
+      "headers": [
+        "Method / evidence",
+        "What it can establish",
+        "What it cannot establish alone"
+      ],
+      "rows": [
+        [
+          "Relative stratigraphy",
+          "Order of deposits/cuts in a secure section",
+          "A numerical year; same depth is not same context"
+        ],
+        [
+          "Radiocarbon",
+          "Age of suitable organic material, subject to calibration and association",
+          "Direct age of a stone tool merely nearby"
+        ],
+        [
+          "Thermoluminescence",
+          "Elapsed time since suitable minerals were sufficiently heated",
+          "Age of every object in the cave"
+        ],
+        [
+          "Optically stimulated luminescence",
+          "Elapsed time since suitable grains were sufficiently exposed to light",
+          "Every later activity at the findspot"
+        ]
+      ]
+    },
+    "3": {
+      "caption": "Technological labels are clues, not universal clocks",
+      "headers": [
+        "Tradition / label",
+        "Characteristic teaching clue",
+        "Qualification"
+      ],
+      "rows": [
+        [
+          "Lower Palaeolithic",
+          "Core tools, handaxes and cleavers",
+          "Form and context must be examined together"
+        ],
+        [
+          "Middle / Upper Palaeolithic",
+          "Flake-based / blade-based tendencies",
+          "Technologies overlap; bone requires modification evidence"
+        ],
+        [
+          "Mesolithic / microlithic",
+          "Small implements and possible composite equipment",
+          "Jwalapuram 9 prevents a universal Holocene-only rule"
+        ],
+        [
+          "Neolithic / Chalcolithic",
+          "Ground tools; food production / copper with stone",
+          "A single axe does not prove every economic practice"
+        ],
+        [
+          "Iron Age / megalithic",
+          "Iron-using contexts / monumental burial or memorial traditions",
+          "A technology and a monument category are not identical labels"
+        ]
+      ]
+    },
+    "12": {
+      "caption": "Identify the component and its position",
+      "headers": [
+        "Form",
+        "Diagnostic component",
+        "Common confusion"
+      ],
+      "rows": [
+        [
+          "Cist",
+          "Stone-lined chamber, usually below ground",
+          "Not identical to a visible circle"
+        ],
+        [
+          "Dolmen / dolmenoid cist",
+          "Above-ground supported capstone / partly buried slab chamber",
+          "Check the ground line in the section"
+        ],
+        [
+          "Cairn / stone circle",
+          "Stone heap / ring of stones",
+          "Surface form does not uniquely identify chamber"
+        ],
+        [
+          "Menhir / anthropomorph",
+          "Upright stone / human-shaped stone",
+          "Not proof of a named individual"
+        ],
+        [
+          "Urn / sarcophagus",
+          "Vessel / coffin-like container",
+          "Either can coexist with a chamber"
+        ]
+      ]
+    },
+    "13": {
+      "caption": "Site, evidence and administrative label must travel together",
+      "headers": [
+        "Site / region",
+        "Teaching evidence",
+        "Geography qualification"
+      ],
+      "rows": [
+        [
+          "Billa Surgam",
+          "Cave deposits, research history, debated bone-tool identifications",
+          "Historical Kurnool; current Betamcherla in Nandyal"
+        ],
+        [
+          "Muchchatla Chintamanu Gavi",
+          "Separate cave; reported burnt-clay TL context",
+          "Near Billa region; exact GPS not independently established"
+        ],
+        [
+          "Belum",
+          "Distinct natural cave; official current location",
+          "Kolimigundla, Nandyal; photograph is not an excavation layer"
+        ],
+        [
+          "Nagarjunakonda",
+          "Multi-period valley and museum sequence",
+          "Historical Guntur label; current Palnadu"
+        ],
+        [
+          "Renigunta",
+          "Regional lithic assemblages",
+          "Historical Chittoor; current Tirupati"
+        ],
+        [
+          "Hulikallu / Mallappakonda",
+          "Neolithic–Chalcolithic finds and urn contexts",
+          "Ananthapuramu; village pin is not a trench coordinate"
+        ],
+        [
+          "Palavoy / Sankavaram",
+          "Ashmounds / ram-shaped sarcophagus example",
+          "Historical district labels retained; unresolved precise current locator not invented"
+        ]
+      ]
+    }
+  },
+  "schema_version": 1,
+  "slug": "ap-prehistory-expanded",
+  "concept_id": "concept.ap-history.prehistory",
+  "subject": "ap-history",
+  "fragment_path": "Context/drafts/ap-prehistory-expanded.html",
+  "prerequisites": [
+    "Read a labelled north-up regional map; exact site precision is taught.",
+    "No prior archaeology required: artefact/context/source categories taught in unit1.",
+    "Relative chronology and BP/BCE taught in units2–3 before applications."
+  ],
+  "learning_objectives": [
+    "Distinguish archaeological observation, dated context, inference and uncertainty.",
+    "Identify stone/bone technologies and nine megalithic forms from diagnostic features.",
+    "Connect Andhra sites, regional sequences and qualified historical/current administrative labels.",
+    "Solve unfamiliar statement/matching questions and explain each rejected option from taught concepts."
+  ],
+  "source_ids": [
+    "A-UPPER",
+    "A-NAGAR",
+    "A-MUSEUM",
+    "A-NEOLITHIC",
+    "A-TYPES",
+    "A-REGIONS",
+    "A-BELUM",
+    "A-C14",
+    "A-METHOD",
+    "A-PYQ",
+    "A-CHRONO",
+    "A-INTRO",
+    "A-LOWER",
+    "A-MIDDLE",
+    "A-MESOLITHIC",
+    "A-JWAL",
+    "A-JURRERU",
+    "A-BILLA",
+    "A-MCG",
+    "A-NMMA",
+    "A-NANDYAL",
+    "A-PALNADU",
+    "A-TIRUPATI",
+    "A-HULI",
+    "A-PALAVOY",
+    "A-METAL",
+    "A-VARIANTS",
+    "A-PARLIAMENT",
+    "A-CHENNAI",
+    "A-SRIKAKULAM",
+    "A-KARST",
+    "A-MAPS",
+    "A-TOOLPHOTO",
+    "A-OSL"
+  ],
+  "workload_minutes": {
+    "learning": 240,
+    "worked_examples": 80,
+    "practice": 100,
+    "review": 60,
+    "revision": 40
+  },
+  "limitations": [
+    "Workload and difficulty labels are author planning estimates, not measured learner performance.",
+    "PYQ evidence EVIDENCE_LIMITED: two observed relevant2025 items, not a multi-year census or topic weightage.",
+    "National cave ranking and bone-tool exclusivity remain unverified universals, not fresh factual answer premises.",
+    "Exact MCG and unresolved Tottigutta pins are not invented; historical administrative source terms retained.",
+    "Local Chromium QA does not prove production/backend integration or real-device/accessibility conformance.",
+    "Owner approval pending; no live content/registry/unlock/database changes."
+  ],
+  "blocks": [
+    {
+      "id": "ap-prehistory-expanded-b01",
+      "title": "What Is Prehistory?",
+      "minutes": 18,
+      "scope": "1.1 Prehistory, protohistory and history; 1.2 Archaeological sources: object, assemblage and site; 1.3 Material versus literary evidence; 1.4 What can we infer?",
+      "sourceIds": [
+        "A-INTRO",
+        "A-METHOD",
+        "A-UPPER",
+        "A-NAGAR"
+      ],
+      "teachingAnchor": "apx-s01",
+      "groupIds": [
+        "apx-s01-h1",
+        "apx-s01-h2",
+        "apx-s01-h3",
+        "apx-s01-h4"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b02",
+      "title": "Archaeological Investigation and Dating",
+      "minutes": 30,
+      "scope": "2.1 Exploration, survey and excavation; 2.2 Stratigraphy, cuts and sealing relationships; 2.3 Surface finds versus stratified finds; 2.4 Relative dating and typology; 2.5 Radiocarbon: choose the sample and the event; 2.6 Thermoluminescence, OSL and valid conditions; 2.7 Dating limitations: uncertainty is part of the result",
+      "sourceIds": [
+        "A-METHOD",
+        "A-NAGAR",
+        "A-MIDDLE",
+        "A-LOWER",
+        "A-C14",
+        "A-OSL",
+        "A-MCG"
+      ],
+      "teachingAnchor": "apx-s02",
+      "groupIds": [
+        "apx-s02-h1",
+        "apx-s02-h2",
+        "apx-s02-h3",
+        "apx-s02-h4",
+        "apx-s02-h5",
+        "apx-s02-h6",
+        "apx-s02-h7"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b03",
+      "title": "Chronology of Prehistoric Andhra",
+      "minutes": 25,
+      "scope": "3.1 Palaeolithic subdivisions and later traditions; 3.2 BP, BCE and calendar reading; 3.3 Approximate anchors: region and source attached; 3.4 Chalcolithic, Iron Age and regional overlap",
+      "sourceIds": [
+        "A-LOWER",
+        "A-MIDDLE",
+        "A-UPPER",
+        "A-JWAL",
+        "A-METHOD",
+        "A-MCG",
+        "A-CHRONO",
+        "A-MUSEUM",
+        "A-NEOLITHIC",
+        "A-METAL",
+        "A-TYPES"
+      ],
+      "teachingAnchor": "apx-s03",
+      "groupIds": [
+        "apx-s03-h1",
+        "apx-s03-h2",
+        "apx-s03-h3",
+        "apx-s03-h4"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b04",
+      "title": "Lower Palaeolithic Cultures",
+      "minutes": 24,
+      "scope": "4.1 Environment and subsistence; 4.2 Cores, flakes and manufacture; 4.3 Handaxes and cleavers; 4.4 Raw materials and Andhra evidence",
+      "sourceIds": [
+        "A-LOWER",
+        "A-UPPER",
+        "A-TOOLPHOTO",
+        "A-NAGAR"
+      ],
+      "teachingAnchor": "apx-s04",
+      "groupIds": [
+        "apx-s04-h1",
+        "apx-s04-h2",
+        "apx-s04-h3",
+        "apx-s04-h4"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b05",
+      "title": "Middle and Upper Palaeolithic",
+      "minutes": 22,
+      "scope": "5.1 Middle Palaeolithic flake-based industries; 5.2 Blades, burins and technological change; 5.3 Bone artefacts, fauna and cave formation processes; 5.4 Andhra examples without conflating localities",
+      "sourceIds": [
+        "A-MIDDLE",
+        "A-UPPER",
+        "A-BILLA",
+        "A-MCG",
+        "A-JWAL",
+        "A-JURRERU"
+      ],
+      "teachingAnchor": "apx-s05",
+      "groupIds": [
+        "apx-s05-h1",
+        "apx-s05-h2",
+        "apx-s05-h3",
+        "apx-s05-h4"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b06",
+      "title": "Mesolithic Life",
+      "minutes": 22,
+      "scope": "6.1 Microliths and technological classification; 6.2 Composite equipment; 6.3 Subsistence and habitation patterns; 6.4 Regional archaeological evidence",
+      "sourceIds": [
+        "A-MESOLITHIC",
+        "A-JWAL",
+        "A-UPPER",
+        "A-INTRO"
+      ],
+      "teachingAnchor": "apx-s06",
+      "groupIds": [
+        "apx-s06-h1",
+        "apx-s06-h2",
+        "apx-s06-h3",
+        "apx-s06-h4"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b07",
+      "title": "Neolithic Cultures of Andhra",
+      "minutes": 30,
+      "scope": "7.1 Cultivation, domestication and continuing foraging; 7.2 Ground tools, pottery and habitation; 7.3 Cattle and ashmounds; 7.4 Palavoy: a documented regional example; 7.5 Hulikallu/Mallappakonda: technology plus location; 7.6 Regional comparison with Nagarjunakonda",
+      "sourceIds": [
+        "A-NEOLITHIC",
+        "A-TOOLPHOTO",
+        "A-PALAVOY",
+        "A-HULI",
+        "A-MUSEUM",
+        "A-CHRONO"
+      ],
+      "teachingAnchor": "apx-s07",
+      "groupIds": [
+        "apx-s07-h1",
+        "apx-s07-h2",
+        "apx-s07-h3",
+        "apx-s07-h4",
+        "apx-s07-h5",
+        "apx-s07-h6"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b08",
+      "title": "Chalcolithic and Early Metal Use",
+      "minutes": 20,
+      "scope": "8.1 Stone and copper can coexist; 8.2 Craft, settlement and regional variation; 8.3 Transition to iron: context, not total replacement; 8.4 Limits of reconstructing change",
+      "sourceIds": [
+        "A-NEOLITHIC",
+        "A-METAL",
+        "A-HULI",
+        "A-TYPES",
+        "A-NAGAR"
+      ],
+      "teachingAnchor": "apx-s08",
+      "groupIds": [
+        "apx-s08-h1",
+        "apx-s08-h2",
+        "apx-s08-h3",
+        "apx-s08-h4"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b09",
+      "title": "Kurnool Caves — Detailed Archaeological Study",
+      "minutes": 36,
+      "scope": "9.1 Locate the sites and preserve aliases; 9.2 Discovery, investigation and report dates; 9.3 Billa Surgam: reported bone implements and taphonomy; 9.4 Muchchatla Chintamanu Gavi: context and dated material; 9.5 Belum: a separate cave and a separate question; 9.6 Historical versus present administrative geography; 9.7 Work the 2025 cave-statement trap",
+      "sourceIds": [
+        "A-BILLA",
+        "A-MCG",
+        "A-NMMA",
+        "A-NANDYAL",
+        "A-UPPER",
+        "A-BELUM",
+        "A-PYQ",
+        "A-KARST"
+      ],
+      "teachingAnchor": "apx-s09",
+      "groupIds": [
+        "apx-s09-h1",
+        "apx-s09-h2",
+        "apx-s09-h3",
+        "apx-s09-h4",
+        "apx-s09-h5",
+        "apx-s09-h6",
+        "apx-s09-h7"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b10",
+      "title": "Nagarjunakonda and Other Andhra Sites",
+      "minutes": 28,
+      "scope": "10.1 Locate the valley and separate kinds of investigation; 10.2 Early, Middle and Late Stone Age evidence; 10.3 Neolithic occupation and later megalithic evidence; 10.4 Verified additional regional anchors; 10.5 Coastal and northern Andhra: preserve the kind of evidence",
+      "sourceIds": [
+        "A-MUSEUM",
+        "A-PALNADU",
+        "A-NAGAR",
+        "A-CHRONO",
+        "A-UPPER",
+        "A-TIRUPATI",
+        "A-JWAL",
+        "A-JURRERU",
+        "A-PALAVOY",
+        "A-HULI",
+        "A-MIDDLE",
+        "A-SRIKAKULAM"
+      ],
+      "teachingAnchor": "apx-s10",
+      "groupIds": [
+        "apx-s10-h1",
+        "apx-s10-h2",
+        "apx-s10-h3",
+        "apx-s10-h4",
+        "apx-s10-h5"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b11",
+      "title": "Megalithic Cultures",
+      "minutes": 22,
+      "scope": "11.1 Meaning and Iron Age association; 11.2 Burial, secondary deposition and commemoration; 11.3 Grave goods and material culture; 11.4 What monuments reveal—and cannot prove",
+      "sourceIds": [
+        "A-TYPES",
+        "A-METAL",
+        "A-CHENNAI"
+      ],
+      "teachingAnchor": "apx-s11",
+      "groupIds": [
+        "apx-s11-h1",
+        "apx-s11-h2",
+        "apx-s11-h3",
+        "apx-s11-h4"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b12",
+      "title": "Types of Megalithic Burials",
+      "minutes": 38,
+      "scope": "12.1 Cist: a stone-lined chamber; 12.2 Dolmen: supports and capstone above ground; 12.3 Dolmenoid cist: the ground relationship matters; 12.4 Cairn and12.5 stone circle: surface components; 12.6 Menhir and12.7 urn burial; 12.8 Sarcophagus and the Sankavaram example; 12.9 Anthropomorphic figures and qualified regional examples; 12.10 Regional distribution and the 2025 burial item",
+      "sourceIds": [
+        "A-TYPES",
+        "A-SRIKAKULAM",
+        "A-CHENNAI",
+        "A-VARIANTS",
+        "A-PARLIAMENT",
+        "A-PYQ"
+      ],
+      "teachingAnchor": "apx-s12",
+      "groupIds": [
+        "apx-s12-h1",
+        "apx-s12-h2",
+        "apx-s12-h3",
+        "apx-s12-h4",
+        "apx-s12-h5",
+        "apx-s12-h6",
+        "apx-s12-h7",
+        "apx-s12-h8"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b13",
+      "title": "Archaeological Geography of Andhra Pradesh",
+      "minutes": 25,
+      "scope": "13.1 Rayalaseema and the Kurnool/Nandyal region; 13.2 Krishna valley and southern lithic regions; 13.3 Coastal and northern Andhra; 13.4 Reading AP05 and AP08 honestly; 13.5 Site–tool–period–location matching",
+      "sourceIds": [
+        "A-BILLA",
+        "A-NANDYAL",
+        "A-BELUM",
+        "A-PALAVOY",
+        "A-HULI",
+        "A-MUSEUM",
+        "A-PALNADU",
+        "A-UPPER",
+        "A-TIRUPATI",
+        "A-MIDDLE",
+        "A-SRIKAKULAM",
+        "A-MAPS",
+        "A-KARST"
+      ],
+      "teachingAnchor": "apx-s13",
+      "groupIds": [
+        "apx-s13-h1",
+        "apx-s13-h2",
+        "apx-s13-h3",
+        "apx-s13-h4",
+        "apx-s13-h5"
+      ]
+    },
+    {
+      "id": "ap-prehistory-expanded-b14",
+      "title": "APPSC Exam Masterclass and Revision",
+      "minutes": 30,
+      "scope": "14.1 Chronology and material-culture comparison; 14.2 Burial identification and site matching; 14.3 Authentic PYQs: history of a key versus present fact; 14.4 A repeatable elimination method; 14.5 Active recall, correction and later revision; 14.6 Independent assessment and evidence limits",
+      "sourceIds": [
+        "A-LOWER",
+        "A-UPPER",
+        "A-NEOLITHIC",
+        "A-MCG",
+        "A-TYPES",
+        "A-NANDYAL",
+        "A-TIRUPATI",
+        "A-PALNADU",
+        "A-PYQ",
+        "A-BILLA",
+        "A-METHOD"
+      ],
+      "teachingAnchor": "apx-s14",
+      "groupIds": [
+        "apx-s14-h1",
+        "apx-s14-h2",
+        "apx-s14-h3",
+        "apx-s14-h4",
+        "apx-s14-h5",
+        "apx-s14-h6"
+      ]
+    }
+  ],
+  "scope_map": [
+    {
+      "requirement": "1.1 Prehistory, protohistory and history; 1.2 Archaeological sources: object, assemblage and site; 1.3 Material versus literary evidence; 1.4 What can we infer?",
+      "blockIds": [
+        "ap-prehistory-expanded-b01"
+      ]
+    },
+    {
+      "requirement": "2.1 Exploration, survey and excavation; 2.2 Stratigraphy, cuts and sealing relationships; 2.3 Surface finds versus stratified finds; 2.4 Relative dating and typology; 2.5 Radiocarbon: choose the sample and the event; 2.6 Thermoluminescence, OSL and valid conditions; 2.7 Dating limitations: uncertainty is part of the result",
+      "blockIds": [
+        "ap-prehistory-expanded-b02"
+      ]
+    },
+    {
+      "requirement": "3.1 Palaeolithic subdivisions and later traditions; 3.2 BP, BCE and calendar reading; 3.3 Approximate anchors: region and source attached; 3.4 Chalcolithic, Iron Age and regional overlap",
+      "blockIds": [
+        "ap-prehistory-expanded-b03"
+      ]
+    },
+    {
+      "requirement": "4.1 Environment and subsistence; 4.2 Cores, flakes and manufacture; 4.3 Handaxes and cleavers; 4.4 Raw materials and Andhra evidence",
+      "blockIds": [
+        "ap-prehistory-expanded-b04"
+      ]
+    },
+    {
+      "requirement": "5.1 Middle Palaeolithic flake-based industries; 5.2 Blades, burins and technological change; 5.3 Bone artefacts, fauna and cave formation processes; 5.4 Andhra examples without conflating localities",
+      "blockIds": [
+        "ap-prehistory-expanded-b05"
+      ]
+    },
+    {
+      "requirement": "6.1 Microliths and technological classification; 6.2 Composite equipment; 6.3 Subsistence and habitation patterns; 6.4 Regional archaeological evidence",
+      "blockIds": [
+        "ap-prehistory-expanded-b06"
+      ]
+    },
+    {
+      "requirement": "7.1 Cultivation, domestication and continuing foraging; 7.2 Ground tools, pottery and habitation; 7.3 Cattle and ashmounds; 7.4 Palavoy: a documented regional example; 7.5 Hulikallu/Mallappakonda: technology plus location; 7.6 Regional comparison with Nagarjunakonda",
+      "blockIds": [
+        "ap-prehistory-expanded-b07"
+      ]
+    },
+    {
+      "requirement": "8.1 Stone and copper can coexist; 8.2 Craft, settlement and regional variation; 8.3 Transition to iron: context, not total replacement; 8.4 Limits of reconstructing change",
+      "blockIds": [
+        "ap-prehistory-expanded-b08"
+      ]
+    },
+    {
+      "requirement": "9.1 Locate the sites and preserve aliases; 9.2 Discovery, investigation and report dates; 9.3 Billa Surgam: reported bone implements and taphonomy; 9.4 Muchchatla Chintamanu Gavi: context and dated material; 9.5 Belum: a separate cave and a separate question; 9.6 Historical versus present administrative geography; 9.7 Work the 2025 cave-statement trap",
+      "blockIds": [
+        "ap-prehistory-expanded-b09"
+      ]
+    },
+    {
+      "requirement": "10.1 Locate the valley and separate kinds of investigation; 10.2 Early, Middle and Late Stone Age evidence; 10.3 Neolithic occupation and later megalithic evidence; 10.4 Verified additional regional anchors; 10.5 Coastal and northern Andhra: preserve the kind of evidence",
+      "blockIds": [
+        "ap-prehistory-expanded-b10"
+      ]
+    },
+    {
+      "requirement": "11.1 Meaning and Iron Age association; 11.2 Burial, secondary deposition and commemoration; 11.3 Grave goods and material culture; 11.4 What monuments reveal—and cannot prove",
+      "blockIds": [
+        "ap-prehistory-expanded-b11"
+      ]
+    },
+    {
+      "requirement": "12.1 Cist: a stone-lined chamber; 12.2 Dolmen: supports and capstone above ground; 12.3 Dolmenoid cist: the ground relationship matters; 12.4 Cairn and12.5 stone circle: surface components; 12.6 Menhir and12.7 urn burial; 12.8 Sarcophagus and the Sankavaram example; 12.9 Anthropomorphic figures and qualified regional examples; 12.10 Regional distribution and the 2025 burial item",
+      "blockIds": [
+        "ap-prehistory-expanded-b12"
+      ]
+    },
+    {
+      "requirement": "13.1 Rayalaseema and the Kurnool/Nandyal region; 13.2 Krishna valley and southern lithic regions; 13.3 Coastal and northern Andhra; 13.4 Reading AP05 and AP08 honestly; 13.5 Site–tool–period–location matching",
+      "blockIds": [
+        "ap-prehistory-expanded-b13"
+      ]
+    },
+    {
+      "requirement": "14.1 Chronology and material-culture comparison; 14.2 Burial identification and site matching; 14.3 Authentic PYQs: history of a key versus present fact; 14.4 A repeatable elimination method; 14.5 Active recall, correction and later revision; 14.6 Independent assessment and evidence limits",
+      "blockIds": [
+        "ap-prehistory-expanded-b14"
+      ]
+    }
+  ],
+  "schema_extensions": {
+    "sections": "Additive structured authoring text for existing blocks; canonical required fields preserved.",
+    "comparisons": "Additive table data inside existing block content.",
+    "metadata": "Question pool/owner review fields supplement existing schema, do not replace it.",
+    "canonicalIntegration": "Draft data only; no production import is claimed."
+  }
+}

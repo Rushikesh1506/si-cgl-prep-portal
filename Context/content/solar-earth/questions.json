@@ -1,0 +1,4412 @@
+[
+  {
+    "id": "t009.earth.q01",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which sequence moves outward from the Sun?",
+    "options": [
+      "Venus–Mercury–Earth–Mars",
+      "Earth–Mars–Mercury–Venus",
+      "Mercury–Venus–Earth–Mars",
+      "Mercury–Earth–Venus–Mars"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b02",
+    "remediationBlockId": "earth-b02",
+    "misconceptionTag": "ordering-1",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "ORDERING",
+    "sourceIds": [
+      "E-NASA",
+      "E-PLANET",
+      "E-TEMPERATURE",
+      "E-SIZES",
+      "E-HIERARCHY"
+    ],
+    "explanation": {
+      "correct": "This is the inner-planet order.",
+      "perOption": [
+        "The first two planets are reversed.",
+        "The nearer two planets have been placed after Earth/Mars.",
+        "This is the inner-planet order.",
+        "Venus must precede Earth."
+      ],
+      "approach": "Reconstruct the physical order before inspecting the labels in an option.",
+      "misconception": "ordering-1",
+      "remediation": "Put Saturn, Neptune and Uranus in outward order without looking. Check: Saturn, Uranus, Neptune; retain the relative order from the complete eight-planet chain.",
+      "teluguReasoning": "గ్రహాల క్రమం, పరిమాణం, వర్గం వేర్వేరుగా చూడండి. Roman numerals ఇచ్చినా ముందు అసలు గ్రహాల క్రమం రాయండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b02: Mercury–Venus–Earth–Mars",
+      "wrongOptionElimination": "A: The first two planets are reversed. | B: The nearer two planets have been placed after Earth/Mars. | D: Venus must precede Earth.",
+      "supportingLessonBlockIds": [
+        "earth-b02",
+        "earth-b01"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b02",
+      "earth-b01"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q02",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which pair consists of ice giants?",
+    "options": [
+      "Earth and Mars",
+      "Mercury and Venus",
+      "Jupiter and Saturn",
+      "Uranus and Neptune"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b02",
+    "remediationBlockId": "earth-b02",
+    "misconceptionTag": "classification-1",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CLASSIFICATION",
+    "sourceIds": [
+      "E-NASA",
+      "E-PLANET",
+      "E-TEMPERATURE",
+      "E-SIZES"
+    ],
+    "explanation": {
+      "correct": "These are the two ice giants in the foundation classification.",
+      "perOption": [
+        "They are terrestrial planets.",
+        "They are terrestrial planets.",
+        "They are the gas giants in this classification.",
+        "These are the two ice giants in the foundation classification."
+      ],
+      "approach": "Separate terrestrial, gas-giant and ice-giant categories.",
+      "misconception": "classification-1",
+      "remediation": "Classify Jupiter and Uranus separately. Check: Jupiter is a gas giant, Uranus an ice giant; both are outer giants but not the same subclass.",
+      "teluguReasoning": "గ్రహాల క్రమం, పరిమాణం, వర్గం వేర్వేరుగా చూడండి. Roman numerals ఇచ్చినా ముందు అసలు గ్రహాల క్రమం రాయండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b02: Uranus and Neptune",
+      "wrongOptionElimination": "A: They are terrestrial planets. | B: They are terrestrial planets. | C: They are the gas giants in this classification.",
+      "supportingLessonBlockIds": [
+        "earth-b02"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b02"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q03",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "I=Mars, II=Earth, III=Venus, IV=Mercury. Which code gives increasing distance from the Sun?",
+    "options": [
+      "IV–III–II–I",
+      "I–II–III–IV",
+      "IV–II–III–I",
+      "III–IV–II–I"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "PYQ_STYLE",
+      "note": "Original code/order exercise informed by saved SI-M2023-IV-A-Q122 format; not a reproduced historical question or official-key claim."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b02",
+    "remediationBlockId": "earth-b02",
+    "misconceptionTag": "code-1",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CODE",
+    "sourceIds": [
+      "E-NASA",
+      "E-PLANET",
+      "E-TEMPERATURE",
+      "E-SIZES",
+      "E-PYQ",
+      "E-SEASONS",
+      "E-TIME",
+      "E-MAP"
+    ],
+    "explanation": {
+      "correct": "Translating Mercury–Venus–Earth–Mars gives this code.",
+      "perOption": [
+        "Translating Mercury–Venus–Earth–Mars gives this code.",
+        "This gives the reversed physical order.",
+        "Earth and Venus are swapped.",
+        "Venus and Mercury are swapped."
+      ],
+      "approach": "Write planet names in order first; convert each name to its assigned code second.",
+      "misconception": "code-1",
+      "remediation": "New code: I=Venus,II=Mercury,III=Mars,IV=Earth. Check the outward code: II–I–IV–III. Write physical order before replacing names.",
+      "teluguReasoning": "గ్రహాల క్రమం, పరిమాణం, వర్గం వేర్వేరుగా చూడండి. Roman numerals ఇచ్చినా ముందు అసలు గ్రహాల క్రమం రాయండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b02: IV–III–II–I",
+      "wrongOptionElimination": "B: This gives the reversed physical order. | C: Earth and Venus are swapped. | D: Venus and Mercury are swapped.",
+      "supportingLessonBlockIds": [
+        "earth-b02",
+        "earth-b11"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b02",
+      "earth-b11"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q04",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which distinction is correct?",
+    "options": [
+      "Axis is a spin line; orbit is a travel path.",
+      "An orbit must pass through the planet's centre.",
+      "Axis and orbit both mean the equator.",
+      "An axis means a planet makes its own starlight."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b04",
+    "remediationBlockId": "earth-b04",
+    "misconceptionTag": "comparison-1",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-SEASONS",
+      "E-NASA",
+      "E-HIERARCHY"
+    ],
+    "explanation": {
+      "correct": "The two describe different reference features/motions.",
+      "perOption": [
+        "The two describe different reference features/motions.",
+        "It is a path around another body, not the internal spin line.",
+        "The equator is a latitude reference, not either definition.",
+        "An imaginary spin line says nothing of stellar energy generation."
+      ],
+      "approach": "Match the geometrical role before interpreting motion.",
+      "misconception": "comparison-1",
+      "remediation": "A globe spins around a line through its centre while its centre travels in a path around a lamp. Check: line=axis; travel path=orbit. Different motions can occur together.",
+      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b04: Axis is a spin line; orbit is a travel path.",
+      "wrongOptionElimination": "B: It is a path around another body, not the internal spin line. | C: The equator is a latitude reference, not either definition. | D: An imaginary spin line says nothing of stellar energy generation.",
+      "supportingLessonBlockIds": [
+        "earth-b04",
+        "earth-b01"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b04",
+      "earth-b01"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q05",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "The main asteroid belt lies between which planets?",
+    "options": [
+      "Uranus and Neptune",
+      "Mercury and the Sun",
+      "Earth and Venus",
+      "Mars and Jupiter"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b01",
+    "remediationBlockId": "earth-b01",
+    "misconceptionTag": "classification-1",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CLASSIFICATION",
+    "sourceIds": [
+      "E-NASA",
+      "E-HIERARCHY"
+    ],
+    "explanation": {
+      "correct": "This is the taught position of the main belt.",
+      "perOption": [
+        "That is outside the main belt's location.",
+        "That is sunward of the terrestrial sequence.",
+        "That is an inner-planet interval, not the main belt.",
+        "This is the taught position of the main belt."
+      ],
+      "approach": "Place the rocky planets and Jupiter, then identify the intervening belt.",
+      "misconception": "classification-1",
+      "remediation": "Place the main asteroid belt relative to Earth and Saturn. Check: outside Earth’s orbit, between Mars and Jupiter, and inside Saturn’s orbit; it is not between Earth and Venus.",
+      "teluguReasoning": "సౌర కుటుంబం, పాలపుంత, విశ్వం వేర్వేరు స్థాయులు. వస్తువు ప్రకాశంగా కనిపించడమే అది నక్షత్రమని చెప్పదు."
+    },
+    "traceability": {
+      "factsTaught": "earth-b01: Mars and Jupiter",
+      "wrongOptionElimination": "A: That is outside the main belt's location. | B: That is sunward of the terrestrial sequence. | C: That is an inner-planet interval, not the main belt.",
+      "supportingLessonBlockIds": [
+        "earth-b01"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b01"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q06",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A natural body orbits Earth and reflects sunlight. Which classification fits the stated relationship?",
+    "options": [
+      "Artificial satellite because it reflects sunlight",
+      "Dwarf planet because it orbits Earth",
+      "Star because it reflects sunlight",
+      "Natural satellite"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b03",
+    "remediationBlockId": "earth-b03",
+    "misconceptionTag": "inference-1",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INFERENCE",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-MOON",
+      "E-ECLIPSE",
+      "E-NASA",
+      "E-HIERARCHY",
+      "E-PLANET",
+      "E-TEMPERATURE",
+      "E-SIZES"
+    ],
+    "explanation": {
+      "correct": "The body is natural and orbits Earth; reflected sunlight does not make it artificial.",
+      "perOption": [
+        "Artificial means human-made, not merely reflective. The stem explicitly says natural.",
+        "The solar-system dwarf-planet category excludes satellites; the orbital relationship here is with Earth.",
+        "Reflection is different from producing stellar energy; it does not make a star.",
+        "The body is natural and orbits Earth; reflected sunlight does not make it artificial."
+      ],
+      "approach": "Use what the body orbits; reflection alone does not separate planets and satellites.",
+      "misconception": "inference-1",
+      "remediation": "Change the natural body to a human-built spacecraft that reflects sunlight and orbits Earth. Check: artificial satellite. Reflection does not determine whether it is human-made.",
+      "teluguReasoning": "కళల్లో మనకు కనిపించే వెలిగిన భాగం మారుతుంది. గ్రహణానికి అదనంగా సరైన నీడ అమరిక అవసరం."
+    },
+    "traceability": {
+      "factsTaught": "earth-b03: Natural satellite",
+      "wrongOptionElimination": "A: Artificial means human-made, not merely reflective. The stem explicitly says natural. | B: The solar-system dwarf-planet category excludes satellites; the orbital relationship here is with Earth. | C: Reflection is different from producing stellar energy; it does not make a star.",
+      "supportingLessonBlockIds": [
+        "earth-b03",
+        "earth-b01",
+        "earth-b02"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b03",
+      "earth-b01",
+      "earth-b02"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q07",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which coordinate is invalid as a latitude?",
+    "options": [
+      "0°",
+      "90°N",
+      "95°N",
+      "45°S"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b06",
+    "remediationBlockId": "earth-b06",
+    "misconceptionTag": "coordinates-2",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COORDINATES",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "Latitude cannot exceed 90° north or south.",
+      "perOption": [
+        "This is the equator.",
+        "This is the North Pole, within the range.",
+        "Latitude cannot exceed 90° north or south.",
+        "This is within the southern range."
+      ],
+      "approach": "Check allowed range before any location inference.",
+      "misconception": "coordinates-2",
+      "remediation": "Compare 88°N with 135°N. Check:88°N is a valid latitude;135°N exceeds the 90° limit. Do this range check before any calculation.",
+      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b06: 95°N",
+      "wrongOptionElimination": "A: This is the equator. | B: This is the North Pole, within the range. | D: This is within the southern range.",
+      "supportingLessonBlockIds": [
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q08",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Using latitude first, which hemispheres contain(18°S,65°W)?",
+    "options": [
+      "Northern and Western",
+      "Southern and Western",
+      "Northern and Eastern",
+      "Southern and Eastern"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b08",
+    "remediationBlockId": "earth-b08",
+    "misconceptionTag": "coordinates-2",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COORDINATES",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "S identifies latitude hemisphere and W longitude hemisphere.",
+      "perOption": [
+        "The latitude sign has been reversed.",
+        "S identifies latitude hemisphere and W longitude hemisphere.",
+        "Both hemisphere signs are reversed.",
+        "The longitude sign has been reversed."
+      ],
+      "approach": "Read the coordinate order and the two suffixes separately.",
+      "misconception": "coordinates-2",
+      "remediation": "Locate(12°N,110°E),latitude first. Check: Northern/Eastern hemispheres. Read N/E independently; do not reverse the coordinate order.",
+      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b08: Southern and Western",
+      "wrongOptionElimination": "A: The latitude sign has been reversed. | C: Both hemisphere signs are reversed. | D: The longitude sign has been reversed.",
+      "supportingLessonBlockIds": [
+        "earth-b08",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b08",
+      "earth-b06"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q09",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Convert 12°30′ to decimal degrees.",
+    "options": [
+      "42°",
+      "12.30°",
+      "12.5°",
+      "12.05°"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b06",
+    "remediationBlockId": "earth-b06",
+    "misconceptionTag": "conversion-2",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONVERSION",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "30 angular minutes is 30/60=0.5 degree.",
+      "perOption": [
+        "This adds degrees and minutes without converting units.",
+        "This treats sexagesimal minutes as hundredths.",
+        "30 angular minutes is 30/60=0.5 degree.",
+        "This divides 30 minutes incorrectly;30/60 is 0.5."
+      ],
+      "approach": "Divide angular minutes by 60 before adding degrees.",
+      "misconception": "conversion-2",
+      "remediation": "Convert 8°45′. Check:8+45/60=8.75°,not 8.45°. The angular-minute divisor is 60.",
+      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b06: 12.5°",
+      "wrongOptionElimination": "A: This adds degrees and minutes without converting units. | B: This treats sexagesimal minutes as hundredths. | D: This divides 30 minutes incorrectly;30/60 is 0.5.",
+      "supportingLessonBlockIds": [
+        "earth-b06",
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b06",
+      "earth-b08"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q10",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why does a degree of longitude cover less ground near the poles?",
+    "options": [
+      "Parallels all meet at the equator.",
+      "Meridians converge towards the poles.",
+      "Every latitude circle has the equator's circumference.",
+      "Longitude is measured only in kilometres."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b08",
+    "remediationBlockId": "earth-b08",
+    "misconceptionTag": "comparison-2",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "The shrinking separation changes distance per degree.",
+      "perOption": [
+        "Parallels do not meet; this reverses the geometry.",
+        "The shrinking separation changes distance per degree.",
+        "Only the equator has that great-circle size in the spherical model.",
+        "Longitude is angular position."
+      ],
+      "approach": "Distinguish angular separation from ground distance.",
+      "misconception": "comparison-2",
+      "remediation": "Compare equal 1°longitude gaps at the equator and 70°N. Check: the ground spacing is smaller at 70°N because meridians converge; the angle remains 1°.",
+      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b08: Meridians converge towards the poles.",
+      "wrongOptionElimination": "A: Parallels do not meet; this reverses the geometry. | C: Only the equator has that great-circle size in the spherical model. | D: Longitude is angular position.",
+      "supportingLessonBlockIds": [
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b08"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q11",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Two sites share 30°N latitude but differ by 50° of longitude. What follows?",
+    "options": [
+      "They necessarily share the same solar time.",
+      "They lie on the same parallel but need not share solar time.",
+      "They must have identical weather.",
+      "They occupy the same point."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b08",
+    "remediationBlockId": "earth-b08",
+    "misconceptionTag": "inference-2",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INFERENCE",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-TIME",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Longitude differs, and latitude is the shared coordinate.",
+      "perOption": [
+        "That would require the same longitude in the model.",
+        "Longitude differs, and latitude is the shared coordinate.",
+        "Latitude alone does not fix weather.",
+        "A location needs both coordinates."
+      ],
+      "approach": "Identify what is equal and what remains free to vary.",
+      "misconception": "inference-2",
+      "remediation": "Two sites share 15°S but lie at 30°E and 60°E. Check: same parallel, different model solar times by 30×4=120 minutes; shared latitude alone does not synchronise them.",
+      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b08: They lie on the same parallel but need not share solar time.",
+      "wrongOptionElimination": "A: That would require the same longitude in the model. | C: Latitude alone does not fix weather. | D: A location needs both coordinates.",
+      "supportingLessonBlockIds": [
+        "earth-b08",
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b08",
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q12",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "On a map, the north arrow points to the left. Which page direction represents east?",
+    "options": [
+      "Downwards",
+      "Leftwards",
+      "Rightwards",
+      "Upwards"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b08",
+    "remediationBlockId": "earth-b08",
+    "misconceptionTag": "direction-2",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DIRECTION",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-MAP",
+      "E-USGS",
+      "E-OS"
+    ],
+    "explanation": {
+      "correct": "Turning clockwise 90° from page-left gives page-up.",
+      "perOption": [
+        "This is west in the stated orientation.",
+        "The arrow explicitly marks that direction as north.",
+        "This assumes the usual north-up layout despite the arrow.",
+        "Turning clockwise 90° from page-left gives page-up."
+      ],
+      "approach": "Rotate the full compass with the north arrow; do not retain page-right as east.",
+      "misconception": "direction-2",
+      "remediation": "Rotate the north arrow to page-down. Check: east is now page-left. Rotate the whole N–E–S–W compass; do not memorise east as page-right.",
+      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b08: Upwards",
+      "wrongOptionElimination": "A: This is west in the stated orientation. | B: The arrow explicitly marks that direction as north. | C: This assumes the usual north-up layout despite the arrow.",
+      "supportingLessonBlockIds": [
+        "earth-b08",
+        "earth-b10"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b08",
+      "earth-b10"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q13",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which movement principally produces the ordinary day/night cycle?",
+    "options": [
+      "Earth's rotation on its axis",
+      "The civil date-line convention",
+      "A change in map scale",
+      "Earth's annual revolution alone"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b04",
+    "remediationBlockId": "earth-b04",
+    "misconceptionTag": "motion-3",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "MOTION",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "A location moves into and out of sunlight.",
+      "perOption": [
+        "A location moves into and out of sunlight.",
+        "A calendar boundary does not create darkness.",
+        "Representation does not cause illumination changes.",
+        "It defines the year, not the ordinary daily cycle."
+      ],
+      "approach": "Match the observed timescale and physical cause.",
+      "misconception": "motion-3",
+      "remediation": "Imagine zero axial tilt but continued spin. Check: ordinary day/night still occurs; its daily cause is rotation, not the tilted seasonal cycle.",
+      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b04: Earth's rotation on its axis",
+      "wrongOptionElimination": "B: A calendar boundary does not create darkness. | C: Representation does not cause illumination changes. | D: It defines the year, not the ordinary daily cycle.",
+      "supportingLessonBlockIds": [
+        "earth-b04"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b04"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q14",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Viewed from above the North Pole, Earth's rotation is what?",
+    "options": [
+      "Clockwise",
+      "Absent because revolution stops rotation",
+      "Alternating direction each sunset",
+      "Counterclockwise"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b04",
+    "remediationBlockId": "earth-b04",
+    "misconceptionTag": "viewpoint-3",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "VIEWPOINT",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "This is west-to-east spin from that stated viewpoint.",
+      "perOption": [
+        "That corresponds to viewing the same spin from the opposite pole.",
+        "The two motions coexist.",
+        "Day/night does not reverse Earth's spin.",
+        "This is west-to-east spin from that stated viewpoint."
+      ],
+      "approach": "State the pole of observation before choosing clockwise or counterclockwise.",
+      "misconception": "viewpoint-3",
+      "remediation": "Change from a North-Pole to South-Pole view. Check: counterclockwise becomes clockwise in appearance; Earth still physically rotates west to east.",
+      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b04: Counterclockwise",
+      "wrongOptionElimination": "A: That corresponds to viewing the same spin from the opposite pole. | B: The two motions coexist. | C: Day/night does not reverse Earth's spin.",
+      "supportingLessonBlockIds": [
+        "earth-b04"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b04"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q15",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why does the Sun appear broadly to move east to west daily?",
+    "options": [
+      "The Sun orbits Earth once per mean solar day.",
+      "Earth changes its axial tilt direction every hour.",
+      "The observer on Earth rotates eastward.",
+      "Every country changes its clock each sunrise."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b04",
+    "remediationBlockId": "earth-b04",
+    "misconceptionTag": "comparison-3",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "The apparent movement is opposite the observing platform's spin.",
+      "perOption": [
+        "That is not the physical explanation used here.",
+        "The seasonal model keeps approximate spatial orientation.",
+        "The apparent movement is opposite the observing platform's spin.",
+        "Civil clocks do not cause the apparent solar path."
+      ],
+      "approach": "Separate apparent motion from the motion of the observing platform.",
+      "misconception": "comparison-3",
+      "remediation": "In a hypothetical model, reverse the observer’s spin direction while keeping the lamp fixed. Check: the apparent daily lamp motion reverses too; apparent sky motion depends on the observer’s motion.",
+      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b04: The observer on Earth rotates eastward.",
+      "wrongOptionElimination": "A: That is not the physical explanation used here. | B: The seasonal model keeps approximate spatial orientation. | D: Civil clocks do not cause the apparent solar path.",
+      "supportingLessonBlockIds": [
+        "earth-b04"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b04"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q16",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which day length belongs in the introductory 360°/24 h solar-time calculation?",
+    "options": [
+      "24-hour mean solar day",
+      "A fixed 12-hour day at all latitudes",
+      "One year",
+      "About 23 h 56 m sidereal day without qualification"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b04",
+    "remediationBlockId": "earth-b04",
+    "misconceptionTag": "units-3",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "UNITS",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-SEASONS",
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "That is the declared convention for 15 degrees/hour.",
+      "perOption": [
+        "That is the declared convention for 15 degrees/hour.",
+        "Daylight duration varies and is not the full mean solar day.",
+        "The orbit period is not the day used in this conversion.",
+        "It uses distant stars, a different reference from the school solar model."
+      ],
+      "approach": "Check the reference defining a day before inserting a period.",
+      "misconception": "units-3",
+      "remediation": "Calculate a 20°mean solar-time difference. Check:20×4=80 clock minutes using the 24-hour mean solar convention; do not substitute the 23 h 56 m star-referenced period.",
+      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b04: 24-hour mean solar day",
+      "wrongOptionElimination": "B: Daylight duration varies and is not the full mean solar day. | C: The orbit period is not the day used in this conversion. | D: It uses distant stars, a different reference from the school solar model.",
+      "supportingLessonBlockIds": [
+        "earth-b04",
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b04",
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q17",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A video switches from a North-Pole to South-Pole viewpoint and the arrow appears reversed. What changed?",
+    "options": [
+      "The equator became the prime meridian",
+      "The physical rotation necessarily reversed",
+      "The observer viewpoint, not Earth's spin",
+      "The length of the year doubled"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b04",
+    "remediationBlockId": "earth-b04",
+    "misconceptionTag": "inference-3",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INFERENCE",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "The same rotation has opposite apparent senses from opposite ends.",
+      "perOption": [
+        "Coordinate references do not exchange because of the camera.",
+        "The camera change alone does not reverse motion.",
+        "The same rotation has opposite apparent senses from opposite ends.",
+        "No orbital-period change is given."
+      ],
+      "approach": "Hold the physical motion constant and change only the observer position.",
+      "misconception": "inference-3",
+      "remediation": "A film shows the same wheel from opposite ends and its arrow appears reversed. Check: viewpoint changed; reversal of physical rotation has not been established.",
+      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b04: The observer viewpoint, not Earth's spin",
+      "wrongOptionElimination": "A: Coordinate references do not exchange because of the camera. | B: The camera change alone does not reverse motion. | D: No orbital-period change is given.",
+      "supportingLessonBlockIds": [
+        "earth-b04"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b04"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q18",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A rotating model carries a mark from darkness into lamp light. What does this represent?",
+    "options": [
+      "Sunrise at the marked location",
+      "A date-line crossing by definition",
+      "An annual revolution necessarily completed",
+      "The lamp physically circling the model"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b04",
+    "remediationBlockId": "earth-b04",
+    "misconceptionTag": "application-3",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "The location enters the illuminated half.",
+      "perOption": [
+        "The location enters the illuminated half.",
+        "The model concerns light, not a civil-date boundary.",
+        "No completed orbit is described.",
+        "The mark moves because the model rotates."
+      ],
+      "approach": "Identify which object moves and what its marked observer experiences.",
+      "misconception": "application-3",
+      "remediation": "Change the marked spot’s motion from dark→light to light→dark. Check: the new transition models sunset, not sunrise.",
+      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b04: Sunrise at the marked location",
+      "wrongOptionElimination": "B: The model concerns light, not a civil-date boundary. | C: No completed orbit is described. | D: The mark moves because the model rotates.",
+      "supportingLessonBlockIds": [
+        "earth-b04"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b04"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q19",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Earth's roughly 23.5° axial tilt is measured from what?",
+    "options": [
+      "Every local horizon by the same angle",
+      "The prime meridian as a clock line",
+      "The orbital plane itself",
+      "The perpendicular to its orbital plane"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "tilt-4",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TILT",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP",
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "This is the stated tilt convention.",
+      "perOption": [
+        "Horizons depend on location, so this is not the global definition.",
+        "That is a longitude reference, not the orbital tilt reference.",
+        "The complementary angle from the plane is about 66.5 degrees.",
+        "This is the stated tilt convention."
+      ],
+      "approach": "Identify the reference line before judging the numerical angle.",
+      "misconception": "tilt-4",
+      "remediation": "Compare an axis label 23.4°from the normal with 66.6°from the plane. Check: both can describe the same tilt because the references are perpendicular and the angles sum to 90°.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: The perpendicular to its orbital plane",
+      "wrongOptionElimination": "A: Horizons depend on location, so this is not the global definition. | B: That is a longitude reference, not the orbital tilt reference. | C: The complementary angle from the plane is about 66.5 degrees.",
+      "supportingLessonBlockIds": [
+        "earth-b05",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b05",
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q20",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "What combination explains the annual seasonal illumination cycle?",
+    "options": [
+      "Tilt with nearly fixed spatial orientation plus revolution",
+      "Rotation with no orbital relationship required",
+      "Distance alone causing opposite hemispheric seasons",
+      "Political clock zones alone"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "cause-4",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CAUSE",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ],
+    "explanation": {
+      "correct": "The geometry changes which hemisphere receives more direct light and longer days.",
+      "perOption": [
+        "The geometry changes which hemisphere receives more direct light and longer days.",
+        "This explains daily cycling, not the described annual pattern.",
+        "Both hemispheres share nearly the same orbital distance.",
+        "Civil conventions do not cause solar illumination."
+      ],
+      "approach": "Use a mechanism that can explain opposite hemispheres at the same instant.",
+      "misconception": "cause-4",
+      "remediation": "An untilted model still revolves and rotates. Check: it retains daily light/dark alternation but not Earth’s same tilt-driven annual illumination pattern. Revolution alone is insufficient.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: Tilt with nearly fixed spatial orientation plus revolution",
+      "wrongOptionElimination": "B: This explains daily cycling, not the described annual pattern. | C: Both hemispheres share nearly the same orbital distance. | D: Civil conventions do not cause solar illumination.",
+      "supportingLessonBlockIds": [
+        "earth-b05"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b05"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q21",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why does northern winter near early-January perihelion challenge a distance-only season rule?",
+    "options": [
+      "It proves Earth does not orbit the Sun.",
+      "It proves all places have identical weather.",
+      "Nearer distance coincides with northern winter while hemispheres differ.",
+      "It proves the axis has zero tilt."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "counterexample-4",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COUNTEREXAMPLE",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "Distance alone cannot explain the opposite seasonal pattern.",
+      "perOption": [
+        "The counterexample concerns cause, not existence of the orbit.",
+        "The lesson distinguishes geometry from actual weather.",
+        "Distance alone cannot explain the opposite seasonal pattern.",
+        "Nothing in the timing removes the observed tilt."
+      ],
+      "approach": "Test the proposed cause against a case that should fit it but does not.",
+      "misconception": "counterexample-4",
+      "remediation": "At January perihelion compare northern winter and southern summer. Check: opposite hemispheric seasons at essentially one Earth–Sun distance refute distance as their principal cause.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: Nearer distance coincides with northern winter while hemispheres differ.",
+      "wrongOptionElimination": "A: The counterexample concerns cause, not existence of the orbit. | B: The lesson distinguishes geometry from actual weather. | D: Nothing in the timing removes the observed tilt.",
+      "supportingLessonBlockIds": [
+        "earth-b05",
+        "earth-b07"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b05",
+      "earth-b07"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q22",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Study the seasonal diagram in Section5. Which proposed alteration would make its seasonal model wrong?",
+    "options": [
+      "One explicitly labelled schematic and not to scale",
+      "One with parallel tilted axes",
+      "One showing opposite hemispheric seasons",
+      "One whose north-axis arrows always point towards the Sun"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "model-4",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "MODEL",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ],
+    "explanation": {
+      "correct": "It changes orientation continuously instead of keeping axes approximately parallel.",
+      "perOption": [
+        "The label appropriately limits the drawing.",
+        "That is the intended annual model.",
+        "That is an expected implication of the model.",
+        "It changes orientation continuously instead of keeping axes approximately parallel."
+      ],
+      "approach": "Compare axes between positions, not just the shape of the orbit.",
+      "misconception": "model-4",
+      "remediation": "Inspect a new orbital sketch whose north-axis arrows point at the Sun everywhere. Check: it breaks approximately parallel spatial orientation; fix the axes before trusting date labels.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: One whose north-axis arrows always point towards the Sun",
+      "wrongOptionElimination": "A: The label appropriately limits the drawing. | B: That is the intended annual model. | C: That is an expected implication of the model.",
+      "supportingLessonBlockIds": [
+        "earth-b05"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b05"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q23",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "In an otherwise similar untilted-Earth model, which outcome remains?",
+    "options": [
+      "Clock zones become physical causes of seasons.",
+      "The same tilt-driven annual illumination pattern must remain.",
+      "Rotation can still produce day/night.",
+      "The axis and orbit become identical objects."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "hypothetical-4",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "HYPOTHETICAL",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP",
+      "E-ROTATION"
+    ],
+    "explanation": {
+      "correct": "Axial tilt is not required for that ordinary daily cycle.",
+      "perOption": [
+        "Conventions still do not create illumination.",
+        "The causal tilt has been removed.",
+        "Axial tilt is not required for that ordinary daily cycle.",
+        "Removing tilt does not erase their different definitions."
+      ],
+      "approach": "Remove only the stated condition and trace which causal links survive.",
+      "misconception": "hypothetical-4",
+      "remediation": "Remove tilt from an otherwise rotating model. Check: day/night remains. Do not confuse changing the seasonal cause with stopping the daily spin.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: Rotation can still produce day/night.",
+      "wrongOptionElimination": "A: Conventions still do not create illumination. | B: The causal tilt has been removed. | D: Removing tilt does not erase their different definitions.",
+      "supportingLessonBlockIds": [
+        "earth-b05",
+        "earth-b04"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b05",
+      "earth-b04"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q24",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why do more direct rays tend to deliver more energy per unit surface area?",
+    "options": [
+      "The calendar gives the beam extra particles.",
+      "Longitudes stop converging in summer.",
+      "The same incoming beam is spread over a smaller surface area.",
+      "The receiving hemisphere is an entirely separate orbital distance away."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b07",
+    "remediationBlockId": "earth-b07",
+    "misconceptionTag": "cause-4",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CAUSE",
+    "sourceIds": [
+      "E-LATITUDES",
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ],
+    "explanation": {
+      "correct": "The geometry concentrates the incident energy.",
+      "perOption": [
+        "Calendar labels do not change the physical beam.",
+        "Coordinate geometry is not the ray-angle mechanism.",
+        "The geometry concentrates the incident energy.",
+        "Both hemispheres share the planet's orbit."
+      ],
+      "approach": "Compare illuminated footprints of equal beams, not only the season label.",
+      "misconception": "cause-4",
+      "remediation": "Tilt a card under an unchanged torch beam. Check: the light spreads over more card area, so energy per unit area falls; the lamp need not emit less energy.",
+      "teluguReasoning": "కిరణాలు వాలుగా పడితే అదే శక్తి పెద్ద విస్తీర్ణంపై వ్యాపిస్తుంది. ఉష్ణ మండలం ఒక్కటే అయినా వాతావరణం అంతా ఒకటి కాదు."
+    },
+    "traceability": {
+      "factsTaught": "earth-b07: The same incoming beam is spread over a smaller surface area.",
+      "wrongOptionElimination": "A: Calendar labels do not change the physical beam. | B: Coordinate geometry is not the ray-angle mechanism. | D: Both hemispheres share the planet's orbit.",
+      "supportingLessonBlockIds": [
+        "earth-b07",
+        "earth-b05"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b07",
+      "earth-b05"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q25",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which reference latitude is approximately 23.5°S?",
+    "options": [
+      "Antarctic Circle",
+      "Tropic of Cancer",
+      "Tropic of Capricorn",
+      "Arctic Circle"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b06",
+    "remediationBlockId": "earth-b06",
+    "misconceptionTag": "latitudes-5",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "LATITUDES",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ],
+    "explanation": {
+      "correct": "It is the southern tropical limit.",
+      "perOption": [
+        "It is about 66.5 degrees south.",
+        "It is 23.5 degrees north.",
+        "It is the southern tropical limit.",
+        "It is about 66.5 degrees north."
+      ],
+      "approach": "Match both magnitude and hemisphere sign.",
+      "misconception": "latitudes-5",
+      "remediation": "Identify 66.5°S and 23.5°S separately. Check: Antarctic Circle and Tropic of Capricorn. Number and S suffix both matter.",
+      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b06: Tropic of Capricorn",
+      "wrongOptionElimination": "A: It is about 66.5 degrees south. | B: It is 23.5 degrees north. | D: It is about 66.5 degrees north.",
+      "supportingLessonBlockIds": [
+        "earth-b06",
+        "earth-b05"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b06",
+      "earth-b05"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q26",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Around the June solstice, which pairing is correct?",
+    "options": [
+      "Northern astronomical summer and southern winter",
+      "Summer in both hemispheres necessarily",
+      "Northern winter and southern summer",
+      "Equinox in both hemispheres"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "seasons-5",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "SEASONS",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ],
+    "explanation": {
+      "correct": "The north is tilted sunward.",
+      "perOption": [
+        "The north is tilted sunward.",
+        "The hemispheric illumination is opposite.",
+        "That is the December relation.",
+        "A solstice is not an equinox."
+      ],
+      "approach": "Infer illumination first, then assign the seasonal names.",
+      "misconception": "seasons-5",
+      "remediation": "Change the month to the December solstice. Check: northern astronomical winter/southern summer, reversing the June pairing.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: Northern astronomical summer and southern winter",
+      "wrongOptionElimination": "B: The hemispheric illumination is opposite. | C: That is the December relation. | D: A solstice is not an equinox.",
+      "supportingLessonBlockIds": [
+        "earth-b05"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b05"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q27",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At which stated latitude is the noon Sun never directly overhead in the school model?",
+    "options": [
+      "0°",
+      "10°S",
+      "23.5°S",
+      "40°N"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b07",
+    "remediationBlockId": "earth-b07",
+    "misconceptionTag": "zenith-5",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "ZENITH",
+    "sourceIds": [
+      "E-LATITUDES",
+      "E-SEASONS",
+      "E-NOAA",
+      "E-COORD",
+      "E-LONG"
+    ],
+    "explanation": {
+      "correct": "It lies beyond the 23.5 degree tropical limit.",
+      "perOption": [
+        "The equator receives an overhead Sun at equinoxes.",
+        "This lies inside the tropics.",
+        "The southern tropic receives it near the December solstice.",
+        "It lies beyond the 23.5 degree tropical limit."
+      ],
+      "approach": "Compare absolute latitude with the tropical limit before looking at dates.",
+      "misconception": "zenith-5",
+      "remediation": "Compare 18°N with 35°S for overhead noon Sun. Check:18°N is inside the tropical belt and can receive it;35°S is outside and cannot in this model.",
+      "teluguReasoning": "కిరణాలు వాలుగా పడితే అదే శక్తి పెద్ద విస్తీర్ణంపై వ్యాపిస్తుంది. ఉష్ణ మండలం ఒక్కటే అయినా వాతావరణం అంతా ఒకటి కాదు."
+    },
+    "traceability": {
+      "factsTaught": "earth-b07: 40°N",
+      "wrongOptionElimination": "A: The equator receives an overhead Sun at equinoxes. | B: This lies inside the tropics. | C: The southern tropic receives it near the December solstice.",
+      "supportingLessonBlockIds": [
+        "earth-b07",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b07",
+      "earth-b06"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q28",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which equinox description is most accurate for this lesson?",
+    "options": [
+      "Approximately equal day/night in the simplified model, with real sunrise/sunset qualifications",
+      "The noon Sun is overhead at both poles",
+      "Exactly 12 hours from sunrise to sunset at every point without exception",
+      "It is the same event as June solstice"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "qualification-5",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "QUALIFICATION",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ],
+    "explanation": {
+      "correct": "Refraction and the solar disc affect actual measured intervals.",
+      "perOption": [
+        "Refraction and the solar disc affect actual measured intervals.",
+        "It is near the equator at equinox.",
+        "That is an overstatement of the model.",
+        "Solar declination crossing differs from a turning point."
+      ],
+      "approach": "Separate an idealised geometry statement from an exact observational claim.",
+      "misconception": "qualification-5",
+      "remediation": "An equinox sunrise-to-sunset interval is slightly longer than 12 hours. Check: this need not contradict the ideal model; solar-disc size and refraction affect observed sunrise/sunset.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: Approximately equal day/night in the simplified model, with real sunrise/sunset qualifications",
+      "wrongOptionElimination": "B: It is near the equator at equinox. | C: That is an overstatement of the model. | D: Solar declination crossing differs from a turning point.",
+      "supportingLessonBlockIds": [
+        "earth-b05"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b05"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q29",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Near the December solstice, how do 40°S and 40°N compare in the idealised model?",
+    "options": [
+      "40°S has the longer daylight.",
+      "Longitude alone determines which has longer daylight.",
+      "Both must have exactly 12 hours daylight.",
+      "40°N has the longer daylight."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "daylength-5",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DAYLENGTH",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP",
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "The south is in its summer relation.",
+      "perOption": [
+        "The south is in its summer relation.",
+        "Seasonal daylength depends on latitude and declination.",
+        "They are not on an equinox in this comparison.",
+        "That fits the June relation instead."
+      ],
+      "approach": "Mark season and hemisphere before comparing corresponding latitudes.",
+      "misconception": "daylength-5",
+      "remediation": "Compare 30°N and 30°S at the June solstice. Check:30°N has longer daylight, reversing the corresponding December relation.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: 40°S has the longer daylight.",
+      "wrongOptionElimination": "B: Seasonal daylength depends on latitude and declination. | C: They are not on an equinox in this comparison. | D: That fits the June relation instead.",
+      "supportingLessonBlockIds": [
+        "earth-b05",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b05",
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q30",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which claim about polar circles needs correction?",
+    "options": [
+      "The Arctic Circle is approximately 66.5°N.",
+      "Every location poleward of a polar circle has exactly six months of daylight.",
+      "Polar circles relate to polar-day/night thresholds.",
+      "Dates of solstices can vary by year/time zone."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b06",
+    "remediationBlockId": "earth-b06",
+    "misconceptionTag": "polar-5",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "POLAR",
+    "sourceIds": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ],
+    "explanation": {
+      "correct": "Duration varies with latitude; the exact half-year simplification is not universal.",
+      "perOption": [
+        "That is the rounded reference latitude.",
+        "Duration varies with latitude; the exact half-year simplification is not universal.",
+        "That is their geometric significance.",
+        "Calendar qualifications are appropriate."
+      ],
+      "approach": "Check whether a pole-specific simplification was extended to a whole region.",
+      "misconception": "polar-5",
+      "remediation": "Compare 70°N and 90°N. Check: both lie poleward of the Arctic Circle, but polar-day duration is not identical; the six-month idealisation is not a universal rule for the whole belt.",
+      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b06: Every location poleward of a polar circle has exactly six months of daylight.",
+      "wrongOptionElimination": "A: That is the rounded reference latitude. | C: That is their geometric significance. | D: Calendar qualifications are appropriate.",
+      "supportingLessonBlockIds": [
+        "earth-b06",
+        "earth-b05"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b06",
+      "earth-b05"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q31",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At 20°W it is 08:10 mean local solar time. What is it at 10°E under the signed-longitude model?",
+    "options": [
+      "06:10",
+      "20:10",
+      "10:10",
+      "08:40"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "calculation-6",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CALCULATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Difference=10−(−20)=30 degrees; add 120 minutes.",
+      "perOption": [
+        "This subtracts instead of adding for the eastward destination.",
+        "The 30 degree gap is 2 hours, not 12 hours.",
+        "Difference=10−(−20)=30 degrees; add 120 minutes.",
+        "This uses 30 degrees as 30 minutes instead of multiplying by 4."
+      ],
+      "approach": "Compute signed destination minus origin, then multiply by 4 minutes perdegree.",
+      "misconception": "calculation-6",
+      "remediation": "At 15°W it is 09:30 mean solar time. Find 30°E. Check:+30−(−15)=45°;45×4=180 minutes; destination 12:30.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 10:10",
+      "wrongOptionElimination": "A: This subtracts instead of adding for the eastward destination. | B: The 30 degree gap is 2 hours, not 12 hours. | D: This uses 30 degrees as 30 minutes instead of multiplying by 4.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q32",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A solar-time difference of 80 minutes corresponds to how many degrees of longitude?",
+    "options": [
+      "20°",
+      "320°",
+      "5°",
+      "80°"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "calculation-6",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CALCULATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "80 divided by 4 minutes perdegree equals 20 degrees.",
+      "perOption": [
+        "80 divided by 4 minutes perdegree equals 20 degrees.",
+        "This multiplies instead of dividing.",
+        "This divides 80 by an unrelated factor 16.",
+        "This omits the 4 minutes/degree conversion."
+      ],
+      "approach": "Invert the time conversion and retain units.",
+      "misconception": "calculation-6",
+      "remediation": "Convert 100 clock minutes of solar-time difference to longitude. Check:100/4=25°. Without an ahead/behind clue, direction is still undetermined.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 20°",
+      "wrongOptionElimination": "B: This multiplies instead of dividing. | C: This divides 80 by an unrelated factor 16. | D: This omits the 4 minutes/degree conversion.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q33",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At 35°E it is 14:40 mean local solar time. What is it at 5°E?",
+    "options": [
+      "14:10",
+      "12:40",
+      "10:40",
+      "16:40"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "calculation-6",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CALCULATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Destination is 30 degrees west: subtract 2 hours.",
+      "perOption": [
+        "This treats 30 degrees as 30 clock minutes.",
+        "Destination is 30 degrees west: subtract 2 hours.",
+        "This doubles the required 2 hour difference.",
+        "This uses the east-ahead sign for a westward change."
+      ],
+      "approach": "Same-side meridians subtract; then determine which place lies west.",
+      "misconception": "calculation-6",
+      "remediation": "At 50°E it is 11:15 mean solar time. Find 20°E. Check:20−50=−30°; subtract 120 minutes to get 09:15. Both are east of Greenwich, but the destination is west of the origin.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 12:40",
+      "wrongOptionElimination": "A: This treats 30 degrees as 30 clock minutes. | C: This doubles the required 2 hour difference. | D: This uses the east-ahead sign for a westward change.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q34",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "What mean solar-time difference corresponds to 7°30′ longitude?",
+    "options": [
+      "29.2 minutes",
+      "7 minutes 30 seconds",
+      "30 minutes",
+      "450 minutes"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "calculation-6",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CALCULATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "7.5 degrees times 4 minutes equals 30 minutes.",
+      "perOption": [
+        "This treats 7 degrees 30 minutes as 7.30 decimal degrees.",
+        "This reads an angular quantity directly as clock time.",
+        "7.5 degrees times 4 minutes equals 30 minutes.",
+        "This fails to convert angular minutes into degrees correctly."
+      ],
+      "approach": "Convert the angular fraction before multiplying by clock minutes perdegree.",
+      "misconception": "calculation-6",
+      "remediation": "Try 4°15′longitude separation. Check:4+15/60=4.25°;4.25×4=17 clock minutes. Do not use 4.15°.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 30 minutes",
+      "wrongOptionElimination": "A: This treats 7 degrees 30 minutes as 7.30 decimal degrees. | B: This reads an angular quantity directly as clock time. | D: This fails to convert angular minutes into degrees correctly.",
+      "supportingLessonBlockIds": [
+        "earth-b09",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b09",
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q35",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At 30°E it is 23:15 on Monday. Under the same-date signed-longitude model, what is it at 60°E?",
+    "options": [
+      "01:15 Monday",
+      "01:15 Tuesday",
+      "23:45 Monday",
+      "21:15 Monday"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "date-6",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DATE",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Add 2 hours and roll across midnight.",
+      "perOption": [
+        "The hour is right but the date rollover was omitted.",
+        "Add 2 hours and roll across midnight.",
+        "30 degrees was treated as 30 minutes.",
+        "The longitude sign is reversed."
+      ],
+      "approach": "Carry both the signed time difference and the calendar date.",
+      "misconception": "date-6",
+      "remediation": "At 10°W it is 23:40 Friday. Find 5°E under the stated common-date solar model. Check:15°eastward=60 minutes;00:40 Saturday.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 01:15 Tuesday",
+      "wrongOptionElimination": "A: The hour is right but the date rollover was omitted. | C: 30 degrees was treated as 30 minutes. | D: The longitude sign is reversed.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q36",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A problem supplies only two longitudes and one civil clock reading. What prevents a unique civil-time answer abroad?",
+    "options": [
+      "A map legend automatically supplies every country's current time zone.",
+      "The Earth has no daily rotation.",
+      "The destination's civil offset/zone is not specified.",
+      "Latitude must always replace longitude in time sums."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "application-6",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Longitude determines model solar difference, not a government's clock rule.",
+      "perOption": [
+        "A legend not stated in the stem cannot provide missing clock rules.",
+        "Its rotation underlies the solar relation.",
+        "Longitude determines model solar difference, not a government's clock rule.",
+        "Latitude does not determine this solar-time difference."
+      ],
+      "approach": "Identify whether the requested time is solar or civil before calculating.",
+      "misconception": "application-6",
+      "remediation": "A city at 35°E has a civil clock reading 09:00; a second city is 15°W. Check: their civil-time difference is not uniquely determined without offsets/zones; longitudes alone give only the model solar difference.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: The destination's civil offset/zone is not specified.",
+      "wrongOptionElimination": "A: A legend not stated in the stem cannot provide missing clock rules. | B: Its rotation underlies the solar relation. | D: Latitude does not determine this solar-time difference.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q37",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which meridian underlies India's standard-time convention?",
+    "options": [
+      "0°latitude",
+      "82°30′E",
+      "23.5°N",
+      "82°30′W"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "standard_time-7",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STANDARD_TIME",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "This corresponds to the taught IST reference.",
+      "perOption": [
+        "The equator is not a longitude or the IST reference.",
+        "This corresponds to the taught IST reference.",
+        "That is a latitude reference, not a standard meridian.",
+        "The hemisphere sign is wrong."
+      ],
+      "approach": "Distinguish a meridian from a parallel and retain the east sign.",
+      "misconception": "standard_time-7",
+      "remediation": "Would 82°30′W identify India’s nominal standard meridian? Check: no; IST uses 82°30′E. The hemisphere suffix is part of the fact.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 82°30′E",
+      "wrongOptionElimination": "A: The equator is not a longitude or the IST reference. | C: That is a latitude reference, not a standard meridian. | D: The hemisphere sign is wrong.",
+      "supportingLessonBlockIds": [
+        "earth-b09",
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b09",
+      "earth-b08"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q38",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At IST 12:00, what is the idealised mean local solar time at 75°E?",
+    "options": [
+      "10:00",
+      "12:30",
+      "12:00",
+      "11:30"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "calculation-7",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CALCULATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "75 is 7.5 degrees west of 82.5; subtract 30 minutes.",
+      "perOption": [
+        "7.5 degrees corresponds to 0.5 hour, not 2 hours.",
+        "The westward difference was added instead of subtracted.",
+        "This confuses shared civil time with local solar time.",
+        "75 is 7.5 degrees west of 82.5; subtract 30 minutes."
+      ],
+      "approach": "Compare the place with the standard meridian, not Greenwich a second time.",
+      "misconception": "calculation-7",
+      "remediation": "At IST 08:00 find the nominal mean local solar time at 90°E. Check:90−82.5=7.5°; add 30 minutes:08:30. This does not alter the city’s shared IST civil clock.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 11:30",
+      "wrongOptionElimination": "A: 7.5 degrees corresponds to 0.5 hour, not 2 hours. | B: The westward difference was added instead of subtracted. | C: This confuses shared civil time with local solar time.",
+      "supportingLessonBlockIds": [
+        "earth-b09",
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b09",
+      "earth-b08"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q39",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Ignoring elapsed travel time, a westward crossing of the date line changes Monday to what?",
+    "options": [
+      "Tuesday",
+      "Monday unchanged",
+      "Wednesday",
+      "Sunday"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "date_line-7",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DATE_LINE",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Westward crossing advances the calendar date by one day.",
+      "perOption": [
+        "Westward crossing advances the calendar date by one day.",
+        "This omits the date boundary.",
+        "That adds two days instead of one.",
+        "That is the eastward date adjustment."
+      ],
+      "approach": "Use crossing direction and change only the date day specified by the convention.",
+      "misconception": "date_line-7",
+      "remediation": "Ignore travel duration and cross the date line westwards from Sunday. Check: Monday. Westward advances the date; eastward would retard it.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: Tuesday",
+      "wrongOptionElimination": "B: This omits the date boundary. | C: That adds two days instead of one. | D: That is the eastward date adjustment.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q40",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which description of the International Date Line is defensible?",
+    "options": [
+      "A convention approximately near 180°, with deviations",
+      "A boundary that physically causes night",
+      "The same line as the equator",
+      "An exact unbroken legally fixed 180° line everywhere"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "date_line-7",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DATE_LINE",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Local/political circumstances explain bends.",
+      "perOption": [
+        "Local/political circumstances explain bends.",
+        "Calendar dates are not illumination.",
+        "Equator is a latitude reference.",
+        "That overstates its geometry and legal status."
+      ],
+      "approach": "Separate civil convention, map geometry and physical light.",
+      "misconception": "date_line-7",
+      "remediation": "A map bends the civil date boundary away from 180°. Check: a deviation can be conventional; it does not turn the boundary into the equator or the physical day/night line.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: A convention approximately near 180°, with deviations",
+      "wrongOptionElimination": "B: Calendar dates are not illumination. | C: Equator is a latitude reference. | D: That overstates its geometry and legal status.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q41",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Two Indian cities share IST but differ by 15°longitude. Which statement fits the model?",
+    "options": [
+      "Their latitudes must be equal.",
+      "Their daylength must be identical in every season.",
+      "Their shared clock proves identical solar noon.",
+      "Their civil clocks can agree while solar time differs by about 1 hour."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "comparison-7",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "One convention can cover different solar meridians.",
+      "perOption": [
+        "The stem does not specify latitude.",
+        "Latitude and illumination remain unspecified.",
+        "Civil agreement does not erase longitude difference.",
+        "One convention can cover different solar meridians."
+      ],
+      "approach": "Do not transfer equality of one variable to all physical quantities.",
+      "misconception": "comparison-7",
+      "remediation": "Compare Indian cities at 75°E and 90°E. Check: shared IST civil clocks, but model solar references differ by 15×4=60 minutes; longitude does not force identical daylength.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: Their civil clocks can agree while solar time differs by about 1 hour.",
+      "wrongOptionElimination": "A: The stem does not specify latitude. | B: Latitude and illumination remain unspecified. | C: Civil agreement does not erase longitude difference.",
+      "supportingLessonBlockIds": [
+        "earth-b09",
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "mixed",
+    "supportingLessonBlockIds": [
+      "earth-b09",
+      "earth-b08"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q42",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "An eastward date-line crossing is already included in supplied origin/destination UTC offsets. What should a solver avoid?",
+    "options": [
+      "Checking whether midnight was crossed",
+      "Using the supplied offsets",
+      "Checking travel duration",
+      "Applying a second automatic date-day subtraction"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "date_line-7",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DATE_LINE",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "It would double-count a change already captured by conversion.",
+      "perOption": [
+        "Date rollover remains necessary.",
+        "They are the information needed for civil-time conversion.",
+        "Duration is needed when requested.",
+        "It would double-count a change already captured by conversion."
+      ],
+      "approach": "Follow one consistent conversion route rather than stacking two conventions.",
+      "misconception": "date_line-7",
+      "remediation": "At the same instant UTC+10 readsTuesday 01:00. Find UTC−10. Check: subtract 20 hours to obtainMonday 05:00. Do not subtract another calendar day after that offset conversion.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: Applying a second automatic date-day subtraction",
+      "wrongOptionElimination": "A: Date rollover remains necessary. | B: They are the information needed for civil-time conversion. | C: Duration is needed when requested.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "mixed",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q43",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At 1:50,000, what ground distance does 6 cm represent?",
+    "options": [
+      "30 km",
+      "0.3 km",
+      "300 km",
+      "3 km"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "scale-8",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "SCALE",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "6×50,000=300,000 cm; divide by 100,000 cm/km.",
+      "perOption": [
+        "This adds a factor 10.",
+        "This loses a factor 10 in conversion.",
+        "This converts centimetres to kilometres incorrectly.",
+        "6×50,000=300,000 cm; divide by 100,000 cm/km."
+      ],
+      "approach": "Keep the ratio units identical, then convert the ground result.",
+      "misconception": "scale-8",
+      "remediation": "At 1:25,000 a path measures 4 cm. Check:4×25,000=100,000 cm=1 km. Convert after multiplying in identical units.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: 3 km",
+      "wrongOptionElimination": "A: This adds a factor 10. | B: This loses a factor 10 in conversion. | C: This converts centimetres to kilometres incorrectly.",
+      "supportingLessonBlockIds": [
+        "earth-b10",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b10",
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q44",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A 7.5 km path is drawn at 1:150,000. What is its map length?",
+    "options": [
+      "50 cm",
+      "5 cm",
+      "0.5 cm",
+      "112.5 cm"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "scale-8",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "SCALE",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "750,000 cm divided by 150,000 equals 5 cm.",
+      "perOption": [
+        "This adds a factor 10.",
+        "750,000 cm divided by 150,000 equals 5 cm.",
+        "This loses a factor 10.",
+        "Multiplying the ground kilometres by an inappropriate scale factor reverses the reduction."
+      ],
+      "approach": "Convert ground kilometres to centimetres before dividing by the denominator.",
+      "misconception": "scale-8",
+      "remediation": "Draw 6 km at 1:200,000. Check:600,000 cm/200,000=3 cm. The requested map length calls for division, not multiplication.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: 5 cm",
+      "wrongOptionElimination": "A: This adds a factor 10. | C: This loses a factor 10. | D: Multiplying the ground kilometres by an inappropriate scale factor reverses the reduction.",
+      "supportingLessonBlockIds": [
+        "earth-b10",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b10",
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q45",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which is the largest map scale?",
+    "options": [
+      "1:20,000,000",
+      "1:2,000,000",
+      "1:20,000",
+      "1:200,000"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "comparison-8",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS"
+    ],
+    "explanation": {
+      "correct": "It is the largest fraction and shows less ground per map unit.",
+      "perOption": [
+        "Its fraction is a thousand times smaller.",
+        "Its fraction is a hundred times smaller than 1:20,000.",
+        "It is the largest fraction and shows less ground per map unit.",
+        "Its fraction is ten times smaller."
+      ],
+      "approach": "Compare fractions, not denominator size in isolation.",
+      "misconception": "comparison-8",
+      "remediation": "Compare 1:10,000 with 1:100,000. Check:1:10,000 is the larger fraction/scale and usually shows a smaller area in more detail on the same sheet.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: 1:20,000",
+      "wrongOptionElimination": "A: Its fraction is a thousand times smaller. | B: Its fraction is a hundred times smaller than 1:20,000. | D: Its fraction is ten times smaller.",
+      "supportingLessonBlockIds": [
+        "earth-b10"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b10"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q46",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A map and its graphical scale bar are uniformly enlarged to 200% of their original linear size. Which statement is best?",
+    "options": [
+      "The bar can still measure the resized map; the old ratio statement needs adjustment.",
+      "The original 1:n ratio remains unchanged automatically.",
+      "The bar must represent double the actual ground distance.",
+      "All directions reverse."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "application-8",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS",
+      "E-PYQ",
+      "E-SEASONS",
+      "E-TIME"
+    ],
+    "explanation": {
+      "correct": "Bar and distances resize together, but numerical map-to-ground ratio changes.",
+      "perOption": [
+        "Bar and distances resize together, but numerical map-to-ground ratio changes.",
+        "Doubling map lengths changes that ratio.",
+        "Its ground-distance labels remain the same; only printed length changes.",
+        "Enlargement does not by itself reverse orientation."
+      ],
+      "approach": "Separate a scale bar that resizes with the image from a fixed numerical ratio label.",
+      "misconception": "application-8",
+      "remediation": "Enlarge a 1:40,000 map to 200%linear size with its bar. Check: the new numerical ratio is 1:20,000; the resized bar still represents the same labelled ground distance.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: The bar can still measure the resized map; the old ratio statement needs adjustment.",
+      "wrongOptionElimination": "B: Doubling map lengths changes that ratio. | C: Its ground-distance labels remain the same; only printed length changes. | D: Enlargement does not by itself reverse orientation.",
+      "supportingLessonBlockIds": [
+        "earth-b10",
+        "earth-b11"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b10",
+      "earth-b11"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q47",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A blue triangle appears on an unfamiliar thematic map. What should be checked first?",
+    "options": [
+      "The legend/key",
+      "The latitude grid alone",
+      "The north arrow alone",
+      "The numerical scale alone"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "map_reading-8",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "MAP_READING",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS"
+    ],
+    "explanation": {
+      "correct": "A symbol’s meaning comes from the map’s own key.",
+      "perOption": [
+        "A symbol’s meaning comes from the map’s own key.",
+        "Coordinates locate a point but do not define a symbol’s meaning.",
+        "Orientation gives direction, not the symbol’s specified meaning.",
+        "Scale relates lengths, not the meaning of a triangle."
+      ],
+      "approach": "Read the key before making a factual interpretation of a symbol.",
+      "misconception": "map_reading-8",
+      "remediation": "An invented map’s key labels a blue square as a clinic. Check: use clinic, not an assumed water feature; scale and north arrow answer different questions.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: The legend/key",
+      "wrongOptionElimination": "B: Coordinates locate a point but do not define a symbol’s meaning. | C: Orientation gives direction, not the symbol’s specified meaning. | D: Scale relates lengths, not the meaning of a triangle.",
+      "supportingLessonBlockIds": [
+        "earth-b10"
+      ]
+    },
+    "practiceUse": "optional",
+    "supportingLessonBlockIds": [
+      "earth-b10"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q48",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why is a flat map not a perfect property-preserving substitute for a globe?",
+    "options": [
+      "Projecting a curved surface onto a plane distorts some properties.",
+      "All flat maps have no useful scale.",
+      "The north arrow removes every distortion.",
+      "A globe itself has no coordinate references."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "concept-8",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPT",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS"
+    ],
+    "explanation": {
+      "correct": "Area, shape, direction or distance cannot all be preserved everywhere.",
+      "perOption": [
+        "Area, shape, direction or distance cannot all be preserved everywhere.",
+        "They remain useful with stated scale/projection limits.",
+        "Orientation does not repair projection distortion.",
+        "Coordinates can be shown on a globe."
+      ],
+      "approach": "Distinguish useful representation from preservation of every property.",
+      "misconception": "concept-8",
+      "remediation": "A projection preserves one selected property well. Check: that does not prove all other areas, shapes and distances are preserved everywhere; useful flat maps still involve trade-offs.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: Projecting a curved surface onto a plane distorts some properties.",
+      "wrongOptionElimination": "B: They remain useful with stated scale/projection limits. | C: Orientation does not repair projection distortion. | D: Coordinates can be shown on a globe.",
+      "supportingLessonBlockIds": [
+        "earth-b10"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b10"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q49",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Use MAP-A in Section10, including its north arrow, supplied coordinates for P and graphical scale. Which combined reading of P and path P→Q is correct?",
+    "options": [
+      "Southern/Western hemispheres; eastwards;2 km",
+      "Southern/Eastern hemispheres; northwards;2 km",
+      "Southern/Eastern hemispheres; eastwards;2 km",
+      "Southern/Eastern hemispheres; eastwards;4 km"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "integration-9",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INTEGRATION",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "P has S/E suffixes; north-left puts east up; P→Q matches the 2 km bar.",
+      "perOption": [
+        "The W hemisphere contradicts P’s supplied 40 degrees east longitude.",
+        "Hemispheres and bar are right, but page-up is east when north points left.",
+        "P has S/E suffixes; north-left puts east up; P→Q matches the 2 km bar.",
+        "The route equals one 2 km bar, not two bars."
+      ],
+      "approach": "Read coordinates, rotate the compass with its north arrow, then compare path length with the labelled graphical bar.",
+      "misconception": "integration-9",
+      "remediation": "On MAP-A travel page-down for half its 2 km bar. Check: westwards for 1 km. Coordinates, orientation and the length comparison supply separate information.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: Southern/Eastern hemispheres; eastwards;2 km",
+      "wrongOptionElimination": "A: The W hemisphere contradicts P’s supplied 40 degrees east longitude. | B: Hemispheres and bar are right, but page-up is east when north points left. | D: The route equals one 2 km bar, not two bars.",
+      "supportingLessonBlockIds": [
+        "earth-b10",
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "corrective",
+    "supportingLessonBlockIds": [
+      "earth-b10",
+      "earth-b08"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q50",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Two sites share a longitude but lie at 40°N and 40°S near June solstice. Which combination fits the model?",
+    "options": [
+      "Same mean local solar-time reference; different daylengths",
+      "Identical weather because their longitude is equal",
+      "Different solar time solely because latitude signs differ",
+      "Same solar time and identical daylengths necessarily"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b11",
+    "remediationBlockId": "earth-b11",
+    "misconceptionTag": "inference-9",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INFERENCE",
+    "sourceIds": [
+      "E-PYQ",
+      "E-SEASONS",
+      "E-TIME",
+      "E-MAP",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP",
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "Longitude aligns solar time while opposite latitudes have different illumination.",
+      "perOption": [
+        "Longitude aligns solar time while opposite latitudes have different illumination.",
+        "Weather depends on more than that coordinate.",
+        "Solar-time difference here follows longitude.",
+        "Shared longitude does not erase latitude/season effects."
+      ],
+      "approach": "Assign each outcome to its causal coordinate instead of equating all properties.",
+      "misconception": "inference-9",
+      "remediation": "Compare 25°N and 25°S on one longitude near December solstice. Check: same model solar-time reference, but longer daylight at 25°S; do not generalise one shared coordinate to every property.",
+      "teluguReasoning": "ఒక లక్షణం ఒకటిగా ఉందని అన్ని లక్షణాలు ఒకటే అనుకోకండి. ప్రతి వాదనను విడిగా పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b11: Same mean local solar-time reference; different daylengths",
+      "wrongOptionElimination": "B: Weather depends on more than that coordinate. | C: Solar-time difference here follows longitude. | D: Shared longitude does not erase latitude/season effects.",
+      "supportingLessonBlockIds": [
+        "earth-b11",
+        "earth-b05",
+        "earth-b08",
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b11",
+      "earth-b05",
+      "earth-b08",
+      "earth-b09"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q51",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A time question gives latitude 30°N and longitude 45°E. Which value belongs in its longitude-based solar-time conversion?",
+    "options": [
+      "30°N",
+      "75° from adding both values",
+      "15° from subtracting latitude from longitude",
+      "45°E"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "integration-9",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INTEGRATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "Longitude supplies angular displacement from the reference meridian.",
+      "perOption": [
+        "Latitude measures north/south position, not that time difference.",
+        "Adding different coordinate dimensions is invalid.",
+        "The dimensions should not be subtracted.",
+        "Longitude supplies angular displacement from the reference meridian."
+      ],
+      "approach": "Identify the requested quantity before applying the 4 minutes/degree relation.",
+      "misconception": "integration-9",
+      "remediation": "A point is(15°N,60°W). Which coordinate belongs in a Greenwich solar-time conversion? Check:60°W,or−60°;15°N is latitude, not a time offset.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 45°E",
+      "wrongOptionElimination": "A: Latitude measures north/south position, not that time difference. | B: Adding different coordinate dimensions is invalid. | C: The dimensions should not be subtracted.",
+      "supportingLessonBlockIds": [
+        "earth-b09",
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "mixed",
+    "supportingLessonBlockIds": [
+      "earth-b09",
+      "earth-b08"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q52",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Study the seasonal diagram in Section5, explicitly schematic and not to scale. What cannot be read reliably from its pictured distances?",
+    "options": [
+      "The actual change in Earth–Sun distance",
+      "Whether its drawn axes are parallel",
+      "Which position is labelled June",
+      "The supplied labels of hemispheres"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "inference-9",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INFERENCE",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP",
+      "E-PYQ",
+      "E-TIME",
+      "E-MAP"
+    ],
+    "explanation": {
+      "correct": "The drawing disclaims metric accuracy.",
+      "perOption": [
+        "The drawing disclaims metric accuracy.",
+        "That is a visible qualitative relation.",
+        "A textual position label does not require distance scale.",
+        "Explicit labels can still convey qualitative meaning."
+      ],
+      "approach": "Use labelled relationships, not metric measurements from a schematic.",
+      "misconception": "inference-9",
+      "remediation": "A not-to-scale orbit sketch shows gaps of 120 pixels and 240 pixels. Check: do not infer a 2:1 astronomical-distance ratio; drawn axis parallelism and explicit labels can still be inspected.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: The actual change in Earth–Sun distance",
+      "wrongOptionElimination": "B: That is a visible qualitative relation. | C: A textual position label does not require distance scale. | D: Explicit labels can still convey qualitative meaning.",
+      "supportingLessonBlockIds": [
+        "earth-b05",
+        "earth-b11"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b05",
+      "earth-b11"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q53",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Days shorten after the June solstice at a northern site. Broadly, what happens at the corresponding southern latitude?",
+    "options": [
+      "Every southern site instantly has polar day.",
+      "Days must shorten identically.",
+      "No seasonal trend can exist because Earth rotates.",
+      "Days lengthen after the southern winter solstice."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b05",
+    "remediationBlockId": "earth-b05",
+    "misconceptionTag": "application-9",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP",
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "The hemisphere moves towards its summer illumination relation.",
+      "perOption": [
+        "Most southern sites are not polar, and change is gradual.",
+        "Opposite hemispheres have opposite seasonal trends.",
+        "Rotation and seasonal change coexist.",
+        "The hemisphere moves towards its summer illumination relation."
+      ],
+      "approach": "Keep the hemisphere relation and direction of change distinct from the date name.",
+      "misconception": "application-9",
+      "remediation": "After the December solstice, compare corresponding southern/northern mid-latitudes. Check: southern days broadly shorten after summer solstice while northern days lengthen after winter solstice.",
+      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b05: Days lengthen after the southern winter solstice.",
+      "wrongOptionElimination": "A: Most southern sites are not polar, and change is gradual. | B: Opposite hemispheres have opposite seasonal trends. | C: Rotation and seasonal change coexist.",
+      "supportingLessonBlockIds": [
+        "earth-b05",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b05",
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q54",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "In Figure MAP-A, a learner reads page-up as north and uses an unchanged 1:n label after uniformly doubling the map. Which correction addresses both errors?",
+    "options": [
+      "Use the north arrow, but keep the old numerical ratio because the territory is unchanged.",
+      "Use the north arrow for direction and replace the numerical ratio, or use the resized graphical bar.",
+      "Replace the ratio, but continue treating the page top as north.",
+      "Double the ground-distance labels on the bar and keep page-up as north."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "elimination-9",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "ELIMINATION",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-PYQ",
+      "E-SEASONS",
+      "E-TIME"
+    ],
+    "explanation": {
+      "correct": "Orientation follows the arrow; doubling printed lengths changes the numerical ratio while an enlarged bar remains comparable.",
+      "perOption": [
+        "This repairs direction but not the changed map-to-ground length ratio.",
+        "Orientation follows the arrow; doubling printed lengths changes the numerical ratio while an enlarged bar remains comparable.",
+        "This repairs scale but ignores the explicitly rotated north arrow.",
+        "The represented ground distance does not double when its print enlarges, and page-up remains east."
+      ],
+      "approach": "Diagnose each error independently: orientation is a reference issue; resized ratio is a map-length issue.",
+      "misconception": "elimination-9",
+      "remediation": "On MAP-A a learner assumes north-up after a uniform enlargement. Check both errors: follow the left-pointing north arrow; update the numerical ratio or compare with the jointly resized bar.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: Use the north arrow for direction and replace the numerical ratio, or use the resized graphical bar.",
+      "wrongOptionElimination": "A: This repairs direction but not the changed map-to-ground length ratio. | C: This repairs scale but ignores the explicitly rotated north arrow. | D: The represented ground distance does not double when its print enlarges, and page-up remains east.",
+      "supportingLessonBlockIds": [
+        "earth-b10",
+        "earth-b08",
+        "earth-b11"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b10",
+      "earth-b08",
+      "earth-b11"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q55",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At 1:75,000,4 cm represents what distance?",
+    "options": [
+      "0.3 km",
+      "3 km",
+      "30 km",
+      "300 km"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "revision-10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "4×75,000=300,000 cm=3 km.",
+      "perOption": [
+        "The conversion loses a factor 10.",
+        "4×75,000=300,000 cm=3 km.",
+        "The conversion gains a factor 10.",
+        "It confuses centimetres with a larger unit."
+      ],
+      "approach": "Rebuild the ratio with units instead of recalling the prior example's answer.",
+      "misconception": "revision-10",
+      "remediation": "At 1:100,000 a route measures 3.2 cm. Check:320,000 cm=3.2 km. Preserve the decimal and do not confuse cm with km.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: 3 km",
+      "wrongOptionElimination": "A: The conversion loses a factor 10. | C: The conversion gains a factor 10. | D: It confuses centimetres with a larger unit.",
+      "supportingLessonBlockIds": [
+        "earth-b10",
+        "earth-b06"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b10",
+      "earth-b06"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q56",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A diagram places the Sun and its planets inside the Milky Way, itself one galaxy in the Universe. Which interpretation is defensible?",
+    "options": [
+      "The solar system is part of one galaxy; a constellation is a separate sky-region classification.",
+      "A planet belongs to the Milky Way only if it produces stellar light.",
+      "The Milky Way is simply another name for the Sun and its eight planets.",
+      "Every apparent constellation is necessarily a separate gravitationally bound galaxy."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b01",
+    "remediationBlockId": "earth-b01",
+    "misconceptionTag": "corrective-10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CORRECTIVE",
+    "sourceIds": [
+      "E-NASA",
+      "E-HIERARCHY",
+      "E-PLANET",
+      "E-TEMPERATURE",
+      "E-SIZES"
+    ],
+    "explanation": {
+      "correct": "Membership does not make the solar system the whole galaxy; constellations organise the observed sky rather than necessarily bound systems.",
+      "perOption": [
+        "Membership does not make the solar system the whole galaxy; constellations organise the observed sky rather than necessarily bound systems.",
+        "Earth belongs through its solar-system setting; planets need not produce stellar light.",
+        "A galaxy contains vastly more than one solar system.",
+        "A sky pattern may combine stars at different distances; the classifications differ."
+      ],
+      "approach": "Identify membership levels first, then distinguish a physical system from a sky-view classification.",
+      "misconception": "corrective-10",
+      "remediation": "Two stars appear together in a named sky pattern but are at very different distances. Check: the pattern does not by itself establish a bound galaxy; sky classification and physical membership differ.",
+      "teluguReasoning": "సౌర కుటుంబం, పాలపుంత, విశ్వం వేర్వేరు స్థాయులు. వస్తువు ప్రకాశంగా కనిపించడమే అది నక్షత్రమని చెప్పదు."
+    },
+    "traceability": {
+      "factsTaught": "earth-b01: The solar system is part of one galaxy; a constellation is a separate sky-region classification.",
+      "wrongOptionElimination": "B: Earth belongs through its solar-system setting; planets need not produce stellar light. | C: A galaxy contains vastly more than one solar system. | D: A sky pattern may combine stars at different distances; the classifications differ.",
+      "supportingLessonBlockIds": [
+        "earth-b01",
+        "earth-b02"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b01",
+      "earth-b02"
+    ],
+    "practiceRole": "WORKED"
+  },
+  {
+    "id": "t009.earth.q57",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "An observer sees a full Moon, but the Moon passes above Earth’s shadow. Which explanation is strongest?",
+    "options": [
+      "Full moon can occur without lunar eclipse because shadow alignment is an additional condition.",
+      "The event must be a solar eclipse because the Moon is full.",
+      "The Moon must have stopped reflecting sunlight.",
+      "Full moon is impossible unless Earth’s shadow covers the Moon."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b03",
+    "remediationBlockId": "earth-b03",
+    "misconceptionTag": "corrective-10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CORRECTIVE",
+    "sourceIds": [
+      "E-ROTATION",
+      "E-MOON",
+      "E-ECLIPSE",
+      "E-SEASONS"
+    ],
+    "explanation": {
+      "correct": "The phase concerns the visible sunlit portion; orbital inclination can keep a full Moon out of the shadow.",
+      "perOption": [
+        "The phase concerns the visible sunlit portion; orbital inclination can keep a full Moon out of the shadow.",
+        "Solar eclipse requires a new-moon Sun–Moon–Earth alignment, not this full-moon arrangement.",
+        "Its full phase is evidence of the illuminated side facing us, not reflection stopping.",
+        "That confuses an ordinary phase with a lunar eclipse."
+      ],
+      "approach": "Separate phase from eclipse; check which body would have to be between the others and whether the shadow is actually crossed.",
+      "misconception": "corrective-10",
+      "remediation": "At new moon the Moon misses the required solar-eclipse shadow alignment. Check: the phase still occurs; new moon is necessary but not sufficient for a solar eclipse, just as full moon alone does not guarantee a lunar eclipse.",
+      "teluguReasoning": "కళల్లో మనకు కనిపించే వెలిగిన భాగం మారుతుంది. గ్రహణానికి అదనంగా సరైన నీడ అమరిక అవసరం."
+    },
+    "traceability": {
+      "factsTaught": "earth-b03: Full moon can occur without lunar eclipse because shadow alignment is an additional condition.",
+      "wrongOptionElimination": "B: Solar eclipse requires a new-moon Sun–Moon–Earth alignment, not this full-moon arrangement. | C: Its full phase is evidence of the illuminated side facing us, not reflection stopping. | D: That confuses an ordinary phase with a lunar eclipse.",
+      "supportingLessonBlockIds": [
+        "earth-b03",
+        "earth-b04"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b03",
+      "earth-b04"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q58",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A visitor at P on Figure MAP-A follows a path page-down of length equal to half its 0–2 km bar. Which result fits the map?",
+    "options": [
+      "Eastwards for 1 km",
+      "Westwards for 4 km",
+      "Southwards for 1 km",
+      "Westwards for 1 km"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b10",
+    "remediationBlockId": "earth-b10",
+    "misconceptionTag": "retrieval-10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "RETRIEVAL",
+    "sourceIds": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS",
+      "E-LONG",
+      "E-LATITUDES"
+    ],
+    "explanation": {
+      "correct": "North-left means page-down is west; half the 2 km bar represents 1 km.",
+      "perOption": [
+        "East is page-up on the rotated plan, the opposite direction.",
+        "Direction is right; half a 2 km bar is 1 km, not 4 km.",
+        "The distance is right but the direction assumes north-up.",
+        "North-left means page-down is west; half the 2 km bar represents 1 km."
+      ],
+      "approach": "Apply the rotated compass first and use a fractional bar length second; do not reuse the earlier P→Q direction.",
+      "misconception": "retrieval-10",
+      "remediation": "On MAP-A take a page-right route equal to three-quarters of its 2 km bar. Check: southwards for 1.5 km; north-left means south-right, and 0.75×2=1.5.",
+      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b10: Westwards for 1 km",
+      "wrongOptionElimination": "A: East is page-up on the rotated plan, the opposite direction. | B: Direction is right; half a 2 km bar is 1 km, not 4 km. | C: The distance is right but the direction assumes north-up.",
+      "supportingLessonBlockIds": [
+        "earth-b10",
+        "earth-b08"
+      ]
+    },
+    "practiceUse": "spaced",
+    "supportingLessonBlockIds": [
+      "earth-b10",
+      "earth-b08"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q59",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "At 5°W it is 10:25 mean local solar time. What is it at 25°E?",
+    "options": [
+      "08:25",
+      "12:25",
+      "10:55",
+      "14:25"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b09",
+    "remediationBlockId": "earth-b09",
+    "misconceptionTag": "calculation-10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CALCULATION",
+    "sourceIds": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ],
+    "explanation": {
+      "correct": "The 30 degree eastward difference gives+120 minutes.",
+      "perOption": [
+        "This applies the westward sign.",
+        "The 30 degree eastward difference gives+120 minutes.",
+        "This treats 30 degrees as 30 minutes.",
+        "This doubles the 2 hour difference."
+      ],
+      "approach": "Write 25−(−5)=30 degrees, then multiply by 4 minutes/degree.",
+      "misconception": "calculation-10",
+      "remediation": "At 30°W it is 05:50 mean solar time. Find 15°E. Check:15−(−30)=45°; add 180 minutes to get 08:50.",
+      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b09: 12:25",
+      "wrongOptionElimination": "A: This applies the westward sign. | C: This treats 30 degrees as 30 minutes. | D: This doubles the 2 hour difference.",
+      "supportingLessonBlockIds": [
+        "earth-b09"
+      ]
+    },
+    "practiceUse": "mixed",
+    "supportingLessonBlockIds": [
+      "earth-b09"
+    ],
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "t009.earth.q60",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which reflection best diagnoses two errors: using the printed ratio after resizing, and assuming equal weather at equal latitude?",
+    "options": [
+      "The first ignores changed map scale; the second overstates latitude's control.",
+      "Both are corrected solely by reversing longitude signs.",
+      "Both are caused by Earth's annual reversal of spin.",
+      "Both prove coordinates are unusable."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.geography.earth"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original teaching/application question; not a historical PYQ or an official answer-key reproduction."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "earth-b11",
+    "remediationBlockId": "earth-b11",
+    "misconceptionTag": "integration-10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INTEGRATION",
+    "sourceIds": [
+      "E-PYQ",
+      "E-SEASONS",
+      "E-TIME",
+      "E-MAP",
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-USGS",
+      "E-OS"
+    ],
+    "explanation": {
+      "correct": "Both errors confuse a useful reference with a complete physical description.",
+      "perOption": [
+        "Both errors confuse a useful reference with a complete physical description.",
+        "Longitude signs fix neither resizing nor weather inference.",
+        "Earth does not reverse spin annually, and the errors are representational/inferential.",
+        "Coordinates remain useful with correct limits."
+      ],
+      "approach": "Identify the separate mechanism behind each mistake before choosing one universal fix.",
+      "misconception": "integration-10",
+      "remediation": "Double a 1:25,000 map uniformly and compare two equal-latitude sites with different altitude/cloud cover. Check: new ratio 1:12,500; equal latitude does not guarantee equal weather. Fix each error mechanism separately.",
+      "teluguReasoning": "ఒక లక్షణం ఒకటిగా ఉందని అన్ని లక్షణాలు ఒకటే అనుకోకండి. ప్రతి వాదనను విడిగా పరీక్షించండి."
+    },
+    "traceability": {
+      "factsTaught": "earth-b11: The first ignores changed map scale; the second overstates latitude's control.",
+      "wrongOptionElimination": "B: Longitude signs fix neither resizing nor weather inference. | C: Earth does not reverse spin annually, and the errors are representational/inferential. | D: Coordinates remain useful with correct limits.",
+      "supportingLessonBlockIds": [
+        "earth-b11",
+        "earth-b06",
+        "earth-b10"
+      ]
+    },
+    "practiceUse": "mandatory",
+    "supportingLessonBlockIds": [
+      "earth-b11",
+      "earth-b06",
+      "earth-b10"
+    ],
+    "practiceRole": "WORKED"
+  }
+]

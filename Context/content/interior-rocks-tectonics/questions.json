@@ -1,0 +1,4725 @@
+[
+  {
+    "id": "b1.interior.q01",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A basalt sample collected beside a road is offered as direct proof of the outer core’s state. What is the strongest criticism?",
+    "options": [
+      "Basalt cannot contain any minerals.",
+      "A local rock specimen does not directly sample the outer core.",
+      "Direct observations are never useful in geology.",
+      "Only the colour of basalt can establish core state."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b02",
+    "remediationBlockId": "interior-b02",
+    "misconceptionTag": "local-sample-global-overclaim",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "The sample is direct local evidence; core state requires appropriate geophysical inference.",
+      "perOption": [
+        "Basalt is a mineral-bearing rock; this denial is not the problem.",
+        "The sample is direct local evidence; core state requires appropriate geophysical inference.",
+        "Surface samples are useful when conclusions stay within their scope.",
+        "Colour does not reveal the physical state of a distant interior layer."
+      ],
+      "approach": "Identify what was sampled before assessing the claimed conclusion.",
+      "misconception": "local-sample/global-overclaim",
+      "remediation": "A meteorite is analysed for iron. Is that direct Earth-core sampling? Check: no; it is comparative evidence."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s2-1",
+        "s2-2",
+        "s2-6"
+      ],
+      "factsTaught": "s2-1 | s2-2 | s2-6",
+      "wrongOptionElimination": "A: Basalt is a mineral-bearing rock; this denial is not the problem. | C: Surface samples are useful when conclusions stay within their scope. | D: Colour does not reveal the physical state of a distant interior layer.",
+      "supportingLessonBlockIds": [
+        "interior-b08"
+      ]
+    },
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b08"
+    ]
+  },
+  {
+    "id": "b1.interior.q02",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which pair can correctly describe the same uppermost-mantle material?",
+    "options": [
+      "Mantle by composition; lithosphere by rigid behaviour",
+      "Crust by composition; liquid outer core by behaviour",
+      "Asthenosphere by composition; crust by behaviour",
+      "Core by composition; oceanic sediment by behaviour"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b04",
+    "remediationBlockId": "interior-b04",
+    "misconceptionTag": "composition-behaviour-axis",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-mantle",
+      "geo-plates"
+    ],
+    "explanation": {
+      "correct": "Rigid uppermost mantle is compositionally mantle and mechanically part of lithosphere.",
+      "perOption": [
+        "Rigid uppermost mantle is compositionally mantle and mechanically part of lithosphere.",
+        "Neither crust nor outer core describes that uppermost-mantle material.",
+        "Asthenosphere is a mechanical region; it is not the compositional crust.",
+        "The core and sediment are different materials/settings, not this pair of models."
+      ],
+      "approach": "Ask separately “made of what?” and “behaves how?”.",
+      "misconception": "composition/behaviour-axis",
+      "remediation": "A rigid rock lies immediately below the Moho. Check: mantle composition, lithosphere mechanical classification."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s4-1",
+        "s4-2",
+        "s4-3"
+      ],
+      "factsTaught": "s4-1 | s4-2 | s4-3",
+      "wrongOptionElimination": "B: Neither crust nor outer core describes that uppermost-mantle material. | C: Asthenosphere is a mechanical region; it is not the compositional crust. | D: The core and sediment are different materials/settings, not this pair of models.",
+      "supportingLessonBlockIds": []
+    },
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": []
+  },
+  {
+    "id": "b1.interior.q03",
+    "version": 3,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A plate moves slowly for millions of years, yet seismic shear waves cross its underlying mantle. Which explanation best fits?",
+    "options": [
+      "The mantle must become wholly liquid between earthquakes.",
+      "S waves travel only through liquids.",
+      "Solid rock can transmit shear and also deform over geological time.",
+      "Plate motion proves the crust contains no mantle."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b04",
+    "remediationBlockId": "interior-b04",
+    "misconceptionTag": "solid-means-never-flows",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CAUSAL_APPLICATION",
+    "sourceIds": [
+      "geo-mantle",
+      "geo-waves",
+      "geo-interior",
+      "geo-boundaries",
+      "G-STRUCTURE",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "Short-time rigidity and long-time deformation can coexist in solid mantle.",
+      "perOption": [
+        "A worldwide switch between wholly liquid and solid mantle is not required.",
+        "The transmission property is reversed: S waves do not cross liquids.",
+        "Short-time rigidity and long-time deformation can coexist in solid mantle.",
+        "Crust excludes mantle by compositional definition, but plate motion is not what establishes that definition, and this statement does not explain the mantle’s rapid shear response and slow deformation. A lithospheric plate, unlike crust alone, includes rigid uppermost mantle."
+      ],
+      "approach": "Separate timescale from the solid/liquid distinction.",
+      "misconception": "solid-means-never-flows",
+      "remediation": "Can a solid support a quick shear wave yet deform under stress over millions of years? Check: yes; timescales differ."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s4-3",
+        "s3-3",
+        "s6-3",
+        "s4-1",
+        "s4-2"
+      ],
+      "factsTaught": "s4-3 | s3-3 | s6-3 | s4-1 | s4-2",
+      "wrongOptionElimination": "A: A worldwide switch between wholly liquid and solid mantle is not required. | B: The transmission property is reversed: S waves do not cross liquids. | D: Crust excludes mantle by compositional definition, but plate motion is not what establishes that definition, and this statement does not explain the mantle’s rapid shear response and slow deformation. A lithospheric plate, unlike crust alone, includes rigid uppermost mantle.",
+      "supportingLessonBlockIds": [
+        "interior-b03",
+        "interior-b06"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "corrective",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": [
+      "interior-b03",
+      "interior-b06"
+    ]
+  },
+  {
+    "id": "b1.interior.q04",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which seismic observation is consistent with a liquid layer along a known wave path?",
+    "options": [
+      "Both direct P and direct S waves freely cross it.",
+      "S waves cross while P waves cannot travel through fluids.",
+      "Only a rock sample’s colour changes.",
+      "P waves cross with changed behaviour while direct S transmission is blocked."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b06",
+    "remediationBlockId": "interior-b06",
+    "misconceptionTag": "wave-property-reversal",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "SCIENTIFIC_INFERENCE",
+    "sourceIds": [
+      "geo-waves",
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "Liquids transmit compression but not shear; the observation fits a liquid layer, with other evidence needed for a full model.",
+      "perOption": [
+        "S transmission would require shear rigidity, contrary to a liquid-layer model.",
+        "P can travel through fluids; this statement reverses the relevant properties.",
+        "Colour of an unrelated specimen is not seismic evidence.",
+        "Liquids transmit compression but not shear; the observation fits a liquid layer, with other evidence needed for a full model."
+      ],
+      "approach": "Use the P-compression/S-shear distinction, not the letters alone.",
+      "misconception": "wave-property-reversal",
+      "remediation": "A solid region transmits both P and S. Does P receipt alone prove it liquid? Check: no; use shear transmission."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s6-2",
+        "s6-3",
+        "s6-7"
+      ],
+      "factsTaught": "s6-2 | s6-3 | s6-7",
+      "wrongOptionElimination": "A: S transmission would require shear rigidity, contrary to a liquid-layer model. | B: P can travel through fluids; this statement reverses the relevant properties. | C: Colour of an unrelated specimen is not seismic evidence.",
+      "supportingLessonBlockIds": [
+        "interior-b03"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": [
+      "interior-b03"
+    ]
+  },
+  {
+    "id": "b1.interior.q05",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "In a cross-section, point F lies 12 km below point E at the surface and rupture starts at F. Which labels are correct?",
+    "options": [
+      "F epicentre; E focus",
+      "F focus; E epicentre",
+      "F magnitude; E intensity",
+      "F Moho; E mantle"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b05",
+    "remediationBlockId": "interior-b05",
+    "misconceptionTag": "focus-epicentre-reversal",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DIAGRAM_RELATION",
+    "sourceIds": [
+      "geo-plates"
+    ],
+    "explanation": {
+      "correct": "F is the rupture-starting focus; E is its surface epicentre.",
+      "perOption": [
+        "This reverses the interior starting point and the surface projection.",
+        "F is the rupture-starting focus; E is its surface epicentre.",
+        "Magnitude and intensity are measures, not the two spatial points.",
+        "The question provides no compositional boundary or mantle location."
+      ],
+      "approach": "Mark surface and depth first; then place the terms.",
+      "misconception": "focus/epicentre-reversal",
+      "remediation": "Rupture begins 9 km beneath pointB. Check: rupture start=focus; B=surface epicentre."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s5-3",
+        "s5-4"
+      ],
+      "factsTaught": "s5-3 | s5-4",
+      "wrongOptionElimination": "A: This reverses the interior starting point and the surface projection. | C: Magnitude and intensity are measures, not the two spatial points. | D: The question provides no compositional boundary or mantle location.",
+      "supportingLessonBlockIds": []
+    },
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": []
+  },
+  {
+    "id": "b1.interior.q06",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "One earthquake causes strong shaking in town A and weaker shaking in town B. Which conclusion follows from the definitions?",
+    "options": [
+      "The towns necessarily experienced different source magnitudes.",
+      "Intensity must be identical wherever an earthquake is felt.",
+      "Different local intensities are compatible with one source magnitude.",
+      "The town with weaker shaking cannot record seismic waves."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b05",
+    "remediationBlockId": "interior-b05",
+    "misconceptionTag": "magnitude-intensity-confusion",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-magnitude"
+    ],
+    "explanation": {
+      "correct": "Source size and site-specific effects are distinct, so this is compatible.",
+      "perOption": [
+        "Local effects do not require different source-size values.",
+        "Intensity varies with location and conditions.",
+        "Source size and site-specific effects are distinct, so this is compatible.",
+        "Weaker shaking does not imply an absence of measurable waves."
+      ],
+      "approach": "Separate a source property from a place-dependent effect.",
+      "misconception": "magnitude/intensity-confusion",
+      "remediation": "Two towns report different shaking from one event. Check: local intensity can differ without two source magnitudes."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s5-7"
+      ],
+      "factsTaught": "s5-7",
+      "wrongOptionElimination": "A: Local effects do not require different source-size values. | B: Intensity varies with location and conditions. | D: Weaker shaking does not imply an absence of measurable waves.",
+      "supportingLessonBlockIds": []
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "corrective",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": []
+  },
+  {
+    "id": "b1.interior.q07",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement correctly distinguishes mineral from rock?",
+    "options": [
+      "Quartz is a mineral; granite is a rock made of minerals.",
+      "Every rock must contain at least three minerals.",
+      "Granite is a single chemical element.",
+      "Mineral names classify rocks only by colour."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b08",
+    "remediationBlockId": "interior-b08",
+    "misconceptionTag": "mineral-rock-category",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-rocks",
+      "G-ROCKS",
+      "G-DECCAN"
+    ],
+    "explanation": {
+      "correct": "Quartz is a mineral ingredient and granite an aggregate rock.",
+      "perOption": [
+        "Quartz is a mineral ingredient and granite an aggregate rock.",
+        "Some rocks are dominated by one mineral; three is an invented minimum.",
+        "Granite contains multiple minerals, not a single element.",
+        "Composition and structure matter; colour is not a universal classification rule."
+      ],
+      "approach": "Recognise the ingredient/aggregate distinction and reject absolute numerical claims.",
+      "misconception": "mineral/rock-category",
+      "remediation": "A rock is mainly calcite. Must it cease to be a rock because one mineral dominates? Check: no."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-1",
+        "s8-2",
+        "s8-3"
+      ],
+      "factsTaught": "s8-1 | s8-2 | s8-3",
+      "wrongOptionElimination": "B: Some rocks are dominated by one mineral; three is an invented minimum. | C: Granite contains multiple minerals, not a single element. | D: Composition and structure matter; colour is not a universal classification rule.",
+      "supportingLessonBlockIds": [
+        "interior-b09"
+      ]
+    },
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "comparison",
+    "supportingLessonBlockIds": [
+      "interior-b09"
+    ]
+  },
+  {
+    "id": "b1.interior.q08",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Granite with coarse interlocking crystals is exposed by erosion. Which account best explains its standard origin?",
+    "options": [
+      "Rapid cooling of lava necessarily at the exposed surface",
+      "Compaction of transported sand with no crystallisation",
+      "Solid-state alteration of limestone into granite",
+      "Slow cooling of intrusive magma, followed later by exposure"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b09",
+    "remediationBlockId": "interior-b09",
+    "misconceptionTag": "present-location-origin",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "PROCESS_SEQUENCE",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "Formation depth and present exposure can differ; erosion can expose an intrusion.",
+      "perOption": [
+        "The standard granite contrast is intrusive slow cooling, not rapidly cooled surface lava.",
+        "This is the sandstone route, not granite crystallisation.",
+        "Limestone metamorphism commonly produces marble, not granite.",
+        "Formation depth and present exposure can differ; erosion can expose an intrusion."
+      ],
+      "approach": "Separate the formation process from the location of later observation.",
+      "misconception": "present-location/origin",
+      "remediation": "Coarse gabbro is exposed by erosion. Does exposure make it extrusive? Check: no; formation location matters."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s9-2",
+        "s9-3",
+        "s10-3",
+        "s10-9"
+      ],
+      "factsTaught": "s9-2 | s9-3 | s10-3 | s10-9",
+      "wrongOptionElimination": "A: The standard granite contrast is intrusive slow cooling, not rapidly cooled surface lava. | B: This is the sandstone route, not granite crystallisation. | C: Limestone metamorphism commonly produces marble, not granite.",
+      "supportingLessonBlockIds": [
+        "interior-b10"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b10"
+    ]
+  },
+  {
+    "id": "b1.interior.q09",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Two otherwise comparable melts cool at different rates. In the introductory texture model, the more slowly cooled one is more likely to show:",
+    "options": [
+      "Smaller crystals because growth time is longer",
+      "Larger crystals because more growth time is available",
+      "A mandatory sedimentary origin",
+      "No minerals because it cooled underground"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b09",
+    "remediationBlockId": "interior-b09",
+    "misconceptionTag": "cooling-rate-texture",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CAUSAL_COMPARISON",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "Slower cooling usually allows larger crystals to grow.",
+      "perOption": [
+        "Longer available growth time normally supports larger, not smaller, crystals.",
+        "Slower cooling usually allows larger crystals to grow.",
+        "Cooling a melt is an igneous process, not proof of sediment deposition.",
+        "Underground cooling does not prevent mineral crystallisation."
+      ],
+      "approach": "Translate cooling rate into opportunity for crystal growth; keep “more likely” rather than an absolute rule.",
+      "misconception": "cooling-rate/texture",
+      "remediation": "Comparable melt cools very rapidly. Check: smaller crystals or glass may form; not every extrusive rock is glassy."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s9-2",
+        "s9-5",
+        "s8-5"
+      ],
+      "factsTaught": "s9-2 | s9-5 | s8-5",
+      "wrongOptionElimination": "A: Longer available growth time normally supports larger, not smaller, crystals. | C: Cooling a melt is an igneous process, not proof of sediment deposition. | D: Underground cooling does not prevent mineral crystallisation.",
+      "supportingLessonBlockIds": [
+        "interior-b08"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "corrective",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": [
+      "interior-b08"
+    ]
+  },
+  {
+    "id": "b1.interior.q10",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A stream lays down sand. Later burial squeezes grains together and mineral material binds them. Which process pair is described?",
+    "options": [
+      "Compaction and cementation",
+      "Melting and mantle convection",
+      "Subduction and magnetic reversal",
+      "Shearing and inner-core solidification"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "sediment-lithification",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "PROCESS_IDENTIFICATION",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "geo-evidence",
+      "geo-plates",
+      "G-BOUNDARIES",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT",
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "Squeezing is compaction; binding grains with precipitated minerals is cementation.",
+      "perOption": [
+        "Squeezing is compaction; binding grains with precipitated minerals is cementation.",
+        "Neither a melt nor a convection circulation is described.",
+        "A deposited sand layer does not imply a plate boundary or polarity change.",
+        "Fault motion and core behaviour are unrelated to the stated lithification."
+      ],
+      "approach": "Match each verb to its process before choosing a rock label.",
+      "misconception": "sediment-lithification",
+      "remediation": "Gravel is deposited and cemented. Check: conglomerate is sedimentary; whole-rock melting is not needed."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s10-1",
+        "s10-2",
+        "s10-3",
+        "s12-7",
+        "s5-2",
+        "s3-5"
+      ],
+      "factsTaught": "s10-1 | s10-2 | s10-3 | s12-7 | s5-2 | s3-5",
+      "wrongOptionElimination": "B: Neither a melt nor a convection circulation is described. | C: A deposited sand layer does not imply a plate boundary or polarity change. | D: Fault motion and core behaviour are unrelated to the stated lithification.",
+      "supportingLessonBlockIds": [
+        "interior-b12",
+        "interior-b05",
+        "interior-b03"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b12",
+      "interior-b05",
+      "interior-b03"
+    ]
+  },
+  {
+    "id": "b1.interior.q11",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Limestone beside a hot intrusion recrystallises without wholesale melting. What is the appropriate classification of the change?",
+    "options": [
+      "Extrusive igneous formation",
+      "A necessary creation of new oceanic crust",
+      "Contact metamorphism",
+      "Deposition of unchanged river sand"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "metamorphism-melting",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-rocks",
+      "G-ROCKS",
+      "G-DECCAN",
+      "G-BOUNDARIES",
+      "G-HIMALAYA",
+      "geo-plates"
+    ],
+    "explanation": {
+      "correct": "Heating adjacent existing rock without wholesale melting is contact metamorphism.",
+      "perOption": [
+        "No eruption or melt crystallisation of the limestone is described.",
+        "A local intrusion contact does not require an oceanic ridge.",
+        "Heating adjacent existing rock without wholesale melting is contact metamorphism.",
+        "Recrystallisation is alteration of existing rock, not simple deposition."
+      ],
+      "approach": "Check whether the material melted; then ask whether heat came from a nearby intrusion.",
+      "misconception": "metamorphism/melting",
+      "remediation": "Quartz-rich sandstone beside an intrusion recrystallises. Check: quartzite by contact metamorphism under suitable conditions."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s10-6",
+        "s10-7",
+        "s10-8",
+        "s13-1",
+        "s9-4"
+      ],
+      "factsTaught": "s10-6 | s10-7 | s10-8 | s13-1 | s9-4",
+      "wrongOptionElimination": "A: No eruption or melt crystallisation of the limestone is described. | B: A local intrusion contact does not require an oceanic ridge. | D: Recrystallisation is alteration of existing rock, not simple deposition.",
+      "supportingLessonBlockIds": [
+        "interior-b09",
+        "interior-b13"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b09",
+      "interior-b13"
+    ]
+  },
+  {
+    "id": "b1.interior.q12",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement about the rock cycle is most defensible?",
+    "options": [
+      "Every rock must pass through the same three families in a fixed order.",
+      "Metamorphic rock can never be weathered into sediment.",
+      "Igneous rock can only come from melting sedimentary rock.",
+      "Several rock families can supply sediment, and several routes can lead to metamorphism."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b11",
+    "remediationBlockId": "interior-b11",
+    "misconceptionTag": "rock-cycle-fixed-circle",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STATEMENT_EVALUATION",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS",
+      "G-DECCAN"
+    ],
+    "explanation": {
+      "correct": "The network permits alternative starting materials and transformations.",
+      "perOption": [
+        "The cycle is a network, not a compulsory queue.",
+        "Exposed metamorphic rock can weather and supply sediment.",
+        "Melts can originate through routes involving different pre-existing materials.",
+        "The network permits alternative starting materials and transformations."
+      ],
+      "approach": "Reject compulsory-path language; follow the process on each arrow.",
+      "misconception": "rock-cycle-fixed-circle",
+      "remediation": "Can an exposed metamorphic rock weather directly to sediment? Check: yes; no compulsory intermediate family."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s11-2",
+        "s11-4",
+        "s11-5",
+        "s11-6"
+      ],
+      "factsTaught": "s11-2 | s11-4 | s11-5 | s11-6",
+      "wrongOptionElimination": "A: The cycle is a network, not a compulsory queue. | B: Exposed metamorphic rock can weather and supply sediment. | C: Melts can originate through routes involving different pre-existing materials.",
+      "supportingLessonBlockIds": [
+        "interior-b09",
+        "interior-b10"
+      ]
+    },
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "tricky",
+    "supportingLessonBlockIds": [
+      "interior-b09",
+      "interior-b10"
+    ]
+  },
+  {
+    "id": "b1.interior.q13",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "At an oceanic ridge, rock ages increase away from the centre and magnetic bands roughly mirror one another. Which explanation fits both observations?",
+    "options": [
+      "All oceanic crust formed simultaneously at its present position.",
+      "New crust forms near the ridge and moves away on both sides.",
+      "A single town’s intensity rating produces magnetic stripes.",
+      "Continents move while the entire ocean floor remains permanently fixed."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b12",
+    "remediationBlockId": "interior-b12",
+    "misconceptionTag": "spreading-evidence",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_SYNTHESIS",
+    "sourceIds": [
+      "geo-evidence",
+      "geo-plates",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "Creation near a spreading centre accounts for ages and paired polarity records.",
+      "perOption": [
+        "Simultaneous formation does not explain the systematic age pattern.",
+        "Creation near a spreading centre accounts for ages and paired polarity records.",
+        "Shaking intensity is not the process that records magnetic polarity in cooling basalt.",
+        "Spreading involves moving oceanic lithosphere, not only mobile continents."
+      ],
+      "approach": "Demand one explanation that fits two independent observations.",
+      "misconception": "spreading-evidence",
+      "remediation": "Youngest crust lies at a ridge, with paired polarity intervals outward. Check: spreading, not all ocean floor equally old."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s12-6",
+        "s12-7",
+        "s5-7"
+      ],
+      "factsTaught": "s12-6 | s12-7 | s5-7",
+      "wrongOptionElimination": "A: Simultaneous formation does not explain the systematic age pattern. | C: Shaking intensity is not the process that records magnetic polarity in cooling basalt. | D: Spreading involves moving oceanic lithosphere, not only mobile continents.",
+      "supportingLessonBlockIds": [
+        "interior-b05"
+      ]
+    },
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b05"
+    ]
+  },
+  {
+    "id": "b1.interior.q14",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Two lithospheric plates slide horizontally past one another. Which association should be expected at foundation level?",
+    "options": [
+      "Strike-slip faulting and earthquakes at a transform boundary",
+      "A compulsory deep trench caused by subduction",
+      "A strip of new crust created by the sliding motion itself",
+      "A collision that necessarily builds a continental mountain belt"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "boundary-motion-confusion",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "MOTION_CLASSIFICATION",
+    "sourceIds": [
+      "geo-plates",
+      "geo-evidence",
+      "G-BOUNDARIES"
+    ],
+    "explanation": {
+      "correct": "Sideways relative motion identifies a transform setting and strike-slip faulting.",
+      "perOption": [
+        "Sideways relative motion identifies a transform setting and strike-slip faulting.",
+        "A subduction trench belongs to a convergent process.",
+        "Creation of a new strip is the divergent-ridge contrast, not the sliding motion.",
+        "Continental collision is convergent rather than transform."
+      ],
+      "approach": "Draw arrows parallel and opposite along the boundary before recalling the name.",
+      "misconception": "boundary-motion-confusion",
+      "remediation": "Opposed horizontal slip offsets a road. Check: transform fault; an earthquake does not require a ridge or trench."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s13-1",
+        "s13-2",
+        "s13-5"
+      ],
+      "factsTaught": "s13-1 | s13-2 | s13-5",
+      "wrongOptionElimination": "B: A subduction trench belongs to a convergent process. | C: Creation of a new strip is the divergent-ridge contrast, not the sliding motion. | D: Continental collision is convergent rather than transform.",
+      "supportingLessonBlockIds": [
+        "interior-b12"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b12"
+    ]
+  },
+  {
+    "id": "b1.interior.q15",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Why can old oceanic lithosphere sinking into the mantle help move its plate?",
+    "options": [
+      "It becomes less dense than all surrounding material as it cools.",
+      "It proves every mantle region is liquid.",
+      "Its sinking portion can pull the connected plate; this is slab pull.",
+      "The magnetic north pole directly drags the whole slab downward."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b12",
+    "remediationBlockId": "interior-b12",
+    "misconceptionTag": "plate-driving-forces",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CAUSAL_REASONING",
+    "sourceIds": [
+      "geo-plates",
+      "geo-mantle",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "A sinking dense slab exerts a pulling contribution on the attached plate.",
+      "perOption": [
+        "Cooling makes old oceanic lithosphere denser, not universally lighter.",
+        "Sinking/subduction does not establish a global liquid mantle.",
+        "A sinking dense slab exerts a pulling contribution on the attached plate.",
+        "Magnetic polarity is not the gravitational slab-pull mechanism."
+      ],
+      "approach": "Identify the gravitational effect of a cold dense descending slab.",
+      "misconception": "plate-driving-forces",
+      "remediation": "Why can an old cold oceanic slab contribute pull? Check: its negative buoyancy/gravitational sinking; no global liquid sea required."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s12-9",
+        "s4-3"
+      ],
+      "factsTaught": "s12-9 | s4-3",
+      "wrongOptionElimination": "A: Cooling makes old oceanic lithosphere denser, not universally lighter. | B: Sinking/subduction does not establish a global liquid mantle. | D: Magnetic polarity is not the gravitational slab-pull mechanism.",
+      "supportingLessonBlockIds": [
+        "interior-b04"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": [
+      "interior-b04"
+    ]
+  },
+  {
+    "id": "b1.interior.q16",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which comparison best distinguishes oceanic subduction from continental collision?",
+    "options": [
+      "Both require every continent to disappear entirely into the mantle.",
+      "Neither can be associated with earthquakes.",
+      "Only collision can occur where plates converge.",
+      "Oceanic lithosphere can descend at subduction; continental collision commonly thickens crust and raises mountains."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "subduction-collision",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-plates",
+      "geo-evidence",
+      "G-BOUNDARIES"
+    ],
+    "explanation": {
+      "correct": "The contrast links differing material behaviour to the broad observed outcomes.",
+      "perOption": [
+        "Continental collision need not consume whole continents like a descending oceanic slab.",
+        "Both settings can have earthquakes.",
+        "Both are convergent settings; convergence is broader than collision.",
+        "The contrast links differing material behaviour to the broad observed outcomes."
+      ],
+      "approach": "Keep convergence as the umbrella; then distinguish the interacting lithosphere.",
+      "misconception": "subduction/collision",
+      "remediation": "Two oceanic plates converge. Check: subduction can make an island arc, unlike continent–continent thickening."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s13-2",
+        "s13-4"
+      ],
+      "factsTaught": "s13-2 | s13-4",
+      "wrongOptionElimination": "A: Continental collision need not consume whole continents like a descending oceanic slab. | B: Both settings can have earthquakes. | C: Both are convergent settings; convergence is broader than collision.",
+      "supportingLessonBlockIds": [
+        "interior-b12"
+      ]
+    },
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b12"
+    ]
+  },
+  {
+    "id": "b1.interior.q17",
+    "version": 3,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement avoids confusing compositional layers with mechanical behaviour?",
+    "options": [
+      "The asthenosphere is another name for the metallic inner core.",
+      "The crust and rigid uppermost mantle together form lithosphere.",
+      "All mantle rock is a worldwide ocean of freely flowing magma.",
+      "The Moho is the boundary between inner and outer core."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b04",
+    "remediationBlockId": "interior-b04",
+    "misconceptionTag": "layer-name-substitution",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STATEMENT_DISCRIMINATION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "This joins crust and the mechanically rigid part of upper mantle correctly.",
+      "perOption": [
+        "Asthenosphere is weak upper-mantle material, not inner-core metal.",
+        "This joins crust and the mechanically rigid part of upper mantle correctly.",
+        "The mantle is predominantly solid; local melts do not justify the global claim.",
+        "Moho separates crust from mantle."
+      ],
+      "approach": "Sort each name by composition, position and behaviour; all three must agree.",
+      "misconception": "layer-name-substitution",
+      "remediation": "Moho 30 km, lithosphere base 110 km: check 80 km of rigid uppermost mantle, not 110 km of crust."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s3-7",
+        "s4-2",
+        "s4-6"
+      ],
+      "factsTaught": "s3-7 | s4-2 | s4-6",
+      "wrongOptionElimination": "A: Asthenosphere is weak upper-mantle material, not inner-core metal. | C: The mantle is predominantly solid; local melts do not justify the global claim. | D: Moho separates crust from mantle.",
+      "supportingLessonBlockIds": [
+        "interior-b03"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": [
+      "interior-b03"
+    ]
+  },
+  {
+    "id": "b1.interior.q18",
+    "version": 3,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "An analyst says a missing direct S arrival alone uniquely proves the exact chemical composition of a deep region. Which response is best?",
+    "options": [
+      "The conclusion exceeds the observation; wave paths and other evidence are also needed.",
+      "The analyst must be correct because S means solid.",
+      "P waves are irrelevant because they never cross Earth’s interior.",
+      "One missing arrival proves the region is a surface sediment deposit."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b06",
+    "remediationBlockId": "interior-b06",
+    "misconceptionTag": "overinterpreting-seismic-absence",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INFERENCE_LIMIT",
+    "sourceIds": [
+      "geo-waves",
+      "geo-interior",
+      "geo-evidence",
+      "G-NCERT",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "A missing arrival can constrain behaviour but does not uniquely identify chemistry; geometry and other evidence matter.",
+      "perOption": [
+        "A missing arrival can constrain behaviour but does not uniquely identify chemistry; geometry and other evidence matter.",
+        "S means shear/secondary, not a chemical label or a proof of the conclusion.",
+        "P waves are body waves and provide important internal constraints.",
+        "The observation does not locate a surface deposit."
+      ],
+      "approach": "Distinguish a constraint from a unique explanation and retain the source of uncertainty.",
+      "misconception": "overinterpreting-seismic-absence",
+      "remediation": "No direct S crosses a known core path. Can that alone yield exact iron percentage? Check: no; state and chemistry differ."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s2-3",
+        "s6-7"
+      ],
+      "factsTaught": "s2-3 | s6-7",
+      "wrongOptionElimination": "B: S means shear/secondary, not a chemical label or a proof of the conclusion. | C: P waves are body waves and provide important internal constraints. | D: The observation does not locate a surface deposit.",
+      "supportingLessonBlockIds": [
+        "interior-b02",
+        "interior-b03"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "corrective",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": [
+      "interior-b02",
+      "interior-b03"
+    ]
+  },
+  {
+    "id": "b1.interior.q19",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement is correct?",
+    "options": [
+      "Weathering always means sediment has already been transported to another place.",
+      "Every limestone must have formed by cooling lava.",
+      "Chemical precipitation or biological material can contribute to sedimentary rock formation.",
+      "Fossils must occur in every sedimentary specimen."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "all-sedimentary-clastic",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EXCEPTION_DISCRIMINATION",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKCYCLE",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "Sedimentary origin includes more than the transported-grain pathway.",
+      "perOption": [
+        "Weathering can act in place; erosion and transport are separate.",
+        "Limestone commonly has chemical/biological carbonate origins, not lava solidification.",
+        "Sedimentary origin includes more than the transported-grain pathway.",
+        "Preservation is conditional; the universal fossil claim is false."
+      ],
+      "approach": "Test the absolute words “always”, “every” and “must” against taught alternative pathways.",
+      "misconception": "all-sedimentary-clastic",
+      "remediation": "A sedimentary rock forms by carbonate precipitation without fossils. Check: both are compatible with sedimentary origin."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s10-4",
+        "s10-5"
+      ],
+      "factsTaught": "s10-4 | s10-5",
+      "wrongOptionElimination": "A: Weathering can act in place; erosion and transport are separate. | B: Limestone commonly has chemical/biological carbonate origins, not lava solidification. | D: Preservation is conditional; the universal fossil claim is false.",
+      "supportingLessonBlockIds": [
+        "interior-b11"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "conceptual",
+    "supportingLessonBlockIds": [
+      "interior-b11"
+    ]
+  },
+  {
+    "id": "b1.interior.q20",
+    "version": 4,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A boundary map is used to explain earthquake concentrations. Which claim should be rejected?",
+    "options": [
+      "Boundary patterns can inform an explanation of seismic activity.",
+      "Some earthquakes occur inside plates.",
+      "Faults can release accumulated strain suddenly.",
+      "The map alone gives an exact date and magnitude for the next earthquake at every boundary."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Newly authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "hazard-explanation-prediction",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TRANSFER_LIMIT",
+    "sourceIds": [
+      "geo-plates",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT",
+      "geo-evidence",
+      "G-BOUNDARIES",
+      "G-INTRAPLATE"
+    ],
+    "explanation": {
+      "correct": "An association map does not provide deterministic event-by-event prediction.",
+      "perOption": [
+        "Boundary association is a legitimate broad explanatory use.",
+        "Intraplate earthquakes can occur inside plates, as explicitly taught with the New Madrid example; not every event is on a boundary.",
+        "This is the basic fault-slip mechanism.",
+        "An association map does not provide deterministic event-by-event prediction."
+      ],
+      "approach": "Separate explaining a spatial pattern from predicting an exact future event.",
+      "misconception": "hazard-explanation/prediction",
+      "remediation": "A plate map shows a convergent belt. Does it give next Tuesday’s exact earthquake magnitude? Check: no."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s13-6",
+        "s13-10"
+      ],
+      "factsTaught": "s13-6 | s13-10",
+      "wrongOptionElimination": "A: Boundary association is a legitimate broad explanatory use. | B: Intraplate earthquakes can occur inside plates, as explicitly taught with the New Madrid example; not every event is on a boundary. | C: This is the basic fault-slip mechanism.",
+      "supportingLessonBlockIds": [
+        "interior-b05",
+        "interior-b12"
+      ]
+    },
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "application",
+    "supportingLessonBlockIds": [
+      "interior-b05",
+      "interior-b12"
+    ]
+  },
+  {
+    "id": "interior.q21",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which approximate value is Earth’s mean radius, rather than its diameter?",
+    "options": [
+      "12,742 km",
+      "6,371 km",
+      "2,900 km",
+      "5,150 km"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b01",
+    "remediationBlockId": "interior-b01",
+    "misconceptionTag": "interior-21",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-mantle",
+      "G-NCERT",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "The mean surface-to-centre radius is about 6,371 km.",
+      "perOption": [
+        "This is approximately twice the radius, the diameter.",
+        "The mean surface-to-centre radius is about 6,371 km.",
+        "This is the approximate mantle–core boundary depth.",
+        "This is the approximate inner-core boundary depth."
+      ],
+      "approach": "Identify the quantity radius before recalling any interior number.",
+      "misconception": "item-specific criterion in Which approximate value is Earth’s mean radius, rather than its diameter?",
+      "remediation": "A model has radius 3,500 km. Give its diameter. Check:7,000 km.",
+      "teluguReasoning": "మనకు కనిపించే రాయి ఒక చోటు గురించి నేరుగా సమాచారం ఇస్తుంది. కానీ core దగ్గరికి వెళ్లి రాయి తీసుకురాలేదు. అందుకే భూకంప తరంగాలు, గురుత్వాకర్షణ వంటి కొలతలను కలిపి లోపలి నిర్మాణాన్ని అర్థం చేసుకుంటారు. “నేరుగా చూడలేదు కాబట్టి ఏమీ తెలియదు” అనడం కూడా తప్పే. ఆధారాలు సరిపోతున్నాయా అనేదే ముఖ్యం. లోతు పెరిగితే వేడి పెరుగుతుంది; అయితే ఒత్తిడి కూడా పెరుగుతుంది. కాబట్టి ఎక్కువ వేడి ఉన్న పదార్థం తప్పనిసరిగా ద్రవమే అనుకోకండి."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b03"
+    ],
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s1-4",
+        "s3-6"
+      ],
+      "factsTaught": "s1-4 | s3-6",
+      "wrongOptionElimination": "A: This is approximately twice the radius, the diameter. | C: This is the approximate mantle–core boundary depth. | D: This is the approximate inner-core boundary depth.",
+      "supportingLessonBlockIds": [
+        "interior-b03"
+      ]
+    }
+  },
+  {
+    "id": "interior.q22",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "At approximately 2,900 km depth, which compositional boundary is reached?",
+    "options": [
+      "Surface–atmosphere boundary",
+      "Mantle–outer core (Gutenberg)",
+      "Outer–inner core boundary",
+      "Crust–mantle (Moho)"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b03",
+    "remediationBlockId": "interior-b03",
+    "misconceptionTag": "interior-22",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "This is the approximate mantle–outer-core boundary.",
+      "perOption": [
+        "That is at the surface, not 2,900 km below it.",
+        "This is the approximate mantle–outer-core boundary.",
+        "The outer–inner-core boundary is around 5,150 km in this model.",
+        "The Moho is much shallower and variable in depth."
+      ],
+      "approach": "Place the depth in the outside-to-inside layer chain, then attach the boundary name.",
+      "misconception": "item-specific criterion in At approximately 2,900 km depth, which compositional boundary is reached?",
+      "remediation": "Which layers lie on opposite sides of the Moho? Check: crust and mantle.",
+      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s3-6",
+        "s3-7"
+      ],
+      "factsTaught": "s3-6 | s3-7",
+      "wrongOptionElimination": "A: That is at the surface, not 2,900 km below it. | C: The outer–inner-core boundary is around 5,150 km in this model. | D: The Moho is much shallower and variable in depth.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q23",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "What is the resulting ground-motion record called?",
+    "options": [
+      "Seismometer",
+      "Magnitude",
+      "Epicentre",
+      "Seismogram"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b05",
+    "remediationBlockId": "interior-b05",
+    "misconceptionTag": "interior-23",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-plates",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "A seismogram is the recorded trace.",
+      "perOption": [
+        "A seismometer is the sensor, not the trace.",
+        "Magnitude describes source size, not the record itself.",
+        "An epicentre is a surface location above the focus.",
+        "A seismogram is the recorded trace."
+      ],
+      "approach": "Separate instrument, output record, location and measured property.",
+      "misconception": "item-specific criterion in What is the resulting ground-motion record called?",
+      "remediation": "Name the component that senses ground motion rather than its output. Check: seismometer.",
+      "teluguReasoning": "Fault ఇరువైపులా కదలాల్సిన రాళ్లు friction వల్ల కొంతకాలం ఆగిపోవచ్చు. ఒత్తిడి పేరుకుని ఒక్కసారిగా జారినప్పుడు energy విడుదలవుతుంది. మొదట విరుగుడు మొదలైన లోపలి బిందువు focus. దానికి నిట్టనిలువుగా పైన నేలమీద ఉన్న బిందువు epicentre. వాలుగా ఉన్న fault నేలను తాకిన చోటునే epicentre అనుకోవద్దు. ఒకే భూకంపం రెండు ఊళ్లలో వేర్వేరుగా అనిపించవచ్చు; అది intensity తేడా, తప్పనిసరిగా magnitude తేడా కాదు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s5-3",
+        "s5-4",
+        "s5-6",
+        "s5-7"
+      ],
+      "factsTaught": "s5-3 | s5-4 | s5-6 | s5-7",
+      "wrongOptionElimination": "A: A seismometer is the sensor, not the trace. | B: Magnitude describes source size, not the record itself. | C: An epicentre is a surface location above the focus.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q24",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A body wave has particle motion parallel to propagation. Identify it.",
+    "options": [
+      "S-wave",
+      "P-wave",
+      "Love surface wave",
+      "Every possible surface wave"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b06",
+    "remediationBlockId": "interior-b06",
+    "misconceptionTag": "interior-24",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "P-waves are compressional with parallel particle motion.",
+      "perOption": [
+        "S-wave shear displacement is perpendicular to propagation.",
+        "P-waves are compressional with parallel particle motion.",
+        "Love is a surface wave with horizontal transverse motion.",
+        "Surface waves are not all longitudinal body waves."
+      ],
+      "approach": "Use the relation of particle motion to propagation, not the amplitude.",
+      "misconception": "item-specific criterion in A body wave has particle motion parallel to propagation. Identify it.",
+      "remediation": "Particles shear perpendicular to travel in the interior of solid rock. Check: S body wave.",
+      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s6-1",
+        "s6-2",
+        "s6-3",
+        "s6-6"
+      ],
+      "factsTaught": "s6-1 | s6-2 | s6-3 | s6-6",
+      "wrongOptionElimination": "A: S-wave shear displacement is perpendicular to propagation. | C: Love is a surface wave with horizontal transverse motion. | D: Surface waves are not all longitudinal body waves.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q25",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which item is a mineral rather than a rock aggregate?",
+    "options": [
+      "Granite",
+      "Sandstone",
+      "Marble",
+      "Quartz"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b08",
+    "remediationBlockId": "interior-b08",
+    "misconceptionTag": "interior-25",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "Quartz is a mineral with characteristic composition and structure.",
+      "perOption": [
+        "Granite is an aggregate of minerals.",
+        "Sandstone is a sedimentary rock.",
+        "Marble is metamorphic rock, even if dominated by one mineral.",
+        "Quartz is a mineral with characteristic composition and structure."
+      ],
+      "approach": "Classify ingredient versus aggregate; one dominant mineral does not stop a specimen being a rock.",
+      "misconception": "item-specific criterion in Which item is a mineral rather than a rock aggregate?",
+      "remediation": "Is calcite a mineral or the name of a rock family? Check: mineral.",
+      "teluguReasoning": "Mineral ఒక నిర్దిష్ట నిర్మాణం, composition ఉన్న సహజ పదార్థం. Rock అనేది అలాంటి minerals ఒకటి లేదా ఎక్కువ కలిసిన శిల. Quartz ఒక mineral; granite ఒక rock. “ఒక్క mineral ఉంటే rock కాదు” అనడం తప్పు. రాయి రంగు చూసి పేరు పెట్టేయకుండా, ఎలా ఏర్పడింది? grains ఎలా ఉన్నాయి? అని చూడాలి. Limestone, marble రెండింటిలో calcite ఎక్కువగా ఉండవచ్చు; అయినా తయారైన ప్రక్రియ వేరు కాబట్టి family వేరు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b10"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s8-1",
+        "s8-2",
+        "s10-9"
+      ],
+      "factsTaught": "s8-1 | s8-2 | s10-9",
+      "wrongOptionElimination": "A: Granite is an aggregate of minerals. | B: Sandstone is a sedimentary rock. | C: Marble is metamorphic rock, even if dominated by one mineral.",
+      "supportingLessonBlockIds": [
+        "interior-b10"
+      ]
+    }
+  },
+  {
+    "id": "interior.q26",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which pair consists of commonly intrusive igneous rocks?",
+    "options": [
+      "Granite and gabbro",
+      "Sandstone and shale",
+      "Basalt and obsidian",
+      "Marble and quartzite"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b09",
+    "remediationBlockId": "interior-b09",
+    "misconceptionTag": "interior-26",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-rocks",
+      "G-ROCKS",
+      "G-DECCAN",
+      "geo-rockcycle"
+    ],
+    "explanation": {
+      "correct": "Both commonly form by slow cooling below the surface.",
+      "perOption": [
+        "Both commonly form by slow cooling below the surface.",
+        "Both are sedimentary examples.",
+        "Both are commonly volcanic/extrusive, not the requested intrusive pair.",
+        "Both are metamorphic examples."
+      ],
+      "approach": "Check family first, then intrusive versus extrusive origin.",
+      "misconception": "item-specific criterion in Which pair consists of commonly intrusive igneous rocks?",
+      "remediation": "Name the usual fine-grained extrusive counterpart of gabbro. Check: basalt.",
+      "teluguReasoning": "Magma నేలకింద ఉంటుంది; బయటికి వచ్చిన తర్వాత lava అంటాం. లోపల నెమ్మదిగా చల్లబడితే crystals పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే సాధారణంగా చిన్న grains వస్తాయి. కానీ “బయట చల్లబడింది కాబట్టి ఒక్క crystal కూడా ఉండదు” అనకండి. కొంత భాగం ముందే లోపల crystal గా పెరిగి, తర్వాత eruption ద్వారా బయటికి రావచ్చు. Granite ఇప్పుడు బయట కనిపించినా అది ముందుగా లోపల ఏర్పడి erosion వల్ల బయటపడవచ్చు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b10"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s9-3",
+        "s9-4",
+        "s10-4",
+        "s10-9",
+        "s10-10"
+      ],
+      "factsTaught": "s9-3 | s9-4 | s10-4 | s10-9 | s10-10",
+      "wrongOptionElimination": "B: Both are sedimentary examples. | C: Both are commonly volcanic/extrusive, not the requested intrusive pair. | D: Both are metamorphic examples.",
+      "supportingLessonBlockIds": [
+        "interior-b10"
+      ]
+    }
+  },
+  {
+    "id": "interior.q27",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which parent–product association is correct under suitable metamorphic conditions?",
+    "options": [
+      "Limestone → slate",
+      "Quartz-rich sandstone → quartzite",
+      "Shale → granite",
+      "Basalt lava → sandstone by immediate cooling"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "interior-27",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "MATCHING",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS",
+      "G-DECCAN",
+      "G-ROCKCYCLE"
+    ],
+    "explanation": {
+      "correct": "Recrystallisation of quartz-rich sandstone can produce quartzite.",
+      "perOption": [
+        "Limestone commonly produces marble, not the taught shale–slate association.",
+        "Recrystallisation of quartz-rich sandstone can produce quartzite.",
+        "Solid-state metamorphism of shale does not make granite by melt crystallisation.",
+        "Cooling lava makes igneous rock; sandstone needs a sedimentary route."
+      ],
+      "approach": "Read the process in the pair as well as the two names.",
+      "misconception": "item-specific criterion in Which parent–product association is correct under suitable metamorphic conditions?",
+      "remediation": "Limestone recrystallises without wholesale melting. Check: marble, metamorphic.",
+      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b09",
+      "interior-b11"
+    ],
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s10-9",
+        "s10-10",
+        "s10-11",
+        "s9-4"
+      ],
+      "factsTaught": "s10-9 | s10-10 | s10-11 | s9-4",
+      "wrongOptionElimination": "A: Limestone commonly produces marble, not the taught shale–slate association. | C: Solid-state metamorphism of shale does not make granite by melt crystallisation. | D: Cooling lava makes igneous rock; sandstone needs a sedimentary route.",
+      "supportingLessonBlockIds": [
+        "interior-b09",
+        "interior-b11"
+      ]
+    }
+  },
+  {
+    "id": "interior.q28",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Who advanced the continental-drift proposal associated with Pangaea?",
+    "options": [
+      "Inge Lehmann",
+      "Mohorovičić",
+      "Alfred Wegener",
+      "Gutenberg"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b12",
+    "remediationBlockId": "interior-b12",
+    "misconceptionTag": "interior-28",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FACTUAL_CLASSIFICATION",
+    "sourceIds": [
+      "geo-evidence",
+      "geo-plates",
+      "G-BOUNDARIES",
+      "G-FIT",
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE",
+      "G-NCERT",
+      "G-SHADOW",
+      "G-LEHMANN",
+      "geo-waves"
+    ],
+    "explanation": {
+      "correct": "Wegener advanced the drift proposal and assembled supporting evidence.",
+      "perOption": [
+        "Lehmann is associated here with the inner-core proposal, not the Pangaea drift proposal.",
+        "Mohorovičić is associated here with the crust–mantle seismic boundary, not the Pangaea drift proposal.",
+        "Wegener advanced the drift proposal and assembled supporting evidence.",
+        "Gutenberg is associated here with the mantle–core seismic boundary, not the Pangaea drift proposal."
+      ],
+      "approach": "Retrieve the scientist–contribution association, then distinguish other genuine seismology names.",
+      "misconception": "item-specific criterion in Who advanced the continental-drift proposal associated with Pangaea?",
+      "remediation": "Which contribution is associated with Lehmann rather than Wegener? Check: the inner-core proposal,1936.",
+      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b03",
+      "interior-b07"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "recognition",
+    "traceability": {
+      "teachingAnchors": [
+        "s12-2",
+        "s7-6",
+        "s3-7"
+      ],
+      "factsTaught": "s12-2 | s7-6 | s3-7",
+      "wrongOptionElimination": "A: Lehmann is associated here with the inner-core proposal, not the Pangaea drift proposal. | B: Mohorovičić is associated here with the crust–mantle seismic boundary, not the Pangaea drift proposal. | D: Gutenberg is associated here with the mantle–core seismic boundary, not the Pangaea drift proposal.",
+      "supportingLessonBlockIds": [
+        "interior-b03",
+        "interior-b07"
+      ]
+    }
+  },
+  {
+    "id": "interior.q29",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Why can an ordinary S body wave not propagate through a liquid outer core?",
+    "options": [
+      "The mantle above the core must therefore also be wholly liquid.",
+      "S-waves require compression only, and liquids cannot be compressed.",
+      "The liquid lacks the shear rigidity needed for the restoring force.",
+      "All hot material must stop every wave."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b06",
+    "remediationBlockId": "interior-b06",
+    "misconceptionTag": "interior-29",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE",
+      "geo-plates"
+    ],
+    "explanation": {
+      "correct": "S motion requires shear support that the liquid does not sustain.",
+      "perOption": [
+        "A liquid outer core does not imply a liquid mantle.",
+        "This reverses S versus P and falsely denies liquid compressibility.",
+        "S motion requires shear support that the liquid does not sustain.",
+        "Hot solids can transmit waves, and P can cross liquid core material."
+      ],
+      "approach": "Ask what deformation the wave requires and whether the medium supplies a restoring force.",
+      "misconception": "item-specific criterion in Why can an ordinary S body wave not propagate through a liquid outer core?",
+      "remediation": "A compressional pulse enters liquid. Must it stop for the same reason as S? Check: no; compression can propagate as P-type motion.",
+      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b03",
+      "interior-b04"
+    ],
+    "practiceRole": "GUIDED",
+    "practiceUse": "mandatory",
+    "questionFamily": "conceptual",
+    "traceability": {
+      "teachingAnchors": [
+        "s6-2",
+        "s6-3",
+        "s6-4",
+        "s3-3"
+      ],
+      "factsTaught": "s6-2 | s6-3 | s6-4 | s3-3",
+      "wrongOptionElimination": "A: A liquid outer core does not imply a liquid mantle. | B: This reverses S versus P and falsely denies liquid compressibility. | D: Hot solids can transmit waves, and P can cross liquid core material.",
+      "supportingLessonBlockIds": [
+        "interior-b03",
+        "interior-b04"
+      ]
+    }
+  },
+  {
+    "id": "interior.q30",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "In the school model, why is there a P-wave shadow belt even though P can travel through liquids?",
+    "options": [
+      "The belt is a zone where earthquakes can never occur.",
+      "Strong refraction changes the distribution of direct ray paths at core boundaries.",
+      "The belt has no Earth material beneath it.",
+      "P cannot enter any liquid, so it stops like S."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b07",
+    "remediationBlockId": "interior-b07",
+    "misconceptionTag": "interior-30",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "G-NCERT",
+      "G-SHADOW",
+      "G-LEHMANN",
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "A speed change bends paths, leaving the stated direct-phase shadow belt.",
+      "perOption": [
+        "The zone concerns reception from a source, not permanent earthquake absence.",
+        "A speed change bends paths, leaving the stated direct-phase shadow belt.",
+        "Earth is layered, not hollow under the shadow belt.",
+        "P can cross fluids; this substitutes the S-wave explanation."
+      ],
+      "approach": "Keep medium transmission separate from the geometry of refracted arrivals.",
+      "misconception": "item-specific criterion in In the school model, why is there a P-wave shadow belt even though P can travel through liquids?",
+      "remediation": "Would P received at 160° prove the outer core solid? Check: no; core-transmitted P can cross liquid.",
+      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b06"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "corrective",
+    "questionFamily": "conceptual",
+    "traceability": {
+      "teachingAnchors": [
+        "s7-1",
+        "s7-2",
+        "s7-3"
+      ],
+      "factsTaught": "s7-1 | s7-2 | s7-3",
+      "wrongOptionElimination": "A: The zone concerns reception from a source, not permanent earthquake absence. | C: Earth is layered, not hollow under the shadow belt. | D: P can cross fluids; this substitutes the S-wave explanation.",
+      "supportingLessonBlockIds": [
+        "interior-b06"
+      ]
+    }
+  },
+  {
+    "id": "interior.q31",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which process turns deposited sand into a clastic sedimentary rock without melting?",
+    "options": [
+      "Only elastic strain released on a fault",
+      "Direct S-wave blockage by the core",
+      "Wholesale melting followed by crystallisation",
+      "Compaction and cementation"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "interior-31",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS",
+      "G-DECCAN",
+      "geo-plates",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT",
+      "geo-interior",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "Compaction reduces pore space and cement binds grains.",
+      "perOption": [
+        "Fault slip releases seismic energy, not the specified sand lithification.",
+        "This is an interior seismic phenomenon unrelated to lithification.",
+        "This makes an igneous product from melt.",
+        "Compaction reduces pore space and cement binds grains."
+      ],
+      "approach": "Identify the starting material as loose sediment and choose the binding process.",
+      "misconception": "item-specific criterion in Which process turns deposited sand into a clastic sedimentary rock without melting?",
+      "remediation": "A river deposits gravel but no grains are yet bound. Is it already conglomerate? Check: not necessarily; lithification is still needed.",
+      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b09",
+      "interior-b05",
+      "interior-b06"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "conceptual",
+    "traceability": {
+      "teachingAnchors": [
+        "s10-2",
+        "s10-3",
+        "s9-2",
+        "s5-2",
+        "s6-4"
+      ],
+      "factsTaught": "s10-2 | s10-3 | s9-2 | s5-2 | s6-4",
+      "wrongOptionElimination": "A: Fault slip releases seismic energy, not the specified sand lithification. | B: This is an interior seismic phenomenon unrelated to lithification. | C: This makes an igneous product from melt.",
+      "supportingLessonBlockIds": [
+        "interior-b09",
+        "interior-b05",
+        "interior-b06"
+      ]
+    }
+  },
+  {
+    "id": "interior.q32",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which best describes slab pull?",
+    "options": [
+      "A cold, dense descending oceanic slab contributes gravitational pull on its attached plate.",
+      "Lava at every ridge pushes every plate at the same speed.",
+      "Continental fit alone supplies the measured driving force.",
+      "All continents float on a global liquid-magma ocean."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b12",
+    "remediationBlockId": "interior-b12",
+    "misconceptionTag": "interior-32",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-evidence",
+      "geo-plates",
+      "G-BOUNDARIES",
+      "G-FIT",
+      "geo-mantle",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "Sinking lithosphere supplies a gravitational contribution to motion.",
+      "perOption": [
+        "Sinking lithosphere supplies a gravitational contribution to motion.",
+        "Driving contributions and speeds vary; ridge push is not this universal lava shove.",
+        "Fit is evidence of past configuration, not itself a force.",
+        "The mantle is predominantly solid, though deformable over time."
+      ],
+      "approach": "Look for a sinking dense slab and gravity; distinguish evidence from driver.",
+      "misconception": "item-specific criterion in Which best describes slab pull?",
+      "remediation": "A plate has no active descending slab at a stated edge. Can slab pull from that edge be assumed? Check: no; identify actual forces and setting.",
+      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b04"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "conceptual",
+    "traceability": {
+      "teachingAnchors": [
+        "s12-3",
+        "s12-9",
+        "s4-3"
+      ],
+      "factsTaught": "s12-3 | s12-9 | s4-3",
+      "wrongOptionElimination": "B: Driving contributions and speeds vary; ridge push is not this universal lava shove. | C: Fit is evidence of past configuration, not itself a force. | D: The mantle is predominantly solid, though deformable over time.",
+      "supportingLessonBlockIds": [
+        "interior-b04"
+      ]
+    }
+  },
+  {
+    "id": "interior.q33",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Using the stated school limits P 105°–145° and S beyond 105°, which direct-phase interpretation fits a station at 135°?",
+    "options": [
+      "It receives direct S because it is outside 105°.",
+      "It lies in both the P-shadow belt and direct S shadow.",
+      "It receives no possible seismic energy of any kind.",
+      "It must receive ordinary direct P because P never refracts."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b07",
+    "remediationBlockId": "interior-b07",
+    "misconceptionTag": "interior-33",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "G-NCERT",
+      "G-SHADOW",
+      "G-LEHMANN",
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "135 lies between 105 and 145 and is beyond 105.",
+      "perOption": [
+        "Beyond 105 is the stated S shadow, not its reception zone.",
+        "135 lies between 105 and 145 and is beyond 105.",
+        "The claim exceeds the direct-phase definition; other phases/surface waves can occur.",
+        "P refracts, producing the belt in this convention."
+      ],
+      "approach": "Test the angle separately against each phase’s range, then reject an absolute all-signal claim.",
+      "misconception": "item-specific criterion in Using the stated school limits P 105°–145° and S beyond 105°, which direct-phase interpretation fits a station at 135°?",
+      "remediation": "Use the same convention at 70° and 150°. Check:70° permits direct P/S;150° can receive core-transmitted P but no direct S across outer core.",
+      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b06"
+    ],
+    "practiceRole": "GUIDED",
+    "visualId": "G05",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "traceability": {
+      "teachingAnchors": [
+        "s7-4",
+        "s7-5",
+        "s7-7"
+      ],
+      "factsTaught": "s7-4 | s7-5 | s7-7",
+      "wrongOptionElimination": "A: Beyond 105 is the stated S shadow, not its reception zone. | C: The claim exceeds the direct-phase definition; other phases/surface waves can occur. | D: P refracts, producing the belt in this convention.",
+      "supportingLessonBlockIds": [
+        "interior-b06"
+      ]
+    }
+  },
+  {
+    "id": "interior.q34",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Two oceanic plates converge; one descends and volcanoes form on the overriding oceanic plate. Which association fits?",
+    "options": [
+      "Continental collision plateau; Himalaya-type setting",
+      "Divergent ridge; Mid-Atlantic-type setting",
+      "Transform-only boundary; San-Andreas-type setting",
+      "Trench plus volcanic island arc; Mariana-type setting"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "interior-34",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "G-BOUNDARIES",
+      "G-HIMALAYA",
+      "geo-plates",
+      "G-INTRAPLATE",
+      "G-UNDERTHRUST"
+    ],
+    "explanation": {
+      "correct": "Oceanic–oceanic subduction produces the trench/island-arc association.",
+      "perOption": [
+        "Himalayas illustrate continent–continent collision, not this oceanic pair.",
+        "Divergence moves apart rather than producing the stated descending slab.",
+        "Transform motion is horizontal sliding without this subduction geometry.",
+        "Oceanic–oceanic subduction produces the trench/island-arc association."
+      ],
+      "approach": "Identify plate materials after determining convergence; not every convergent boundary has the same landform.",
+      "misconception": "item-specific criterion in Two oceanic plates converge; one descends and volcanoes form on the overriding oceanic plate. Which association fits?",
+      "remediation": "Change the overriding plate to a continent. Check: continental volcanic arc such as Andes, still with subduction/trench.",
+      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "visualId": "G10",
+    "practiceUse": "mandatory",
+    "questionFamily": "application",
+    "traceability": {
+      "teachingAnchors": [
+        "s13-1",
+        "s13-2",
+        "s13-3",
+        "s13-4",
+        "s13-5"
+      ],
+      "factsTaught": "s13-1 | s13-2 | s13-3 | s13-4 | s13-5",
+      "wrongOptionElimination": "A: Himalayas illustrate continent–continent collision, not this oceanic pair. | B: Divergence moves apart rather than producing the stated descending slab. | C: Transform motion is horizontal sliding without this subduction geometry.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q35",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which general continental/oceanic crust comparison is defensible?",
+    "options": [
+      "Both types have an identical fixed Moho depth everywhere.",
+      "Continental crust is generally thicker and less dense; oceanic crust is broadly basaltic/gabbroic.",
+      "Every continental rock must be granite.",
+      "Oceanic water counts as the rocky oceanic crust thickness."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b03",
+    "remediationBlockId": "interior-b03",
+    "misconceptionTag": "interior-35",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "This expresses the taught broad averages without making them universal specimen rules.",
+      "perOption": [
+        "Crust thickness and Moho depth vary.",
+        "This expresses the taught broad averages without making them universal specimen rules.",
+        "Continental crust contains varied rock types.",
+        "Water is not the crustal rock interval measured to Moho."
+      ],
+      "approach": "Prefer qualified general comparisons over universal claims.",
+      "misconception": "item-specific criterion in Which general continental/oceanic crust comparison is defensible?",
+      "remediation": "A continent exposes basalt. Does that refute the broad crust comparison? Check: no; a general compositional contrast is not an every-rock rule.",
+      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "comparison",
+    "traceability": {
+      "teachingAnchors": [
+        "s3-1",
+        "s3-2",
+        "s3-7"
+      ],
+      "factsTaught": "s3-1 | s3-2 | s3-7",
+      "wrongOptionElimination": "A: Crust thickness and Moho depth vary. | C: Continental crust contains varied rock types. | D: Water is not the crustal rock interval measured to Moho.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q36",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which correctly separates magnitude from intensity?",
+    "options": [
+      "Intensity measures source energy independently of location; magnitude records only building damage.",
+      "Magnitude varies town by town with local damage; intensity describes only the source.",
+      "Magnitude concerns source size; intensity concerns shaking/effects at a location.",
+      "Both magnitude and intensity must have one identical value at every location affected by an event."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b05",
+    "remediationBlockId": "interior-b05",
+    "misconceptionTag": "interior-36",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-plates",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "Source size and local effects are different quantities.",
+      "perOption": [
+        "This again reverses the roles and wrongly reduces magnitude to local building damage.",
+        "This reverses the source/site distinction.",
+        "Source size and local effects are different quantities.",
+        "Intensity varies with location and conditions; one event does not require one identical local intensity everywhere."
+      ],
+      "approach": "Ask source or site; reject reversals and the false requirement of uniform intensity.",
+      "misconception": "item-specific criterion in Which correctly separates magnitude from intensity?",
+      "remediation": "One event produces intensityIV andVII in different towns. Does that require two earthquakes or two source magnitudes? Check: no.",
+      "teluguReasoning": "Fault ఇరువైపులా కదలాల్సిన రాళ్లు friction వల్ల కొంతకాలం ఆగిపోవచ్చు. ఒత్తిడి పేరుకుని ఒక్కసారిగా జారినప్పుడు energy విడుదలవుతుంది. మొదట విరుగుడు మొదలైన లోపలి బిందువు focus. దానికి నిట్టనిలువుగా పైన నేలమీద ఉన్న బిందువు epicentre. వాలుగా ఉన్న fault నేలను తాకిన చోటునే epicentre అనుకోవద్దు. ఒకే భూకంపం రెండు ఊళ్లలో వేర్వేరుగా అనిపించవచ్చు; అది intensity తేడా, తప్పనిసరిగా magnitude తేడా కాదు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "comparison",
+    "traceability": {
+      "teachingAnchors": [
+        "s5-7"
+      ],
+      "factsTaught": "s5-7",
+      "wrongOptionElimination": "A: This again reverses the roles and wrongly reduces magnitude to local building damage. | B: This reverses the source/site distinction. | D: Intensity varies with location and conditions; one event does not require one identical local intensity everywhere.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q37",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which comparison of Love and Rayleigh waves is correct at this introductory level?",
+    "options": [
+      "Love is horizontal transverse shear; Rayleigh has rolling/elliptical motion in a vertical plane.",
+      "Love is the compressional P body wave; Rayleigh is S in liquid.",
+      "Both always arrive before any body-wave phase on every possible path.",
+      "Love is vertical-only; Rayleigh has no vertical component."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b06",
+    "remediationBlockId": "interior-b06",
+    "misconceptionTag": "interior-37",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE",
+      "G-NCERT",
+      "G-SHADOW",
+      "G-LEHMANN"
+    ],
+    "explanation": {
+      "correct": "This is the taught distinction between two surface-wave motions.",
+      "perOption": [
+        "This is the taught distinction between two surface-wave motions.",
+        "Both are surface-wave types, and S does not propagate as S in liquid.",
+        "Arrival order is path/phase-dependent; this universal first-arrival claim is false.",
+        "This reverses/misstates the motion components."
+      ],
+      "approach": "First identify both as surface waves, then compare particle-motion planes.",
+      "misconception": "item-specific criterion in Which comparison of Love and Rayleigh waves is correct at this introductory level?",
+      "remediation": "A surface particle moves approximately elliptically with vertical and horizontal motion. Check: Rayleigh-type, not Love’s horizontal transverse motion.",
+      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b07"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "comparison",
+    "traceability": {
+      "teachingAnchors": [
+        "s6-1",
+        "s6-5",
+        "s6-6"
+      ],
+      "factsTaught": "s6-1 | s6-5 | s6-6",
+      "wrongOptionElimination": "B: Both are surface-wave types, and S does not propagate as S in liquid. | C: Arrival order is path/phase-dependent; this universal first-arrival claim is false. | D: This reverses/misstates the motion components.",
+      "supportingLessonBlockIds": [
+        "interior-b07"
+      ]
+    }
+  },
+  {
+    "id": "interior.q38",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Two broadly mafic samples have coarse and fine crystalline textures respectively. Which common pairing fits slow intrusive then fast extrusive cooling?",
+    "options": [
+      "Basalt then gabbro",
+      "Gabbro then basalt",
+      "Obsidian then granite as two sedimentary rocks",
+      "Marble then limestone"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b09",
+    "remediationBlockId": "interior-b09",
+    "misconceptionTag": "interior-38",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-rocks",
+      "G-ROCKS",
+      "G-DECCAN",
+      "geo-rockcycle"
+    ],
+    "explanation": {
+      "correct": "Gabbro is the common coarse intrusive and basalt the fine extrusive mafic example.",
+      "perOption": [
+        "This reverses the cooling/texture association.",
+        "Gabbro is the common coarse intrusive and basalt the fine extrusive mafic example.",
+        "Obsidian/granite are igneous and this does not fit the stated texture/composition sequence.",
+        "These illustrate metamorphic/sedimentary materials, not the given igneous pair."
+      ],
+      "approach": "Hold composition comparable, then apply cooling rate to texture.",
+      "misconception": "item-specific criterion in Two broadly mafic samples have coarse and fine crystalline textures respectively. Which common pairing fits slow intrusive then fast extrusive cooling?",
+      "remediation": "A silica-rich melt quenches to glass. Check: obsidian is a suitable example; “no crystals” is not the rule for every volcanic rock.",
+      "teluguReasoning": "Magma నేలకింద ఉంటుంది; బయటికి వచ్చిన తర్వాత lava అంటాం. లోపల నెమ్మదిగా చల్లబడితే crystals పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే సాధారణంగా చిన్న grains వస్తాయి. కానీ “బయట చల్లబడింది కాబట్టి ఒక్క crystal కూడా ఉండదు” అనకండి. కొంత భాగం ముందే లోపల crystal గా పెరిగి, తర్వాత eruption ద్వారా బయటికి రావచ్చు. Granite ఇప్పుడు బయట కనిపించినా అది ముందుగా లోపల ఏర్పడి erosion వల్ల బయటపడవచ్చు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b10",
+      "interior-b08"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "comparison",
+    "traceability": {
+      "teachingAnchors": [
+        "s9-2",
+        "s9-3",
+        "s9-4",
+        "s9-6",
+        "s10-9"
+      ],
+      "factsTaught": "s9-2 | s9-3 | s9-4 | s9-6 | s10-9",
+      "wrongOptionElimination": "A: This reverses the cooling/texture association. | C: Obsidian/granite are igneous and this does not fit the stated texture/composition sequence. | D: These illustrate metamorphic/sedimentary materials, not the given igneous pair.",
+      "supportingLessonBlockIds": [
+        "interior-b10",
+        "interior-b08"
+      ]
+    }
+  },
+  {
+    "id": "interior.q39",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which comparison distinguishes sedimentary bedding from metamorphic foliation?",
+    "options": [
+      "Every layer in every rock proves deposition and fossils.",
+      "Foliation requires all material to melt first.",
+      "Bedding means no sediment was ever transported or deposited.",
+      "Bedding records deposition; foliation is a metamorphic planar fabric from alignment/banding."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "interior-39",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "The processes differ despite a sometimes layered appearance.",
+      "perOption": [
+        "Layered appearance alone does not identify origin or guarantee fossils.",
+        "Foliation develops during solid-state metamorphism; wholesale melting is not required.",
+        "Deposition is central to bedding, and transport can precede it.",
+        "The processes differ despite a sometimes layered appearance."
+      ],
+      "approach": "Translate the visible fabric into a geological process, not just “layers”.",
+      "misconception": "item-specific criterion in Which comparison distinguishes sedimentary bedding from metamorphic foliation?",
+      "remediation": "A slate splits along a metamorphic planar fabric. Is that automatically the original sedimentary bedding? Check: no.",
+      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "corrective",
+    "questionFamily": "comparison",
+    "traceability": {
+      "teachingAnchors": [
+        "s10-2",
+        "s10-5",
+        "s10-7",
+        "s10-12"
+      ],
+      "factsTaught": "s10-2 | s10-5 | s10-7 | s10-12",
+      "wrongOptionElimination": "A: Layered appearance alone does not identify origin or guarantee fossils. | B: Foliation develops during solid-state metamorphism; wholesale melting is not required. | C: Deposition is central to bedding, and transport can precede it.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q40",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which contrast between Wegener’s proposal and modern plate tectonics is sound?",
+    "options": [
+      "Modern theory moves crustal continents alone through stationary rigid ocean floors.",
+      "Rejecting an early driving mechanism proves matching fossils were imaginary.",
+      "Wegener assembled drift evidence but lacked an adequate mechanism; modern theory includes oceanic lithosphere creation and recycling.",
+      "Wegener’s 1912 proposal already contained all later magnetic-stripe measurements."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b12",
+    "remediationBlockId": "interior-b12",
+    "misconceptionTag": "interior-40",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "geo-evidence",
+      "geo-plates",
+      "G-BOUNDARIES",
+      "G-FIT",
+      "geo-mantle",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "Evidence for drift and the later integrated mechanism are distinct.",
+      "perOption": [
+        "Modern plates include oceanic lithosphere and rigid upper mantle.",
+        "An inadequate mechanism does not erase an observation.",
+        "Evidence for drift and the later integrated mechanism are distinct.",
+        "The sea-floor magnetic evidence was developed later."
+      ],
+      "approach": "Separate historical evidence, proposed cause and later explanatory framework.",
+      "misconception": "item-specific criterion in Which contrast between Wegener’s proposal and modern plate tectonics is sound?",
+      "remediation": "Name one later evidence set beyond continental fit. Check: paired magnetic patterns and crustal ages away from ridges.",
+      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b04"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "comparison",
+    "traceability": {
+      "teachingAnchors": [
+        "s12-2",
+        "s12-3",
+        "s12-4",
+        "s12-5",
+        "s12-7",
+        "s12-8"
+      ],
+      "factsTaught": "s12-2 | s12-3 | s12-4 | s12-5 | s12-7 | s12-8",
+      "wrongOptionElimination": "A: Modern plates include oceanic lithosphere and rigid upper mantle. | B: An inadequate mechanism does not erase an observation. | D: The sea-floor magnetic evidence was developed later.",
+      "supportingLessonBlockIds": [
+        "interior-b04"
+      ]
+    }
+  },
+  {
+    "id": "interior.q41",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which pair distinguishes Andes-type from Himalaya-type convergence?",
+    "options": [
+      "Andes is transform-only; Himalayas require no ongoing plate motion",
+      "Both require spreading apart and creation of new ridge crust",
+      "Both are identical oceanic–oceanic island arcs",
+      "Oceanic subduction beneath a continent versus continental collision and crustal thickening"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "interior-41",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "G-BOUNDARIES",
+      "G-HIMALAYA",
+      "geo-plates",
+      "G-INTRAPLATE",
+      "G-UNDERTHRUST"
+    ],
+    "explanation": {
+      "correct": "The plate materials and resulting processes differ despite both being convergent.",
+      "perOption": [
+        "The Andes is a subduction setting, and Himalayan convergence continues.",
+        "Both examples concern convergence, not divergence.",
+        "This substitutes Mariana-type geometry for both.",
+        "The plate materials and resulting processes differ despite both being convergent."
+      ],
+      "approach": "Convergent is only the first label; check which lithosphere reaches the boundary.",
+      "misconception": "item-specific criterion in Which pair distinguishes Andes-type from Himalaya-type convergence?",
+      "remediation": "Which setting gives a volcanic island arc: two oceanic plates or two continents? Check: the oceanic–oceanic subduction setting.",
+      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "comparison",
+    "traceability": {
+      "teachingAnchors": [
+        "s13-2",
+        "s13-3",
+        "s13-4",
+        "s13-10"
+      ],
+      "factsTaught": "s13-2 | s13-3 | s13-4 | s13-10",
+      "wrongOptionElimination": "A: The Andes is a subduction setting, and Himalayan convergence continues. | B: Both examples concern convergence, not divergence. | C: This substitutes Mariana-type geometry for both.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q42",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Consider: I. Mantle is predominantly solid. II. Outer core is liquid. III. Inner core must be liquid solely because it is hotter. Which are correct?",
+    "options": [
+      "I, II and III",
+      "I and II only",
+      "I and III only",
+      "II and III only"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b03",
+    "remediationBlockId": "interior-b03",
+    "misconceptionTag": "interior-42",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STATEMENT_BASED",
+    "sourceIds": [
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "I andII fit the model; III ignores pressure/composition and contradicts solid inner core.",
+      "perOption": [
+        "IncludingIII makes the set incorrect.",
+        "I andII fit the model; III ignores pressure/composition and contradicts solid inner core.",
+        "III is false andII is true.",
+        "III is false andI should not be excluded."
+      ],
+      "approach": "Judge each statement independently, especially the causal word solely.",
+      "misconception": "item-specific criterion in Consider: I. Mantle is predominantly solid. II. Outer core is liquid. III. Inner core must be liquid solely because it is hotter. Which are correct?",
+      "remediation": "Can very hot iron remain solid under sufficiently high pressure? Check: yes; temperature alone does not decide the state.",
+      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "tricky",
+    "traceability": {
+      "teachingAnchors": [
+        "s3-3",
+        "s3-4",
+        "s3-5"
+      ],
+      "factsTaught": "s3-3 | s3-4 | s3-5",
+      "wrongOptionElimination": "A: IncludingIII makes the set incorrect. | C: III is false andII is true. | D: III is false andI should not be excluded.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q43",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which claim is NOT justified by the school shadow-zone model?",
+    "options": [
+      "Strong P refraction contributes to its direct shadow belt.",
+      "No possible seismic signal can ever be recorded anywhere beyond 105°.",
+      "Core-transmitted P phases can be detected on the far side.",
+      "Direct S does not cross the liquid outer core as S."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b07",
+    "remediationBlockId": "interior-b07",
+    "misconceptionTag": "interior-43",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "NEGATIVE_STATEMENT",
+    "sourceIds": [
+      "G-NCERT",
+      "G-SHADOW",
+      "G-LEHMANN",
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "This is the unjustified absolute: direct phase absence is not absence of all signals.",
+      "perOption": [
+        "This is the mechanism for the P shadow.",
+        "This is the unjustified absolute: direct phase absence is not absence of all signals.",
+        "P can cross liquid and reappear beyond the shadow belt.",
+        "This is a justified feature of the liquid-core model."
+      ],
+      "approach": "Mark NOT first; distinguish absence of a named direct phase from all conceivable recorded energy.",
+      "misconception": "item-specific criterion in Which claim is NOT justified by the school shadow-zone model?",
+      "remediation": "At 160° a station records P but no direct S through core. Is that internally contradictory? Check: no.",
+      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b06"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "tricky",
+    "traceability": {
+      "teachingAnchors": [
+        "s7-1",
+        "s7-3",
+        "s7-4",
+        "s7-5"
+      ],
+      "factsTaught": "s7-1 | s7-3 | s7-4 | s7-5",
+      "wrongOptionElimination": "A: This is the mechanism for the P shadow. | C: P can cross liquid and reappear beyond the shadow belt. | D: This is a justified feature of the liquid-core model.",
+      "supportingLessonBlockIds": [
+        "interior-b06"
+      ]
+    }
+  },
+  {
+    "id": "interior.q44",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A basalt contains some crystals visible to the eye. Which conclusion is most defensible?",
+    "options": [
+      "Basalt can never contain minerals.",
+      "Every extrusive rock must be completely glassy.",
+      "Any visible crystal proves the rock is sedimentary.",
+      "Extrusive origin is still possible; crystals may have grown before eruption."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b09",
+    "remediationBlockId": "interior-b09",
+    "misconceptionTag": "interior-44",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "geo-rocks",
+      "G-ROCKS",
+      "G-DECCAN",
+      "geo-rockcycle"
+    ],
+    "explanation": {
+      "correct": "Two-stage histories allow crystals in volcanic rocks.",
+      "perOption": [
+        "Basalt commonly contains minerals.",
+        "Fine crystalline and porphyritic volcanic textures exist.",
+        "Crystals do not uniquely diagnose sedimentary origin.",
+        "Two-stage histories allow crystals in volcanic rocks."
+      ],
+      "approach": "Reject always/never shortcuts only after testing them against the cooling history.",
+      "misconception": "item-specific criterion in A basalt contains some crystals visible to the eye. Which conclusion is most defensible?",
+      "remediation": "What common texture follows very slow underground cooling under comparable conditions? Check: coarser interlocking crystals.",
+      "teluguReasoning": "Magma నేలకింద ఉంటుంది; బయటికి వచ్చిన తర్వాత lava అంటాం. లోపల నెమ్మదిగా చల్లబడితే crystals పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే సాధారణంగా చిన్న grains వస్తాయి. కానీ “బయట చల్లబడింది కాబట్టి ఒక్క crystal కూడా ఉండదు” అనకండి. కొంత భాగం ముందే లోపల crystal గా పెరిగి, తర్వాత eruption ద్వారా బయటికి రావచ్చు. Granite ఇప్పుడు బయట కనిపించినా అది ముందుగా లోపల ఏర్పడి erosion వల్ల బయటపడవచ్చు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b08"
+    ],
+    "practiceRole": "GUIDED",
+    "practiceUse": "corrective",
+    "questionFamily": "tricky",
+    "traceability": {
+      "teachingAnchors": [
+        "s9-2",
+        "s9-4",
+        "s8-2"
+      ],
+      "factsTaught": "s9-2 | s9-4 | s8-2",
+      "wrongOptionElimination": "A: Basalt commonly contains minerals. | B: Fine crystalline and porphyritic volcanic textures exist. | C: Crystals do not uniquely diagnose sedimentary origin.",
+      "supportingLessonBlockIds": [
+        "interior-b08"
+      ]
+    }
+  },
+  {
+    "id": "interior.q45",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement about sedimentary rocks is correct?",
+    "options": [
+      "A sedimentary parent can never later become metamorphic.",
+      "All form only by complete melting of older rocks.",
+      "Some form chemically or biologically, and not every specimen contains fossils.",
+      "Every sedimentary rock contains fossils by definition."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "interior-45",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STATEMENT_BASED",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS",
+      "G-DECCAN",
+      "G-ROCKCYCLE"
+    ],
+    "explanation": {
+      "correct": "This preserves non-clastic routes and the conditional nature of fossils.",
+      "perOption": [
+        "Limestone to marble is one counterexample.",
+        "Melt solidification is an igneous route.",
+        "This preserves non-clastic routes and the conditional nature of fossils.",
+        "Fossils are common in suitable settings but not universal."
+      ],
+      "approach": "Check both formation routes and the logical strength of every.",
+      "misconception": "item-specific criterion in Which statement about sedimentary rocks is correct?",
+      "remediation": "A chemically precipitated sedimentary sample has no fossils. Does either fact disqualify it? Check: no.",
+      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b09",
+      "interior-b11"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "tricky",
+    "traceability": {
+      "teachingAnchors": [
+        "s10-4",
+        "s10-5",
+        "s10-9"
+      ],
+      "factsTaught": "s10-4 | s10-5 | s10-9",
+      "wrongOptionElimination": "A: Limestone to marble is one counterexample. | B: Melt solidification is an igneous route. | D: Fossils are common in suitable settings but not universal.",
+      "supportingLessonBlockIds": [
+        "interior-b09",
+        "interior-b11"
+      ]
+    }
+  },
+  {
+    "id": "interior.q46",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement about continental collision is best?",
+    "options": [
+      "Continental crust resists ordinary deep subduction, but underthrusting and crustal thickening can occur.",
+      "Collision means the entire mantle becomes liquid.",
+      "Neither continent can ever underthrust the other in any way.",
+      "Collision permanently ends stress accumulation on Himalayan faults."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "interior-46",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STATEMENT_BASED",
+    "sourceIds": [
+      "G-BOUNDARIES",
+      "G-HIMALAYA",
+      "geo-plates",
+      "G-INTRAPLATE",
+      "G-UNDERTHRUST",
+      "geo-mantle",
+      "G-STRUCTURE",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "This accommodates buoyancy, Indian underthrusting and thickened crust.",
+      "perOption": [
+        "This accommodates buoyancy, Indian underthrusting and thickened crust.",
+        "Local tectonic interaction does not melt the entire mantle.",
+        "This absolute contradicts the underthrusting taught for India.",
+        "Ongoing convergence continues to load faults."
+      ],
+      "approach": "Distinguish resistance to ordinary deep oceanic-style subduction from a ban on all underthrusting.",
+      "misconception": "item-specific criterion in Which statement about continental collision is best?",
+      "remediation": "Why can collision mountains still have earthquakes today? Check: continued convergence loads faults and strain is released by slip.",
+      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b04",
+      "interior-b05"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "corrective",
+    "questionFamily": "tricky",
+    "traceability": {
+      "teachingAnchors": [
+        "s13-4",
+        "s13-9",
+        "s13-10"
+      ],
+      "factsTaught": "s13-4 | s13-9 | s13-10",
+      "wrongOptionElimination": "B: Local tectonic interaction does not melt the entire mantle. | C: This absolute contradicts the underthrusting taught for India. | D: Ongoing convergence continues to load faults.",
+      "supportingLessonBlockIds": [
+        "interior-b04",
+        "interior-b05"
+      ]
+    }
+  },
+  {
+    "id": "interior.q47",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A research team finds a gravity anomaly and announces an exact unique mineral recipe for the entire core from that measurement alone. What is the strongest evaluation?",
+    "options": [
+      "No indirect observation can ever tell us anything useful.",
+      "The measurement constrains mass distribution, but the unique whole-core chemical claim needs other evidence.",
+      "Gravity is direct drilling, so the claim is established.",
+      "Every gravity anomaly means the mantle is liquid."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b02",
+    "remediationBlockId": "interior-b02",
+    "misconceptionTag": "interior-47",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-evidence",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "A gravity observation is informative but not a unique global chemical assay.",
+      "perOption": [
+        "Independent indirect constraints are central to interior models.",
+        "A gravity observation is informative but not a unique global chemical assay.",
+        "A field measurement does not collect a core specimen.",
+        "Density/geometric variations do not uniquely imply a liquid mantle."
+      ],
+      "approach": "Separate a real useful observation from the scope of the claim attached to it.",
+      "misconception": "item-specific criterion in A research team finds a gravity anomaly and announces an exact unique mineral recipe for the entire core from that measurement alone. What is the strongest evaluation?",
+      "remediation": "A magnetic measurement supports a conducting interior model. Is it a direct sample of the core? Check: no.",
+      "teluguReasoning": "గనిలో తీసిన నమూనా ఆ లోతులోని పదార్థమే. Volcano బయటకు తెచ్చిన పదార్థం ఉపయోగకరమైన ఆధారం; కానీ అది పైకి వస్తూ మారి ఉండవచ్చు. Meteorite అంతరిక్షం నుంచి వచ్చినది, మన core నుంచి కాదు. ఒకే ఆధారంతో మొత్తం కథ చెప్పలేం. ఉదాహరణకు S-wave రాకపోవడం ద్వారా ద్రవ పొర గురించి ఆలోచించవచ్చు; దానితోనే iron ఎంత శాతం ఉందో చెప్పలేం. “ఆధారం ఏమిటి? దాని నుంచి ఎంతవరకు చెప్పగలం?” అని రెండు ప్రశ్నలు వేసుకోండి."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s2-4",
+        "s2-6"
+      ],
+      "factsTaught": "s2-4 | s2-6",
+      "wrongOptionElimination": "A: Independent indirect constraints are central to interior models. | C: A field measurement does not collect a core specimen. | D: Density/geometric variations do not uniquely imply a liquid mantle.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q48",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "At an unfamiliar site the Moho is at 32 km and the lithosphere base at 118 km. A sample location is 70 km deep. Which classification is correct?",
+    "options": [
+      "Mantle by composition but necessarily wholly molten",
+      "Liquid outer core because depth exceeds the Moho",
+      "Mantle by composition and lithosphere mechanically",
+      "Crust by composition and asthenosphere mechanically"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b04",
+    "remediationBlockId": "interior-b04",
+    "misconceptionTag": "interior-48",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-mantle",
+      "geo-plates",
+      "G-STRUCTURE",
+      "geo-interior",
+      "geo-boundaries"
+    ],
+    "explanation": {
+      "correct": "70 is below 32 but above 118, so it is rigid upper-mantle lithosphere in the stated model.",
+      "perOption": [
+        "Mantle material can be solid and rigid/deformable according to setting.",
+        "The outer core starts near 2,900 km, not immediately below the Moho.",
+        "70 is below 32 but above 118, so it is rigid upper-mantle lithosphere in the stated model.",
+        "70 lies below the crustal base and above the lithosphere base."
+      ],
+      "approach": "Place 70 on both depth intervals before looking at names.",
+      "misconception": "item-specific criterion in At an unfamiliar site the Moho is at 32 km and the lithosphere base at 118 km. A sample location is 70 km deep. Which classification is correct?",
+      "remediation": "At a new site Moho=40 km and lithosphere base=150 km, classify 90 km. Check: mantle+lithosphere; rigid mantle thickness 110 km.",
+      "teluguReasoning": "Crust అనేది పదార్థాల ఆధారంగా చెప్పే పొర. Lithosphere అనేది గట్టిగా ప్రవర్తించే భాగం: crust మొత్తం, దాని కింద rigid uppermost mantle కూడా ఉంటాయి. ఒక విద్యార్థి “అతను tenth class, అలాగే cricket player” అని రెండు విధాలుగా చెప్పినట్లే, ఒకే రాయిని mantle అని, lithosphere భాగమని చెప్పవచ్చు. Asthenosphere బలహీనంగా ఉందంటే మొత్తం ద్రవం అని కాదు. చాలా ఎక్కువ కాలంలో నెమ్మదిగా వంగడం, ఒక్కసారిగా వచ్చే తరంగాన్ని మోయడం వేర్వేరు లక్షణాలు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b03"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mandatory",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s4-1",
+        "s4-2",
+        "s4-6",
+        "s3-4"
+      ],
+      "factsTaught": "s4-1 | s4-2 | s4-6 | s3-4",
+      "wrongOptionElimination": "A: Mantle material can be solid and rigid/deformable according to setting. | B: The outer core starts near 2,900 km, not immediately below the Moho. | D: 70 lies below the crustal base and above the lithosphere base.",
+      "supportingLessonBlockIds": [
+        "interior-b03"
+      ]
+    }
+  },
+  {
+    "id": "interior.q49",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A station at 158° receives a core-transmitted P phase but no direct S across the core. Using the school model, what follows?",
+    "options": [
+      "P receipt proves every part of the core is solid.",
+      "158° must be inside the stipulated 105°–145° P belt.",
+      "This is consistent with a liquid outer core and a P-shadow belt ending near 145°.",
+      "The absence of S proves the nearby surface crust is liquid."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b07",
+    "remediationBlockId": "interior-b07",
+    "misconceptionTag": "interior-49",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "G-NCERT",
+      "G-SHADOW",
+      "G-LEHMANN",
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "158 exceeds 145; P can traverse liquid while S cannot as S.",
+      "perOption": [
+        "P can propagate in liquids as well as solids.",
+        "158 is greater than 145.",
+        "158 exceeds 145; P can traverse liquid while S cannot as S.",
+        "The path includes the outer core; the local crust is not thereby shown liquid."
+      ],
+      "approach": "Combine numerical range reading with medium dependence; neither alone is sufficient.",
+      "misconception": "item-specific criterion in A station at 158° receives a core-transmitted P phase but no direct S across the core. Using the school model, what follows?",
+      "remediation": "Would a station at 115° have the same direct P expectation? Check: no;115 lies within the stated P-shadow belt.",
+      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b06"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s7-3",
+        "s7-4",
+        "s7-5",
+        "s6-4"
+      ],
+      "factsTaught": "s7-3 | s7-4 | s7-5 | s6-4",
+      "wrongOptionElimination": "A: P can propagate in liquids as well as solids. | B: 158 is greater than 145. | D: The path includes the outer core; the local crust is not thereby shown liquid.",
+      "supportingLessonBlockIds": [
+        "interior-b06"
+      ]
+    }
+  },
+  {
+    "id": "interior.q50",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A broad mountain belt contains two altered parent rocks, with no wholesale melting. R was quartz-rich sandstone and now has interlocking quartz; T was suitable shale and now has slaty cleavage. Which explanation best fits?",
+    "options": [
+      "Both must be contact aureoles because all metamorphism occurs only beside a hot intrusion.",
+      "R must remain sedimentary if quartz persists; only T can be metamorphic.",
+      "R must be marble and T quartzite; the original mineral composition is irrelevant.",
+      "Regional metamorphism can produce quartzite at R and slate at T; parent composition helps explain the different textures."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b10",
+    "remediationBlockId": "interior-b10",
+    "misconceptionTag": "interior-50",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "Broad-belt alteration fits regional metamorphism, with the taught parent–product pairs under suitable conditions.",
+      "perOption": [
+        "Regional metamorphism need not be restricted to a local intrusion aureole.",
+        "Recrystallisation and texture can change the rock family even when the dominant mineral remains quartz.",
+        "Quartz-rich sandstone matches quartzite and suitable shale matches slate; marble is the carbonate-parent example.",
+        "Broad-belt alteration fits regional metamorphism, with the taught parent–product pairs under suitable conditions."
+      ],
+      "approach": "Use setting, parent composition and solid-state texture together; do not demand a complete chemical replacement.",
+      "misconception": "Parent composition and regional solid-state conditions can produce different metamorphic textures without a complete chemical replacement.",
+      "remediation": "A limestone unit in the same broad belt recrystallises mainly calcite without wholesale melting. Check: marble; a third parent can yield a different product.",
+      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b08"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s10-6",
+        "s10-7",
+        "s10-8",
+        "s10-9",
+        "s10-10",
+        "s10-11",
+        "s10-12",
+        "s8-3"
+      ],
+      "factsTaught": "s10-6 | s10-7 | s10-8 | s10-9 | s10-10 | s10-11 | s10-12 | s8-3",
+      "wrongOptionElimination": "A: Regional metamorphism need not be restricted to a local intrusion aureole. | B: Recrystallisation and texture can change the rock family even when the dominant mineral remains quartz. | C: Quartz-rich sandstone matches quartzite and suitable shale matches slate; marble is the carbonate-parent example.",
+      "supportingLessonBlockIds": [
+        "interior-b08"
+      ]
+    }
+  },
+  {
+    "id": "interior.q51",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "An engineer traces material from an old schist outcrop: erosion → river deposition → compaction/cementation. What family describes the final newly formed rock?",
+    "options": [
+      "No rock can form unless all three families occur in a fixed order",
+      "Metamorphic solely because the original source was schist",
+      "Igneous because transport requires complete melting",
+      "Sedimentary"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b11",
+    "remediationBlockId": "interior-b11",
+    "misconceptionTag": "interior-51",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-rockcycle",
+      "G-ROCKCYCLE",
+      "G-ROCKS",
+      "geo-rocks",
+      "G-DECCAN"
+    ],
+    "explanation": {
+      "correct": "The final formation process is sedimentary lithification.",
+      "perOption": [
+        "The rock cycle allows multiple routes.",
+        "The source family does not override the new formation process.",
+        "River transport does not require melt; cooling is not described.",
+        "The final formation process is sedimentary lithification."
+      ],
+      "approach": "Track the last rock-forming process rather than inheriting the source label.",
+      "misconception": "item-specific criterion in An engineer traces material from an old schist outcrop: erosion → river deposition → compaction/cementation. What family describes the final newly formed rock?",
+      "remediation": "If that new rock later melts and the melt solidifies, what is the new family? Check: igneous.",
+      "teluguReasoning": "Rock cycle ని బస్ రూట్‌లా ఒకే క్రమంలో తిరగాల్సిన చక్రంగా గుర్తుపెట్టుకోకండి. ఒకే గ్రామం నుంచి వేర్వేరు దారులు ఉన్నట్లుగా రాళ్లకూ వేర్వేరు మార్పుల దారులు ఉంటాయి. Granite నేరుగా చెదరి ఇసుక కావచ్చు; sandstone వేడి–ఒత్తిడితో quartzite కావచ్చు; metamorphic రాయి కరిగి మళ్లీ గట్టిపడితే igneous కావచ్చు. ప్రతి arrow మీద “ఏ ప్రక్రియ జరిగింది?” అని చెప్పగలిగితే పేర్లు తారుమారు కావు. కేవలం మూడు rock పేర్లు వరుసగా చెప్పడం సరిపోదు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b10",
+      "interior-b09"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s11-2",
+        "s11-3",
+        "s11-6",
+        "s10-11"
+      ],
+      "factsTaught": "s11-2 | s11-3 | s11-6 | s10-11",
+      "wrongOptionElimination": "A: The rock cycle allows multiple routes. | B: The source family does not override the new formation process. | C: River transport does not require melt; cooling is not described.",
+      "supportingLessonBlockIds": [
+        "interior-b10",
+        "interior-b09"
+      ]
+    }
+  },
+  {
+    "id": "interior.q52",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "At a ridge, two matching polarity bands are each 4 million years old. They lie 40 km west and 80 km east of the ridge; the youngest crust is at the centre. What is justified about average one-sided spreading during that interval?",
+    "options": [
+      "Equal ages force equal distances from every ridge, so the observations make spreading impossible.",
+      "These distances establish the exact present instantaneous speed of every plate on Earth.",
+      "The east side averaged twice the west side’s outward speed; unequal distances do not by themselves refute spreading.",
+      "The west side averaged twice the east side’s speed because the shorter distance means faster travel over equal time."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b12",
+    "remediationBlockId": "interior-b12",
+    "misconceptionTag": "interior-52",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_INTERPRETATION",
+    "sourceIds": [
+      "geo-evidence",
+      "geo-plates",
+      "G-BOUNDARIES",
+      "G-FIT",
+      "geo-interior",
+      "geo-mantle",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "Average speed is distance/time:80/4 is twice 40/4; spreading need not be perfectly symmetric.",
+      "perOption": [
+        "Symmetry is a simple model, not a universal requirement; equal-age material can move at different average rates on the two sides.",
+        "A long-term local average does not determine instantaneous or worldwide plate speeds.",
+        "Average speed is distance/time:80/4 is twice 40/4; spreading need not be perfectly symmetric.",
+        "For equal elapsed time, greater distance means greater average speed, so the ratio is reversed."
+      ],
+      "approach": "Hold elapsed time equal, compare 80:40, then distinguish average one-sided speed from universal/instantaneous claims.",
+      "misconception": "Equal ages do not force equal spreading distances; compare distance/time and distinguish local average from instantaneous global speed.",
+      "remediation": "Same-age bands at 30 km and 90 km formed over 3 million years. Check: the farther side’s average speed is three times the nearer side’s; the two-sided separation rate combines both contributions.",
+      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b01"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "visualId": "G09",
+    "practiceUse": "optional",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s12-6",
+        "s12-7",
+        "s12-8",
+        "s12-9"
+      ],
+      "factsTaught": "s12-6 | s12-7 | s12-8 | s12-9",
+      "wrongOptionElimination": "A: Symmetry is a simple model, not a universal requirement; equal-age material can move at different average rates on the two sides. | B: A long-term local average does not determine instantaneous or worldwide plate speeds. | D: For equal elapsed time, greater distance means greater average speed, so the ratio is reversed.",
+      "supportingLessonBlockIds": [
+        "interior-b01"
+      ]
+    }
+  },
+  {
+    "id": "interior.q53",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Two surveyed boundaries have the same recorded earthquake count. A shows horizontal slip parallel to an offset fault; B shows new basalt between plates moving apart. Which conclusion is justified?",
+    "options": [
+      "A is transform and B divergent; earthquake count alone does not distinguish their processes.",
+      "A must create ridge crust because markers are offset; B must be transform because basalt is new.",
+      "Equal earthquake counts require both boundaries to have the same relative-motion type.",
+      "A cannot be a plate boundary because transform motion cannot release earthquake energy."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "interior-53",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "G-BOUNDARIES",
+      "G-HIMALAYA",
+      "geo-plates",
+      "G-INTRAPLATE",
+      "G-UNDERTHRUST",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "Relative direction and crust formation distinguish the settings; earthquakes occur at several boundary types.",
+      "perOption": [
+        "Relative direction and crust formation distinguish the settings; earthquakes occur at several boundary types.",
+        "Offset from horizontal shear does not imply new crust; apartward motion with new basalt fits divergence.",
+        "Earthquake count does not uniquely determine the relative-motion geometry.",
+        "Transform faults can accumulate strain and produce earthquakes."
+      ],
+      "approach": "Compare movement and material processes before treating a shared observation as a diagnostic label.",
+      "misconception": "A shared earthquake count does not uniquely identify boundary motion or crust creation.",
+      "remediation": "An unknown boundary has earthquakes but no motion arrows or crustal-process evidence. Check: earthquakes alone do not identify its boundary type; seek relative motion and landforms.",
+      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b05"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "visualId": "G10",
+    "practiceUse": "optional",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s13-1",
+        "s13-5",
+        "s13-6",
+        "s5-2"
+      ],
+      "factsTaught": "s13-1 | s13-5 | s13-6 | s5-2",
+      "wrongOptionElimination": "B: Offset from horizontal shear does not imply new crust; apartward motion with new basalt fits divergence. | C: Earthquake count does not uniquely determine the relative-motion geometry. | D: Transform faults can accumulate strain and produce earthquakes.",
+      "supportingLessonBlockIds": [
+        "interior-b05"
+      ]
+    }
+  },
+  {
+    "id": "interior.q54",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Researchers report marine fossils in elevated Himalayan limestone and survey measurements of continuing Indian–Eurasian convergence. I. Prior marine deposition followed by uplift can explain the altitude. II. Continuing convergence can still load faults. III. Together these observations give the exact date of the next earthquake. Which statements are justified?",
+    "options": [
+      "I and III only",
+      "I and II only",
+      "II and III only",
+      "I, II and III"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b13",
+    "remediationBlockId": "interior-b13",
+    "misconceptionTag": "interior-54",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STATEMENT_BASED",
+    "sourceIds": [
+      "G-BOUNDARIES",
+      "G-HIMALAYA",
+      "geo-plates",
+      "G-INTRAPLATE",
+      "G-UNDERTHRUST",
+      "geo-magnitude",
+      "geo-waves",
+      "G-NCERT",
+      "geo-rocks",
+      "geo-rockcycle",
+      "G-ROCKS"
+    ],
+    "explanation": {
+      "correct": "I separates deposition from later uplift; II follows from continuing tectonic loading; III is an unsupported prediction.",
+      "perOption": [
+        "III overclaims andII is supported, so this combination is wrong.",
+        "I separates deposition from later uplift; II follows from continuing tectonic loading; III is an unsupported prediction.",
+        "III overclaims andI is supported, so this combination is wrong.",
+        "The observations do not supply a deterministic earthquake date, soIII cannot be included."
+      ],
+      "approach": "Evaluate the fossil-history inference and present mechanical inference separately, then test whether they imply the forecasting claim.",
+      "misconception": "Ancient depositional evidence and present convergence support history/loading, not an exact future earthquake date.",
+      "remediation": "Would ancient marine deposition and continuing convergence prove all earthquakes occur at plate boundaries? Check: no; the chapter also teaches intraplate events.",
+      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b05",
+      "interior-b10"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "spaced",
+    "questionFamily": "fresh_transfer",
+    "traceability": {
+      "teachingAnchors": [
+        "s13-8",
+        "s13-9",
+        "s13-10",
+        "s13-6",
+        "s10-5",
+        "s5-2"
+      ],
+      "factsTaught": "s13-8 | s13-9 | s13-10 | s13-6 | s10-5 | s5-2",
+      "wrongOptionElimination": "A: III overclaims andII is supported, so this combination is wrong. | C: III overclaims andI is supported, so this combination is wrong. | D: The observations do not supply a deterministic earthquake date, soIII cannot be included.",
+      "supportingLessonBlockIds": [
+        "interior-b05",
+        "interior-b10"
+      ]
+    }
+  },
+  {
+    "id": "interior.q55",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Using this question’s rounded depths 2,900 km and 5,150 km, what is the outer-core thickness?",
+    "options": [
+      "5,150 km",
+      "8,050 km",
+      "6,371 km",
+      "2,250 km"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b03",
+    "remediationBlockId": "interior-b03",
+    "misconceptionTag": "interior-55",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-mantle",
+      "geo-boundaries",
+      "G-STRUCTURE"
+    ],
+    "explanation": {
+      "correct": "Thickness is lower-boundary depth minus upper-boundary depth:5,150−2,900=2,250.",
+      "perOption": [
+        "This is the lower boundary’s depth, not the layer thickness.",
+        "This adds depths instead of subtracting.",
+        "This is Earth’s mean radius.",
+        "Thickness is lower-boundary depth minus upper-boundary depth:5,150−2,900=2,250."
+      ],
+      "approach": "Write lower depth minus upper depth, preserve kilometres.",
+      "misconception": "item-specific criterion in Using this question’s rounded depths 2,900 km and 5,150 km, what is the outer-core thickness?",
+      "remediation": "A hypothetical layer spans 100–420 km depth. Check: thickness 320 km.",
+      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+    },
+    "supportingLessonBlockIds": [],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "speed",
+    "traceability": {
+      "teachingAnchors": [
+        "s3-6"
+      ],
+      "factsTaught": "s3-6",
+      "wrongOptionElimination": "A: This is the lower boundary’s depth, not the layer thickness. | B: This adds depths instead of subtracting. | C: This is Earth’s mean radius.",
+      "supportingLessonBlockIds": []
+    }
+  },
+  {
+    "id": "interior.q56",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "An illustrative trace marks first P at 12:04:50 and first S at 12:05:30. What is the S–P lag?",
+    "options": [
+      "80 seconds",
+      "40 seconds",
+      "20 seconds",
+      "40 kilometres without any travel-time model"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b06",
+    "remediationBlockId": "interior-b06",
+    "misconceptionTag": "interior-56",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "geo-waves",
+      "geo-interior",
+      "G-SURFACE",
+      "geo-plates",
+      "geo-magnitude",
+      "G-NCERT"
+    ],
+    "explanation": {
+      "correct": "10 seconds to 12:05:00 plus 30 seconds gives 40 seconds.",
+      "perOption": [
+        "This mishandles the minute boundary.",
+        "10 seconds to 12:05:00 plus 30 seconds gives 40 seconds.",
+        "Subtracting 50−30 ignores that S is in the next minute.",
+        "A time gap is not a distance without a supplied velocity/path model."
+      ],
+      "approach": "Convert to elapsed seconds or bridge the minute boundary before subtracting.",
+      "misconception": "item-specific criterion in An illustrative trace marks first P at 12:04:50 and first S at 12:05:30. What is the S–P lag?",
+      "remediation": "P at 07:10:45 and S at 07:11:20: check 35 seconds. Does that alone locate a unique epicentre? No.",
+      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b05"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "optional",
+    "questionFamily": "speed",
+    "traceability": {
+      "teachingAnchors": [
+        "s6-5",
+        "s5-6"
+      ],
+      "factsTaught": "s6-5 | s5-6",
+      "wrongOptionElimination": "A: This mishandles the minute boundary. | C: Subtracting 50−30 ignores that S is in the next minute. | D: A time gap is not a distance without a supplied velocity/path model.",
+      "supportingLessonBlockIds": [
+        "interior-b05"
+      ]
+    }
+  },
+  {
+    "id": "interior.q57",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which complete revision chain is correct?",
+    "options": [
+      "Diameter → surface-to-centre depth →6,371 km×2",
+      "Liquid outer core → ordinary direct S transmission → all mantle liquid",
+      "Crust alone → asthenosphere → liquid global ocean",
+      "Crust+rigid uppermost mantle → lithosphere → moving plate"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b14",
+    "remediationBlockId": "interior-b14",
+    "misconceptionTag": "interior-57",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-waves",
+      "geo-rockcycle",
+      "geo-evidence",
+      "G-BOUNDARIES",
+      "geo-mantle",
+      "G-NCERT",
+      "geo-boundaries",
+      "G-STRUCTURE",
+      "geo-plates",
+      "G-SURFACE"
+    ],
+    "explanation": {
+      "correct": "This correctly links composition parts to mechanical shell and plates.",
+      "perOption": [
+        "Surface-to-centre is radius, not diameter.",
+        "Liquid outer core blocks S as S and mantle is mostly solid.",
+        "Crust is not the asthenosphere and the mantle is not a global liquid ocean.",
+        "This correctly links composition parts to mechanical shell and plates."
+      ],
+      "approach": "Test every arrow, not just the first familiar term.",
+      "misconception": "item-specific criterion in Which complete revision chain is correct?",
+      "remediation": "Give two valid classifications for rigid rock immediately below the Moho. Check: mantle and lithosphere.",
+      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b01",
+      "interior-b03",
+      "interior-b04",
+      "interior-b06"
+    ],
+    "practiceRole": "GUIDED",
+    "practiceUse": "mixed",
+    "questionFamily": "revision",
+    "traceability": {
+      "teachingAnchors": [
+        "s14-1",
+        "s14-2",
+        "s1-4",
+        "s6-4"
+      ],
+      "factsTaught": "s14-1 | s14-2 | s1-4 | s6-4",
+      "wrongOptionElimination": "A: Surface-to-centre is radius, not diameter. | B: Liquid outer core blocks S as S and mantle is mostly solid. | C: Crust is not the asthenosphere and the mantle is not a global liquid ocean.",
+      "supportingLessonBlockIds": [
+        "interior-b01",
+        "interior-b03",
+        "interior-b04",
+        "interior-b06"
+      ]
+    }
+  },
+  {
+    "id": "interior.q58",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which process sequence can create a new igneous rock from a metamorphic parent?",
+    "options": [
+      "Weathering followed only by loose deposition",
+      "Compaction alone with no melt or crystallisation",
+      "Foliation alone, with no melting",
+      "Melting followed by cooling/solidification"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b14",
+    "remediationBlockId": "interior-b14",
+    "misconceptionTag": "interior-58",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-waves",
+      "geo-rockcycle",
+      "geo-evidence",
+      "G-BOUNDARIES",
+      "geo-rocks",
+      "G-ROCKS",
+      "G-DECCAN",
+      "G-ROCKCYCLE"
+    ],
+    "explanation": {
+      "correct": "Melt solidification defines the new igneous product.",
+      "perOption": [
+        "This gives loose sediment, not the requested igneous formation.",
+        "Compaction is part of clastic lithification, not melt crystallisation.",
+        "Solid-state fabric change remains a metamorphic route.",
+        "Melt solidification defines the new igneous product."
+      ],
+      "approach": "Find the process that defines the final family; the parent family is not permanent.",
+      "misconception": "item-specific criterion in Which process sequence can create a new igneous rock from a metamorphic parent?",
+      "remediation": "Can igneous rock become sediment without first becoming metamorphic? Check: yes, by weathering/erosion.",
+      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b09",
+      "interior-b10",
+      "interior-b11"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mixed",
+    "questionFamily": "revision",
+    "traceability": {
+      "teachingAnchors": [
+        "s14-4",
+        "s11-5",
+        "s10-12"
+      ],
+      "factsTaught": "s14-4 | s11-5 | s10-12",
+      "wrongOptionElimination": "A: This gives loose sediment, not the requested igneous formation. | B: Compaction is part of clastic lithification, not melt crystallisation. | C: Solid-state fabric change remains a metamorphic route.",
+      "supportingLessonBlockIds": [
+        "interior-b09",
+        "interior-b10",
+        "interior-b11"
+      ]
+    }
+  },
+  {
+    "id": "interior.q59",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which boundary–feature–example set is fully matched?",
+    "options": [
+      "Oceanic–continental convergence — trench and continental volcanic arc — Andes",
+      "Oceanic–oceanic convergence — continental collision plateau — Himalayas",
+      "Divergence — systematic oceanic slab consumption — Mid-Atlantic Ridge",
+      "Transform — creation of new ridge crust — San Andreas"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b14",
+    "remediationBlockId": "interior-b14",
+    "misconceptionTag": "interior-59",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "MATCHING",
+    "sourceIds": [
+      "geo-interior",
+      "geo-waves",
+      "geo-rockcycle",
+      "geo-evidence",
+      "G-BOUNDARIES",
+      "G-HIMALAYA",
+      "geo-plates",
+      "G-INTRAPLATE",
+      "G-UNDERTHRUST"
+    ],
+    "explanation": {
+      "correct": "All three parts describe the Andes-type subduction setting.",
+      "perOption": [
+        "All three parts describe the Andes-type subduction setting.",
+        "Oceanic–oceanic convergence makes an island arc; Himalayas are continental collision.",
+        "The ridge creates crust rather than systematically consuming it.",
+        "San Andreas is transform, but new ridge crust is a divergent feature."
+      ],
+      "approach": "Validate all three links in a row; a correct example name beside a false process still fails.",
+      "misconception": "item-specific criterion in Which boundary–feature–example set is fully matched?",
+      "remediation": "Give the matching triple for Mariana. Check: oceanic–oceanic convergence, trench/island arc, Mariana system.",
+      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b13"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mixed",
+    "questionFamily": "revision",
+    "traceability": {
+      "teachingAnchors": [
+        "s14-7",
+        "s13-2",
+        "s13-3",
+        "s13-5"
+      ],
+      "factsTaught": "s14-7 | s13-2 | s13-3 | s13-5",
+      "wrongOptionElimination": "B: Oceanic–oceanic convergence makes an island arc; Himalayas are continental collision. | C: The ridge creates crust rather than systematically consuming it. | D: San Andreas is transform, but new ridge crust is a divergent feature.",
+      "supportingLessonBlockIds": [
+        "interior-b13"
+      ]
+    }
+  },
+  {
+    "id": "interior.q60",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which pair of evidence-based limits is correct?",
+    "options": [
+      "A P shadow proves P cannot enter liquid; all sedimentary rocks contain fossils.",
+      "A coastline fit measures today’s exact plate speed; a seismogram is the sensor.",
+      "One missing S arrival gives exact core chemistry; metamorphism requires wholesale melting.",
+      "A local specimen is not direct core sampling; a plate map does not give an exact earthquake date."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.geography.interior"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New original question for this independent chapter; not an authentic PYQ."
+    },
+    "lessonBlockId": "interior-b14",
+    "remediationBlockId": "interior-b14",
+    "misconceptionTag": "interior-60",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "sourceIds": [
+      "geo-interior",
+      "geo-waves",
+      "geo-rockcycle",
+      "geo-evidence",
+      "G-BOUNDARIES",
+      "G-NCERT",
+      "geo-plates",
+      "geo-magnitude",
+      "G-SHADOW",
+      "G-LEHMANN",
+      "geo-rocks",
+      "G-ROCKS",
+      "G-FIT",
+      "G-HIMALAYA",
+      "G-INTRAPLATE",
+      "G-UNDERTHRUST"
+    ],
+    "explanation": {
+      "correct": "Both statements keep conclusions within the evidence.",
+      "perOption": [
+        "Both clauses are false: refraction explains the P belt and fossils are conditional.",
+        "Fit is not an exact speed measurement; seismogram is the record.",
+        "Neither exact chemistry nor compulsory melt follows.",
+        "Both statements keep conclusions within the evidence."
+      ],
+      "approach": "Split each option into its two claims and reject it if either claim overreaches.",
+      "misconception": "item-specific criterion in Which pair of evidence-based limits is correct?",
+      "remediation": "What extra context is needed before interpreting one missing S arrival? Check: phase/path geometry, station/recording context and corroborating evidence.",
+      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+    },
+    "supportingLessonBlockIds": [
+      "interior-b02",
+      "interior-b05",
+      "interior-b07",
+      "interior-b10",
+      "interior-b12",
+      "interior-b13"
+    ],
+    "practiceRole": "INDEPENDENT",
+    "practiceUse": "mixed",
+    "questionFamily": "revision",
+    "traceability": {
+      "teachingAnchors": [
+        "s14-10",
+        "s2-6",
+        "s7-3",
+        "s10-5",
+        "s12-3",
+        "s5-6",
+        "s6-7",
+        "s10-7"
+      ],
+      "factsTaught": "s14-10 | s2-6 | s7-3 | s10-5 | s12-3 | s5-6 | s6-7 | s10-7",
+      "wrongOptionElimination": "A: Both clauses are false: refraction explains the P belt and fossils are conditional. | B: Fit is not an exact speed measurement; seismogram is the record. | C: Neither exact chemistry nor compulsory melt follows.",
+      "supportingLessonBlockIds": [
+        "interior-b02",
+        "interior-b05",
+        "interior-b07",
+        "interior-b10",
+        "interior-b12",
+        "interior-b13"
+      ]
+    }
+  }
+]

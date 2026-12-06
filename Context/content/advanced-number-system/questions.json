@@ -1,0 +1,3674 @@
+[
+  {
+    "id": "ns.q01",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "For integer n, which set is exactly the possible least nonnegative residues of n²+n modulo 4?",
+    "options": [
+      "{0,2}",
+      "{1,3}",
+      "{0,1,2,3}",
+      "{0,1}"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L2",
+    "explanation": {
+      "generalSteps": [
+        "Reduce n to 0,1,2,3 modulo 4.",
+        "Then n(n+1) has residues 0,2,2,0 respectively.",
+        "Both 0 and 2 occur;no odd residue occurs."
+      ],
+      "fastestValidMethod": "The product of consecutive integers is even;checking n=0 and 1 shows both even residues occur.This determines the exact set,not just an exclusion.",
+      "optionReasons": [
+        "Both 0 and 2 occur;no odd residue occurs.",
+        "A product of consecutive integers cannot have an odd residue.",
+        "Parity excludes 1 and 3;not every residue is attained.",
+        "This omits the attained residue 2 and includes the impossible odd residue 1."
+      ],
+      "commonTrap": "Even does not mean divisible by 4.",
+      "teluguReasoning": "ముందు n ఏ రూపంలో ఉందో నాలుగు residue cases గా చూడండి. వరుస రెండు integers లో ఒకటి even కాబట్టి product odd కాదు. కానీ ప్రతి సారి4తో భాగించబడదు; n=1ఉంటే product 2. Exclusion తో పాటు రెండు సాధ్యమైన విలువలూ వస్తాయో పరీక్షించాలి.",
+      "changedCondition": "For n(n+1) modulo 2,find the possible residue.Check:only 0.",
+      "perOption": [
+        "Both 0 and 2 occur;no odd residue occurs.",
+        "A product of consecutive integers cannot have an odd residue.",
+        "Parity excludes 1 and 3;not every residue is attained.",
+        "This omits the attained residue 2 and includes the impossible odd residue 1."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 1,
+    "ideas": [
+      "parity",
+      "complete residue cases"
+    ],
+    "lessonAnchors": [
+      "ns-s01"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: parity, complete residue cases",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q02",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least positive N with N≡5(mod 8) and N≡7(mod 10).",
+    "options": [
+      "37",
+      "40",
+      "17",
+      "77"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L2",
+    "explanation": {
+      "generalSteps": [
+        "Both remainders are 3 below their divisors,so 8|(N+3) and 10|(N+3).",
+        "Thus N+3 is a multiple of lcm(8,10)=40.",
+        "The first positive N is 40−3=37;substitution gives 5 and 7."
+      ],
+      "fastestValidMethod": "Common offset works even for noncoprime divisors,but use LCM,not their product.",
+      "optionReasons": [
+        "The first positive N is 40−3=37;substitution gives 5 and 7.",
+        "40 has remainders 0 and 0,not the specified ones.",
+        "17 gives remainder 1 modulo 8.",
+        "77 works but is not least;it comes from multiplying 8×10 unnecessarily."
+      ],
+      "commonTrap": "A valid solution is not automatically the least solution.",
+      "teluguReasoning": "రెండు divisors కంటే శేషం3తక్కువగా ఉంది. అందుకే Nకి3కలపడం మొదటి అడుగు. 8,10 coprime కావు కాబట్టి80కాక LCM 40తీసుకోవాలి. చివర్లో3తీసి రెండు original divisions లోనూ check చేయండి.",
+      "changedCondition": "Remainders 4 and 6 for divisors 6 and 8.Check:least N=22 because N+2 is a multiple of 24.",
+      "perOption": [
+        "The first positive N is 40−3=37;substitution gives 5 and 7.",
+        "40 has remainders 0 and 0,not the specified ones.",
+        "17 gives remainder 1 modulo 8.",
+        "77 works but is not least;it comes from multiplying 8×10 unnecessarily."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 2,
+    "ideas": [
+      "common-offset divisibility",
+      "LCM minimality"
+    ],
+    "lessonAnchors": [
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: common-offset divisibility, LCM minimality",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q03",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "What is the units digit of 7²³+3²²?",
+    "options": [
+      "8",
+      "6",
+      "0",
+      "2"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L2",
+    "explanation": {
+      "generalSteps": [
+        "The 7-cycle is 7,9,3,1;23≡3(mod 4),so the first term ends 3.",
+        "The 3-cycle is 3,9,7,1;22≡2(mod 4),so the second ends 9.",
+        "3+9=12 gives units digit 2."
+      ],
+      "fastestValidMethod": "Reduce each exponent separately before adding;the bases have different cycle entries.",
+      "optionReasons": [
+        "This can follow swapping or misindexing the cycle positions.",
+        "This does not match the independently indexed cycle entries 3 and 9.",
+        "The two final digits do not sum to a multiple of 10.",
+        "3+9=12 gives units digit 2."
+      ],
+      "commonTrap": "Do not use one exponent remainder for both terms.",
+      "teluguReasoning": "మొత్తం power లెక్క అవసరం లేదు. ప్రతి base కి తన cycle లో exponent ఏ స్థానానికి వెళ్తుందో వేరుగా చూడాలి. 23స్థానం3కి,22స్థానం2కి వెళ్తాయి. చివరి digits కలిపిన తర్వాత వచ్చిన carry ని units digit నుంచి వేరు చేయండి.",
+      "changedCondition": "Find the units digit of 7²⁴+3²³.Check:1+7 gives 8.",
+      "perOption": [
+        "This can follow swapping or misindexing the cycle positions.",
+        "This does not match the independently indexed cycle entries 3 and 9.",
+        "The two final digits do not sum to a multiple of 10.",
+        "3+9=12 gives units digit 2."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 4,
+    "ideas": [
+      "separate power cycles",
+      "carry reduction"
+    ],
+    "lessonAnchors": [
+      "ns-s04",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: separate power cycles, carry reduction",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q04",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Among positive n>12 satisfying n|180 and gcd(84,n)=12,find the least n.",
+    "options": [
+      "24",
+      "36",
+      "60",
+      "12"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L2",
+    "explanation": {
+      "generalSteps": [
+        "The gcd condition implies n=12 t and gcd(7,t)=1.",
+        "Since n divides 180,t divides 15,so t∈{1,3,5,15}.",
+        "n>12 excludes t=1;the least remaining t is 3,so n=36."
+      ],
+      "fastestValidMethod": "List divisors of the reduced quotient 15,not all integers up to 180.",
+      "optionReasons": [
+        "24 does not divide 180.",
+        "n>12 excludes t=1;the least remaining t is 3,so n=36.",
+        "60 satisfies the conditions but is larger than 36.",
+        "12 violates the strict inequality."
+      ],
+      "commonTrap": "Retain both divisibility and the strict lower bound.",
+      "teluguReasoning": "GCD 12అంటే ముందు nని12 tగా రాయవచ్చు. అప్పుడు పెద్ద సంఖ్యల బదులు t 15కి divisor కావాలనే చిన్న list వస్తుంది. n>12అనే condition వల్ల t=1తీసేయాలి. సరిపోయే మొదటి value తీసుకున్నాక gcd కూడా తిరిగి చూడండి.",
+      "changedCondition": "Replace n>12 by n≥12.Check:the least becomes 12.",
+      "perOption": [
+        "24 does not divide 180.",
+        "n>12 excludes t=1;the least remaining t is 3,so n=36.",
+        "60 satisfies the conditions but is larger than 36.",
+        "12 violates the strict inequality."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 6,
+    "ideas": [
+      "gcd normalisation",
+      "divisor filter",
+      "strict bound"
+    ],
+    "lessonAnchors": [
+      "ns-s06",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: gcd normalisation, divisor filter, strict bound",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q05",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Evaluate (2⁵−2³)/(2³−2) − (1−1/2)⁻².",
+    "options": [
+      "−4",
+      "3",
+      "2",
+      "0"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L2",
+    "explanation": {
+      "generalSteps": [
+        "The first fraction is(32−8)/(8−2)=24/6=4.",
+        "The second term is(1/2)⁻²=4,using reciprocal then squaring.",
+        "The difference is 0;both denominators are nonzero."
+      ],
+      "fastestValidMethod": "Factor powers of 2 in the first fraction;do not cancel terms across a subtraction.",
+      "optionReasons": [
+        "This discards the entire nonzero first fraction.",
+        "This treats the negative exponent as though it gave 1.",
+        "This is not 4−4 and can arise from an invalid cancellation.",
+        "The difference is 0;both denominators are nonzero."
+      ],
+      "commonTrap": "A negative exponent is a reciprocal operation,not a negative sign.",
+      "teluguReasoning": "మొదటి fraction లో terms ని విడివిడిగా cancel చేయకండి. Common factors ఉంటేనే cancel చేయాలి. రెండో term లో negative exponent చూసి minus అని అనుకోవద్దు; ముందుగా reciprocal తీసుకుని square చేయాలి. రెండు values 4గా రావడం చివరి check.",
+      "changedCondition": "Replace exponent−2 by−1.Check:4−2=2.",
+      "perOption": [
+        "This discards the entire nonzero first fraction.",
+        "This treats the negative exponent as though it gave 1.",
+        "This is not 4−4 and can arise from an invalid cancellation.",
+        "The difference is 0;both denominators are nonzero."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 10,
+    "ideas": [
+      "factoring before cancellation",
+      "negative exponent"
+    ],
+    "lessonAnchors": [
+      "ns-s10",
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: factoring before cancellation, negative exponent",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q06",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least positive N satisfying N≡4(mod 6),N≡6(mod 8),N≡3(mod 5).",
+    "options": [
+      "238",
+      "118",
+      "22",
+      "58"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "The first two conditions give N+2≡0 modulo lcm(6,8)=24.",
+        "Put N=24 t−2.Then 4 t−2≡3(mod 5),so t≡0(mod 5).",
+        "The least t giving positive N is 5,so N=118."
+      ],
+      "fastestValidMethod": "Combine the shared offset first,then solve the remaining linear congruence.Check all three conditions afterwards.",
+      "optionReasons": [
+        "238 works but is not least;it corresponds to the next allowed t.",
+        "The least t giving positive N is 5,so N=118.",
+        "22 satisfies the first two but gives 2 modulo 5.",
+        "58 fails the modulo 8 condition."
+      ],
+      "commonTrap": "The parameter must also produce a positive original integer.",
+      "teluguReasoning": "మొదటి రెండు conditions లో ఒకే offset ఉంది కాబట్టి వాటిని ఒకటిగా మార్చండి. మూడోది కలిపాక tపై కొత్త restriction వస్తుంది. t=0తో Nnegative అవుతుంది; positive అన్న మాటను చివరిదాకా ఉంచాలి. అందుకే మొదటి positive t=5.",
+      "changedCondition": "Keep the first two conditions but require N≡2(mod 5).Check:least N=22.",
+      "perOption": [
+        "238 works but is not least;it corresponds to the next allowed t.",
+        "The least t giving positive N is 5,so N=118.",
+        "22 satisfies the first two but gives 2 modulo 5.",
+        "58 fails the modulo 8 condition."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 3,
+    "ideas": [
+      "shared-offset merge",
+      "parameter congruence",
+      "positivity"
+    ],
+    "lessonAnchors": [
+      "ns-s03",
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: shared-offset merge, parameter congruence, positivity",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q07",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Digits a,b may repeat and may be 0.What is the greatest four-digit number 5 a 2 b divisible by 72?",
+    "options": [
+      "5624",
+      "5328",
+      "5928",
+      "5320"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "Since 72=8×9 with coprime factors,require both tests.",
+        "The digit sum 7+a+b is a multiple of 9.The suffix 100 a+20+b must be 0 modulo 8.",
+        "Only 5328 survives both the 9 and 8 tests; therefore it is unique and greatest."
+      ],
+      "fastestValidMethod": "Use b≡2−a(mod 9) first to reduce the search;then test the suffix modulo 8.",
+      "optionReasons": [
+        "The digit sum is 17,not a multiple of 9.",
+        "Only 5328 survives both the 9 and 8 tests; therefore it is unique and greatest.",
+        "5928 has digit sum 24, so it fails divisibility by 9.",
+        "The digit sum is 10,not a multiple of 9."
+      ],
+      "commonTrap": "A prefix that looks larger cannot override either divisibility test.",
+      "teluguReasoning": "72ని8,9గా విడదీయడం వల్ల ఒక condition digits sum మీద,మరొకటి చివరి మూడు digits మీద వస్తుంది. ముందు sum వల్ల bకి ఏ values సాధ్యమో తగ్గించండి. తర్వాత8 test చేయండి. పెద్ద aని మాత్రమే ఎంచుకుంటే valid maximum రావాల్సిన అవసరం లేదు.",
+      "changedCondition": "For 4 a 2 b divisible by 72,use the same two tests;recompute rather than reuse a,b.",
+      "perOption": [
+        "The digit sum is 17,not a multiple of 9.",
+        "Only 5328 survives both the 9 and 8 tests; therefore it is unique and greatest.",
+        "5928 has digit sum 24, so it fails divisibility by 9.",
+        "The digit sum is 10,not a multiple of 9."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 2,
+    "ideas": [
+      "coprime divisor tests",
+      "digit bounds",
+      "maximum construction"
+    ],
+    "lessonAnchors": [
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: coprime divisor tests, digit bounds, maximum construction",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q08",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least positive n with 4 n≡6(mod 14) and n≡2(mod 3).",
+    "options": [
+      "5",
+      "12",
+      "19",
+      "26"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "gcd(4,14)=2 divides 6,so reduce to 2 n≡3(mod 7).",
+        "The inverse of 2 modulo 7 is 4,so n≡5(mod 7).",
+        "Write n=5+7 t.The modulo 3 condition gives t≡0(mod 3);least n=5."
+      ],
+      "fastestValidMethod": "Cancellation changes the modulus when the cancelled factor is not invertible.Do not keep modulus 14 after dividing by 2.",
+      "optionReasons": [
+        "Write n=5+7 t.The modulo 3 condition gives t≡0(mod 3);least n=5.",
+        "12 gives remainder 0 modulo 3.",
+        "19 gives remainder 1 modulo 3.",
+        "26 works but is not least."
+      ],
+      "commonTrap": "Modular division requires the gcd condition and the correct reduced modulus.",
+      "teluguReasoning": "ఇక్కడ4కి14 modulo inverse లేదు. అందుకే ముందుగా gcd 2 RHS 6ని divide చేస్తుందా చూడాలి. రెండు వైపులా2తీసేసినప్పుడు modulus కూడా7అవుతుంది. ఆ reduced equation మీదనే inverse వాడాలి; చివర్లో మరో condition కలపాలి.",
+      "changedCondition": "Would 4 n≡5(mod 14) have a solution?Check:no,because 2 does not divide 5.",
+      "perOption": [
+        "Write n=5+7 t.The modulo 3 condition gives t≡0(mod 3);least n=5.",
+        "12 gives remainder 0 modulo 3.",
+        "19 gives remainder 1 modulo 3.",
+        "26 works but is not least."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 3,
+    "ideas": [
+      "nonunit cancellation",
+      "modular inverse",
+      "intersection"
+    ],
+    "lessonAnchors": [
+      "ns-s03",
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: nonunit cancellation, modular inverse, intersection",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q09",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many integers x with 0≤x≤99 satisfy x²≡1(mod 20)?",
+    "options": [
+      "4",
+      "25",
+      "20",
+      "10"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "Modulo 4,the roots are 1 and 3;modulo 5,they are 1 and 4.",
+        "CRT gives four classes modulo 20:1,9,11,19.",
+        "The interval has five complete 20-blocks,so count=4×5=20."
+      ],
+      "fastestValidMethod": "Do not assume x²≡1 has only±1 modulo a composite modulus;split it into coprime factors.",
+      "optionReasons": [
+        "Four is the count per 20-block,not in the full interval.",
+        "This overcounts the roots per block.",
+        "The interval has five complete 20-blocks,so count=4×5=20.",
+        "This counts only two classes and misses composite-modulus roots."
+      ],
+      "commonTrap": "A prime-modulus root rule cannot be transferred unchanged to composite moduli.",
+      "teluguReasoning": "20 composite కాబట్టి ±1మాత్రమే roots అనుకోవడం ప్రమాదం. 4,5 modulo వేర్వేరుగా పరిష్కరించి వాటి combinations తీసుకోవాలి. వచ్చిన నాలుగు classes ప్రతి20 numbers లో మళ్లీ వస్తాయి. Range లో పూర్తి blocks ఎన్ని ఉన్నాయో తర్వాత లెక్కించండి.",
+      "changedCondition": "Count the roots only in 0≤x<20.Check:4.",
+      "perOption": [
+        "Four is the count per 20-block,not in the full interval.",
+        "This overcounts the roots per block.",
+        "The interval has five complete 20-blocks,so count=4×5=20.",
+        "This counts only two classes and misses composite-modulus roots."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 3,
+    "ideas": [
+      "CRT root combinations",
+      "periodic interval counting"
+    ],
+    "lessonAnchors": [
+      "ns-s03",
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: CRT root combinations, periodic interval counting",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q10",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the last two digits of 6³⁵+4³⁵.",
+    "options": [
+      "20",
+      "00",
+      "50",
+      "76"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "For exponents≥2,both terms are 0 modulo 4.",
+        "Modulo 25,6 has period 5 and 4 has period 10:6³⁵≡1 and 4³⁵≡24.",
+        "Their sum is 0 modulo 25 and 0 modulo 4,hence 0 modulo 100."
+      ],
+      "fastestValidMethod": "CRT modulo 4 and 25 avoids assuming Euler reduction for bases not coprime to 100.",
+      "optionReasons": [
+        "20 is not 0 modulo 25.",
+        "Their sum is 0 modulo 25 and 0 modulo 4,hence 0 modulo 100.",
+        "50 is not divisible by 4.",
+        "76 is only the residue of 6³⁵;it omits 4³⁵."
+      ],
+      "commonTrap": "A base sharing factors with 100 need not satisfy a^φ(100)≡1.",
+      "teluguReasoning": "6,4కి100తో common factors ఉన్నాయి. అందుకే Euler theorem ని నేరుగా వాడకండి. 4 modulo భాగం వెంటనే0అవుతుంది;25 modulo cycles చిన్నగా ఉంటాయి. రెండు residues కలిపి100 modulo answer ని నిర్ణయించవచ్చు.",
+      "changedCondition": "Find the last two digits of 6⁵+4⁵.Check:76+24 gives 00.",
+      "perOption": [
+        "20 is not 0 modulo 25.",
+        "Their sum is 0 modulo 25 and 0 modulo 4,hence 0 modulo 100.",
+        "50 is not divisible by 4.",
+        "76 is only the residue of 6³⁵;it omits 4³⁵."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 4,
+    "ideas": [
+      "noncoprime power tail",
+      "CRT recombination"
+    ],
+    "lessonAnchors": [
+      "ns-s04",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: noncoprime power tail, CRT recombination",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q11",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "For N=2⁴·3³·5²,find respectively the number of odd divisors and even perfect-square divisors.",
+    "options": [
+      "(12,12)",
+      "(12,8)",
+      "(15,8)",
+      "(30,6)"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "An odd divisor uses exponent 0 of 2;3 and 5 contribute 4×3=12 choices.",
+        "An even square divisor uses exponent 2 or 4 of 2.",
+        "Its 3-exponent is 0 or 2 and 5-exponent 0 or 2,giving 2×2×2=8."
+      ],
+      "fastestValidMethod": "Encode each restriction as allowed exponent choices before multiplying.",
+      "optionReasons": [
+        "12 even square divisors incorrectly allows an extra exponent choice.",
+        "Its 3-exponent is 0 or 2 and 5-exponent 0 or 2,giving 2×2×2=8.",
+        "15 odd divisors does not follow the 3/5 exponent ranges.",
+        "This mixes unrestricted and restricted counts."
+      ],
+      "commonTrap": "Even square divisors require a positive even exponent of 2,not exponent 0.",
+      "teluguReasoning": "Divisors ని ఒక్కొక్కటిగా రాయడం కంటే exponent choices చూడండి. Odd కావాలంటే2 exponent 0గా fixed. Even square కావాలంటే2 exponent positive even కావాలి. ఈ రెండు ప్రశ్నల్లో ఒకే exponent formula ని blindly వాడకండి.",
+      "changedCondition": "Count all square divisors of N.Check:3×2×2=12.",
+      "perOption": [
+        "12 even square divisors incorrectly allows an extra exponent choice.",
+        "Its 3-exponent is 0 or 2 and 5-exponent 0 or 2,giving 2×2×2=8.",
+        "15 odd divisors does not follow the 3/5 exponent ranges.",
+        "This mixes unrestricted and restricted counts."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 5,
+    "ideas": [
+      "restricted exponents",
+      "independent choice product"
+    ],
+    "lessonAnchors": [
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: restricted exponents, independent choice product",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q12",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "What is the smallest positive integer having exactly 15 positive divisors?",
+    "options": [
+      "16384",
+      "120",
+      "144",
+      "324"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "τ(N)=15 forces exponent pattern 14 or patterns 4,2 on distinct primes.",
+        "The smallest candidates are 2¹⁴ and 2⁴3²;assigning the larger exponent to the smaller prime minimises the product.",
+        "144<16384,and τ(144)=5×3=15."
+      ],
+      "fastestValidMethod": "Enumerate multiplicative partitions of 15 before choosing primes;do not assume only one prime is allowed.",
+      "optionReasons": [
+        "This is the valid one-prime candidate,but not the minimum.",
+        "120 has 16 divisors,not 15.",
+        "144<16384,and τ(144)=5×3=15.",
+        "324=2²3⁴ also has 15 divisors but is larger."
+      ],
+      "commonTrap": "Minimisation includes how exponent sizes are assigned to prime sizes.",
+      "teluguReasoning": "15ని divisor-count factors గా విడదీయాలి:15లేదా5×3. అప్పుడు exponents 14లేదా4,2వస్తాయి. చిన్న prime కి పెద్ద exponent ఇస్తే product తగ్గుతుంది. Count సరిపోవడం మాత్రమే కాదు; అన్ని possible patterns లో minimum కావాలి.",
+      "changedCondition": "Smallest number with 9 divisors?Check:min(2⁸,2²3²)=36.",
+      "perOption": [
+        "This is the valid one-prime candidate,but not the minimum.",
+        "120 has 16 divisors,not 15.",
+        "144<16384,and τ(144)=5×3=15.",
+        "324=2²3⁴ also has 15 divisors but is larger."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 7,
+    "ideas": [
+      "divisor-count inversion",
+      "prime assignment optimisation"
+    ],
+    "lessonAnchors": [
+      "ns-s07",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: divisor-count inversion, prime assignment optimisation",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q13",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Positive integers a<b have gcd 14 and lcm 840.How many unordered pairs are possible?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "Write a=14 u,b=14 v with gcd(u,v)=1.Then uv=60=4·3·5.",
+        "Each entire prime-power block goes to exactly one of u,v:2³ordered allocations.",
+        "Since u≠v,divide by 2 for unordered pairs,obtaining 4."
+      ],
+      "fastestValidMethod": "The whole prime power 4 must stay together.Splitting its factors would violate coprimality.",
+      "optionReasons": [
+        "This omits one allowable block partition.",
+        "Since u≠v,divide by 2 for unordered pairs,obtaining 4.",
+        "This does not follow from the three independent prime-power blocks.",
+        "8 counts ordered assignments."
+      ],
+      "commonTrap": "The unordered divide-by 2 argument needs unequal sides;handle quotient 1 separately.",
+      "teluguReasoning": "GCDని బయటకు తీసిన తర్వాత మిగిలిన u,v coprime. అందుకే ఒకే prime power ని రెండు వైపులా పంచలేం. మూడు blocks కి రెండు choices చొప్పున8 ordered cases వస్తాయి. a<bఅన్నందున mirror pair ని మళ్లీ లెక్కించకూడదు.",
+      "changedCondition": "If gcd=lcm=14 and a≤b,how many pairs?Check:one,(14,14);do not divide its count by 2.",
+      "perOption": [
+        "This omits one allowable block partition.",
+        "Since u≠v,divide by 2 for unordered pairs,obtaining 4.",
+        "This does not follow from the three independent prime-power blocks.",
+        "8 counts ordered assignments."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 6,
+    "ideas": [
+      "coprime normalisation",
+      "prime-power partition",
+      "symmetry"
+    ],
+    "lessonAnchors": [
+      "ns-s06",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: coprime normalisation, prime-power partition, symmetry",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q14",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "What is the greatest n for which n! is not divisible by 5¹⁰?",
+    "options": [
+      "45",
+      "39",
+      "44",
+      "49"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "v₅(44!)=⌊44/5⌋+⌊44/25⌋=8+1=9.",
+        "v₅(45!)=9+1=10.",
+        "The valuation is nondecreasing,so 44 is the final admissible n."
+      ],
+      "fastestValidMethod": "Locate the first threshold crossing and step back one;do not confuse a valuation with n itself.",
+      "optionReasons": [
+        "45 already has valuation 10.",
+        "39 works but is not greatest;40 through 44 still have fewer than 10 factors of 5.",
+        "The valuation is nondecreasing,so 44 is the final admissible n.",
+        "49 also has valuation 10."
+      ],
+      "commonTrap": "Multiples of 25 supply an additional factor of 5.",
+      "teluguReasoning": "5¹⁰divide కావడం ఎప్పుడు మొదలవుతుందో చూడటం సులువు. 44!లో5 count 9,45!లో10అవుతుంది. Count తగ్గదు కాబట్టి తర్వాత మళ్లీ admissible values రావు. 25 multiples ఇచ్చే extra 5ని మర్చిపోతే boundary తప్పుతుంది.",
+      "changedCondition": "Greatest n with v₅(n!)<6?Check:24,because 25! has valuation 6.",
+      "perOption": [
+        "45 already has valuation 10.",
+        "39 works but is not greatest;40 through 44 still have fewer than 10 factors of 5.",
+        "The valuation is nondecreasing,so 44 is the final admissible n.",
+        "49 also has valuation 10."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 8,
+    "ideas": [
+      "factorial valuation",
+      "monotone threshold"
+    ],
+    "lessonAnchors": [
+      "ns-s08",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: factorial valuation, monotone threshold",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q15",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least positive multiplier m such that 72 m is both a perfect square and a perfect cube.",
+    "options": [
+      "648",
+      "72",
+      "18",
+      "6"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "72=2³3².Both square and cube means each final exponent is a multiple of 6.",
+        "Raise exponents 3,2 to 6,6 by adding 3,4.",
+        "Thus m=2³3⁴=648;72 m=6⁶."
+      ],
+      "fastestValidMethod": "Use lcm(2,3)=6 on exponents;separate square-only and cube-only repairs are insufficient.",
+      "optionReasons": [
+        "Thus m=2³3⁴=648;72 m=6⁶.",
+        "72²is square,but its 3-exponent 4 is not divisible by 3.",
+        "72×18=1296 is square but not cube.",
+        "72×6=432 is neither the required sixth power."
+      ],
+      "commonTrap": "Both conditions act on the same final exponents.",
+      "teluguReasoning": "Square,cube రెండూ కావాలంటే exponent 2కి,3కి రెండింటికీ multiple కావాలి. అంటే6 multiple. Square కోసం ఒకసారి,cube కోసం మరోసారి unrelated multiplication చేయడం కన్నా final exponent target ని ముందే నిర్ణయించండి. Least multiplier లో అవసరమైన deficits మాత్రమే వేయాలి.",
+      "changedCondition": "Least multiplier making 72 a square only?Check:2;for a cube only,3.",
+      "perOption": [
+        "Thus m=2³3⁴=648;72 m=6⁶.",
+        "72²is square,but its 3-exponent 4 is not divisible by 3.",
+        "72×18=1296 is square but not cube.",
+        "72×6=432 is neither the required sixth power."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 9,
+    "ideas": [
+      "joint exponent congruence",
+      "least adjustment"
+    ],
+    "lessonAnchors": [
+      "ns-s09",
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: joint exponent congruence, least adjustment",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q16",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Evaluate (3⁸−1)/(3⁴−1) − (3⁴−1)/(3²−1).",
+    "options": [
+      "9",
+      "81",
+      "0",
+      "72"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "Use(x²−1)/(x−1)=x+1 for x≠1.",
+        "The fractions become 3⁴+1=82 and 3²+1=10.",
+        "The difference is 72."
+      ],
+      "fastestValidMethod": "Factor before exponent evaluation;the denominators are nonzero here.",
+      "optionReasons": [
+        "9 is only 3²,not the difference of the two simplified fractions.",
+        "81 retains 3⁴but loses the second nontrivial fraction.",
+        "The two quotient structures have different xvalues.",
+        "The difference is 72."
+      ],
+      "commonTrap": "Identical-looking forms need not have equal values when their inner bases differ.",
+      "teluguReasoning": "పెద్ద powers తీసి subtraction చేయకముందు difference-of-squares pattern చూడండి. మొదటి quotient లో x=3⁴;రెండో దాంట్లో x=3². Form ఒకేలా ఉందని రెండు fractions cancel అవుతాయని అనుకోకండి.",
+      "changedCondition": "Replace 3 by 2 in the whole expression.Check:(16+1)−(4+1)=12.",
+      "perOption": [
+        "9 is only 3²,not the difference of the two simplified fractions.",
+        "81 retains 3⁴but loses the second nontrivial fraction.",
+        "The two quotient structures have different xvalues.",
+        "The difference is 72."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 10,
+    "ideas": [
+      "algebraic factorisation",
+      "operation hierarchy"
+    ],
+    "lessonAnchors": [
+      "ns-s10",
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: algebraic factorisation, operation hierarchy",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q17",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Using each of 1,2,3,4 exactly once,what is the greatest four-digit number divisible by 8?",
+    "options": [
+      "4321",
+      "4231",
+      "4132",
+      "4312"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "Only the final three digits determine divisibility by 8.",
+        "The largest overall permutation 4321 fails;with prefix 43,the suffix 312 is divisible by 8.",
+        "4312 works and is the next permutation below 4321,so none larger is valid."
+      ],
+      "fastestValidMethod": "Search greedily in descending order,but certify the suffix and maximality.",
+      "optionReasons": [
+        "4321 has an odd final digit and cannot be divisible by 8.",
+        "4231 is odd and also smaller than the valid maximum.",
+        "132 is not divisible by 8.",
+        "4312 works and is the next permutation below 4321,so none larger is valid."
+      ],
+      "commonTrap": "Greedy ordering is safe only with a feasibility check.",
+      "teluguReasoning": "Maximum అడిగితే మొదట పెద్ద prefix try చేయండి. కానీ divisibility condition ని వదిలేయకండి. 4321 fail అయిన తర్వాత వచ్చే4312 suffix 312తో పని చేస్తుంది. దాని మధ్యలో మరే permutation లేదని చెప్పడం maximum proof లో భాగం.",
+      "changedCondition": "Does 4321 divide by 4?Check:no;last two digits 21 fail.",
+      "perOption": [
+        "4321 has an odd final digit and cannot be divisible by 8.",
+        "4231 is odd and also smaller than the valid maximum.",
+        "132 is not divisible by 8.",
+        "4312 works and is the next permutation below 4321,so none larger is valid."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 11,
+    "ideas": [
+      "suffix divisibility",
+      "greedy feasibility",
+      "maximality"
+    ],
+    "lessonAnchors": [
+      "ns-s11",
+      "ns-s02",
+      "ns-s05",
+      "ns-s06",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: suffix divisibility, greedy feasibility, maximality",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q18",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the greatest positive integer n with n²<50!/48! and n≡4(mod 7).",
+    "options": [
+      "49",
+      "39",
+      "46",
+      "53"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "Cancel factorials:50!/48!=50·49=2450.",
+        "49²=2401<2450<2500=50²,so n≤49.",
+        "The largest integer≤49 in the class 4 mod 7 is 46."
+      ],
+      "fastestValidMethod": "Bound the square root exactly before applying the residue class;no decimal approximation is required.",
+      "optionReasons": [
+        "49 does not have remainder 4 mod 7.",
+        "39 works but is smaller than 46.",
+        "The largest integer≤49 in the class 4 mod 7 is 46.",
+        "53 has the right remainder but violates the square bound."
+      ],
+      "commonTrap": "An estimate that ignores a residue restriction cannot select the answer.",
+      "teluguReasoning": "ముందు factorials cancel చేసి square-root bound చిన్నదిగా చేయండి. n 49దాటకూడదని exact squares తో తెలుస్తుంది. తర్వాత మాత్రమే7 modulo class లోని పెద్ద value ఎంచుకోండి. 53సరైన remainder ఇస్తుంది కానీ bound దాటుతుంది.",
+      "changedCondition": "Require n≡0(mod 7)instead.Check:49 is then admissible.",
+      "perOption": [
+        "49 does not have remainder 4 mod 7.",
+        "39 works but is smaller than 46.",
+        "The largest integer≤49 in the class 4 mod 7 is 46.",
+        "53 has the right remainder but violates the square bound."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 12,
+    "ideas": [
+      "factorial cancellation",
+      "exact bounding",
+      "residue selection"
+    ],
+    "lessonAnchors": [
+      "ns-s12",
+      "ns-s01",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: factorial cancellation, exact bounding, residue selection",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q19",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many integers from 1 through 200 inclusive are divisible by 6 or 15 but not by both?",
+    "options": [
+      "33",
+      "46",
+      "40",
+      "34"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "There are⌊200/6⌋=33 and⌊200/15⌋=13.",
+        "The overlap consists of multiples of 30,count 6.",
+        "Exclusive OR count=33+13−2·6=34."
+      ],
+      "fastestValidMethod": "For exactly one of two properties,subtract the overlap twice because it was added twice and must contribute zero.",
+      "optionReasons": [
+        "33 ignores the 15-only contributions and exclusion structure.",
+        "46 adds both lists and retains each overlap twice.",
+        "40 is the union count,which retains overlap once.",
+        "Exclusive OR count=33+13−2·6=34."
+      ],
+      "commonTrap": "OR and exactly one are different set operations.",
+      "teluguReasoning": "“Either but not both” అన్న మాటను గుర్తించండి. రెండు counts కలిపితే overlap రెండుసార్లు వచ్చింది. Union కావాలంటే ఒకసారి తీసేస్తాం;ఇక్కడ overlap అసలు ఉండకూడదు కాబట్టి రెండుసార్లు తీసేయాలి. Endpoint 200 included అయినా floor counts మారవు.",
+      "changedCondition": "Count numbers divisible by at least one instead.Check:40.",
+      "perOption": [
+        "33 ignores the 15-only contributions and exclusion structure.",
+        "46 adds both lists and retains each overlap twice.",
+        "40 is the union count,which retains overlap once.",
+        "Exclusive OR count=33+13−2·6=34."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 12,
+    "ideas": [
+      "overlap counting",
+      "exclusive OR",
+      "inclusive floors"
+    ],
+    "lessonAnchors": [
+      "ns-s12",
+      "ns-s01",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: overlap counting, exclusive OR, inclusive floors",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q20",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "For every odd integer n>1, consider I:16 divides n⁴−1; II:32 divides n⁴−1. Which statements are always true?",
+    "options": [
+      "Neither I nor II",
+      "II only",
+      "I only",
+      "Both I and II"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L3",
+    "explanation": {
+      "generalSteps": [
+        "For odd n, n²≡1(mod 8). Write n²=8 t+1.",
+        "Then n⁴−1=(8 t+1)²−1=16 t(4 t+1), so I always holds.",
+        "n=3 gives 80=16·5, which is not divisible by 32. II is not universal.",
+        "Thus I only. One witness disproves universality, while the factorisation proves it."
+      ],
+      "fastestValidMethod": "Factor(n²−1)(n²+1): for odd n, the first has at least three factors 2 and the second exactly one. This proves 16 divides, not necessarily 32.",
+      "optionReasons": [
+        "I follows from the odd-square residue 1 modulo 8.",
+        "II fails at n=3; I is universal.",
+        "Thus I only. One witness disproves universality, while the factorisation proves it.",
+        "At n=3, n⁴−1=80 is not divisible by 32."
+      ],
+      "commonTrap": "counterexample sharpness",
+      "teluguReasoning": "“Always true” ని prove చేయడానికి odd n అన్నింటినీ cover చేసే argument కావాలి. n²=8 t+1 రూపం అందుకే ఎంచుకుంటాం. Statement II తప్పు అని చెప్పడానికి ఒక్క valid counterexample చాలు; n=3 ఇస్తే80 వస్తుంది. I కి proof, II కి counterexample అనే రెండు వేరు పనులు చేయాలి.",
+      "changedCondition": "If II is replaced by “8 divides n²−1”, both statements are always true.",
+      "perOption": [
+        "I follows from the odd-square residue 1 modulo 8.",
+        "II fails at n=3; I is universal.",
+        "Thus I only. One witness disproves universality, while the factorisation proves it.",
+        "At n=3, n⁴−1=80 is not divisible by 32."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 1,
+    "ideas": [
+      "universal proof",
+      "statement evaluation",
+      "counterexample sharpness"
+    ],
+    "lessonAnchors": [
+      "ns-s01"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: universal proof, statement evaluation, counterexample sharpness",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q21",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least N>1000 with N≡5(mod 8), N≡9(mod 12), N≡1(mod 5).",
+    "options": [
+      "1021",
+      "1125",
+      "981",
+      "1101"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Write N=5+8 t. Modulo 12, 8 t≡4, hence t≡2(mod 3).",
+        "Thus N=21+24 u. Modulo 5 gives u≡0(mod 5), so N=21+120 v.",
+        "The first v with N>1000 is 9; N=1101."
+      ],
+      "fastestValidMethod": "Combine the compatible noncoprime pair first; divide a congruence only after dividing its modulus by the same gcd.",
+      "optionReasons": [
+        "This gives remainder 1 modulo 12.",
+        "This gives remainder 0 modulo 5.",
+        "This satisfies the residues but violates N>1000.",
+        "The first v with N>1000 is 9; N=1101."
+      ],
+      "commonTrap": "strict lower bound",
+      "teluguReasoning": "8,12 coprime కావు. ముందుగా compatibility చూసి modulus 24 తీసుకోండి. చివరి lower bound వల్ల వచ్చిన మొదటి residue సరిపోదు; progression లో ముందుకు వెళ్లాలి.",
+      "changedCondition": "If the bound is N>900, the least is 981.",
+      "perOption": [
+        "This gives remainder 1 modulo 12.",
+        "This gives remainder 0 modulo 5.",
+        "This satisfies the residues but violates N>1000.",
+        "The first v with N>1000 is 9; N=1101."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 3,
+    "ideas": [
+      "generalised CRT",
+      "strict lower bound"
+    ],
+    "lessonAnchors": [
+      "ns-s03",
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: generalised CRT, strict lower bound",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q22",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many numbers of the form 6 a 3 b, with a,b decimal digits, are divisible by 72?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Divisibility by 9 requires 9+a+b≡0(mod 9), hence a+b=0,9 or 18.",
+        "Divisibility by 8 requires 100 a+30+b≡0, or 4 a+6+b≡0(mod 8).",
+        "For a+b=0 the pair(0,0) fails 8; for 18 the pair(9,9) fails 8.",
+        "For a+b=9 substitute b=9−a: 3 a+15≡0(mod 8), hence a≡3(mod 8). Only a=3,b=6 fits."
+      ],
+      "fastestValidMethod": "Use the digit-sum equation to eliminate b before applying the last-three-digit test.",
+      "optionReasons": [
+        "Counting multiples of 9 alone leaves extra candidates.",
+        "The divisibility tests together leave one pair, not two.",
+        "For a+b=9 substitute b=9−a: 3 a+15≡0(mod 8), hence a≡3(mod 8). Only a=3,b=6 fits.",
+        "6336 is an explicit witness."
+      ],
+      "commonTrap": "complete digit cases",
+      "teluguReasoning": "9 test ఒక్కటే సరిపోదు. a+b విలువను పెట్టి 8 condition లో ఒక variable మాత్రమే ఉంచితే అన్ని cases పూర్తిగా పరీక్షించవచ్చు.",
+      "changedCondition": "Replace 72 by 9: there are 12 numbers (1+10+1 digit pairs).",
+      "perOption": [
+        "Counting multiples of 9 alone leaves extra candidates.",
+        "The divisibility tests together leave one pair, not two.",
+        "For a+b=9 substitute b=9−a: 3 a+15≡0(mod 8), hence a≡3(mod 8). Only a=3,b=6 fits.",
+        "6336 is an explicit witness."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 2,
+    "ideas": [
+      "simultaneous divisibility",
+      "complete digit cases"
+    ],
+    "lessonAnchors": [
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: simultaneous divisibility, complete digit cases",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q23",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "N=2ᵃ3ᵇ, a≥2,b≥1, has 18 positive divisors and N/12 is a perfect square. Find the least N.",
+    "options": [
+      "972",
+      "288",
+      "144",
+      "768"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "τ(N)=(a+1)(b+1)=18. Allowed pairs are (a,b)=(2,5),(5,2),(8,1).",
+        "N/12 square requires a−2 and b−1 even: a even,b odd.",
+        "Survivors are(2,5),(8,1), giving 972 and 768. Choose 768."
+      ],
+      "fastestValidMethod": "Enumerate factor pairs of 18, then parity-filter exponents; numerical closeness of exponents does not guarantee minimality with fixed prime labels.",
+      "optionReasons": [
+        "This works but is larger than 768.",
+        "Its divisor count is 18 but N/12=24 is not square.",
+        "This has 15 divisors.",
+        "Survivors are(2,5),(8,1), giving 972 and 768. Choose 768."
+      ],
+      "commonTrap": "minimum comparison",
+      "teluguReasoning": "Divisors సంఖ్యతో exponent pairs వస్తాయి. N/12 square అంటే original N square కాదు; తీసేసిన exponents తర్వాత parity చూడాలి.",
+      "changedCondition": "If N/12 must be a cube, a≡2,b≡1(mod 3); only(8,1) survives, still 768.",
+      "perOption": [
+        "This works but is larger than 768.",
+        "Its divisor count is 18 but N/12=24 is not square.",
+        "This has 15 divisors.",
+        "Survivors are(2,5),(8,1), giving 972 and 768. Choose 768."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 5,
+    "ideas": [
+      "divisor inversion",
+      "quotient parity",
+      "minimum comparison"
+    ],
+    "lessonAnchors": [
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: divisor inversion, quotient parity, minimum comparison",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q24",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Positive a<b have gcd 12, lcm 1260 and a+b=456. Find b−a.",
+    "options": [
+      "24",
+      "312",
+      "432",
+      "384"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Put a=12 u,b=12 v; uv=105, gcd(u,v)=1 and u+v=38.",
+        "Coprime factor pairs are(1,105),(3,35),(5,21),(7,15).",
+        "Only(3,35) sums to 38. Thus a=36,b=420 and difference 384."
+      ],
+      "fastestValidMethod": "Use uv=lcm/gcd only after factoring out the common gcd.",
+      "optionReasons": [
+        "24 is not the requested difference: the actual pair is 36,420, whose difference is 384.",
+        "This is the sum from reduced pair(5,21), not the requested difference.",
+        "This would give a=12,b=444, whose lcm is not 1260.",
+        "Only(3,35) sums to 38. Thus a=36,b=420 and difference 384."
+      ],
+      "commonTrap": "coprime factor allocation",
+      "teluguReasoning": "a,b product ను నేరుగా105 అనుకోవద్దు. Common 12 బయటకు తీసిన u,v మాత్రమే coprime; వాటి sum 38.",
+      "changedCondition": "If a+b=312, the pair is 60,252 and difference 192.",
+      "perOption": [
+        "24 is not the requested difference: the actual pair is 36,420, whose difference is 384.",
+        "This is the sum from reduced pair(5,21), not the requested difference.",
+        "This would give a=12,b=444, whose lcm is not 1260.",
+        "Only(3,35) sums to 38. Thus a=36,b=420 and difference 384."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 6,
+    "ideas": [
+      "gcd normalisation",
+      "coprime factor allocation"
+    ],
+    "lessonAnchors": [
+      "ns-s06",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: gcd normalisation, coprime factor allocation",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q25",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "n! has exactly 9 decimal trailing zeros, v₃(n!)=19, and 4 divides n. Find n.",
+    "options": [
+      "40",
+      "42",
+      "45",
+      "44"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Exactly 9 zeros gives 40≤n≤44, since v₅(40!)=9 and v₅(45!)=10.",
+        "For n=40,41, v₃=13+4+1=18; for 42,43,44 it is 14+4+1=19.",
+        "Only 44 among 42,43,44 is divisible by 4."
+      ],
+      "fastestValidMethod": "Intersect monotone valuation intervals before applying the last simple divisibility filter.",
+      "optionReasons": [
+        "v₃(40!)=18, not 19.",
+        "This fails 4|n.",
+        "45! has 10 trailing zeros.",
+        "Only 44 among 42,43,44 is divisible by 4."
+      ],
+      "commonTrap": "exact interval intersection",
+      "teluguReasoning": "Exact zeros ఒక interval ఇస్తాయి. దానిలో మరో prime valuation మరియు4 condition వేర్వేరుగా filter చేయాలి.",
+      "changedCondition": "Without 4|n, all 42,43,44 work.",
+      "perOption": [
+        "v₃(40!)=18, not 19.",
+        "This fails 4|n.",
+        "45! has 10 trailing zeros.",
+        "Only 44 among 42,43,44 is divisible by 4."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 8,
+    "ideas": [
+      "Legendre valuation",
+      "exact interval intersection"
+    ],
+    "lessonAnchors": [
+      "ns-s08",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: Legendre valuation, exact interval intersection",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q26",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "What is the greatest power of 12 dividing C(72,24)?",
+    "options": [
+      "144",
+      "1",
+      "36",
+      "12"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "v₂(72!)=70, v₂(24!)=22, v₂(48!)=46, so v₂(C)=2.",
+        "v₃(72!)=34, v₃(24!)=10, v₃(48!)=22, so v₃(C)=2.",
+        "The exponent of 12 is min(⌊2/2⌋,2)=1, hence 12."
+      ],
+      "fastestValidMethod": "Subtract valuations of the three factorials before forming the composite-base minimum.",
+      "optionReasons": [
+        "This needs v₂≥4, but the binomial has v₂=2.",
+        "Both primes required for one factor 12 are present.",
+        "36 is not a power of 12.",
+        "The exponent of 12 is min(⌊2/2⌋,2)=1, hence 12."
+      ],
+      "commonTrap": "composite prime bottleneck",
+      "teluguReasoning": "Binomial లో numerator valuation మాత్రమే చూడకండి. రెండు denominator factorials తీసేయాలి. Base 12 లో2 రెండుసార్లు అవసరం.",
+      "changedCondition": "Greatest power of 6 dividing this binomial is 6²=36.",
+      "perOption": [
+        "This needs v₂≥4, but the binomial has v₂=2.",
+        "Both primes required for one factor 12 are present.",
+        "36 is not a power of 12.",
+        "The exponent of 12 is min(⌊2/2⌋,2)=1, hence 12."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 8,
+    "ideas": [
+      "binomial valuation",
+      "composite prime bottleneck"
+    ],
+    "lessonAnchors": [
+      "ns-s08",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: binomial valuation, composite prime bottleneck",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q27",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the last two digits of 7^(3²⁰)+3^(7²⁰).",
+    "options": [
+      "30",
+      "10",
+      "50",
+      "00"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "7 has order 4 modulo 100; 3²⁰≡1(mod 4), so the first residue is 7.",
+        "3 has period 20 modulo 100; 7²≡9,7⁴≡1(mod 20), hence 7²⁰≡1(mod 20).",
+        "The second residue is 3; the sum is 10."
+      ],
+      "fastestValidMethod": "The exponent towers are evaluated modulo the period of the OUTER base; first prove those periods by repeated squaring.",
+      "optionReasons": [
+        "Both exponents need their own reductions.",
+        "The second residue is 3; the sum is 10.",
+        "This uses an incorrect exponent position for the 3-cycle modulo 100.",
+        "The residues 7 and 3 sum to 10, not a multiple of 100."
+      ],
+      "commonTrap": "outer period selection",
+      "teluguReasoning": "బయటి base cycle length ఆధారంగా లోపలి power ను reduce చేయాలి. అన్ని powers కి ఒకే modulus వాడకండి. ఇక్కడ residues 7,3.",
+      "changedCondition": "Replace the inner exponent 20 by 21: 3²¹≡3(mod 4),7²¹≡7(mod 20); residues 43+87=130, last digits 30.",
+      "perOption": [
+        "Both exponents need their own reductions.",
+        "The second residue is 3; the sum is 10.",
+        "This uses an incorrect exponent position for the 3-cycle modulo 100.",
+        "The residues 7 and 3 sum to 10, not a multiple of 100."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 4,
+    "ideas": [
+      "nested power cycles",
+      "outer period selection"
+    ],
+    "lessonAnchors": [
+      "ns-s04",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: nested power cycles, outer period selection",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q28",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "N=2⁷3⁴5². Find the least divisor d of N such that d is a cube and N/d is a square.",
+    "options": [
+      "216",
+      "72",
+      "1",
+      "8"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Write d=2ˣ3ʸ5ᶻ with bounded nonnegative exponents.",
+        "Cube requires each exponent multiple 3; square quotient requires x odd,y,z even.",
+        "Smallest choices are x=3,y=z=0; d=8."
+      ],
+      "fastestValidMethod": "Solve parity and multiple-of 3 conditions separately for each prime, retaining exponent bounds.",
+      "optionReasons": [
+        "This works but is greater than 8.",
+        "72 is not a cube.",
+        "N itself has odd 2-exponent, so N/1 is not square.",
+        "Smallest choices are x=3,y=z=0; d=8."
+      ],
+      "commonTrap": "existence before minimum",
+      "teluguReasoning": "Cube condition d exponents మీద; square condition మిగిలిన exponents మీద. రెండింటిని కలిపి ప్రతి prime కి చిన్న permissible exponent తీసుకోండి.",
+      "changedCondition": "If N has 2-exponent 1 instead, no such d exists: required odd multiple 3 exceeds 1.",
+      "perOption": [
+        "This works but is greater than 8.",
+        "72 is not a cube.",
+        "N itself has odd 2-exponent, so N/1 is not square.",
+        "Smallest choices are x=3,y=z=0; d=8."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 9,
+    "ideas": [
+      "bounded exponent congruences",
+      "existence before minimum"
+    ],
+    "lessonAnchors": [
+      "ns-s09",
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: bounded exponent congruences, existence before minimum",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q29",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "For N=2⁵3⁴5², a divisor d is a square and N/d is a cube. Find d.",
+    "options": [
+      "900",
+      "8100",
+      "2025",
+      "32400"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "For each prime, d-exponent is even and congruent to the N-exponent modulo 3.",
+        "Within bounds: x∈[0,5] gives x=2; y∈[0,4] gives y=4; z∈[0,2] gives z=2.",
+        "Thus d=2²3⁴5²=8100, uniquely."
+      ],
+      "fastestValidMethod": "The exponent classes repeat modulo 6; an interval shorter than 6 has at most one candidate.",
+      "optionReasons": [
+        "N/900 has 2-exponent 3 and 3-exponent 2; it is not a cube.",
+        "Thus d=2²3⁴5²=8100, uniquely.",
+        "N/2025 retains 2-exponent 5, not a multiple 3.",
+        "32400 divides N, but N/32400=2 is not a cube."
+      ],
+      "commonTrap": "exponent range",
+      "teluguReasoning": "Square, cube రెండింటిని కలిపితే exponent కి modulo 6 class వస్తుంది. కానీ range check లేకుండా class నుంచి పెద్ద exponent తీసుకోకండి.",
+      "changedCondition": "If the 2-exponent of N is 11, allowed x=2 or 8; there are two such divisors.",
+      "perOption": [
+        "N/900 has 2-exponent 3 and 3-exponent 2; it is not a cube.",
+        "Thus d=2²3⁴5²=8100, uniquely.",
+        "N/2025 retains 2-exponent 5, not a multiple 3.",
+        "32400 divides N, but N/32400=2 is not a cube."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 7,
+    "ideas": [
+      "restricted divisor counting",
+      "exponent range"
+    ],
+    "lessonAnchors": [
+      "ns-s07",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: restricted divisor counting, exponent range",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q30",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "S=1!+2!+⋯+100!. Does a positive perfect square m exist with 72|(S+m)?",
+    "options": [
+      "9",
+      "No such square",
+      "63",
+      "225"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "For k≥6,72|k!; sum the first five terms:1+2+6+24+120=153≡9(mod 72).",
+        "Thus m≡63(mod 72), hence m≡7(mod 8).",
+        "Squares modulo 8 are 0,1,4; impossibility follows."
+      ],
+      "fastestValidMethod": "A necessary small-modulus obstruction can end a large factorial problem without constructing m.",
+      "optionReasons": [
+        "S+9≡18(mod 72), not 0.",
+        "Squares modulo 8 are 0,1,4; impossibility follows.",
+        "63 has the required residue but is not square.",
+        "225≡9(mod 72), not 63."
+      ],
+      "commonTrap": "quadratic residue obstruction",
+      "teluguReasoning": "మొత్తం factorials లెక్కించనవసరం లేదు. 6! నుంచి residue 0. Square కావాలంటే mod 8 లో సాధ్యమైన residues తో ముందే పరీక్షించండి.",
+      "changedCondition": "For S+m divisible by 8, m≡7(mod 8) is still impossible.",
+      "perOption": [
+        "S+9≡18(mod 72), not 0.",
+        "Squares modulo 8 are 0,1,4; impossibility follows.",
+        "63 has the required residue but is not square.",
+        "225≡9(mod 72), not 63."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 8,
+    "ideas": [
+      "factorial cutoff",
+      "quadratic residue obstruction"
+    ],
+    "lessonAnchors": [
+      "ns-s08",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: factorial cutoff, quadratic residue obstruction",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q31",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Count integers 1≤n≤1000 divisible by 6 or 10, not divisible by 15, and coprime to 7.",
+    "options": [
+      "143",
+      "200",
+      "195",
+      "171"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "The first union has 166+100−33=233 members. Multiples of 15 inside it are exactly multiples of 30:33. Remaining 200.",
+        "Multiples of 7 inside that remaining set correspond to n=7 t,1≤t≤142, with t divisible by 6 or 10 but not 15.",
+        "That count is 23+14−4−4=29. Therefore 200−29=171."
+      ],
+      "fastestValidMethod": "Work with sets and their intersections; because 7 is coprime to 6,10,15, the same rule transfers to t.",
+      "optionReasons": [
+        "This subtracts too many intersections.",
+        "This omits the coprime-to 7 filter.",
+        "This removes multiples of 15 only once from an incorrect union.",
+        "That count is 23+14−4−4=29. Therefore 200−29=171."
+      ],
+      "commonTrap": "scaled complement",
+      "teluguReasoning": "OR లో overlap ఒక్కసారి తీసేయాలి. 15 multiples అన్నీ union లో ఉండవు; ఇక్కడ30 multiples మాత్రమే ఉంటాయి. తర్వాత7 filter ను reduced range లో వేయండి.",
+      "changedCondition": "Without the 7 condition the answer is 200.",
+      "perOption": [
+        "This subtracts too many intersections.",
+        "This omits the coprime-to 7 filter.",
+        "This removes multiples of 15 only once from an incorrect union.",
+        "That count is 23+14−4−4=29. Therefore 200−29=171."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 12,
+    "ideas": [
+      "inclusion exclusion",
+      "scaled complement"
+    ],
+    "lessonAnchors": [
+      "ns-s12",
+      "ns-s01",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: inclusion exclusion, scaled complement",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q32",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "S=Σₖ₌₁⁹⁹1/[k(k+1)] and T=Σₖ₌₁⁴⁹1/[(2 k−1)(2 k+1)]. How many positive divisors does 1/(S−2 T) have?",
+    "options": [
+      "9900",
+      "27",
+      "54",
+      "36"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "1/[k(k+1)]=1/k−1/(k+1), so S=99/100.",
+        "1/[(2 k−1)(2 k+1)]=(1/2)(1/(2 k−1)−1/(2 k+1)); hence T=49/99.",
+        "S−2 T=99/100−98/99=1/9900.",
+        "9900=2²3²5²11, so τ=3·3·3·2=54."
+      ],
+      "fastestValidMethod": "Telescope before adding fractions; the factor 1/2 is essential in the odd-denominator decomposition.",
+      "optionReasons": [
+        "This is the number whose divisors are counted, not their count.",
+        "This drops the prime 11.",
+        "9900=2²3²5²11, so τ=3·3·3·2=54.",
+        "9900 has exponent pattern 2,2,2,1, not the pattern giving 36."
+      ],
+      "commonTrap": "divisor count",
+      "teluguReasoning": "Fraction sum ని term by term calculate చేయవద్దు. Difference రూపంలో రాస్తే మధ్య terms cancel అవుతాయి. చివర్లో reciprocal తీసుకున్నాకే divisor formula వాడాలి.",
+      "changedCondition": "If only τ(1/(1−S)) is asked,1/(1−S)=100 and τ=9.",
+      "perOption": [
+        "This is the number whose divisors are counted, not their count.",
+        "This drops the prime 11.",
+        "9900=2²3²5²11, so τ=3·3·3·2=54.",
+        "9900 has exponent pattern 2,2,2,1, not the pattern giving 36."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 10,
+    "ideas": [
+      "telescoping",
+      "exact fraction subtraction",
+      "divisor count"
+    ],
+    "lessonAnchors": [
+      "ns-s10",
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: telescoping, exact fraction subtraction, divisor count",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q33",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "N=⌊√(100²+200)⌋. Count integers 1≤k≤N with Nᵏ−(N−1)ᵏ≡99(mod 100) and gcd(k,N−1)=1.",
+    "options": [
+      "31",
+      "34",
+      "50",
+      "30"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "100²≤10200<101² gives N=100.",
+        "For k≥1, Nᵏ−(N−1)ᵏ≡−(−1)ᵏ(mod 100). It is 99 iff k is even.",
+        "Put k=2 t with 1≤t≤50. Since 99=9·11 and gcd(2,99)=1, require 3∤t and 11∤t.",
+        "Count 50−⌊50/3⌋−⌊50/11⌋+⌊50/33⌋=50−16−4+1=31."
+      ],
+      "fastestValidMethod": "After the square bound, reduce the entire power expression to exponent parity. Then count the coprime parameter by inclusion/exclusion; do not expand any powers.",
+      "optionReasons": [
+        "Count 50−⌊50/3⌋−⌊50/11⌋+⌊50/33⌋=50−16−4+1=31.",
+        "This removes only multiples of 3 from the 50 even candidates, ignoring 11.",
+        "This counts all even k, ignoring coprimality to 99.",
+        "The overlap k=66 must be restored after removing multiples of 3 and 11."
+      ],
+      "commonTrap": "inclusion exclusion",
+      "teluguReasoning": "ముందుగా floor root ని exact consecutive squares తో fix చేయాలి. Powers లో100 base term zero,99 base term ±1 అవుతుంది కాబట్టి k even కావాలి. కానీ50 even values అన్నీ answers కావు: k కి99 తో common factor ఉండకూడదు. k=2 t చేసి3,11 multiples తీసేసి overlap మళ్లీ కలపాలి.",
+      "changedCondition": "If 1≤k≤2 N, there are 100−33−9+3=61 eligible values.",
+      "perOption": [
+        "Count 50−⌊50/3⌋−⌊50/11⌋+⌊50/33⌋=50−16−4+1=31.",
+        "This removes only multiples of 3 from the 50 even candidates, ignoring 11.",
+        "This counts all even k, ignoring coprimality to 99.",
+        "The overlap k=66 must be restored after removing multiples of 3 and 11."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 12,
+    "ideas": [
+      "integer square bound",
+      "power parity",
+      "gcd scaling",
+      "inclusion exclusion"
+    ],
+    "lessonAnchors": [
+      "ns-s12",
+      "ns-s09",
+      "ns-s04",
+      "ns-s06"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: integer square bound, power parity, gcd scaling, inclusion exclusion",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q34",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many positive n≤300 satisfy 4|n and gcd(n,n+18)=6?",
+    "options": [
+      "25",
+      "50",
+      "16",
+      "17"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "gcd(n,n+18)=gcd(n,18)=6, so n=6 k with 3∤k.",
+        "4|6 k requires k even: k=2 t, n=12 t. Thus 1≤t≤25 and 3∤t.",
+        "Count 25−⌊25/3⌋=17."
+      ],
+      "fastestValidMethod": "Use gcd(a,a+c)=gcd(a,c) first, then combine divisibility requirements.",
+      "optionReasons": [
+        "This ignores the exact gcd condition.",
+        "This counts multiples of 6 without imposing 4|n.",
+        "This incorrectly discards one valid endpoint or counts multiples of 3 wrongly.",
+        "Count 25−⌊25/3⌋=17."
+      ],
+      "commonTrap": "exact gcd exclusion",
+      "teluguReasoning": "GCD exactly 6 అంటే6 multiple అయితే చాలు కాదు; మరో3 factor రాకూడదు. n=12 t చేసిన తర్వాత t లో3 ఉండకూడదు.",
+      "changedCondition": "With n≤288, count 24−8=16.",
+      "perOption": [
+        "This ignores the exact gcd condition.",
+        "This counts multiples of 6 without imposing 4|n.",
+        "This incorrectly discards one valid endpoint or counts multiples of 3 wrongly.",
+        "Count 25−⌊25/3⌋=17."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 6,
+    "ideas": [
+      "gcd Euclidean reduction",
+      "exact gcd exclusion"
+    ],
+    "lessonAnchors": [
+      "ns-s06",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: gcd Euclidean reduction, exact gcd exclusion",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q35",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "p and p²+2 are prime. Count positive integers k≤500 satisfying pᵏ≡1(mod 13) and gcd(k,30)=3.",
+    "options": [
+      "66",
+      "83",
+      "133",
+      "166"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "If p≠3 is prime, p²+2 is a multiple of 3 greater than 3, impossible. Thus p=3 and p²+2=11.",
+        "Modulo 13,3¹=3,3²=9,3³≡1; exact order is 3. Therefore k=3 t.",
+        "gcd(3 t,30)=3 gcd(t,10), so require t coprime to 10,1≤t≤166.",
+        "There are 83 odd t. Odd multiples of 5 are 5,15,…,165:17. Thus 83−17=66."
+      ],
+      "fastestValidMethod": "The prime obstruction determines p before any power calculation. Exact order then turns k into a bounded parameter; exact gcd becomes two exclusions.",
+      "optionReasons": [
+        "There are 83 odd t. Odd multiples of 5 are 5,15,…,165:17. Thus 83−17=66.",
+        "This removes even reduced parameters but not multiples of 5.",
+        "This removes multiples of 5 from 166 parameters but not even ones.",
+        "This counts all multiples of 3, ignoring the exact gcd."
+      ],
+      "commonTrap": "bounded coprime count",
+      "teluguReasoning": "p prime అని ఇచ్చినప్పుడే mod 3 obstruction చూడాలి; exceptional p=3 ని తప్పించకండి. తర్వాత power condition k ని3 multiple చేస్తుంది. GCD exactly 3 అంటే k=3 t లో t even కాకూడదు,5 multiple కాకూడదు. ఈ రెండు exclusions తర్వాతే count చెప్పాలి.",
+      "changedCondition": "If k≤300, t≤100 and 40 parameters are coprime to 10.",
+      "perOption": [
+        "There are 83 odd t. Odd multiples of 5 are 5,15,…,165:17. Thus 83−17=66.",
+        "This removes even reduced parameters but not multiples of 5.",
+        "This removes multiples of 5 from 166 parameters but not even ones.",
+        "This counts all multiples of 3, ignoring the exact gcd."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 1,
+    "ideas": [
+      "prime obstruction",
+      "exact power order",
+      "gcd normalisation",
+      "bounded coprime count"
+    ],
+    "lessonAnchors": [
+      "ns-s01",
+      "ns-s04",
+      "ns-s06",
+      "ns-s12"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: prime obstruction, exact power order, gcd normalisation, bounded coprime count",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q36",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "A three-digit number has three distinct digits. Reversing its digits increases it by 297. It is divisible by 36. Find it.",
+    "options": [
+      "144",
+      "288",
+      "693",
+      "396"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "For N=100 a+10 b+c, reverse−N=99(c−a)=297, so c=a+3,1≤a≤6.",
+        "Divisibility by 4 requires 10 b+c divisible by 4, so c even: a=1,3,5.",
+        "Divisibility by 9 requires 2 a+b+3 multiple 9. For a=1, b=4 gives 144 but repeats digits.",
+        "For a=3, b=0 or 9:306 fails 4,396 works. For a=5, b=5 gives 558, which fails 4 and distinctness."
+      ],
+      "fastestValidMethod": "Use the reversal equation first, then divisibility by 4 and 9; never infer 36 from either alone.",
+      "optionReasons": [
+        "This violates distinct digits.",
+        "Its reversal difference is 594, not 297.",
+        "Reversal decreases this number, and it fails 4.",
+        "For a=3, b=0 or 9:306 fails 4,396 works. For a=5, b=5 gives 558, which fails 4 and distinctness."
+      ],
+      "commonTrap": "distinctness",
+      "teluguReasoning": "Reverse difference వల్ల middle digit cancel అవుతుంది. Distinct condition ను చివర్లో మర్చిపోతే144 కూడా answer లాగా కనిపిస్తుంది.",
+      "changedCondition": "If distinctness is removed, both 144 and 396 work.",
+      "perOption": [
+        "This violates distinct digits.",
+        "Its reversal difference is 594, not 297.",
+        "Reversal decreases this number, and it fails 4.",
+        "For a=3, b=0 or 9:306 fails 4,396 works. For a=5, b=5 gives 558, which fails 4 and distinctness."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 11,
+    "ideas": [
+      "digit reversal",
+      "divisibility intersection",
+      "distinctness"
+    ],
+    "lessonAnchors": [
+      "ns-s11",
+      "ns-s02",
+      "ns-s05",
+      "ns-s06",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: digit reversal, divisibility intersection, distinctness",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q37",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many divisors of 3600 are multiples of 12 but not multiples of 18?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "18"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "3600=2⁴3²5². A divisor 2ˣ3ʸ5ᶻ is multiple 12 if x≥2,y≥1.",
+        "There are 3·2·3=18 such divisors. Those also multiple 18 need y=2; count 3·1·3=9.",
+        "Required 18−9=9."
+      ],
+      "fastestValidMethod": "After requiring 12, the only way to avoid 18 is y=1; directly count 3·1·3.",
+      "optionReasons": [
+        "This applies the wrong bound to the 3-exponent.",
+        "Required 18−9=9.",
+        "This omits a restriction or uses an incorrect exponent count.",
+        "This counts all multiples of 12 among divisors."
+      ],
+      "commonTrap": "set difference",
+      "teluguReasoning": "Divisor problem లో integer multiples లెక్క కాదు; allowed exponents లెక్క. 12 condition తర్వాత18 ని తప్పించాలంటే3 exponent exactly 1.",
+      "changedCondition": "Multiples of 18 but not 12: x=1,y=2,z=0,1,2, giving 3.",
+      "perOption": [
+        "This applies the wrong bound to the 3-exponent.",
+        "Required 18−9=9.",
+        "This omits a restriction or uses an incorrect exponent count.",
+        "This counts all multiples of 12 among divisors."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 7,
+    "ideas": [
+      "restricted exponent intervals",
+      "set difference"
+    ],
+    "lessonAnchors": [
+      "ns-s07",
+      "ns-s05"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: restricted exponent intervals, set difference",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q38",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Count n in 1..500 with n≡4(mod 6), n≡1(mod 5), and 7∤n.",
+    "options": [
+      "17",
+      "14",
+      "16",
+      "15"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Put n=4+6 t. Mod 5 gives t≡2, hence n=16+30 u.",
+        "For 1≤n≤500, u=0..16:17 terms.",
+        "Modulo 7:2+2 u≡0, so u≡6(mod 7), giving u=6,13. Subtract 2 to get 15."
+      ],
+      "fastestValidMethod": "Count parameter values, not raw integers; derive the excluded parameter residue.",
+      "optionReasons": [
+        "This counts the progression before removing multiples of 7.",
+        "Only two, not three, progression terms are divisible by 7.",
+        "Both 196 and 406 must be removed.",
+        "Modulo 7:2+2 u≡0, so u≡6(mod 7), giving u=6,13. Subtract 2 to get 15."
+      ],
+      "commonTrap": "parameter exclusion",
+      "teluguReasoning": "CRT తర్వాత వచ్చిన u range ను కచ్చితంగా రాయండి. 7 multiples count చేయడానికి u మీద కొత్త congruence పెట్టాలి.",
+      "changedCondition": "At upper bound 400, u=0..12 gives 13−1=12.",
+      "perOption": [
+        "This counts the progression before removing multiples of 7.",
+        "Only two, not three, progression terms are divisible by 7.",
+        "Both 196 and 406 must be removed.",
+        "Modulo 7:2+2 u≡0, so u≡6(mod 7), giving u=6,13. Subtract 2 to get 15."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 3,
+    "ideas": [
+      "CRT progression",
+      "parameter exclusion"
+    ],
+    "lessonAnchors": [
+      "ns-s03",
+      "ns-s02"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: CRT progression, parameter exclusion",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q39",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least k>100 with 12ᵏ≡1(mod 35) and k≡1(mod 5).",
+    "options": [
+      "96",
+      "120",
+      "108",
+      "156"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Modulo 5,12 has order 4; modulo 7 it has order 6 (5³≡−1,5⁶≡1).",
+        "Thus k must be divisible by lcm(4,6)=12. Write k=12 t.",
+        "12 t≡1(mod 5) gives t≡3(mod 5), so k=36+60 u. First above 100 is 156."
+      ],
+      "fastestValidMethod": "Prove each order, not merely that a proposed period works; otherwise necessity is missing.",
+      "optionReasons": [
+        "This meets the congruences but fails k>100.",
+        "This gives k≡0(mod 5).",
+        "This gives k≡3(mod 5).",
+        "12 t≡1(mod 5) gives t≡3(mod 5), so k=36+60 u. First above 100 is 156."
+      ],
+      "commonTrap": "strict bound",
+      "teluguReasoning": "Power 1 రావడానికి period divisor అనుకోవడం ముందు exact order చూపాలి. చివరి bound వల్ల96 ను తీసేయాలి.",
+      "changedCondition": "For k>50 the least is 96.",
+      "perOption": [
+        "This meets the congruences but fails k>100.",
+        "This gives k≡0(mod 5).",
+        "This gives k≡3(mod 5).",
+        "12 t≡1(mod 5) gives t≡3(mod 5), so k=36+60 u. First above 100 is 156."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 4,
+    "ideas": [
+      "multiplicative order",
+      "CRT on exponent",
+      "strict bound"
+    ],
+    "lessonAnchors": [
+      "ns-s04",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: multiplicative order, CRT on exponent, strict bound",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q40",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "A and B are distinct digits, A≠0,A+B=9. N=ABAB and gcd(N,2020)=404. For the greatest such N, find τ(N).",
+    "options": [
+      "16",
+      "18",
+      "12",
+      "24"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "N=101 u with u=10 A+B=9(A+1). Since 2020=101·20, gcd(u,20)=4.",
+        "Among u=18,27,36,45,54,63,72,81,90, only 36 and 72 qualify.",
+        "Greatest N=7272=2³3²101; τ=4·3·2=24."
+      ],
+      "fastestValidMethod": "Factor the common 101 out of the gcd before testing the short two-digit list.",
+      "optionReasons": [
+        "7272 has exponents 3,2,1, whose incremented product is 24.",
+        "This is the divisor count of the smaller valid number 3636.",
+        "This omits the factor 101 from 7272.",
+        "Greatest N=7272=2³3²101; τ=4·3·2=24."
+      ],
+      "commonTrap": "greatest before divisor count",
+      "teluguReasoning": "ABAB ను AB ×101 గా రాస్తే పెద్ద GCD చిన్న20 తో మారుతుంది. Greatest number అడిగారు కాబట్టి36 కాక72 block ఎంచుకోండి.",
+      "changedCondition": "If least such N is requested,3636 has 18 divisors.",
+      "perOption": [
+        "7272 has exponents 3,2,1, whose incremented product is 24.",
+        "This is the divisor count of the smaller valid number 3636.",
+        "This omits the factor 101 from 7272.",
+        "Greatest N=7272=2³3²101; τ=4·3·2=24."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 11,
+    "ideas": [
+      "repeated digit block",
+      "gcd scaling",
+      "greatest before divisor count"
+    ],
+    "lessonAnchors": [
+      "ns-s11",
+      "ns-s02",
+      "ns-s05",
+      "ns-s06",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: repeated digit block, gcd scaling, greatest before divisor count",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q41",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "L=lcm(1,2,…,12). Find the least divisor d of L with 18|d and L/d a perfect square.",
+    "options": [
+      "18",
+      "6930",
+      "27720",
+      "13860"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "L=2³3²5·7·11. The divisor exponents must have the same parity as these exponents.",
+        "18|d forces 2-exponent≥1 and 3-exponent≥2. Minimum exponents are 1,2,1,1,1.",
+        "d=2·9·5·7·11=6930; L/d=4."
+      ],
+      "fastestValidMethod": "Retain the forced 3² even though square-quotient parity alone would permit exponent 0.",
+      "optionReasons": [
+        "The quotient 1540 is not square.",
+        "d=2·9·5·7·11=6930; L/d=4.",
+        "This works but is not least.",
+        "The quotient 2 is not square."
+      ],
+      "commonTrap": "parity with lower bounds",
+      "teluguReasoning": "Square quotient కోసం parity తీసుకున్న తర్వాత18 divisibility lower bounds కూడా పెట్టాలి. ఒక్క condition తో minimum తీసుకోకండి.",
+      "changedCondition": "Without 18|d, least d=2·5·7·11=770.",
+      "perOption": [
+        "The quotient 1540 is not square.",
+        "d=2·9·5·7·11=6930; L/d=4.",
+        "This works but is not least.",
+        "The quotient 2 is not square."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 9,
+    "ideas": [
+      "LCM prime maxima",
+      "parity with lower bounds"
+    ],
+    "lessonAnchors": [
+      "ns-s09",
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "OPENSTAX-EXP"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: LCM prime maxima, parity with lower bounds",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q42",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many positive integers n satisfy⌊n/6⌋+⌊n/10⌋=24 and gcd(n,30)=1?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "4"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "The floor sum is nondecreasing. At 89 it is 14+8=22; at 90 it is 15+9=24.",
+        "It stays 24 through 93; at 94 it is 15+9=24 too, and 95 is 15+9=24; at 96 it becomes 16+9=25.",
+        "So solutions are 90..95. Coprimality removes 90,92,93,94,95; only 91 remains."
+      ],
+      "fastestValidMethod": "Bracket the jumps of the floor sum; then apply the gcd filter.",
+      "optionReasons": [
+        "Only 91 among 90..93 is coprime to 30.",
+        "91 is a valid witness.",
+        "So solutions are 90..95. Coprimality removes 90,92,93,94,95; only 91 remains.",
+        "The floor equation has six solutions 90..95; five fail the gcd test."
+      ],
+      "commonTrap": "coprimality filter",
+      "teluguReasoning": "Floor sum monotone అయినా ప్రతి integer దగ్గర పెరగదు. Plateau మొత్తం90..95 చూడాలి; ఆ తర్వాత మాత్రమే gcd test.",
+      "changedCondition": "Without the gcd condition there are 6 solutions,90 through 95.",
+      "perOption": [
+        "Only 91 among 90..93 is coprime to 30.",
+        "91 is a valid witness.",
+        "So solutions are 90..95. Coprimality removes 90,92,93,94,95; only 91 remains.",
+        "The floor equation has six solutions 90..95; five fail the gcd test."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 12,
+    "ideas": [
+      "floor plateau",
+      "coprimality filter"
+    ],
+    "lessonAnchors": [
+      "ns-s12",
+      "ns-s01",
+      "ns-s03"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: floor plateau, coprimality filter",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q43",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Count even positive n≤1000 with gcd(n²+n+1,n+2)=3 and gcd(n,35)=1.",
+    "options": [
+      "143",
+      "114",
+      "133",
+      "109"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Reducing the polynomial modulo n+2 gives 3, so gcd equals 3 iff n≡1(mod 3). Evenness gives n≡4(mod 6).",
+        "From 4 to 1000 inclusive there are 167 terms. Multiples of 5 in this progression are 10+30 t, t=0..33:34.",
+        "Multiples of 7 are 28+42 t, t=0..23:24. Multiples of 35 are 70+210 t,t=0..4:5.",
+        "Inclusion/exclusion gives 167−34−24+5=114."
+      ],
+      "fastestValidMethod": "Reduce the polynomial gcd first. Count three short arithmetic progressions for the prime exclusions and their overlap; keep the inclusive endpoints.",
+      "optionReasons": [
+        "This ignores multiples of 5.",
+        "Inclusion/exclusion gives 167−34−24+5=114.",
+        "This ignores multiples of 7.",
+        "This subtracts both exclusions but fails to restore their five common terms."
+      ],
+      "commonTrap": "inclusive endpoints",
+      "teluguReasoning": "Polynomial gcd ని n+2 modulo లో చిన్న3 గా మార్చితే అసలు pattern బయటపడుతుంది. Even condition కలిపితే n=4 mod 6. ఇప్పుడు35 తో coprime అంటే5,7 రెండింటి multiples తీసేయాలి. 35 multiples రెండు సార్లు తీసేసినందుకు వాటిని ఒకసారి తిరిగి కలపాలి.",
+      "changedCondition": "With n≤100, the same calculation is 17−4−2+1=12.",
+      "perOption": [
+        "This ignores multiples of 5.",
+        "Inclusion/exclusion gives 167−34−24+5=114.",
+        "This ignores multiples of 7.",
+        "This subtracts both exclusions but fails to restore their five common terms."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 6,
+    "ideas": [
+      "polynomial gcd remainder",
+      "CRT exclusions",
+      "inclusion exclusion",
+      "inclusive endpoints"
+    ],
+    "lessonAnchors": [
+      "ns-s06",
+      "ns-s03",
+      "ns-s12"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS",
+      "MIT-GCD"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: polynomial gcd remainder, CRT exclusions, inclusion exclusion, inclusive endpoints",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q44",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least positive N with 432|N²,2000|N³ and N≡7(mod 11).",
+    "options": [
+      "1440",
+      "720",
+      "1800",
+      "360"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "432=2⁴3³ requires v₂(N)≥2,v₃(N)≥2.",
+        "2000=2⁴5³ requires v₂(N)≥2,v₅(N)≥1. Thus N is a multiple of 180.",
+        "Write N=180 t. Mod 11 gives 4 t≡7; inverse of 4 is 3, so t≡10. Least t=10, N=1800."
+      ],
+      "fastestValidMethod": "Convert power divisibility to ceiling bounds on prime exponents before solving the residue condition.",
+      "optionReasons": [
+        "This has residue 10 modulo 11.",
+        "This has residue 5 modulo 11.",
+        "Write N=180 t. Mod 11 gives 4 t≡7; inverse of 4 is 3, so t≡10. Least t=10, N=1800.",
+        "This has residue 8 modulo 11."
+      ],
+      "commonTrap": "modular inverse",
+      "teluguReasoning": "N² మీద condition ని N మీదకు మార్చేటప్పుడు exponent ని ceiling division చేయాలి. Common multiple 180 వచ్చినా final remainder ఇంకా పరీక్షించాలి.",
+      "changedCondition": "If residue is 4 modulo 11, the least is 180.",
+      "perOption": [
+        "This has residue 10 modulo 11.",
+        "This has residue 5 modulo 11.",
+        "Write N=180 t. Mod 11 gives 4 t≡7; inverse of 4 is 3, so t≡10. Least t=10, N=1800.",
+        "This has residue 8 modulo 11."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 5,
+    "ideas": [
+      "valuation ceiling",
+      "modular inverse"
+    ],
+    "lessonAnchors": [
+      "ns-s05",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: valuation ceiling, modular inverse",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q45",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many four-digit numbers formed from four distinct digits chosen from{0,1,2,3,4} are divisible by 12?",
+    "options": [
+      "24",
+      "8",
+      "12",
+      "16"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L4",
+    "explanation": {
+      "generalSteps": [
+        "Divisibility by 3 requires omitted digit≡1(mod 3), so omit 1 or 4.",
+        "For subset{0,1,2,3}, valid endings are 12,20,32. They allow 1,2,1 prefixes respectively:4.",
+        "For subset{0,2,3,4}, endings 04,20,24,32,40 allow 2,2,1,1,2 prefixes:8.",
+        "Total 4+8=12; in every count leading digit is nonzero."
+      ],
+      "fastestValidMethod": "Choose the digit subset via the sum first; then count endings divisible by 4 and valid remaining prefixes.",
+      "optionReasons": [
+        "This fails to apply all digit-sum and last-two-digit restrictions.",
+        "8 counts only subset{0,2,3,4}; subset{0,1,2,3} contributes another 4, making 12.",
+        "Total 4+8=12; in every count leading digit is nonzero.",
+        "Leading-zero arrangements must be removed."
+      ],
+      "commonTrap": "leading zero",
+      "teluguReasoning": "మొదట ఏ digit omit చేయాలో3 test నిర్ణయిస్తుంది. తర్వాత ending fixes చేస్తే prefix లో zero మొదట రాకూడదనే condition సులభం.",
+      "changedCondition": "If leading zero were allowed as a four-position string, the total would be 16.",
+      "perOption": [
+        "This fails to apply all digit-sum and last-two-digit restrictions.",
+        "8 counts only subset{0,2,3,4}; subset{0,1,2,3} contributes another 4, making 12.",
+        "Total 4+8=12; in every count leading digit is nonzero.",
+        "Leading-zero arrangements must be removed."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 11,
+    "ideas": [
+      "subset digit sum",
+      "suffix counting",
+      "leading zero"
+    ],
+    "lessonAnchors": [
+      "ns-s11",
+      "ns-s02",
+      "ns-s05",
+      "ns-s06",
+      "ns-s07"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: subset digit sum, suffix counting, leading zero",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q46",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least N with residues 3,5,7 on division by 7,9,11 respectively, such that N+4 is a square with exactly 45 positive divisors.",
+    "options": [
+      "5928957",
+      "480245",
+      "480249",
+      "8315961"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "M=N+4 is divisible by 693=3²·7·11. Since M is square, all three prime exponents are even and at least 2.",
+        "The divisor count 45 forces incremented exponents 5,3,3: any fourth prime would give at least 3⁴=81 divisors.",
+        "Thus the exponents are 4,2,2. Assign exponent 4 to smallest prime 3 to minimise M.",
+        "M=3⁴7²11²=480249; N=480245."
+      ],
+      "fastestValidMethod": "Use divisor-count factorisation to prove the candidate patterns complete before minimising.",
+      "optionReasons": [
+        "5928957+4=5928961 lies strictly between 2434² and 2435²; it is not square.",
+        "M=3⁴7²11²=480249; N=480245.",
+        "This is N+4, not N.",
+        "8315961+4=8315965 lies strictly between 2883² and 2884²; it is not square."
+      ],
+      "commonTrap": "minimum assignment",
+      "teluguReasoning": "మూడు primes తప్పనిసరి; square వల్ల exponents even. 45 divisor count వాటిని4,2,2 గా నిర్ణయిస్తుంది. Extra exponent చిన్న prime కి ఇస్తే value తక్కువ.",
+      "changedCondition": "If M has 27 divisors instead, all three exponents are 2: N=53357.",
+      "perOption": [
+        "5928957+4=5928961 lies strictly between 2434² and 2435²; it is not square.",
+        "M=3⁴7²11²=480249; N=480245.",
+        "This is N+4, not N.",
+        "8315961+4=8315965 lies strictly between 2883² and 2884²; it is not square."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 13,
+    "ideas": [
+      "common offset",
+      "square exponents",
+      "inverse divisor count",
+      "minimum assignment"
+    ],
+    "lessonAnchors": [
+      "ns-s02",
+      "ns-s05",
+      "ns-s07",
+      "ns-s09",
+      "ns-s13"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: common offset, square exponents, inverse divisor count, minimum assignment",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q47",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "gcd(a,b)=18,lcm(a,b)=25200,a<b, and a+b≡5(mod 13). Find the least possible a+b.",
+    "options": [
+      "1458",
+      "3726",
+      "25218",
+      "3294"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Put a=18 u,b=18 v. Then uv=1400=8·25·7 and gcd(u,v)=1.",
+        "Prime-power blocks cannot split: unordered pairs are(1,1400),(7,200),(8,175),(25,56).",
+        "Since 18≡5(mod 13), the sum condition is u+v≡1(mod 13).",
+        "Their sums are 1401,207,183,81; only 183 qualifies. Original sum 18·183=3294."
+      ],
+      "fastestValidMethod": "There are 2³/2=4 unordered coprime allocations; listing arbitrary factor pairs wastes time and includes invalid gcds.",
+      "optionReasons": [
+        "Its reduced sum 81 fails the required congruence.",
+        "Its reduced sum 207 fails the required congruence.",
+        "Its reduced sum 1401 fails the required congruence.",
+        "Their sums are 1401,207,183,81; only 183 qualifies. Original sum 18·183=3294."
+      ],
+      "commonTrap": "minimum selection",
+      "teluguReasoning": "Prime power block ను రెండు sides కి పంచితే coprime condition పోతుంది. నాలుగు complete pairs మీదే remainder test పెట్టండి.",
+      "changedCondition": "Without the sum congruence, the least sum is 18(25+56)=1458.",
+      "perOption": [
+        "Its reduced sum 81 fails the required congruence.",
+        "Its reduced sum 207 fails the required congruence.",
+        "Its reduced sum 1401 fails the required congruence.",
+        "Their sums are 1401,207,183,81; only 183 qualifies. Original sum 18·183=3294."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 13,
+    "ideas": [
+      "coprime block allocation",
+      "sum congruence",
+      "minimum selection"
+    ],
+    "lessonAnchors": [
+      "ns-s06",
+      "ns-s03",
+      "ns-s13"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: coprime block allocation, sum congruence, minimum selection",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q48",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "n! has exactly 6 decimal trailing zeros. C(n,5) is divisible by 9 but not 27. Find n.",
+    "options": [
+      "28",
+      "25",
+      "29",
+      "27"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Exactly 6 decimal zeros gives 25≤n≤29.",
+        "Compute v₃(C(n,5))=v₃(n!)−v₃(5!)−v₃((n−5)!).",
+        "For n=25,26,27,28,29 the values are 1,0,3,3,2 respectively.",
+        "Divisible by 9 but not 27 means valuation exactly 2; only 29."
+      ],
+      "fastestValidMethod": "Use the five consecutive numerator factors divided by 120 to get the same valuations quickly.",
+      "optionReasons": [
+        "v₃(C(28,5))=3, so it fails not 27.",
+        "v₃(C(25,5))=1, insufficient for 9.",
+        "Divisible by 9 but not 27 means valuation exactly 2; only 29.",
+        "v₃(C(27,5))=3, so 27 also divides it."
+      ],
+      "commonTrap": "exact exponent",
+      "teluguReasoning": "9 divides,27 does not అంటే exponent exactly 2. At least 2 అని మాత్రమే తీసుకుంటే27,28 పొరపాటుగా వస్తాయి.",
+      "changedCondition": "If divisible by 27 is required instead, both 27 and 28 qualify.",
+      "perOption": [
+        "v₃(C(28,5))=3, so it fails not 27.",
+        "v₃(C(25,5))=1, insufficient for 9.",
+        "Divisible by 9 but not 27 means valuation exactly 2; only 29.",
+        "v₃(C(27,5))=3, so 27 also divides it."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 13,
+    "ideas": [
+      "exact factorial interval",
+      "binomial valuation",
+      "exact exponent"
+    ],
+    "lessonAnchors": [
+      "ns-s08",
+      "ns-s05",
+      "ns-s13"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: exact factorial interval, binomial valuation, exact exponent",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q49",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Using each digit 0,1,2,3,5,7 once, form six-digit N (no leading zero). How many satisfy 88|N and τ(N/88)=12?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "2"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Digit sum 18. The alternating sum test for 11 forces the odd-position digits to sum 9: triples{0,2,7} and{1,3,5}.",
+        "Interleave these triples, reject leading zero, and test the last three digits for 8. The complete survivors are 103752,175032,301752,305712,503712,571032.",
+        "Their quotients by 88 are 1179=3²·131,1989=3²·13·17,3429=3³·127,3474=2·3²·193,5724=2²·3³·53,6489=3²·7·103.",
+        "Divisor counts are 6,12,8,12,24,12. Exactly three qualify."
+      ],
+      "fastestValidMethod": "Constrain position sums before suffix testing; only then factor six quotients instead of 720 permutations.",
+      "optionReasons": [
+        "The quotient 5724 has 24 divisors, not 12.",
+        "Divisor counts are 6,12,8,12,24,12. Exactly three qualify.",
+        "Six satisfy 88|N; only three meet the divisor count.",
+        "There are three qualifying quotients, not two."
+      ],
+      "commonTrap": "divisor count",
+      "teluguReasoning": "11 test లో odd positions sum 9 కావాలి. అన్ని permutations blindly factor చేయకండి. Six survivors తర్వాత divisor count వేరు filter.",
+      "changedCondition": "Without the divisor-count filter, six numbers qualify.",
+      "perOption": [
+        "The quotient 5724 has 24 divisors, not 12.",
+        "Divisor counts are 6,12,8,12,24,12. Exactly three qualify.",
+        "Six satisfy 88|N; only three meet the divisor count.",
+        "There are three qualifying quotients, not two."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 13,
+    "ideas": [
+      "alternating sum",
+      "suffix divisibility",
+      "restricted permutations",
+      "divisor count"
+    ],
+    "lessonAnchors": [
+      "ns-s02",
+      "ns-s11",
+      "ns-s07",
+      "ns-s13"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: alternating sum, suffix divisibility, restricted permutations, divisor count",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q50",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "N is the least integer greater than 1000 with N≡1(mod 8),4(mod 9),5(mod 7). Find the last two digits of 3ᴺ+7^(N+1).",
+    "options": [
+      "92",
+      "32",
+      "52",
+      "132"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "The first two congruences give N=49+72 u. Modulo 7 gives u≡6, so N=481+504 v.",
+        "The least above 1000 is 1489.",
+        "N≡9(mod 20), so 3ᴺ≡3⁹≡83(mod 100). N+1≡2(mod 4), so 7^(N+1)≡49.",
+        "83+49=132 gives 32."
+      ],
+      "fastestValidMethod": "Find the least admissible N first; residue classes modulo 504 do not automatically fix its power-cycle index modulo 20.",
+      "optionReasons": [
+        "This uses N=985, which fails the strict bound.",
+        "83+49=132 gives 32.",
+        "This uses N=481 below the bound.",
+        "Last two digits require reduction modulo 100."
+      ],
+      "commonTrap": "power cycles",
+      "teluguReasoning": "CRT solution family లో bound పెట్టాకే exponent reduce చేయండి. Least residue 481 ను answer exponent గా తీసుకుంటే తప్పుతుంది.",
+      "changedCondition": "With bound N>500, N=985 and the final two digits are 92.",
+      "perOption": [
+        "This uses N=985, which fails the strict bound.",
+        "83+49=132 gives 32.",
+        "This uses N=481 below the bound.",
+        "Last two digits require reduction modulo 100."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 13,
+    "ideas": [
+      "three congruences",
+      "strict bound",
+      "power cycles"
+    ],
+    "lessonAnchors": [
+      "ns-s03",
+      "ns-s04",
+      "ns-s12",
+      "ns-s13"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: three congruences, strict bound, power cycles",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q51",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least N with gcd(N,360)=24, τ(N)=24, and N≡5(mod 7).",
+    "options": [
+      "672",
+      "8664",
+      "2784",
+      "6144"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "The gcd forces N=2ᵃ·3·(other primes), a≥3, no factor 5, other primes not 2,3,5.",
+        "τ=24 gives (a+1)·product(other incremented exponents)=12. Thus a=3,5,11 only.",
+        "a=3 requires N=24 p². Mod 7 forces p≡±2; smallest permitted prime is 19, giving 8664.",
+        "a=5 requires N=96 p, p≡1(mod 7); smallest prime 29 gives 2784.",
+        "a=11 gives 6144, whose residue is 5. Compare all three minima:2784."
+      ],
+      "fastestValidMethod": "Invert the divisor count before searching primes; trialling arbitrary N cannot prove minimality.",
+      "optionReasons": [
+        "672 has the required gcd and 24 divisors, but 672≡0(mod 7), not 5.",
+        "This works but is larger than 2784.",
+        "a=11 gives 6144, whose residue is 5. Compare all three minima:2784.",
+        "This works but is larger than 2784."
+      ],
+      "commonTrap": "minimum proof",
+      "teluguReasoning": "GCD condition లో3 exponent exactly 1,2 exponent కనీసం3. Divisor count మూడు patterns మాత్రమే ఇస్తుంది; ప్రతి pattern చిన్న candidate compare చేయాలి.",
+      "changedCondition": "Without the residue condition, the least is 96·7=672; compare 24·7²=1176 and 6144 from the other complete patterns.",
+      "perOption": [
+        "672 has the required gcd and 24 divisors, but 672≡0(mod 7), not 5.",
+        "This works but is larger than 2784.",
+        "a=11 gives 6144, whose residue is 5. Compare all three minima:2784.",
+        "This works but is larger than 2784."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 13,
+    "ideas": [
+      "exact gcd exponents",
+      "inverse divisor count",
+      "prime residue search",
+      "minimum proof"
+    ],
+    "lessonAnchors": [
+      "ns-s05",
+      "ns-s07",
+      "ns-s03",
+      "ns-s13"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: exact gcd exponents, inverse divisor count, prime residue search, minimum proof",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q52",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least n for which n! has exactly 10 trailing zeros in base 12, at least 6 decimal trailing zeros, and C(n,2)/25 is an odd integer.",
+    "options": [
+      "27",
+      "26",
+      "25",
+      "24"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Base 12 zeros are min(⌊v₂/2⌋,v₃). At 23 they are 9, at 24,25,26 they are 10, and at 27 they are 11; monotonicity makes 24..26 the exact interval.",
+        "At least 6 decimal zeros removes 24, leaving 25,26.",
+        "C(25,2)/25=12, even; C(26,2)/25=13, odd. Hence 26."
+      ],
+      "fastestValidMethod": "Intersect the valuation intervals before checking the small quotient condition.",
+      "optionReasons": [
+        "27! has 11 base 12 trailing zeros.",
+        "C(25,2)/25=12, even; C(26,2)/25=13, odd. Hence 26.",
+        "C(25,2)/25=12 is even.",
+        "24! has only 4 decimal trailing zeros."
+      ],
+      "commonTrap": "binomial parity",
+      "teluguReasoning": "Base 12 zeros, decimal zeros ఒకటే కాదు. రెండు bases లో bottleneck primes వేరు. చివరి odd integer condition మిగిలిన రెండు candidates ను వేరు చేస్తుంది.",
+      "changedCondition": "Replace odd by even: n=25 is the least.",
+      "perOption": [
+        "27! has 11 base 12 trailing zeros.",
+        "C(25,2)/25=12, even; C(26,2)/25=13, odd. Hence 26.",
+        "C(25,2)/25=12 is even.",
+        "24! has only 4 decimal trailing zeros."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "composite base zeros",
+      "decimal zeros",
+      "binomial parity"
+    ],
+    "lessonAnchors": [
+      "ns-s08",
+      "ns-s05",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: composite base zeros, decimal zeros, binomial parity",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q53",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "N=2ᵃ3ᵇ with a,b positive has 24 divisors,6 square divisors and 4 cube divisors. Find the least N.",
+    "options": [
+      "1944",
+      "354294",
+      "6144",
+      "864"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "(a+1)(b+1)=24 gives(1,11),(2,7),(3,5),(5,3),(7,2),(11,1).",
+        "Square divisor count is(⌊a/2⌋+1)(⌊b/2⌋+1); cube count uses floors by 3.",
+        "Applying counts 6 and 4 leaves(1,11),(3,5),(5,3),(11,1).",
+        "Corresponding values 354294,1944,864,6144. Least 864."
+      ],
+      "fastestValidMethod": "Use count formulas to prune exponent pairs before evaluating powers; small balanced exponents are not a universal shortcut.",
+      "optionReasons": [
+        "This satisfies the counts but exceeds 864.",
+        "This satisfies the counts but exceeds 864.",
+        "This satisfies the counts but exceeds 864.",
+        "Corresponding values 354294,1944,864,6144. Least 864."
+      ],
+      "commonTrap": "minimum comparison",
+      "teluguReasoning": "Square divisors count అంటే N square అని కాదు. Allowed square exponents ఎన్ని ఉన్నాయో floor formula చెబుతుంది. All survivors compare చేస్తేనే least proof.",
+      "changedCondition": "Without the cube-divisor condition, the square-divisor condition still leaves the same four pairs.",
+      "perOption": [
+        "This satisfies the counts but exceeds 864.",
+        "This satisfies the counts but exceeds 864.",
+        "This satisfies the counts but exceeds 864.",
+        "Corresponding values 354294,1944,864,6144. Least 864."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "three divisor formulas",
+      "finite exponent patterns",
+      "minimum comparison"
+    ],
+    "lessonAnchors": [
+      "ns-s05",
+      "ns-s07",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: three divisor formulas, finite exponent patterns, minimum comparison",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q54",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "How many ordered positive pairs(a,b) have gcd 12,lcm 7560 and 11|(a+b)?",
+    "options": [
+      "2",
+      "0",
+      "8",
+      "16"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Write a=12 u,b=12 v with uv=630 and gcd(u,v)=1.",
+        "The sum condition gives u+v≡0(mod 11), while uv≡3(mod 11).",
+        "Then u²≡−3≡8(mod 11). Squares modulo 11 are 0,1,3,4,5,9;8 is absent.",
+        "No pair exists, ordered or otherwise."
+      ],
+      "fastestValidMethod": "Test a necessary quadratic residue condition before enumerating the 2⁴=16 allocations of prime-power blocks.",
+      "optionReasons": [
+        "No unordered pair survives to be doubled.",
+        "No pair exists, ordered or otherwise.",
+        "This counts half the coprime allocations without the sum obstruction.",
+        "This counts all ordered coprime allocations before filtering."
+      ],
+      "commonTrap": "ordered pair trap",
+      "teluguReasoning": "Ordered అని చూసి వెంటనే16 అనకండి. Sum,product conditions కలిసి impossible square residue ఇస్తున్నాయి; ordering తర్వాతి విషయం.",
+      "changedCondition": "Without the sum condition there are 16 ordered pairs.",
+      "perOption": [
+        "No unordered pair survives to be doubled.",
+        "No pair exists, ordered or otherwise.",
+        "This counts half the coprime allocations without the sum obstruction.",
+        "This counts all ordered coprime allocations before filtering."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "gcd normalisation",
+      "quadratic residue obstruction",
+      "ordered pair trap"
+    ],
+    "lessonAnchors": [
+      "ns-s06",
+      "ns-s01",
+      "ns-s03",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: gcd normalisation, quadratic residue obstruction, ordered pair trap",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q55",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "N=ABABAB, where AB is a two-digit block of distinct digits. If 72|N and τ(N)=120, find N.",
+    "options": [
+      "969696",
+      "727272",
+      "242424",
+      "484848"
+    ],
+    "correctOptionIndex": 3,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "N=10101 u=3·7·13·37·u. Since gcd(10101,72)=3,72|N iff 24|u.",
+        "The two-digit possibilities are 24,48,72,96, all with distinct digits.",
+        "Their full exponent patterns give divisor counts 96,120,128,144 respectively.",
+        "Only u=48 qualifies, so N=484848."
+      ],
+      "fastestValidMethod": "Factor the repeated-block multiplier before combining exponents; do not multiply divisor counts unless factors are coprime.",
+      "optionReasons": [
+        "Its divisor count is 144.",
+        "Its divisor count is 128.",
+        "Its divisor count is 96.",
+        "Only u=48 qualifies, so N=484848."
+      ],
+      "commonTrap": "digit constraint",
+      "teluguReasoning": "10101 లో3 ఇప్పటికే ఉంది. Block లో3 exponent తో కలిపి count చేయాలి; τ(multiplier)×τ(block) నేరుగా వాడితే తప్పు.",
+      "changedCondition": "With divisor count 96 instead, N=242424.",
+      "perOption": [
+        "Its divisor count is 144.",
+        "Its divisor count is 128.",
+        "Its divisor count is 96.",
+        "Only u=48 qualifies, so N=484848."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "repeated block factorisation",
+      "noncoprime divisor count",
+      "digit constraint"
+    ],
+    "lessonAnchors": [
+      "ns-s11",
+      "ns-s02",
+      "ns-s07",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: repeated block factorisation, noncoprime divisor count, digit constraint",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q56",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Let R be the least nonnegative residue of(2²⁰²⁵+3²⁰²⁵)² modulo 100. Count positive N≤10¹² with N≡R(mod 100), N+24 a square, and gcd(N,63)=1.",
+    "options": [
+      "13334",
+      "26667",
+      "26666",
+      "40000"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Modulo 100,2²⁰²⁵≡32 and 3²⁰²⁵≡43, using their valid period 20 (the 2-cycle starts at exponent 2). Thus R≡75²≡25.",
+        "Write N=y²−24 with positive integer y. N≡25 requires y²≡49(mod 100). Mod 25 the roots are 7,18; taking odd representatives gives y≡7,43,57,93(mod 100).",
+        "N>0 implies y≥5. Since 1000000²≤10¹²+24<1000001², y≤1000000. Each of the four classes has 10000 roots.",
+        "For gcd(N,63)=1: modulo 3, N≡y², so exclude 3|y. Modulo 7, N≡y²−3;3 is not a square residue modulo 7, so 7 never divides N.",
+        "For y=r+100 t,t=0..9999: r=7,43 exclude t≡2(mod 3),3333 each; r=57,93 exclude t≡0(mod 3),3334 each.",
+        "Remove 13334 from 40000, leaving 26666. Positive y uniquely determines N, so no double counting."
+      ],
+      "fastestValidMethod": "After deriving R, work entirely with square roots y. CRT gives four root classes; the 7-part of the gcd disappears by a quadratic-residue obstruction. Only exact mod 3 class counts remain.",
+      "optionReasons": [
+        "This counts the excluded square roots, not the retained N.",
+        "Exact residue-class counts remove 13334 values, not 13333.",
+        "Remove 13334 from 40000, leaving 26666. Positive y uniquely determines N, so no double counting.",
+        "This omits the gcd filter."
+      ],
+      "commonTrap": "CRT class counting",
+      "teluguReasoning": "ఇక్కడ పెద్ద powers లెక్క కాదు ప్రధాన సమస్య. ముందుగా R=25 తీసుకుని N=y²−24 అని model మార్చాలి. Last two digits 49 వచ్చే square roots నాలుగు classes లో ఉంటాయి. GCD లో7 condition ఆటోమేటిక్‌గా సరిపోతుందని residue proof చూపుతుంది;3 condition మాత్రం counts ను మార్చుతుంది. ప్రతి class చివరి endpoint వేరు కాబట్టి3333,3334 తేడాను మర్చిపోవద్దు.",
+      "changedCondition": "If N≤10000, roots are 7,43,57,93; after the 3 filter only 7,43 remain, giving N=25,1825 and count 2.",
+      "perOption": [
+        "This counts the excluded square roots, not the retained N.",
+        "Exact residue-class counts remove 13334 values, not 13333.",
+        "Remove 13334 from 40000, leaving 26666. Positive y uniquely determines N, so no double counting.",
+        "This omits the gcd filter."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "nonunit power residue",
+      "composite square roots",
+      "integer root bound",
+      "quadratic obstruction",
+      "CRT class counting"
+    ],
+    "lessonAnchors": [
+      "ns-s04",
+      "ns-s03",
+      "ns-s09",
+      "ns-s12",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: nonunit power residue, composite square roots, integer root bound, quadratic obstruction, CRT class counting",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q57",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Let M=(3¹²−1)/(3⁶+1). How many positive integers n in[M,M+20] have exactly 360 trailing zeros in base 12 in n!?",
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctOptionIndex": 1,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Factor the difference of squares; M=3⁶−1=728, since the denominator is nonzero.",
+        "At n=728, v₂(728!) = 364 + 182 + 91 + 45 + 22 + 11 + 5 + 2 + 1 = 723.",
+        "Separately, v₃(728!) = 242 + 80 + 26 + 8 + 2 = 358.",
+        "Thus base 12 zeros at 728 are min(⌊723/2⌋,358)=358.",
+        "At 729=3⁶, v₂ remains 723 but v₃ increases by 6 to 364. The zero count becomes min(361,364)=361.",
+        "The base 12 zero count is nondecreasing thereafter. It jumps from 358 to 361, skipping 360, so no n in the stated interval qualifies."
+      ],
+      "fastestValidMethod": "Evaluate only the interval’s first factorial and the next jump. Monotonicity proves the entire remaining interval impossible;20 further factorial calculations are unnecessary.",
+      "optionReasons": [
+        "A decimal or single-prime interval does not establish base 12 zeros.",
+        "The base 12 zero count is nondecreasing thereafter. It jumps from 358 to 361, skipping 360, so no n in the stated interval qualifies.",
+        "The base 12 zero count jumps over 360 at n=729.",
+        "There is no plateau at 360 to contain two values."
+      ],
+      "commonTrap": "monotone jump impossibility",
+      "teluguReasoning": "Exact zeros అన్ని integer values తీసుకోవాల్సిన అవసరం లేదు. M ని factorisation తో728 గా మార్చాక next factor 729 లో3 ఆరు సార్లు ఉంది. అందువల్ల v₃ ఒక్కసారిగా పెరుగుతుంది; కానీ base 12 లో2 capacity వల్ల కొత్త count 361 అవుతుంది.358 నుంచి361 కి jump అయినందున360 అసలు రాదు. Endpoint, bottleneck, monotonicity మూడు కలిసి proof ఇస్తాయి.",
+      "changedCondition": "If the required count is 358, only n=728 in the stated interval qualifies. If it is 361, only n=729 qualifies; at 730 the count is 362.",
+      "perOption": [
+        "A decimal or single-prime interval does not establish base 12 zeros.",
+        "The base 12 zero count is nondecreasing thereafter. It jumps from 358 to 361, skipping 360, so no n in the stated interval qualifies.",
+        "The base 12 zero count jumps over 360 at n=729.",
+        "There is no plateau at 360 to contain two values."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "algebraic cancellation",
+      "Legendre valuations",
+      "composite-base bottleneck",
+      "monotone jump impossibility"
+    ],
+    "lessonAnchors": [
+      "ns-s10",
+      "ns-s08",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: algebraic cancellation, Legendre valuations, composite-base bottleneck, monotone jump impossibility",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q58",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Find the least square N divisible by 45, with exactly 27 divisors and N≡9(mod 16).",
+    "options": [
+      "27225",
+      "11025",
+      "900",
+      "164025"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "Square divisor-count patterns for 27 are exponent 26; exponents 8,2; or 2,2,2.",
+        "Divisibility by 3 and 5 excludes the one-prime pattern. The two-prime candidates are 3⁸5²=164025 and 3²5⁸=3515625.",
+        "The three-prime pattern is 225 p², p prime other than 3,5. Test increasing permitted primes 2,7,11: residues 4,1,9 modulo 16.",
+        "The first qualifying p is 11, giving 27225; it is below both two-prime candidates."
+      ],
+      "fastestValidMethod": "Prove the exponent-pattern list complete, then test the residue condition within each family.",
+      "optionReasons": [
+        "The first qualifying p is 11, giving 27225; it is below both two-prime candidates.",
+        "This has 27 divisors but residue 1 modulo 16.",
+        "This has 27 divisors but residue 4 modulo 16.",
+        "This works but is larger than 27225."
+      ],
+      "commonTrap": "minimum across families",
+      "teluguReasoning": "27 divisor count కి మూడు exponent structures ఉన్నాయి. మూడు primes case ఒక్కటే చూసి minimum చెప్పకండి; రెండు primes candidates కూడా compare చేయాలి.",
+      "changedCondition": "Without the modulo 16 condition, least N=900.",
+      "perOption": [
+        "The first qualifying p is 11, giving 27225; it is below both two-prime candidates.",
+        "This has 27 divisors but residue 1 modulo 16.",
+        "This has 27 divisors but residue 4 modulo 16.",
+        "This works but is larger than 27225."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "inverse divisor count",
+      "square parity",
+      "prime search",
+      "minimum across families"
+    ],
+    "lessonAnchors": [
+      "ns-s07",
+      "ns-s09",
+      "ns-s03",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: inverse divisor count, square parity, prime search, minimum across families",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q59",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "Count integers 1≤x≤2520 satisfying x²≡1(mod 72) and gcd(x,35)=1.",
+    "options": [
+      "240",
+      "96",
+      "192",
+      "224"
+    ],
+    "correctOptionIndex": 2,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "72=8·9. Modulo 8 all four odd classes square to 1; modulo 9 only 1 and 8 do.",
+        "CRT gives 4·2=8 classes modulo 72.",
+        "Among 35 residues,35−7−5+1=24 are coprime to 35.",
+        "Since gcd(72,35)=1, each pair of classes occurs once in a complete 2520-length interval. Count 8·24=192."
+      ],
+      "fastestValidMethod": "Count compatible residue pairs, not individual integers, after checking that the interval is one full common period.",
+      "optionReasons": [
+        "This omits the factor 5 exclusion from coprimality.",
+        "This loses half the roots modulo 8.",
+        "Since gcd(72,35)=1, each pair of classes occurs once in a complete 2520-length interval. Count 8·24=192.",
+        "This omits the factor 7 exclusion from coprimality."
+      ],
+      "commonTrap": "CRT full period",
+      "teluguReasoning": "x²=1 కి composite modulus లో రెండు roots మాత్రమే ఉండవు. Mod 8 లో నాలుగు roots ఉన్నాయి. CRT product count ఇక్కడ coprime moduli వల్లే valid.",
+      "changedCondition": "Without the coprimality condition there are 8·35=280 solutions.",
+      "perOption": [
+        "This omits the factor 5 exclusion from coprimality.",
+        "This loses half the roots modulo 8.",
+        "Since gcd(72,35)=1, each pair of classes occurs once in a complete 2520-length interval. Count 8·24=192.",
+        "This omits the factor 7 exclusion from coprimality."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "composite square roots",
+      "coprime residue count",
+      "CRT full period"
+    ],
+    "lessonAnchors": [
+      "ns-s03",
+      "ns-s01",
+      "ns-s12",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: composite square roots, coprime residue count, CRT full period",
+    "ownerReviewStatus": "APPROVED"
+  },
+  {
+    "id": "ns.q60",
+    "version": 1,
+    "status": "PUBLISHED",
+    "stem": "A,B are distinct nonzero digits and C is a digit distinct from both. Decimal AB×A=BBC. Find the least positive k making AB·k a perfect cube.",
+    "options": [
+      "28",
+      "2",
+      "98",
+      "14"
+    ],
+    "correctOptionIndex": 0,
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE"
+    },
+    "difficulty": "L5",
+    "explanation": {
+      "generalSteps": [
+        "(10 A+B)A=110 B+C gives 10 A²=(110−A)B+C,0≤C≤9.",
+        "For A=1..9, division of 10 A² by 110−A gives quotient and remainder. A=1,2,3 give quotient 0; A=4..8 give remainders 54,40,48,78,28, all too large.",
+        "A=9 gives B=8,C=2;98·9=882, with all digit conditions satisfied.",
+        "98=2·7²; cube exponents need deficits 2 and 1. Thus least k=2²·7=28 and 98·28=14³."
+      ],
+      "fastestValidMethod": "Bound C as a single-digit remainder to reduce the cryptarithm to nine complete cases; then use prime-exponent deficits.",
+      "optionReasons": [
+        "98=2·7²; cube exponents need deficits 2 and 1. Thus least k=2²·7=28 and 98·28=14³.",
+        "98·2=196 is square, not cube.",
+        "98² is square but its prime exponents are not multiples 3.",
+        "98·14 has 2-exponent 2, not a multiple 3."
+      ],
+      "commonTrap": "cube exponent deficits",
+      "teluguReasoning": "AB ని A×B గా చూడకండి; అది10 A+B. C ఒక digit కావడం remainder 0..9 bound ఇస్తుంది. Unique block 98 వచ్చిన తర్వాత cube adjustment చేయాలి.",
+      "changedCondition": "For a square instead of a cube, the least multiplier is 2.",
+      "perOption": [
+        "98=2·7²; cube exponents need deficits 2 and 1. Thus least k=2²·7=28 and 98·28=14³.",
+        "98·2=196 is square, not cube.",
+        "98² is square but its prime exponents are not multiples 3.",
+        "98·14 has 2-exponent 2, not a multiple 3."
+      ]
+    },
+    "conceptIds": [
+      "concept.reasoning.numbers"
+    ],
+    "technique": 14,
+    "ideas": [
+      "place-value equation",
+      "complete finite search",
+      "cube exponent deficits"
+    ],
+    "lessonAnchors": [
+      "ns-s11",
+      "ns-s09",
+      "ns-s05",
+      "ns-s14"
+    ],
+    "sourceIds": [
+      "AUTHOR-PROOF",
+      "ORIGINAL-NS-2026",
+      "MIT-MCS"
+    ],
+    "difficultyJustification": "Author target, uncalibrated. Interactions: place-value equation, complete finite search, cube exponent deficits",
+    "ownerReviewStatus": "APPROVED"
+  }
+]

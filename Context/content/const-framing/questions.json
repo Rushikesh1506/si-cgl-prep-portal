@@ -1,0 +1,2582 @@
+[
+  {
+    "sec": 1,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L1",
+    "stem": "Which pairing of territorial office and Act is correct?",
+    "options": [
+      "1773: Governor-General of Bengal; 1833: Governor-General of India",
+      "1773: Governor-General of India; 1833: Governor of Bengal",
+      "1784: President of independent India; 1858: Cabinet Mission",
+      "1853: Republic declared; 1947: Company commercial monopoly restored"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: the office was Bengal-specific in 1773 (Regulating Act) and became all-India in 1833 (Charter Act).",
+      "Reversed: 1773 created the Bengal office; the all-India office came only in 1833.",
+      "Neither of these institutions belongs to these Acts; 1784 created the Board of Control, not a presidency.",
+      "1853 did not create a republic; the Company's commercial role had already ended in 1833, not been restored in 1947."
+    ],
+    "approach": "Use Event–Actor–Authority: identify the exact office named, then match it to its correct Act and year before checking the rest of the option.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q01",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Correct: the office was Bengal-specific in 1773 (Regulating Act) and became all-India in 1833 (Charter Act).",
+        "Reversed: 1773 created the Bengal office; the all-India office came only in 1833.",
+        "Neither of these institutions belongs to these Acts; 1784 created the Board of Control, not a presidency.",
+        "1853 did not create a republic; the Company's commercial role had already ended in 1833, not been restored in 1947."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 1,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "A note claims the Charter Act of 1813 ended every East India Company trading monopoly. What correction is needed?",
+    "options": [
+      "It ended no monopoly at all",
+      "Exceptions for the tea trade and trade with China remained under the 1813 Act",
+      "It created universal adult suffrage",
+      "It transferred government directly to the Crown"
+    ],
+    "correct": 1,
+    "expl": [
+      "Wrong direction: 1813 did open most of the Company's monopoly, just not all of it.",
+      "Correct: the 1813 Act opened Company trade generally but kept exceptions for tea and the China trade.",
+      "1813 made no change to the franchise; this did not happen until much later reforms, and even then only partially.",
+      "Government transferred to the Crown only in 1858, under the Government of India Act, not in 1813."
+    ],
+    "approach": "Check the word “every” against the taught exception list — an option using an absolute word is wrong exactly when a named exception exists.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q02",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Wrong direction: 1813 did open most of the Company's monopoly, just not all of it.",
+        "Correct: the 1813 Act opened Company trade generally but kept exceptions for tea and the China trade.",
+        "1813 made no change to the franchise; this did not happen until much later reforms, and even then only partially.",
+        "Government transferred to the Crown only in 1858, under the Government of India Act, not in 1813."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 1,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L1",
+    "stem": "The Charter Act of 1853 is best remembered for which institutional change?",
+    "options": [
+      "Creating separate electorates for Muslims",
+      "Introducing provincial dyarchy",
+      "Separating the legislative and executive functions of the Governor-General's Council, and opening civil-service recruitment to competition",
+      "Establishing the Federal Court"
+    ],
+    "correct": 2,
+    "expl": [
+      "Separate electorates arrived with the 1909 Act (Morley–Minto reforms), not 1853.",
+      "Dyarchy is a 1919 Act feature.",
+      "Correct: 1853 is specifically remembered for this functional separation and the shift to competitive civil-service entry.",
+      "The Federal Court was established in 1937, under the 1935 Act's scheme."
+    ],
+    "approach": "Match the described change to its defining Act — each colonial Act in this chapter has one or two signature features; don't borrow a feature from a different decade.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q03",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Separate electorates arrived with the 1909 Act (Morley–Minto reforms), not 1853.",
+        "Dyarchy is a 1919 Act feature.",
+        "Correct: 1853 is specifically remembered for this functional separation and the shift to competitive civil-service entry.",
+        "The Federal Court was established in 1937, under the 1935 Act's scheme."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 2,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "A colonial council gains several nominated Indian members, but ministers still cannot be removed by a vote of that council. Which conclusion is correct?",
+    "options": [
+      "This is full responsible government, since Indians now participate",
+      "This proves the council was directly elected",
+      "This means the council has no legislative function at all",
+      "Participation has increased, but ministerial responsibility to the council has not been established"
+    ],
+    "correct": 3,
+    "expl": [
+      "Participation and responsibility are different axes; adding nominated members does not by itself create responsibility.",
+      "Nomination is not election; nothing in the scenario describes a direct vote by the public.",
+      "The scenario describes a legislative council exercising a legislative function; it does not claim the council has none.",
+      "Correct: nomination changes who sits in the room; it says nothing about whether ministers answer to that room."
+    ],
+    "approach": "Separate the three axes taught in Section 2–Section 3: centralisation, representation (who sits), and responsibility (who can be forced out). This question isolates representation vs responsibility.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q04",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Participation and responsibility are different axes; adding nominated members does not by itself create responsibility.",
+        "Nomination is not election; nothing in the scenario describes a direct vote by the public.",
+        "The scenario describes a legislative council exercising a legislative function; it does not claim the council has none.",
+        "Correct: nomination changes who sits in the room; it says nothing about whether ministers answer to that room."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 2,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which reform is specifically associated with separate electorates for Muslims?",
+    "options": [
+      "Indian Councils Act, 1909 (Morley–Minto reforms)",
+      "Indian Councils Act, 1892",
+      "Government of India Act, 1919",
+      "Government of India Act, 1935"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: the 1909 Morley–Minto reforms specifically introduced separate electorates for Muslims.",
+      "1892 introduced an indirect elective element through recommendation, not separate communal electorates.",
+      "1919 introduced dyarchy in the provinces, a different institutional change.",
+      "1935 introduced provincial autonomy and proposed (but did not operate) an all-India federation."
+    ],
+    "approach": "This is the classic 1892-vs-1909 trap: 1892 is indirect recommendation, 1909 is a named communal electorate. Match the exact mechanism, not just “more Indian participation.”",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q05",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: the 1909 Morley–Minto reforms specifically introduced separate electorates for Muslims.",
+        "1892 introduced an indirect elective element through recommendation, not separate communal electorates.",
+        "1919 introduced dyarchy in the provinces, a different institutional change.",
+        "1935 introduced provincial autonomy and proposed (but did not operate) an all-India federation."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 2,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L2",
+    "stem": "“Responsible government” in the constitutional sense used in this chapter means:",
+    "options": [
+      "Any government that behaves responsibly in the ordinary sense",
+      "Ministers who are politically answerable to, and can be removed by, a representative legislature",
+      "A government with more members than before",
+      "A government that holds elections of any kind"
+    ],
+    "correct": 1,
+    "expl": [
+      "This confuses the everyday meaning of “responsible” with the specific constitutional sense taught here.",
+      "Correct: this is the exact constitutional sense used throughout Sections 2–4 — ministers must answer to, and can be removed by, an elected/representative body.",
+      "A larger council does not by itself create ministerial accountability — this was explicitly tested in Section 2's “ten nominated members” example.",
+      "Elections of some kind existed from 1861 onward (nomination, later indirect recommendation); none of these alone created ministerial responsibility."
+    ],
+    "approach": "Go back to Section 1's definitions: this chapter uses “responsible government” in a precise, recurring technical sense — not its everyday meaning.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q06",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This confuses the everyday meaning of “responsible” with the specific constitutional sense taught here.",
+        "Correct: this is the exact constitutional sense used throughout Sections 2–4 — ministers must answer to, and can be removed by, an elected/representative body.",
+        "A larger council does not by itself create ministerial accountability — this was explicitly tested in Section 2's “ten nominated members” example.",
+        "Elections of some kind existed from 1861 onward (nomination, later indirect recommendation); none of these alone created ministerial responsibility."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 3,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which 1919/1935 comparison is correct?",
+    "options": [
+      "1919 introduced provincial autonomy; 1935 introduced dyarchy",
+      "Both Acts established an operating all-India federation",
+      "1919 introduced provincial dyarchy; 1935 replaced it with provincial autonomy",
+      "Neither Act changed the provincial level of government at all"
+    ],
+    "correct": 2,
+    "expl": [
+      "Reversed: dyarchy is 1919's feature, autonomy is 1935's.",
+      "The 1935 Act proposed, but never operated, an all-India federation — “established and operating” overstates this for both Acts.",
+      "Correct: 1919's dyarchy (divided executive) was replaced by 1935's full provincial autonomy.",
+      "Both Acts specifically restructured the provincial level — this option contradicts the core subject of both Acts."
+    ],
+    "approach": "Track dyarchy (1919) → autonomy (1935) as a one-directional progression; don't reverse the sequence or claim more than “provided for” regarding the federation.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q07",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Reversed: dyarchy is 1919's feature, autonomy is 1935's.",
+        "The 1935 Act proposed, but never operated, an all-India federation — “established and operating” overstates this for both Acts.",
+        "Correct: 1919's dyarchy (divided executive) was replaced by 1935's full provincial autonomy.",
+        "Both Acts specifically restructured the provincial level — this option contradicts the core subject of both Acts."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 3,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L3",
+    "stem": "“The 1935 Act provided for an all-India federation; therefore India had a working federal government from 1935.” What is wrong with this statement?",
+    "options": [
+      "Nothing; the statement is fully correct",
+      "The 1935 Act did not mention federation at all",
+      "India already had a federal government before 1935",
+      "The federation was proposed by the Act but never actually came into operation"
+    ],
+    "correct": 3,
+    "expl": [
+      "The conclusion (“working federal government from 1935”) does not follow; the federation never operated.",
+      "The Act explicitly provided for a federation — this option misstates the Act's actual content.",
+      "There was no operating federal government before 1935 either; the claim about “already had one” is unsupported.",
+      "Correct: this is the designed-versus-operating distinction taught in Section 4 — provided for, but never brought into operation, because enough princely states did not accede."
+    ],
+    "approach": "Mark the verb: “provided for” is a true, narrower claim; “therefore working from 1935” is a false, broader one built on top of it.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q08",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "The conclusion (“working federal government from 1935”) does not follow; the federation never operated.",
+        "The Act explicitly provided for a federation — this option misstates the Act's actual content.",
+        "There was no operating federal government before 1935 either; the claim about “already had one” is unsupported.",
+        "Correct: this is the designed-versus-operating distinction taught in Section 4 — provided for, but never brought into operation, because enough princely states did not accede."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 3,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L1",
+    "stem": "Which of these best describes the August Offer (1940)?",
+    "options": [
+      "Britain's first official acknowledgment that constitution-making was primarily an Indian responsibility, though with unacceptable conditions attached",
+      "The Act that created the Constituent Assembly",
+      "M. N. Roy's original 1934 proposal",
+      "The 1946 plan that actually allocated Assembly seats"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: this is specifically the August Offer's significance — a concession in principle, not the Assembly's actual creation.",
+      "The Assembly was actually formed via the 1946 Cabinet Mission Plan, not the 1940 Offer.",
+      "Roy's proposal predates the August Offer by six years and is a separate, earlier event.",
+      "Seat allocation (389/299) is specifically a 1946 Cabinet Mission feature, covered in Section 5."
+    ],
+    "approach": "Keep the 1934→1938→1940→1942→1946 sequence in order — each step is a distinct kind of event (propose/demand/concede/offer/deliver).",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q09",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Correct: this is specifically the August Offer's significance — a concession in principle, not the Assembly's actual creation.",
+        "The Assembly was actually formed via the 1946 Cabinet Mission Plan, not the 1940 Offer.",
+        "Roy's proposal predates the August Offer by six years and is a separate, earlier event.",
+        "Seat allocation (389/299) is specifically a 1946 Cabinet Mission feature, covered in Section 5."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 1,
+    "kind": "indep",
+    "tier": "spaced",
+    "diff": "L2",
+    "stem": "A student says “more nominated members in a council” is the same idea as “more democracy.” What is the precise rebuttal?",
+    "options": [
+      "There is no difference — the student is correct",
+      "Nomination is selection by an appointing authority, not election by voters, and does not by itself create ministerial responsibility",
+      "Nomination is actually a step backward from the earlier system",
+      "Only princely-state representatives were ever nominated"
+    ],
+    "correct": 1,
+    "expl": [
+      "This repeats the student's conflation rather than correcting it.",
+      "Correct: nomination ≠ election, and representation ≠ responsibility — the two axes taught across Sections 2–3.",
+      "Nomination associates Indians with the legislative process for the first time (1861) — it is a change from no participation, not a step backward.",
+      "Nomination was used for legislative councils well before the later Constituent Assembly's princely-state nominations — both exist, but this option wrongly restricts it to only one context."
+    ],
+    "approach": "Return to Section 2's three-axes framework whenever “more participation” is offered as proof of “more democracy.”",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q10",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This repeats the student's conflation rather than correcting it.",
+        "Correct: nomination ≠ election, and representation ≠ responsibility — the two axes taught across Sections 2–3.",
+        "Nomination associates Indians with the legislative process for the first time (1861) — it is a change from no participation, not a step backward.",
+        "Nomination was used for legislative councils well before the later Constituent Assembly's princely-state nominations — both exist, but this option wrongly restricts it to only one context."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 2,
+    "kind": "indep",
+    "tier": "mixed",
+    "diff": "L3",
+    "stem": "I. The 1909 Act introduced separate electorates for Muslims. II. This made the colonial executive fully responsible to an elected Indian legislature. Which is correct?",
+    "options": [
+      "II only",
+      "Both I and II",
+      "I only",
+      "Neither I nor II"
+    ],
+    "correct": 2,
+    "expl": [
+      "II alone is wrong regardless of I's truth — the 1909 reforms did not create full ministerial responsibility.",
+      "II is unsupported: separate electorates widened participation but did not make the executive answerable to the legislature.",
+      "Correct: I is a specific, supported fact; II overstates what the 1909 Act achieved.",
+      "I is directly taught and correct — rejecting it along with II is too broad a rejection."
+    ],
+    "approach": "Grade each statement independently before combining — a true Statement I does not make Statement II true by association.",
+    "telugu": "రెండు వాక్యాలను విడిగా పరీక్షించండి. మొదటిది (1909లో ముస్లింలకు ప్రత్యేక నియోజకవర్గాలు వచ్చాయి) నిజం. రెండోది (దీనివల్ల కార్యనిర్వాహకవర్గం పూర్తిగా జవాబుదారీ అయింది) తప్పు — నియోజకవర్గం మారినంత మాత్రాన మంత్రులు శాసనసభకు జవాబుదారీ కారు. మొదటిది నిజమని రెండోది కూడా నిజం కాదు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q11",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "II alone is wrong regardless of I's truth — the 1909 reforms did not create full ministerial responsibility.",
+        "II is unsupported: separate electorates widened participation but did not make the executive answerable to the legislature.",
+        "Correct: I is a specific, supported fact; II overstates what the 1909 Act achieved.",
+        "I is directly taught and correct — rejecting it along with II is too broad a rejection."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 3,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L2",
+    "stem": "Jawaharlal Nehru's role in the 1946 interim government, correctly stated, was:",
+    "options": [
+      "Viceroy of India",
+      "President of the Constituent Assembly",
+      "Chairman of the Drafting Committee",
+      "Vice-President of the Viceroy's Executive Council"
+    ],
+    "correct": 3,
+    "expl": [
+      "The Viceroy headed the Executive Council; Nehru did not hold the Viceroy's own office.",
+      "Dr Rajendra Prasad presided over the Constituent Assembly, a separate body from the interim government.",
+      "Dr B. R. Ambedkar chaired the Drafting Committee — an entirely different role from the 1946 interim government.",
+      "Correct: Nehru was Vice-President of the Viceroy's Executive Council in the 1946 interim government — a different office from the Assembly presidency."
+    ],
+    "approach": "This is a 1946 interim-government office, not an Assembly office — keep the Assembly's roles (Section 6) and the interim government's offices separate.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q12",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "The Viceroy headed the Executive Council; Nehru did not hold the Viceroy's own office.",
+        "Dr Rajendra Prasad presided over the Constituent Assembly, a separate body from the interim government.",
+        "Dr B. R. Ambedkar chaired the Drafting Committee — an entirely different role from the 1946 interim government.",
+        "Correct: Nehru was Vice-President of the Viceroy's Executive Council in the 1946 interim government — a different office from the Assembly presidency."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 4,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which description of the 1946 Constituent Assembly's selection method is correct?",
+    "options": [
+      "Provincial representatives were indirectly elected by provincial assemblies; princely-state representatives were nominated",
+      "All members were directly elected by universal adult franchise",
+      "All members were nominated by the Viceroy",
+      "Members were selected by the Drafting Committee"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: provincial seats used indirect election by sitting provincial legislators (proportional representation, single transferable vote); princely-state seats used nomination.",
+      "This describes a modern general election, not the 1946 method — the franchise was restricted and the election was indirect.",
+      "The Viceroy did not personally nominate Assembly members under this scheme.",
+      "The Drafting Committee did not exist until 29 August 1947, long after the Assembly itself was formed and first met in December 1946 — it could not have selected the Assembly's own members."
+    ],
+    "approach": "Match each type of seat (provincial vs princely-state) to its own, different selection method — don't apply one mechanism to both.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q13",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: provincial seats used indirect election by sitting provincial legislators (proportional representation, single transferable vote); princely-state seats used nomination.",
+        "This describes a modern general election, not the 1946 method — the franchise was restricted and the election was indirect.",
+        "The Viceroy did not personally nominate Assembly members under this scheme.",
+        "The Drafting Committee did not exist until 29 August 1947, long after the Assembly itself was formed and first met in December 1946 — it could not have selected the Assembly's own members."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 4,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which is the careful use of the numbers 389 and 299 in describing the Constituent Assembly?",
+    "options": [
+      "389 is the post-Partition total; 299 is the pre-Partition total",
+      "389 is the pre-Partition allocation (296 British India + 93 princely states); 299 is the post-Partition total (229 + 70)",
+      "Both numbers describe the same stage, counted by different sources",
+      "389 and 299 both refer only to princely-state seats"
+    ],
+    "correct": 1,
+    "expl": [
+      "Reversed: 389 is pre-Partition, 299 is post-Partition.",
+      "Correct: this is the exact pairing and sub-totals taught in Section 5.",
+      "They describe two genuinely different stages (before and after Partition), not the same stage measured differently.",
+      "Both numbers are Assembly-wide totals, not princely-state-only counts (princely seats are 93 and 70 respectively within those totals)."
+    ],
+    "approach": "State which stage (before/after Partition) a number belongs to before using it — this is the single most common numeric trap in Section 5.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q14",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Reversed: 389 is pre-Partition, 299 is post-Partition.",
+        "Correct: this is the exact pairing and sub-totals taught in Section 5.",
+        "They describe two genuinely different stages (before and after Partition), not the same stage measured differently.",
+        "Both numbers are Assembly-wide totals, not princely-state-only counts (princely seats are 93 and 70 respectively within those totals)."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 5,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "A display labels B. N. Rau as “chairman of the Drafting Committee” and B. R. Ambedkar as “constitutional adviser.” What is wrong?",
+    "options": [
+      "Nothing is wrong",
+      "Neither of them held either role",
+      "The two roles are swapped: Ambedkar chaired the Drafting Committee; Rau was the constitutional adviser",
+      "Both of them jointly held both roles"
+    ],
+    "correct": 2,
+    "expl": [
+      "This display has the two roles reversed, which is a confirmed error.",
+      "Both men are correctly associated with constitution-making, just with their roles exchanged in this display.",
+      "Correct: this is the exact role-swap trap Section 6 specifically warns about.",
+      "The two roles are distinct and were held by two different people, not jointly by both."
+    ],
+    "approach": "This is the single most-tested confusion in the whole chapter — always double-check which of the two roles (adviser vs chairman) is attached to which name.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q15",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This display has the two roles reversed, which is a confirmed error.",
+        "Both men are correctly associated with constitution-making, just with their roles exchanged in this display.",
+        "Correct: this is the exact role-swap trap Section 6 specifically warns about.",
+        "The two roles are distinct and were held by two different people, not jointly by both."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 5,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L1",
+    "stem": "Who presided over the Constituent Assembly's very first sitting, on 9 December 1946?",
+    "options": [
+      "Dr Rajendra Prasad",
+      "Dr B. R. Ambedkar",
+      "Sir B. N. Rau",
+      "Dr Sachchidananda Sinha (temporary President)"
+    ],
+    "correct": 3,
+    "expl": [
+      "Prasad became the permanent President two days later, on 11 December 1946 — not at the very first sitting.",
+      "Ambedkar chaired the Drafting Committee, appointed much later (29 August 1947) — a different role entirely.",
+      "Rau was the constitutional adviser, not a presiding officer of any sitting.",
+      "Correct: Sinha, the oldest member present, presided temporarily at the first sitting."
+    ],
+    "approach": "The question's trigger is “very first sitting” — this specific moment belongs to the temporary President, not the permanent one who followed two days later.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q16",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Prasad became the permanent President two days later, on 11 December 1946 — not at the very first sitting.",
+        "Ambedkar chaired the Drafting Committee, appointed much later (29 August 1947) — a different role entirely.",
+        "Rau was the constitutional adviser, not a presiding officer of any sitting.",
+        "Correct: Sinha, the oldest member present, presided temporarily at the first sitting."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 5,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L2",
+    "stem": "Which committee did Sardar Vallabhbhai Patel chair?",
+    "options": [
+      "Provincial Constitution Committee, and the advisory committee on Fundamental Rights/minorities/tribal areas",
+      "Union Powers Committee",
+      "Union Constitution Committee",
+      "Drafting Committee"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: Patel chaired the Provincial Constitution Committee and the Fundamental Rights/minorities/tribal-areas advisory committee.",
+      "Nehru chaired the Union Powers Committee, not Patel.",
+      "Nehru chaired the Union Constitution Committee as well.",
+      "Ambedkar chaired the Drafting Committee — a separate body from any of Patel's or Nehru's committees."
+    ],
+    "approach": "Keep Nehru's two committees and Patel's two committees as separate, named pairs — don't merge all Assembly committees into one undifferentiated list.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q17",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: Patel chaired the Provincial Constitution Committee and the Fundamental Rights/minorities/tribal-areas advisory committee.",
+        "Nehru chaired the Union Powers Committee, not Patel.",
+        "Nehru chaired the Union Constitution Committee as well.",
+        "Ambedkar chaired the Drafting Committee — a separate body from any of Patel's or Nehru's committees."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 6,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Consider: I. The Drafting Committee alone adopted the Constitution. II. The Drafting Committee drafted and revised the text that the full Assembly later debated and adopted. Which is correct?",
+    "options": [
+      "I only",
+      "II only",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "correct": 1,
+    "expl": [
+      "I is false — the full Assembly, not the Committee, held the authority to adopt.",
+      "Correct: II accurately states the Committee's actual role, distinct from the Assembly's adopting authority.",
+      "I's inclusion makes this wrong, since I misassigns adopting authority to the Committee.",
+      "II is correct and supported by Section 9's teaching — rejecting it along with I is too broad."
+    ],
+    "approach": "Separate drafting/revising (the Committee's job) from adopting (the Assembly's authority) — this exact distinction is Section 9's central point.",
+    "telugu": "రెండు వాక్యాలను వేర్వేరుగా చూడండి: డ్రాఫ్టింగ్ కమిటీ ముసాయిదా తయారుచేసింది (ఇది నిజం), కానీ దాన్ని ఆమోదించింది పూర్తి సభ, కమిటీ ఒక్కటే కాదు. కాబట్టి “కమిటీయే ఆమోదించింది” అనే వాక్యం తప్పు, “కమిటీ ముసాయిదా తయారుచేసి, సభ చర్చించి ఆమోదించింది” అనే వాక్యం నిజం.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q18",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "I is false — the full Assembly, not the Committee, held the authority to adopt.",
+        "Correct: II accurately states the Committee's actual role, distinct from the Assembly's adopting authority.",
+        "I's inclusion makes this wrong, since I misassigns adopting authority to the Committee.",
+        "II is correct and supported by Section 9's teaching — rejecting it along with I is too broad."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 6,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L2",
+    "stem": "Why is it inaccurate to call B. R. Ambedkar “the sole author of the Constitution”, even though he is correctly called its central drafting figure?",
+    "options": [
+      "Because he had no role in drafting at all",
+      "Because B. N. Rau wrote the entire Constitution alone instead",
+      "Because the Drafting Committee had other members and the full Assembly debated, amended and adopted the text — constituent authority rested with the Assembly, not one person",
+      "Because the Constitution was never actually adopted"
+    ],
+    "correct": 2,
+    "expl": [
+      "This contradicts his well-documented central role, which the chapter does affirm.",
+      "Rau's role was preparatory/advisory, not sole authorship either — substituting one oversimplification for another.",
+      "Correct: “central figure” is accurate; “sole author” overstates it against the Committee's other members and the Assembly's own constituent authority.",
+      "The Constitution was adopted on 26 November 1949 — this option is factually false on its own terms."
+    ],
+    "approach": "Distinguish “central figure in a process” from “sole author of the outcome” — the first is true, the second overstates it.",
+    "telugu": "“ముఖ్య రచయిత”, “ఏకైక రచయిత” — ఈ రెండు వేర్వేరు దావాలు. అంబేడ్కర్ కమిటీకి నాయకత్వం వహించాడు (ఇది నిజం), కానీ ప్రతి నిబంధనా ఆయనొక్కడే రాయలేదు — కమిటీలో ఇతర సభ్యులు, పూర్తి సభ చర్చ, నెహ్రూ/పటేల్ కమిటీల ప్రతిపాదనలు కూడా భాగమయ్యాయి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q19",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This contradicts his well-documented central role, which the chapter does affirm.",
+        "Rau's role was preparatory/advisory, not sole authorship either — substituting one oversimplification for another.",
+        "Correct: “central figure” is accurate; “sole author” overstates it against the Committee's other members and the Assembly's own constituent authority.",
+        "The Constitution was adopted on 26 November 1949 — this option is factually false on its own terms."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 4,
+    "kind": "indep",
+    "tier": "spaced",
+    "diff": "L1",
+    "stem": "Princely-state representatives in the Constituent Assembly were selected by:",
+    "options": [
+      "Direct popular election across each princely state",
+      "The Drafting Committee",
+      "The British Viceroy personally",
+      "Nomination/selection by the respective princely states"
+    ],
+    "correct": 3,
+    "expl": [
+      "No direct popular election mechanism applied to princely-state seats under the Cabinet Mission scheme.",
+      "The Drafting Committee (from Aug 1947) had no role in the Assembly's own original formation in 1946.",
+      "The scheme operated through the princely states themselves, not direct Viceregal personal selection.",
+      "Correct: princely states nominated/selected their own representatives, a different mechanism from the provincial seats' indirect election."
+    ],
+    "approach": "Keep provincial (indirectly elected) and princely-state (nominated) seats as two distinct mechanisms, even though both fed into the same 389-member Assembly.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q20",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "No direct popular election mechanism applied to princely-state seats under the Cabinet Mission scheme.",
+        "The Drafting Committee (from Aug 1947) had no role in the Assembly's own original formation in 1946.",
+        "The scheme operated through the princely states themselves, not direct Viceregal personal selection.",
+        "Correct: princely states nominated/selected their own representatives, a different mechanism from the provincial seats' indirect election."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 6,
+    "kind": "indep",
+    "tier": "mixed",
+    "diff": "L3",
+    "stem": "A fresh scenario: a historian writes that “Nehru chaired the Drafting Committee while Ambedkar chaired the Union Constitution Committee.” Evaluate.",
+    "options": [
+      "Both role assignments are swapped relative to the actual historical record",
+      "Fully correct",
+      "Only the first half is wrong",
+      "Only the second half is wrong"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: Ambedkar chaired the Drafting Committee; Nehru chaired the Union Constitution Committee (and Union Powers Committee) — exactly reversed here.",
+      "Both halves are inaccurate against the taught roles.",
+      "The second half is also wrong, not just the first.",
+      "The first half is also wrong, not just the second."
+    ],
+    "approach": "This is a fresh application of Section 6's role table to a new, previously-unseen false pairing — check each name against its actual committee independently.",
+    "telugu": "ప్రతి పేరును దాని సరైన పాత్రతో సరిపోల్చండి: అంబేడ్కర్ డ్రాఫ్టింగ్ కమిటీ చైర్మన్; నెహ్రూ యూనియన్ రాజ్యాంగ కమిటీకి చైర్మన్. ఈ ఉదాహరణలో రెండు పేర్లూ తారుమారు చేయబడ్డాయి — ఒక్కొక్క పేరునూ విడిగా సరిచూడండి, మొత్తాన్ని ఒకేసారి నమ్మకండి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q21",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "Correct: Ambedkar chaired the Drafting Committee; Nehru chaired the Union Constitution Committee (and Union Powers Committee) — exactly reversed here.",
+        "Both halves are inaccurate against the taught roles.",
+        "The second half is also wrong, not just the first.",
+        "The first half is also wrong, not just the second."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 6,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Choose the correctly paired event and date.",
+    "options": [
+      "Constitution adopted — 26 January 1950",
+      "Objectives Resolution adopted — 22 January 1947",
+      "Drafting Committee appointed — 26 November 1949",
+      "Constitution signed — 9 December 1946"
+    ],
+    "correct": 1,
+    "expl": [
+      "The Constitution was adopted on 26 November 1949; 26 January 1950 is general commencement, a different event.",
+      "Correct: this is the Objectives Resolution's own adoption date, distinct from when it was merely moved (13 December 1946).",
+      "The Drafting Committee was appointed on 29 August 1947; 26 November 1949 is the Constitution's adoption date.",
+      "9 December 1946 was the Assembly's first sitting; signing occurred on 24 January 1950, over three years later."
+    ],
+    "approach": "Pair every date with its own event and verb — the three wrong options each borrow a real date but attach it to the wrong event.",
+    "telugu": "ప్రతి తేదీకి ఒక ప్రత్యేక సంఘటన ఉంటుంది. “ఆమోదం” (adopted) అనే క్రియ ఉన్న వాక్యాన్ని వెతకండి — అది 22 జనవరి 1947, ఆబ్జెక్టివ్స్ రిజల్యూషన్‌కు సంబంధించినది. మిగతా ఎంపికలు సరైన తేదీకి తప్పు సంఘటనను తగిలించాయి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q22",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "The Constitution was adopted on 26 November 1949; 26 January 1950 is general commencement, a different event.",
+        "Correct: this is the Objectives Resolution's own adoption date, distinct from when it was merely moved (13 December 1946).",
+        "The Drafting Committee was appointed on 29 August 1947; 26 November 1949 is the Constitution's adoption date.",
+        "9 December 1946 was the Assembly's first sitting; signing occurred on 24 January 1950, over three years later."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 6,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L3",
+    "stem": "Which inference correctly uses Article 394?",
+    "options": [
+      "Every Article of the Constitution commenced only on 26 January 1950",
+      "Article 394 has nothing to do with commencement",
+      "Article 394 itself, and a specified short list of other Articles, commenced immediately on adoption (26 November 1949); the remainder commenced on 26 January 1950",
+      "Article 394 delayed the Constitution's adoption to 1950"
+    ],
+    "correct": 2,
+    "expl": [
+      "This ignores Article 394's own exception for itself and a specified list of other Articles.",
+      "Article 394 is specifically the commencement-related Article being asked about here.",
+      "Correct: this is precisely Article 394's content, as taught in Section 7.",
+      "Adoption (26 November 1949) was not delayed by Article 394; Article 394 instead governs which provisions commenced early versus later."
+    ],
+    "approach": "Article 394 is the named exception to “everything commenced on 26 January 1950” — recall its specific, limited list rather than a blanket rule.",
+    "telugu": "ఆర్టికల్ 394 ఒక మినహాయింపు మాత్రమే — కొన్ని నిర్దిష్ట ఆర్టికల్స్ మాత్రమే 26 నవంబర్ 1949నే అమలులోకి వచ్చాయి, మిగతావన్నీ 26 జనవరి 1950న అమలులోకి వచ్చాయి. “ప్రతి ఆర్టికల్ 1950లోనే అమలులోకి వచ్చింది” అనే వాక్యం ఈ మినహాయింపును విస్మరిస్తుంది కాబట్టి తప్పు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q23",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "This ignores Article 394's own exception for itself and a specified list of other Articles.",
+        "Article 394 is specifically the commencement-related Article being asked about here.",
+        "Correct: this is precisely Article 394's content, as taught in Section 7.",
+        "Adoption (26 November 1949) was not delayed by Article 394; Article 394 instead governs which provisions commenced early versus later."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 7,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L1",
+    "stem": "The Objectives Resolution was moved by:",
+    "options": [
+      "Dr B. R. Ambedkar",
+      "Dr Rajendra Prasad",
+      "Sir B. N. Rau",
+      "Jawaharlal Nehru"
+    ],
+    "correct": 3,
+    "expl": [
+      "Ambedkar's role was chairing the Drafting Committee, a later and different body.",
+      "Prasad presided over the Assembly as its permanent President; he did not move this specific resolution.",
+      "Rau's role was constitutional adviser, not moving this resolution.",
+      "Correct: Nehru moved the Objectives Resolution on 13 December 1946."
+    ],
+    "approach": "Match the resolution to the specific person who moved it, per Section 8 — don't substitute the Assembly's presiding officer or the later Drafting Committee's chair.",
+    "telugu": "ఎవరు “ప్రవేశపెట్టారు” (moved) అని ప్రశ్న అడుగుతోంది — నెహ్రూ 13 డిసెంబర్ 1946న ఆబ్జెక్టివ్స్ రిజల్యూషన్‌ను ప్రవేశపెట్టాడు. రాజేంద్ర ప్రసాద్ సభకు అధ్యక్షత వహించాడు, కానీ ఈ తీర్మానాన్ని ఆయన ప్రవేశపెట్టలేదు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q24",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Ambedkar's role was chairing the Drafting Committee, a later and different body.",
+        "Prasad presided over the Assembly as its permanent President; he did not move this specific resolution.",
+        "Rau's role was constitutional adviser, not moving this resolution.",
+        "Correct: Nehru moved the Objectives Resolution on 13 December 1946."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 7,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L2",
+    "stem": "A card states: “the Objectives Resolution was adopted on 22 January 1947, and this is also the date the Constitution itself was adopted.” What is wrong?",
+    "options": [
+      "22 January 1947 is correct for the Resolution, but the Constitution itself was adopted separately, on 26 November 1949",
+      "Nothing is wrong",
+      "The Resolution was never actually adopted",
+      "Both dates given are wrong"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: the Resolution's adoption date is right, but it is a different document and a different date from the Constitution's own adoption, nearly three years later.",
+      "The second half of the claim is a confirmed error.",
+      "The Resolution was adopted on 22 January 1947, as correctly stated in the first half of the card.",
+      "The Resolution's date (22 January 1947) is correctly stated; only the claim equating it with the Constitution's adoption is wrong."
+    ],
+    "approach": "Half-right cards are a deliberate trap format: verify each half of a combined claim separately before accepting or rejecting the whole thing.",
+    "telugu": "కార్డులో రెండు భాగాలు ఉన్నాయి — ఒక్కొక్కటిగా సరిచూడండి. మొదటి భాగం (22 జనవరి 1947న ఆమోదం) నిజం. రెండో భాగం (ఇదే రాజ్యాంగం ఆమోదమైన తేదీ) తప్పు — రాజ్యాంగం వేరే తేదీన (26 నవంబర్ 1949) ఆమోదమైంది. సగం నిజం, సగం తప్పు ఉన్న కార్డులను జాగ్రత్తగా వేరు చేయండి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q25",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: the Resolution's adoption date is right, but it is a different document and a different date from the Constitution's own adoption, nearly three years later.",
+        "The second half of the claim is a confirmed error.",
+        "The Resolution was adopted on 22 January 1947, as correctly stated in the first half of the card.",
+        "The Resolution's date (22 January 1947) is correctly stated; only the claim equating it with the Constitution's adoption is wrong."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 7,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which of these is an accurate Objectives Resolution commitment?",
+    "options": [
+      "A specific reservation quota for every community, stated numerically",
+      "Declaring India an independent sovereign republic and committing to justice, equality, and liberty of thought, expression, belief, faith and worship",
+      "A fixed federal structure identical to the final Constitution's Article numbering",
+      "A ban on all future constitutional amendments"
+    ],
+    "correct": 1,
+    "expl": [
+      "No numeric reservation quota is part of the Resolution's stated commitments.",
+      "Correct: these are the Resolution's actual stated commitments, as taught in Section 8.",
+      "The Resolution states broad goals, not a detailed Article-by-Article structure — that came later, through drafting.",
+      "The Resolution does not address future amendment procedure at all."
+    ],
+    "approach": "Stick to the Resolution's actual themes (sovereignty, justice, liberty, equality, minority safeguards) — don't attribute a level of legal detail it never contained.",
+    "telugu": "ఆబ్జెక్టివ్స్ రిజల్యూషన్ ఏ లక్ష్యాలను పేర్కొందో గుర్తుంచుకోండి: సార్వభౌమ గణతంత్రం, న్యాయం, స్వేచ్ఛ, సమానత్వం, మైనారిటీల రక్షణ. సంఖ్యాపరమైన రిజర్వేషన్ కోటాలు, నిర్దిష్ట ఆర్టికల్ నంబర్లు వంటి వివరాలు ఇందులో లేవు — అవి తర్వాత డ్రాఫ్టింగ్‌లో వచ్చాయి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q26",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "No numeric reservation quota is part of the Resolution's stated commitments.",
+        "Correct: these are the Resolution's actual stated commitments, as taught in Section 8.",
+        "The Resolution states broad goals, not a detailed Article-by-Article structure — that came later, through drafting.",
+        "The Resolution does not address future amendment procedure at all."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 8,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "The Drafting Committee was appointed on:",
+    "options": [
+      "9 December 1946",
+      "22 January 1947",
+      "29 August 1947",
+      "26 November 1949"
+    ],
+    "correct": 2,
+    "expl": [
+      "This is the Assembly's first sitting date, not the Committee's appointment date.",
+      "This is the Objectives Resolution's adoption date.",
+      "Correct: 29 August 1947, shortly after Independence.",
+      "This is the Constitution's own adoption date, over two years after the Committee was appointed."
+    ],
+    "approach": "Each of the four dates offered is a real date from this chapter — the question tests whether you've attached each one to its own correct event.",
+    "telugu": "ఇచ్చిన నాలుగు తేదీలూ ఈ అధ్యాయంలో నిజమైన తేదీలే — కానీ ప్రతి ఒక్కటి వేరే సంఘటనకు సంబంధించింది. డ్రాఫ్టింగ్ కమిటీ ప్రత్యేకంగా 29 ఆగస్టు 1947న నియమితమైంది — ఈ ఒక్క తేదీని మిగతా మూడింటితో కలపొద్దు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q27",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This is the Assembly's first sitting date, not the Committee's appointment date.",
+        "This is the Objectives Resolution's adoption date.",
+        "Correct: 29 August 1947, shortly after Independence.",
+        "This is the Constitution's own adoption date, over two years after the Committee was appointed."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 8,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L2",
+    "stem": "Which statement correctly distinguishes B. N. Rau's contribution from the Drafting Committee's work?",
+    "options": [
+      "Rau chaired the Committee that revised the final text",
+      "Rau and Ambedkar jointly chaired the Committee",
+      "Rau's contribution came after the Committee had finished its work",
+      "Rau's research and initial draft fed into the Committee's later drafting and revision work; he did not chair the Committee"
+    ],
+    "correct": 3,
+    "expl": [
+      "Ambedkar, not Rau, chaired the Drafting Committee.",
+      "The Committee had a single chairman, Ambedkar — not a joint chairmanship with Rau.",
+      "Rau's work preceded, not followed, the Committee's drafting and revision.",
+      "Correct: Rau's preparatory, advisory work came first and fed into the Committee's subsequent drafting."
+    ],
+    "approach": "Sequence matters here: adviser's groundwork first, then Committee drafting — reversing the sequence or merging the two roles is the trap.",
+    "telugu": "రావు, కమిటీ పని వేర్వేరు దశలు: రావు ముందుగా పరిశోధన చేసి తొలి ముసాయిదా తయారుచేశాడు; ఆ తర్వాతే డ్రాఫ్టింగ్ కమిటీ (అంబేడ్కర్ నేతృత్వంలో) దాన్ని సవరించింది. రావు కమిటీకి చైర్మన్ కాదు, కమిటీ పనికి ముందు పునాది వేశాడు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q28",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Ambedkar, not Rau, chaired the Drafting Committee.",
+        "The Committee had a single chairman, Ambedkar — not a joint chairmanship with Rau.",
+        "Rau's work preceded, not followed, the Committee's drafting and revision.",
+        "Correct: Rau's preparatory, advisory work came first and fed into the Committee's subsequent drafting."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 9,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L1",
+    "stem": "At the moment of adoption, the original Constitution of India contained:",
+    "options": [
+      "395 Articles and 8 Schedules",
+      "444 Articles and 12 Schedules (today's approximate current structure)",
+      "250 Articles and 4 Schedules",
+      "Exactly the same number of Articles as members of the Constituent Assembly"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: this is the original, as-adopted structural count taught in Section 7/9.",
+      "This resembles today's amended structure, not the original 1949 structure — don't substitute the current total for the original one.",
+      "This understates the original structure; 395/8 is the correct original count.",
+      "The Constitution's Article count and the Assembly's membership count are unrelated figures that happen to both be numbers in this chapter — don't conflate them."
+    ],
+    "approach": "This is a document-structure fact, not a membership fact — keep it separate from the 389/299 Assembly-composition numbers in Section 5.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q29",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Correct: this is the original, as-adopted structural count taught in Section 7/9.",
+        "This resembles today's amended structure, not the original 1949 structure — don't substitute the current total for the original one.",
+        "This understates the original structure; 395/8 is the correct original count.",
+        "The Constitution's Article count and the Assembly's membership count are unrelated figures that happen to both be numbers in this chapter — don't conflate them."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 9,
+    "kind": "indep",
+    "tier": "spaced",
+    "diff": "L2",
+    "stem": "Was the 1948 published draft Constitution adopted without amendment?",
+    "options": [
+      "Yes, it was accepted exactly as published",
+      "No, it went through general discussion, clause-by-clause consideration, public comment, and a final reading before adoption",
+      "No, because it was rejected entirely and a new draft started from scratch",
+      "The 1948 draft and the adopted Constitution are unrelated documents"
+    ],
+    "correct": 1,
+    "expl": [
+      "This understates the extensive debate and revision process the 1948 draft actually went through.",
+      "Correct: this is the genuinely iterative process taught in Sections 7 and 9 — debate, clause-by-clause work, and a final reading, not a rubber stamp.",
+      "The process built on and revised the 1948 draft; it was not discarded and restarted.",
+      "The 1948 draft is specifically the basis that, after debate and revision, became the adopted Constitution — they are directly related."
+    ],
+    "approach": "The genuinely long drafting-to-adoption period (about 2 years 11 months) is itself evidence against a rubber-stamp reading of this process.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q30",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This understates the extensive debate and revision process the 1948 draft actually went through.",
+        "Correct: this is the genuinely iterative process taught in Sections 7 and 9 — debate, clause-by-clause work, and a final reading, not a rubber stamp.",
+        "The process built on and revised the 1948 draft; it was not discarded and restarted.",
+        "The 1948 draft is specifically the basis that, after debate and revision, became the adopted Constitution — they are directly related."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 7,
+    "kind": "indep",
+    "tier": "mixed",
+    "diff": "L3",
+    "stem": "I. The Constitution's Preamble records the adoption date as 26 November 1949. II. Article 394 ensured that this same date was also the date of general commencement for all provisions. Evaluate.",
+    "options": [
+      "II only",
+      "Both I and II",
+      "I only",
+      "Neither I nor II"
+    ],
+    "correct": 2,
+    "expl": [
+      "II alone cannot be correct given I is independently true and verified.",
+      "II is false — only a specified short list of Articles commenced on 26 November 1949; the rest commenced on 26 January 1950.",
+      "Correct: I is directly supported by the Preamble's own text (Section 10); II is false, since general commencement was 26 January 1950, not 26 November 1949.",
+      "I is true and well-supported; rejecting it is incorrect."
+    ],
+    "approach": "This fresh pairing directly tests whether Article 394's limited exception (Section 7) has been understood, not just memorised as a date.",
+    "telugu": "రెండు వాక్యాలను విడిగా పరీక్షించండి: మొదటిది (ప్రిఆంబుల్‌లో 26 నవంబర్ 1949 తేదీ ఉంది) నిజం. రెండోది (ఆర్టికల్ 394 అన్ని ఆర్టికల్స్‌నూ అదే తేదీన అమలులోకి తెచ్చింది) తప్పు — నిర్దిష్ట జాబితాలోని కొన్ని ఆర్టికల్స్ మాత్రమే వెంటనే అమలులోకి వచ్చాయి, మిగతావి 26 జనవరి 1950న వచ్చాయి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q31",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "II alone cannot be correct given I is independently true and verified.",
+        "II is false — only a specified short list of Articles commenced on 26 November 1949; the rest commenced on 26 January 1950.",
+        "Correct: I is directly supported by the Preamble's own text (Section 10); II is false, since general commencement was 26 January 1950, not 26 November 1949.",
+        "I is true and well-supported; rejecting it is incorrect."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 9,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L1",
+    "stem": "A country elects its legislature but retains a hereditary monarch as head of State. Which Preamble term does NOT apply to it?",
+    "options": [
+      "Democratic",
+      "Sovereign",
+      "Secular (assume equal treatment of all faiths)",
+      "Republic"
+    ],
+    "correct": 3,
+    "expl": [
+      "Democratic can still apply — the legislature is elected, which is the relevant test for this term.",
+      "Sovereignty (independent authority) is unaffected by the monarchy question as posed here.",
+      "The question's own assumption (equal treatment of all faiths) satisfies this term; it is not the one that fails.",
+      "Correct: Republic specifically requires a non-hereditary head of State; a hereditary monarch fails this test regardless of an elected legislature."
+    ],
+    "approach": "Separate the four descriptive words by what each one actually tests — Democratic tests the legislature; Republic tests only the headship.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q32",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Democratic can still apply — the legislature is elected, which is the relevant test for this term.",
+        "Sovereignty (independent authority) is unaffected by the monarchy question as posed here.",
+        "The question's own assumption (equal treatment of all faiths) satisfies this term; it is not the one that fails.",
+        "Correct: Republic specifically requires a non-hereditary head of State; a hereditary monarch fails this test regardless of an elected legislature."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 10,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "“Equality of status and opportunity” is best understood as:",
+    "options": [
+      "Formal legal standing (status) plus fair access to positions and advancement (opportunity), not a guarantee of identical outcomes",
+      "A guarantee that every person will receive an identical life outcome",
+      "A rule that forbids any legal distinction between any two persons, ever",
+      "A term with no connection to Article 14"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: this is the taught two-part reading — status and opportunity, not guaranteed identical results.",
+      "This overstates equality as outcome-guarantee, which the Preamble's text does not promise.",
+      "A blanket “no distinction ever” rule contradicts lawful measures addressing real disadvantage, which Section 11 explicitly allows for.",
+      "Article 14's equality principle is directly connected to this Preamble term, as taught in Section 11."
+    ],
+    "approach": "Equality of opportunity is about fair access, not guaranteed equal results — don't inflate the term beyond its taught scope.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q33",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: this is the taught two-part reading — status and opportunity, not guaranteed identical results.",
+        "This overstates equality as outcome-guarantee, which the Preamble's text does not promise.",
+        "A blanket “no distinction ever” rule contradicts lawful measures addressing real disadvantage, which Section 11 explicitly allows for.",
+        "Article 14's equality principle is directly connected to this Preamble term, as taught in Section 11."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 11,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which separates the 42nd Amendment Act from the commencement of its Preamble changes?",
+    "options": [
+      "Both occurred in 1976",
+      "The Act was passed/enacted in 1976; its Preamble changes commenced on 3 January 1977",
+      "Both occurred in 1977",
+      "The Act was passed in 1977; its changes commenced in 1976"
+    ],
+    "correct": 1,
+    "expl": [
+      "The commencement date (1977) is a different year from the Act's own year (1976).",
+      "Correct: this is the precise Act-year vs commencement-date distinction taught in Section 12.",
+      "The Act's own year is 1976, not 1977 — only the commencement falls in 1977.",
+      "This reverses the actual sequence; the Act (1976) preceded its own commencement (1977), not the other way round."
+    ],
+    "approach": "This is the exact trap the Section 12 teaching names directly: “added by the 1977 Act” confuses commencement with the Act's own year.",
+    "telugu": "చట్టం సంవత్సరం (Act year) వేరు, అమలు తేదీ (commencement date) వేరు అని గుర్తుంచుకోండి. 42వ సవరణ చట్టం 1976లోనే వచ్చింది, కానీ ప్రిఆంబుల్ మార్పు మాత్రం 3 జనవరి 1977న అమలులోకి వచ్చింది. “1977 చట్టం” అనడం తప్పు — చట్టం పేరు 1976దే.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q34",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "The commencement date (1977) is a different year from the Act's own year (1976).",
+        "Correct: this is the precise Act-year vs commencement-date distinction taught in Section 12.",
+        "The Act's own year is 1976, not 1977 — only the commencement falls in 1977.",
+        "This reverses the actual sequence; the Act (1976) preceded its own commencement (1977), not the other way round."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 11,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which group correctly contains the textual additions made to the Preamble by the 42nd Amendment Act, 1976?",
+    "options": [
+      "Justice, Liberty, Equality, Fraternity",
+      "Sovereign, Democratic, Republic",
+      "Socialist, Secular, and the change from “unity” to “unity and integrity”",
+      "Dignity of the individual, and the entire adoption formula"
+    ],
+    "correct": 2,
+    "expl": [
+      "These four objectives were already present in the original 1949 Preamble — not 1976 additions.",
+      "These three words were already present in the original 1949 Preamble as well.",
+      "Correct: these are the three, and only three, 1976 changes.",
+      "Dignity of the individual and the adoption formula are both original 1949 text, untouched by the 1976 amendment."
+    ],
+    "approach": "Hold the list to exactly three items — adding a fourth (like Justice or Dignity) is the most common way this question family is made wrong.",
+    "telugu": "1976లో చేర్చినవి మూడే: సామ్యవాదం (socialist), లౌకికం (secular), “సమగ్రత” (and integrity). న్యాయం, స్వేచ్ఛ, సమానత్వం, సౌభ్రాతృత్వం — ఇవి 1949 నాటి అసలు ప్రిఆంబుల్‌లోనే ఉన్నాయి, 1976లో కొత్తగా చేర్చలేదు. ఈ జాబితాకు నాలుగో పదం కలిపితే అది తప్పు ఎంపిక.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q35",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "These four objectives were already present in the original 1949 Preamble — not 1976 additions.",
+        "These three words were already present in the original 1949 Preamble as well.",
+        "Correct: these are the three, and only three, 1976 changes.",
+        "Dignity of the individual and the adoption formula are both original 1949 text, untouched by the 1976 amendment."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 12,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "An executive cites only “fraternity” in the Preamble as its sole legal authority for an action with no supporting Article. Is this sufficient?",
+    "options": [
+      "Yes, any Preamble objective is independently enforceable as law",
+      "Yes, but only for actions relating to national unity specifically",
+      "No, because fraternity was added only in 1976",
+      "No — the Preamble states purposes and is an interpretive aid, not an independent source of executive power; an actual operative Article is required"
+    ],
+    "correct": 3,
+    "expl": [
+      "This directly contradicts Section 1's and Section 13's core teaching that a purpose is not a power.",
+      "No Preamble objective, including fraternity, is independently sufficient on its own, regardless of its subject matter.",
+      "Fraternity was present in the original 1949 Preamble; the 1976 amendment did not add it — this option is also factually wrong about which words are 1976 additions.",
+      "Correct: this restates the chapter's central point — an operative Article, not a Preamble purpose alone, must authorise government action."
+    ],
+    "approach": "This question directly applies Section 1's opening idea using Section 13's case law — purpose and power remain distinct even for Preamble objectives other than the ones you've seen examples for.",
+    "telugu": "ఇది సెక్షన్ 1, సెక్షన్ 13లను కలిపి అన్వయించే ప్రశ్న: ప్రిఆంబుల్‌లోని ఏ లక్ష్యమైనా (సౌభ్రాతృత్వంతో సహా) స్వయంగా ఒక అధికారం ఇవ్వదు — నిజమైన అధికారం ఇచ్చే ఆర్టికల్ ఎప్పుడూ విడిగా ఉండాలి. ఇది కేశవానంద భారతి తీర్పు స్పష్టం చేసిన సూత్రానికి అనుగుణంగా ఉంది.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q36",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This directly contradicts Section 1's and Section 13's core teaching that a purpose is not a power.",
+        "No Preamble objective, including fraternity, is independently sufficient on its own, regardless of its subject matter.",
+        "Fraternity was present in the original 1949 Preamble; the 1976 amendment did not add it — this option is also factually wrong about which words are 1976 additions.",
+        "Correct: this restates the chapter's central point — an operative Article, not a Preamble purpose alone, must authorise government action."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which proposition reflects the Kesavananda Bharati (1973) holding?",
+    "options": [
+      "Parliament's amending power is wide but cannot destroy the Constitution's basic structure, and the Preamble is part of the Constitution",
+      "Parliament's amending power under Article 368 is completely unlimited",
+      "The Preamble is not part of the Constitution",
+      "The Constitution can never be amended under any circumstance"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: this is Kesavananda's actual holding, exactly as taught in Section 13.",
+      "This is the position Kesavananda specifically rejected by establishing the basic-structure limit.",
+      "This is Berubari's 1960 position, specifically reversed by Kesavananda on this point.",
+      "Kesavananda confirmed amendment is possible, subject to the basic-structure limit — it did not forbid amendment altogether."
+    ],
+    "approach": "Kesavananda's holding has two parts — basic-structure limit AND Preamble-is-part-of-Constitution — a correct option must get both right, not just one.",
+    "telugu": "కేశవానంద భారతి తీర్పులో రెండు ముఖ్యమైన అంశాలు ఉన్నాయి: (1) పార్లమెంటు సవరణ అధికారం విశాలమే కానీ అపరిమితం కాదు — basic structure పరిమితి ఉంది; (2) ప్రిఆంబుల్ రాజ్యాంగంలో భాగమే. సరైన జవాబు ఈ రెండు అంశాలనూ కలిపి చెప్పాలి, ఏదో ఒక్కటే కాదు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q37",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: this is Kesavananda's actual holding, exactly as taught in Section 13.",
+        "This is the position Kesavananda specifically rejected by establishing the basic-structure limit.",
+        "This is Berubari's 1960 position, specifically reversed by Kesavananda on this point.",
+        "Kesavananda confirmed amendment is possible, subject to the basic-structure limit — it did not forbid amendment altogether."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which reading of Berubari (1960) and Kesavananda Bharati (1973) together is correct?",
+    "options": [
+      "Berubari held the Preamble is part of the Constitution; Kesavananda reversed this",
+      "Berubari held the Preamble is not part of the Constitution; Kesavananda reversed this specific point, holding it is part of the Constitution",
+      "The two cases agree completely on every point",
+      "Neither case discussed the Preamble's legal status at all"
+    ],
+    "correct": 1,
+    "expl": [
+      "This reverses which case said what.",
+      "Correct: this is the exact sequence and the exact point of reversal, as taught in Section 13.",
+      "The cases specifically disagree on the “part of the Constitution” question — that disagreement, and its resolution, is the whole point of teaching both cases together.",
+      "The Preamble's legal status is precisely what both cases directly addressed."
+    ],
+    "approach": "Keep the direction of reversal straight: the later case (1973) overturned the earlier case (1960) on this specific point, not the reverse.",
+    "telugu": "బెరుబారి (1960) ప్రిఆంబుల్ రాజ్యాంగంలో భాగం కాదని చెప్పింది. కేశవానంద భారతి (1973) దీన్ని తిరగరాసి, ప్రిఆంబుల్ రాజ్యాంగంలో భాగమేనని తేల్చింది. ఏ కేసు ఏ దిశలో తీర్పు మార్చిందో గుర్తుంచుకోండి — తేదీల క్రమం ముఖ్యం.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q38",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This reverses which case said what.",
+        "Correct: this is the exact sequence and the exact point of reversal, as taught in Section 13.",
+        "The cases specifically disagree on the “part of the Constitution” question — that disagreement, and its resolution, is the whole point of teaching both cases together.",
+        "The Preamble's legal status is precisely what both cases directly addressed."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 10,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L1",
+    "stem": "The Preamble's enumerated liberties are:",
+    "options": [
+      "Thought, expression, political participation and association",
+      "Speech, assembly, religion and property",
+      "Thought, expression, belief, faith and worship",
+      "Life, liberty and the pursuit of happiness"
+    ],
+    "correct": 2,
+    "expl": [
+      "“Political participation” and “association” are not among the Preamble's named liberties — this substitutes unlisted terms.",
+      "This list does not match the Preamble's actual wording at all; it mixes in unrelated terms.",
+      "Correct: this is the exact five-item list in the current Preamble text.",
+      "This is not Indian constitutional language; it does not match the Preamble's text."
+    ],
+    "approach": "Memorise the exact five words — any option introducing an unlisted term (however plausible-sounding) is testing whether you know the precise list.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q39",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "“Political participation” and “association” are not among the Preamble's named liberties — this substitutes unlisted terms.",
+        "This list does not match the Preamble's actual wording at all; it mixes in unrelated terms.",
+        "Correct: this is the exact five-item list in the current Preamble text.",
+        "This is not Indian constitutional language; it does not match the Preamble's text."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 10,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L3",
+    "stem": "Important 2025 PYQ-derived trap: which of these phrases is NOT among the Preamble's enumerated liberties?",
+    "options": [
+      "Liberty of thought",
+      "Liberty of worship",
+      "Liberty of expression",
+      "Political liberty"
+    ],
+    "correct": 3,
+    "expl": [
+      "Thought is correctly enumerated as one of the five liberties.",
+      "Worship is correctly enumerated as one of the five liberties.",
+      "Expression is correctly enumerated as one of the five liberties.",
+      "Correct: “political liberty” is NOT enumerated — only political JUSTICE appears in the text, under Justice, not Liberty. This is the confirmed 2025 Group 2 Mains Q123 trap."
+    ],
+    "approach": "This is the single highest-value fact in Section 11: political justice ✓, political liberty ✗. Say it as a pair, every time, until it's automatic.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q40",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "Thought is correctly enumerated as one of the five liberties.",
+        "Worship is correctly enumerated as one of the five liberties.",
+        "Expression is correctly enumerated as one of the five liberties.",
+        "Correct: “political liberty” is NOT enumerated — only political JUSTICE appears in the text, under Justice, not Liberty. This is the confirmed 2025 Group 2 Mains Q123 trap."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L3",
+    "stem": "In Dr Balram Singh v. Union of India (2024), the Supreme Court's reasoning for upholding “socialist” in the Preamble primarily relied on:",
+    "options": [
+      "Article 368's amending power extending to the Preamble regardless of the 1949 adoption date, and “socialist” denoting a welfare-state commitment rather than a mandated economic structure",
+      "A new, previously-unused theory with no connection to earlier case law",
+      "A ruling that the word has no legal meaning at all",
+      "Striking down the 42nd Amendment entirely"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: this is the Court's actual two-part reasoning, as taught in Section 13.",
+      "The Court explicitly built on established doctrine (Article 368's scope, and precedent on secularism/socialism), not an unconnected new theory.",
+      "The Court gave the word a specific, substantive meaning (welfare-state commitment) — it did not treat it as meaningless.",
+      "The petitions challenging the Amendment were dismissed; the Amendment itself was not struck down."
+    ],
+    "approach": "Distinguish what the Court actually reasoned (power + meaning) from what it did NOT do (invent new doctrine, or strike down the Amendment).",
+    "telugu": "2024 తీర్పులో సుప్రీంకోర్టు రెండు విషయాలు చెప్పింది: (1) ఆర్టికల్ 368 ప్రిఆంబుల్‌ను సవరించే అధికారం ఇస్తుంది, 1949 ఆమోద తేదీ దీన్ని అడ్డుకోదు; (2) ‘సామ్యవాదం’ అంటే నిర్దిష్ట ఆర్థిక విధానం తప్పనిసరి కాదు, సంక్షేమ రాజ్య నిబద్ధత మాత్రమే. ఈ రెండు కారణాలనూ కలిపి చెప్పే ఎంపికే సరైనది.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q41",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "Correct: this is the Court's actual two-part reasoning, as taught in Section 13.",
+        "The Court explicitly built on established doctrine (Article 368's scope, and precedent on secularism/socialism), not an unconnected new theory.",
+        "The Court gave the word a specific, substantive meaning (welfare-state commitment) — it did not treat it as meaningless.",
+        "The petitions challenging the Amendment were dismissed; the Amendment itself was not struck down."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 11,
+    "kind": "indep",
+    "tier": "spaced",
+    "diff": "L2",
+    "stem": "Is “socialist,” per the 2024 Supreme Court ruling, a command that the State must nationalise private industry?",
+    "options": [
+      "Yes, nationalisation is constitutionally mandatory",
+      "No — the word denotes a welfare-state commitment and equality of opportunity; it does not mandate any specific economic structure",
+      "Yes, but only for industries established after 1976",
+      "The word was removed from the Preamble in 2024"
+    ],
+    "correct": 1,
+    "expl": [
+      "This directly contradicts the Court's 2024 holding.",
+      "Correct: this is exactly what the Court held in Dr Balram Singh (2024), consistent with India's actual mixed-economy practice.",
+      "No such date-based carve-out exists in the ruling or the text.",
+      "The 2024 judgment upheld, not removed, the word “socialist” from the Preamble."
+    ],
+    "approach": "The 2024 case is the authoritative, current answer to “what does socialist actually require” — use it over any older or informal assumption.",
+    "telugu": "2024 తీర్పు స్పష్టంగా చెప్పింది: ‘సామ్యవాదం’ అంటే ప్రభుత్వరంగ ఆస్తీకరణ తప్పనిసరి కాదు — భారతదేశం మిశ్రమ ఆర్థిక వ్యవస్థనే కొనసాగించింది. ఈ పదం సంక్షేమ రాజ్యం, అవకాశాల సమానత్వం అనే భావనను సూచిస్తుంది, ఒక నిర్దిష్ట ఆర్థిక నమూనాను కాదు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q42",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This directly contradicts the Court's 2024 holding.",
+        "Correct: this is exactly what the Court held in Dr Balram Singh (2024), consistent with India's actual mixed-economy practice.",
+        "No such date-based carve-out exists in the ruling or the text.",
+        "The 2024 judgment upheld, not removed, the word “socialist” from the Preamble."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 9,
+    "kind": "indep",
+    "tier": "mixed",
+    "diff": "L3",
+    "stem": "I. The original 1949 Preamble already named Justice, Liberty, Equality and Fraternity. II. The 1976 amendment added these four objectives for the first time. Which is correct?",
+    "options": [
+      "II only",
+      "Both I and II",
+      "I only",
+      "Neither I nor II"
+    ],
+    "correct": 2,
+    "expl": [
+      "II is false — this reverses which text these objectives belong to.",
+      "II's falsehood makes “both” incorrect even though I alone is true.",
+      "Correct: I is true (these four were in the 1949 text); II is false (1976 added only socialist, secular and “integrity”).",
+      "I is true and well-supported; rejecting it is incorrect."
+    ],
+    "approach": "This pair directly tests the Section 12 trap of over-crediting the famous 1976 amendment with content it did not actually add.",
+    "telugu": "రెండు వాక్యాలను విడిగా చూడండి: న్యాయం, స్వేచ్ఛ, సమానత్వం, సౌభ్రాతృత్వం — ఇవి 1949 నాటి అసలు ప్రిఆంబుల్‌లోనే ఉన్నాయి (నిజం). 1976 సవరణ వీటిని కొత్తగా చేర్చిందనడం తప్పు — 1976 చేర్చింది సామ్యవాదం, లౌకికం, సమగ్రత మాత్రమే.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q43",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "II is false — this reverses which text these objectives belong to.",
+        "II's falsehood makes “both” incorrect even though I alone is true.",
+        "Correct: I is true (these four were in the 1949 text); II is false (1976 added only socialist, secular and “integrity”).",
+        "I is true and well-supported; rejecting it is incorrect."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 12,
+    "kind": "guided",
+    "tier": "optional",
+    "diff": "L2",
+    "stem": "Why does the Court's 2024 observation that the challenge came “44 years after” the 1976 amendment matter to the ruling?",
+    "options": [
+      "It was the sole legal ground for dismissal, with no reasoning on the merits",
+      "It has no connection to the Court's actual order",
+      "It means amendments can never be challenged after any delay, however short",
+      "It was offered as an additional reason the challenge lacked merit, alongside the Court's substantive reasoning on Article 368's scope and the words' meaning"
+    ],
+    "correct": 3,
+    "expl": [
+      "The Court gave substantial reasoning on the merits (Article 368's scope, the words' meaning) before noting the delay — it was not the sole ground.",
+      "This observation appears directly in the judgment's own reasoning (paragraph 7), as taught in Section 13.",
+      "The judgment does not establish any general delay-based bar — it noted this specific delay as one relevant factor in this specific case.",
+      "Correct: the 44-year delay was noted as reinforcing, not replacing, the Court's substantive reasoning."
+    ],
+    "approach": "Separate the Court's core legal reasoning from supporting observations — both matter, but don't mistake a supporting point for the entire basis of the ruling.",
+    "telugu": "కోర్టు 44 ఏళ్ల ఆలస్యాన్ని ప్రధాన కారణంగా కాకుండా, తన ప్రధాన వాదన (ఆర్టికల్ 368 అధికారం, పదాల అర్థం)కు అదనపు బలంగా పేర్కొంది. ప్రధాన కారణం, అదనపు కారణం — ఈ రెండింటినీ వేరుగా గుర్తించండి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q44",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "The Court gave substantial reasoning on the merits (Article 368's scope, the words' meaning) before noting the delay — it was not the sole ground.",
+        "This observation appears directly in the judgment's own reasoning (paragraph 7), as taught in Section 13.",
+        "The judgment does not establish any general delay-based bar — it noted this specific delay as one relevant factor in this specific case.",
+        "Correct: the 44-year delay was noted as reinforcing, not replacing, the Court's substantive reasoning."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "In which case did the Supreme Court first hold that the Preamble is part of the Constitution?",
+    "options": [
+      "Kesavananda Bharati v. State of Kerala (1973)",
+      "In re Berubari Union (1960)",
+      "Dr Balram Singh v. Union of India (2024)",
+      "None of these cases addressed the question"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: Kesavananda (1973) first held the Preamble is part of the Constitution, reversing Berubari on this point.",
+      "Berubari held the opposite — that the Preamble is NOT part of the Constitution.",
+      "Balram Singh (2024) relied on and applied this earlier-settled position; it did not establish it for the first time.",
+      "This is a directly, repeatedly taught holding across all three cases in Section 13."
+    ],
+    "approach": "Attach “first held” to the earliest case that actually established the point — a later case applying a rule is not the same as the case that first created it.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q45",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: Kesavananda (1973) first held the Preamble is part of the Constitution, reversing Berubari on this point.",
+        "Berubari held the opposite — that the Preamble is NOT part of the Constitution.",
+        "Balram Singh (2024) relied on and applied this earlier-settled position; it did not establish it for the first time.",
+        "This is a directly, repeatedly taught holding across all three cases in Section 13."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L2",
+    "stem": "A student writes: “Kesavananda Bharati settled every possible question about the Preamble forever, and no later case was needed.” Evaluate.",
+    "options": [
+      "Fully correct",
+      "Incorrect — Dr Balram Singh (2024) was a later, separate case specifically addressing a different challenge (to the 1976 socialist/secular insertions) that Kesavananda alone had not resolved",
+      "Incorrect, because Kesavananda did not discuss the Preamble at all",
+      "Incorrect, because Balram Singh overturned Kesavananda"
+    ],
+    "correct": 1,
+    "expl": [
+      "This overstates Kesavananda's finality — a specific, later challenge still required its own 2024 ruling.",
+      "Correct: Kesavananda settled the “part of the Constitution” and basic-structure questions; the specific 1976-wording challenge was a separate matter resolved only in 2024.",
+      "Kesavananda directly and extensively discussed the Preamble — this option misstates the case's actual content.",
+      "Balram Singh applied and relied on Kesavananda's reasoning; it did not overturn it."
+    ],
+    "approach": "“Settled a doctrine” and “resolved every future specific challenge under that doctrine” are different claims — the first can be true while the second is false.",
+    "telugu": "కేశవానంద భారతి తీర్పు basic structure సూత్రాన్ని, ప్రిఆంబుల్ హోదాను స్థిరం చేసింది — కానీ 1976లో చేర్చిన నిర్దిష్ట పదాలపై (సామ్యవాదం, లౌకికం) ప్రత్యేక సవాలుకు జవాబు 2024లోనే (బలరామ్ సింగ్ కేసులో) వచ్చింది. ఒక సూత్రాన్ని స్థిరం చేయడం, భవిష్యత్తులో వచ్చే ప్రతి నిర్దిష్ట సవాలుకూ ముందే జవాబు ఇవ్వడం — ఈ రెండూ ఒకటి కాదు.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q46",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This overstates Kesavananda's finality — a specific, later challenge still required its own 2024 ruling.",
+        "Correct: Kesavananda settled the “part of the Constitution” and basic-structure questions; the specific 1976-wording challenge was a separate matter resolved only in 2024.",
+        "Kesavananda directly and extensively discussed the Preamble — this option misstates the case's actual content.",
+        "Balram Singh applied and relied on Kesavananda's reasoning; it did not overturn it."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L2",
+    "stem": "Which case is correctly paired with its main legal contribution?",
+    "options": [
+      "Berubari (1960) — established the basic-structure doctrine",
+      "Dr Balram Singh (2024) — first held the Preamble is an interpretive aid",
+      "Kesavananda Bharati (1973) — established the basic-structure doctrine and held the Preamble is part of the Constitution",
+      "Kesavananda Bharati (1973) — held the Preamble is not part of the Constitution"
+    ],
+    "correct": 2,
+    "expl": [
+      "The basic-structure doctrine is Kesavananda's (1973) contribution, not Berubari's.",
+      "Berubari (1960), not Balram Singh (2024), first treated the Preamble as an interpretive aid.",
+      "Correct: this is Kesavananda's accurate, two-part main contribution.",
+      "This is Berubari's position; Kesavananda specifically reversed it."
+    ],
+    "approach": "Match each case to its own, distinct main contribution — three of the four options deliberately swap a contribution onto the wrong case.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q47",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "The basic-structure doctrine is Kesavananda's (1973) contribution, not Berubari's.",
+        "Berubari (1960), not Balram Singh (2024), first treated the Preamble as an interpretive aid.",
+        "Correct: this is Kesavananda's accurate, two-part main contribution.",
+        "This is Berubari's position; Kesavananda specifically reversed it."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L4",
+    "stem": "A fresh scenario: in 2030, Parliament amends the Preamble to add a new descriptive word about India's State form, following the Article 368 procedure correctly. A challenge argues this is void because the original Preamble is dated 1949. Using only this chapter's content, evaluate the challenge.",
+    "options": [
+      "The challenge succeeds automatically, because no part of the 1949 text can ever be touched",
+      "The challenge succeeds because only Parliament's original 1946–49 members may amend the Preamble",
+      "The amendment is automatically invalid because the Preamble has already been amended once, in 1976",
+      "The challenge fails on the adoption-date point (as in Dr Balram Singh, 2024) unless the new word can be shown to violate the basic-structure limit established in Kesavananda Bharati"
+    ],
+    "correct": 3,
+    "expl": [
+      "This directly contradicts Dr Balram Singh's 2024 holding that the 1949 adoption date does not curtail Article 368's power.",
+      "Article 368 vests amending power in the sitting Parliament, not only the original 1946–49 Assembly — this option misstates who may exercise the power.",
+      "No rule taught in this chapter limits the Preamble to only one amendment ever; the basic-structure limit, not a one-amendment cap, is the real constraint.",
+      "Correct: applying this chapter's own case law — the adoption-date argument fails per Balram Singh, but the basic-structure limit from Kesavananda still genuinely applies and would need to be checked."
+    ],
+    "approach": "This is a genuinely new fact pattern (a 2030 hypothetical) — solve it by applying the two actual rules taught (Article 368's reach, and the basic-structure limit), not by recalling a memorised answer to a seen question.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q48",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "explanation": {
+      "perOption": [
+        "This directly contradicts Dr Balram Singh's 2024 holding that the 1949 adoption date does not curtail Article 368's power.",
+        "Article 368 vests amending power in the sitting Parliament, not only the original 1946–49 Assembly — this option misstates who may exercise the power.",
+        "No rule taught in this chapter limits the Preamble to only one amendment ever; the basic-structure limit, not a one-amendment cap, is the real constraint.",
+        "Correct: applying this chapter's own case law — the adoption-date argument fails per Balram Singh, but the basic-structure limit from Kesavananda still genuinely applies and would need to be checked."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L4",
+    "stem": "A fresh scenario: a 1948 newspaper reports “the Drafting Committee today adopted India's new Constitution.” Using Event–Actor–Authority, identify every error.",
+    "options": [
+      "Two errors: the year is wrong (adoption was 1949, not 1948) and the actor is wrong (the full Assembly adopted it, not the Drafting Committee)",
+      "No error — this is accurate reporting",
+      "One error: only the year is wrong",
+      "One error: only the actor is wrong"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: the Constitution was adopted in 1949, not 1948, and by the full Assembly, not the Committee — both the Event's date and the Actor are wrong.",
+      "This report contains two separate, independently identifiable errors.",
+      "The actor (“Drafting Committee”) is also wrong, independent of the year error.",
+      "The year is also wrong, independent of the actor error — both errors exist simultaneously."
+    ],
+    "approach": "Apply all four Event–Actor–Authority steps methodically to a freshly-invented false report, rather than spotting only the first error you notice.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q49",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "explanation": {
+      "perOption": [
+        "Correct: the Constitution was adopted in 1949, not 1948, and by the full Assembly, not the Committee — both the Event's date and the Actor are wrong.",
+        "This report contains two separate, independently identifiable errors.",
+        "The actor (“Drafting Committee”) is also wrong, independent of the year error.",
+        "The year is also wrong, independent of the actor error — both errors exist simultaneously."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L3",
+    "stem": "I. Dr Rajendra Prasad was the Constituent Assembly's permanent President. II. He also personally drafted the Fundamental Rights chapter as a member of the Drafting Committee. Evaluate.",
+    "options": [
+      "II only",
+      "I only",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "correct": 1,
+    "expl": [
+      "I alone being false would be required for this option, but I is true.",
+      "Correct: I is directly taught and true; II incorrectly assigns Prasad a Drafting Committee role he did not hold.",
+      "II is unsupported — Prasad's role was presiding over the Assembly, not Drafting Committee membership.",
+      "I is true and well-supported; rejecting it is incorrect."
+    ],
+    "approach": "A true first statement about a person's main role does not license an invented, unverified second claim about the same person — check each statement's own evidence.",
+    "telugu": "మొదటి వాక్యం (రాజేంద్ర ప్రసాద్ శాశ్వత అధ్యక్షుడు) నిజం, బాగా బోధించబడింది. రెండో వాక్యం (ఆయన డ్రాఫ్టింగ్ కమిటీ సభ్యుడిగా ప్రాథమిక హక్కుల భాగాన్ని రాశాడు) అనేది కొత్తగా కల్పించిన, ఆధారం లేని వాదన — దీన్ని తిరస్కరించాలి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q50",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "explanation": {
+      "perOption": [
+        "I alone being false would be required for this option, but I is true.",
+        "Correct: I is directly taught and true; II incorrectly assigns Prasad a Drafting Committee role he did not hold.",
+        "II is unsupported — Prasad's role was presiding over the Assembly, not Drafting Committee membership.",
+        "I is true and well-supported; rejecting it is incorrect."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 0,
+    "kind": "guided",
+    "tier": "mandatory",
+    "diff": "L1",
+    "stem": "Which best distinguishes “constituent power” from ordinary legislative power?",
+    "options": [
+      "They are the same thing under a different name",
+      "Legislative power is more fundamental than constituent power",
+      "Constituent power is the authority to make or remake the fundamental law itself; legislative power is the ordinary day-to-day authority to make laws within that framework",
+      "Only courts may exercise constituent power"
+    ],
+    "correct": 2,
+    "expl": [
+      "Section 1 specifically distinguishes these as different kinds of power, not synonyms.",
+      "This reverses the actual relationship — constituent power is the more fundamental, framework-creating authority.",
+      "Correct: this is the exact distinction taught in Section 1, illustrated by the Constituent Assembly's own role.",
+      "Parliament, not courts, exercises India's (now limited, derivative) constituent power under Article 368."
+    ],
+    "approach": "Match “making the framework” (constituent) against “working inside the framework” (legislative) — the Constituent Assembly itself is the taught example of the first.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q51",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Section 1 specifically distinguishes these as different kinds of power, not synonyms.",
+        "This reverses the actual relationship — constituent power is the more fundamental, framework-creating authority.",
+        "Correct: this is the exact distinction taught in Section 1, illustrated by the Constituent Assembly's own role.",
+        "Parliament, not courts, exercises India's (now limited, derivative) constituent power under Article 368."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 0,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "A country has a long, detailed written constitution, but in practice no court or institution ever enforces its limits on the ruling party. Does this country have constitutionalism?",
+    "options": [
+      "Yes, automatically, because a written document exists",
+      "Yes, because longer documents always mean more limits",
+      "No country without a monarchy can have constitutionalism",
+      "Not necessarily — constitutionalism requires government power to be actually limited in practice, not just described in a document"
+    ],
+    "correct": 3,
+    "expl": [
+      "Having a document is not sufficient; Section 1 specifically distinguishes the document from its actual enforcement.",
+      "Document length has no necessary relationship with actual enforcement of limits.",
+      "Constitutionalism and republic/monarchy are unrelated questions — a country's head-of-State arrangement does not determine this.",
+      "Correct: this is exactly Section 1's point — constitutionalism is about power being genuinely constrained, not paper length."
+    ],
+    "approach": "This question isolates Section 1's constitutionalism-vs-mere-document distinction using a scenario with no prior example to pattern-match against.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q52",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Having a document is not sufficient; Section 1 specifically distinguishes the document from its actual enforcement.",
+        "Document length has no necessary relationship with actual enforcement of limits.",
+        "Constitutionalism and republic/monarchy are unrelated questions — a country's head-of-State arrangement does not determine this.",
+        "Correct: this is exactly Section 1's point — constitutionalism is about power being genuinely constrained, not paper length."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 0,
+    "kind": "indep",
+    "tier": "optional",
+    "diff": "L1",
+    "stem": "Which is the correct relationship between a Constitution and an ordinary law?",
+    "options": [
+      "An ordinary law is made using powers the Constitution has already granted, and operates within its framework",
+      "The Constitution and ordinary law have identical amendment procedures",
+      "An ordinary law can override the Constitution if passed by a larger majority",
+      "The Constitution is a type of ordinary law"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: this is Section 1's basic relationship — the Constitution creates the space an ordinary law operates within.",
+      "The Constitution requires special Article 368 procedures; ordinary laws use a simple legislative majority — these are different procedures.",
+      "A conflicting ordinary law can be struck down by courts as unconstitutional, regardless of the majority that passed it.",
+      "This reverses the relationship; the Constitution is the higher framework, not a member of the category it creates."
+    ],
+    "approach": "Keep the hierarchy direction clear: Constitution first, enabling and limiting; ordinary law second, operating inside that space.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q53",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "explanation": {
+      "perOption": [
+        "Correct: this is Section 1's basic relationship — the Constitution creates the space an ordinary law operates within.",
+        "The Constitution requires special Article 368 procedures; ordinary laws use a simple legislative majority — these are different procedures.",
+        "A conflicting ordinary law can be struck down by courts as unconstitutional, regardless of the majority that passed it.",
+        "This reverses the relationship; the Constitution is the higher framework, not a member of the category it creates."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 2,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which correctly distinguishes the Congress's 1938 position from the August Offer of 1940?",
+    "options": [
+      "They are the same event under two names",
+      "1938 was the Congress's own formal demand for a Constituent Assembly on adult franchise; 1940 was the British government's first official concession, in principle, that constitution-making was India's responsibility",
+      "The August Offer created the actual Constituent Assembly",
+      "1938 came after 1940"
+    ],
+    "correct": 1,
+    "expl": [
+      "These are two distinct events, two years apart, by two different parties (Congress demanding; Britain conceding).",
+      "Correct: this is the exact demand-then-concession sequence taught in Section 4.",
+      "The Assembly was actually formed through the 1946 Cabinet Mission Plan, not the 1940 Offer.",
+      "1938 preceded 1940 by two years — this option reverses the sequence."
+    ],
+    "approach": "Keep “who is acting” straight: 1938 is the Congress demanding; 1940 is Britain responding — different actors, different years, in that order.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q54",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "These are two distinct events, two years apart, by two different parties (Congress demanding; Britain conceding).",
+        "Correct: this is the exact demand-then-concession sequence taught in Section 4.",
+        "The Assembly was actually formed through the 1946 Cabinet Mission Plan, not the 1940 Offer.",
+        "1938 preceded 1940 by two years — this option reverses the sequence."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 5,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which correctly states the relationship between the Assembly's substantive committees (chaired by Nehru and Patel) and the Drafting Committee?",
+    "options": [
+      "The Drafting Committee's work came first, and the substantive committees worked from its output",
+      "The two sets of committees had no relationship to each other",
+      "The substantive committees' proposals fed into the drafting process, which the Drafting Committee then turned into a coherent text for the Assembly",
+      "Nehru and Patel were themselves members of the Drafting Committee"
+    ],
+    "correct": 2,
+    "expl": [
+      "This reverses the actual sequence; the substantive committees' work came first.",
+      "The two sets of committees are directly connected in the taught drafting sequence, not unrelated.",
+      "Correct: this is the sequence taught in Section 9 — substantive committee proposals, plus Rau's draft, fed into the Drafting Committee's work.",
+      "Ambedkar chaired the Drafting Committee; Nehru and Patel chaired separate substantive committees, not the Drafting Committee itself."
+    ],
+    "approach": "Order matters: substantive committees propose → Drafting Committee consolidates and drafts → Assembly debates and adopts.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q55",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This reverses the actual sequence; the substantive committees' work came first.",
+        "The two sets of committees are directly connected in the taught drafting sequence, not unrelated.",
+        "Correct: this is the sequence taught in Section 9 — substantive committee proposals, plus Rau's draft, fed into the Drafting Committee's work.",
+        "Ambedkar chaired the Drafting Committee; Nehru and Patel chaired separate substantive committees, not the Drafting Committee itself."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 10,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "Which best describes “secular” as used in the Preamble, per both the text's own context and the 2024 Supreme Court ruling?",
+    "options": [
+      "Citizens are legally required to have no religious belief",
+      "The word was removed from the Constitution in 2024",
+      "It applies only to religions officially registered with the government",
+      "The State favours no religion and does not penalise the practice of any faith, while individuals remain free to practise their own religion under Article 25"
+    ],
+    "correct": 3,
+    "expl": [
+      "This is not what secular means in the Indian constitutional context — individual religious practice remains protected, not prohibited.",
+      "The 2024 ruling upheld, not removed, the word “secular” from the Preamble.",
+      "No such registration requirement appears anywhere in this chapter's teaching on secularism.",
+      "Correct: this matches both Section 10/11's teaching and the 2024 Court's own reasoning about equal constitutional treatment of all faiths."
+    ],
+    "approach": "“Secular” describes the State's equal treatment of all faiths — it says nothing about individuals being required to have no faith.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q56",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This is not what secular means in the Indian constitutional context — individual religious practice remains protected, not prohibited.",
+        "The 2024 ruling upheld, not removed, the word “secular” from the Preamble.",
+        "No such registration requirement appears anywhere in this chapter's teaching on secularism.",
+        "Correct: this matches both Section 10/11's teaching and the 2024 Court's own reasoning about equal constitutional treatment of all faiths."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "spaced",
+    "diff": "L2",
+    "stem": "Which case or cases does Dr Balram Singh (2024) build on, per this chapter's teaching?",
+    "options": [
+      "Kesavananda Bharati's basic-structure reasoning and earlier secularism-related case law",
+      "Only Berubari (1960)",
+      "No earlier case at all; it is entirely self-standing",
+      "It overturns all three earlier cases discussed in this chapter"
+    ],
+    "correct": 0,
+    "expl": [
+      "Correct: Balram Singh applies the basic-structure framework and secularism case law already established, as taught in Section 13.",
+      "Berubari's “not part of the Constitution” view had already been reversed by Kesavananda; Balram Singh builds on the post-Kesavananda position, not on Berubari.",
+      "The judgment explicitly cites and relies on earlier precedent, as taught in Section 13.",
+      "Balram Singh applies and reinforces Kesavananda's reasoning; it does not overturn any of the three cases."
+    ],
+    "approach": "Read the three cases as a connected sequence, not three isolated facts — each later case explicitly relies on reasoning from the one(s) before it.",
+    "telugu": "బలరామ్ సింగ్ (2024) తీర్పు కొత్త సిద్ధాంతం కాదు — అది కేశవానంద భారతి (1973) స్థిరం చేసిన basic structure సూత్రాన్ని, లౌకికవాదంపై మునుపటి తీర్పులను ఆధారం చేసుకుంది. ప్రతి కొత్త తీర్పు మునుపటి తీర్పుల మీద ఆధారపడి ఉంటుందని గుర్తుంచుకోండి.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q57",
+    "version": 1,
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "Correct: Balram Singh applies the basic-structure framework and secularism case law already established, as taught in Section 13.",
+        "Berubari's “not part of the Constitution” view had already been reversed by Kesavananda; Balram Singh builds on the post-Kesavananda position, not on Berubari.",
+        "The judgment explicitly cites and relies on earlier precedent, as taught in Section 13.",
+        "Balram Singh applies and reinforces Kesavananda's reasoning; it does not overturn any of the three cases."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 12,
+    "kind": "indep",
+    "tier": "mandatory",
+    "diff": "L2",
+    "stem": "A statement claims the 42nd Amendment is called the “Mini-Constitution” solely because it changed three words in the Preamble. Is this accurate?",
+    "options": [
+      "Yes, that is the entire reason",
+      "No — the “Mini-Constitution” label reflects the Amendment's sweeping changes across many parts of the Constitution, of which the three Preamble words are only one part",
+      "No, because the Amendment made no changes outside the Preamble",
+      "Yes, and it refers specifically to a change in the number of Schedules"
+    ],
+    "correct": 1,
+    "expl": [
+      "This understates the Amendment's actual scope, as taught in Section 12.",
+      "Correct: the label reflects the Amendment's broad reach (expanded amending power, Fundamental Duties, Centre-State balance, and more), not the Preamble change alone.",
+      "The Amendment made extensive changes well beyond the Preamble — this directly contradicts Section 12's teaching.",
+      "No Schedule-count claim is part of this chapter's teaching on the “Mini-Constitution” label."
+    ],
+    "approach": "Keep this chapter's Preamble-focused scope in mind: the 42nd Amendment did much more than this chapter covers, and the “Mini-Constitution” label reflects that wider scope.",
+    "telugu": "42వ సవరణను ‘మినీ-రాజ్యాంగం’ అని ఎందుకు అంటారో చూడండి — కేవలం ప్రిఆంబుల్‌లో మూడు పదాలు మార్చడం వల్ల కాదు, ఈ సవరణ రాజ్యాంగంలో అనేక భాగాలను (పార్లమెంటు సవరణ అధికారం, ప్రాథమిక విధులు, కేంద్ర-రాష్ట్ర సంబంధాలు వంటివి) మార్చింది కాబట్టి. ఈ అధ్యాయం ప్రిఆంబుల్ భాగాన్ని మాత్రమే బోధిస్తుంది.",
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q58",
+    "version": 1,
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This understates the Amendment's actual scope, as taught in Section 12.",
+        "Correct: the label reflects the Amendment's broad reach (expanded amending power, Fundamental Duties, Centre-State balance, and more), not the Preamble change alone.",
+        "The Amendment made extensive changes well beyond the Preamble — this directly contradicts Section 12's teaching.",
+        "No Schedule-count claim is part of this chapter's teaching on the “Mini-Constitution” label."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 5,
+    "kind": "indep",
+    "tier": "corrective",
+    "diff": "L2",
+    "stem": "Which correctly completes: “The original Constitution, as adopted, is structurally described by ___, while the Assembly's own membership at a given stage is described by ___.”",
+    "options": [
+      "389; 395",
+      "299; 8",
+      "395 Articles/8 Schedules; 389 or 299 (depending on the stage)",
+      "8; 389"
+    ],
+    "correct": 2,
+    "expl": [
+      "This swaps a membership figure into the document-structure slot.",
+      "This mismatches both figures against their correct categories.",
+      "Correct: 395 Articles/8 Schedules describes the document's own structure (Section 7/9); 389 (pre-Partition) or 299 (post-Partition) describes Assembly membership (Section 5) — two unrelated kinds of numbers.",
+      "This also mismatches both figures against their correct categories."
+    ],
+    "approach": "This question exists specifically to stop the common habit of mixing up document-structure numbers (395/8) with Assembly-membership numbers (389/299) — they describe entirely different things.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q59",
+    "version": 1,
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "explanation": {
+      "perOption": [
+        "This swaps a membership figure into the document-structure slot.",
+        "This mismatches both figures against their correct categories.",
+        "Correct: 395 Articles/8 Schedules describes the document's own structure (Section 7/9); 389 (pre-Partition) or 299 (post-Partition) describes Assembly membership (Section 5) — two unrelated kinds of numbers.",
+        "This also mismatches both figures against their correct categories."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  },
+  {
+    "sec": 13,
+    "kind": "indep",
+    "tier": "mixed",
+    "diff": "L4",
+    "stem": "A fresh scenario: a comparison chart lists “1858: dyarchy introduced” and “1919: Crown rule begins.” Identify and correct every error using this chapter's content.",
+    "options": [
+      "No error",
+      "Only the 1858 entry is wrong",
+      "Only the 1919 entry is wrong",
+      "Both are wrong: 1858 began Crown rule (not dyarchy); 1919 introduced dyarchy (not the start of Crown rule)"
+    ],
+    "correct": 3,
+    "expl": [
+      "Both entries have swapped their defining features onto the wrong year.",
+      "The 1919 entry is also wrong, not just 1858.",
+      "The 1858 entry is also wrong, not just 1919.",
+      "Correct: 1858 (Government of India Act) began Crown rule; 1919 (Government of India Act) introduced provincial dyarchy — the chart has exchanged the two features between the two years."
+    ],
+    "approach": "A fresh “spot every error in this chart” scenario — check each year against its own correct defining feature from Sections 3–4, rather than assuming only one error exists.",
+    "telugu": null,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "id": "const-framing.q60",
+    "version": 1,
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "explanation": {
+      "perOption": [
+        "Both entries have swapped their defining features onto the wrong year.",
+        "The 1919 entry is also wrong, not just 1858.",
+        "The 1858 entry is also wrong, not just 1919.",
+        "Correct: 1858 (Government of India Act) began Crown rule; 1919 (Government of India Act) introduced provincial dyarchy — the chart has exchanged the two features between the two years."
+      ]
+    },
+    "conceptIds": [
+      "concept.ind.const.framing"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Approved Week 1 original practice item; retained from the pre-shared-schema pool."
+    }
+  }
+]

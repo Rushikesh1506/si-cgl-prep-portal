@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "packetId": "P01",
+  "status": "PUBLISHED",
+  "published": true,
+  "approvalState": "APPROVED",
+  "approvedBy": "owner",
+  "approvedAt": "2026-12-06",
+  "scope": "Complete Week 1 teaching packages and their question pools under Context/content.",
+  "includedChapterIds": [
+    "advanced-number-system",
+    "advanced-series",
+    "ap-prehistory-expanded",
+    "const-framing",
+    "harappa",
+    "indian-society-family",
+    "interior-rocks-tectonics",
+    "national-income",
+    "polity-nature",
+    "solar-earth",
+    "vedic-age"
+  ],
+  "practicePublishedChapterIds": [
+    "advanced-number-system",
+    "advanced-series",
+    "ap-prehistory-expanded",
+    "harappa",
+    "indian-society-family",
+    "interior-rocks-tectonics",
+    "solar-earth",
+    "vedic-age"
+  ],
+  "excludedBecauseIncomplete": [
+    "advanced-number-system",
+    "advanced-series",
+    "science-policy-premium"
+  ],
+  "excludedBecauseMissing": [
+    "concept.ind.history.harappa"
+  ],
+  "excludedMissingChapterIds": []
+}

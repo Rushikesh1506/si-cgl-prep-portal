@@ -1,0 +1,35 @@
+[
+  {
+    "id": "PYQ2025-01",
+    "stem": "In the 2025 Series A burial-distribution item, which regional abundance statement was rejected by the official final key?",
+    "options": [
+      "A claim about an unusually large anthropomorphic grouping around Tirupati",
+      "A claim about numerous cist burials in the Visakhapatnam area",
+      "A sarcophagus-abundance association with Chittoor and Anantapuramu",
+      "A dolmen association with Krishna and Chittoor"
+    ],
+    "correctOptionIndex": 1,
+    "anchors": [
+      "apx-s12",
+      "apx-s13"
+    ],
+    "note": "Official Series A Q1, PDF page4, boxed final option2. This is a paraphrased study version. The key does not prove absence of all cists in that region or establish a fresh national monument census."
+  },
+  {
+    "id": "PYQ2025-08",
+    "stem": "The 2025 cave item asked for incorrect statements: a located Billa Surgam in Anantapuramu; b combined Belum’s Nandyal location with a national length-ranking claim; c asserted national exclusivity for Upper Palaeolithic bone tools in the Kurnool/MCG contexts. Which combination did the official final key select?",
+    "options": [
+      "a and b",
+      "b and c",
+      "a only",
+      "c only"
+    ],
+    "correctOptionIndex": 2,
+    "anchors": [
+      "apx-s09",
+      "apx-s13",
+      "apx-s14"
+    ],
+    "note": "Official Series A Q8, PDF page5, boxed final option3 (a only). Learn the historical key separately from current research: Anantapuramu is the false location; current length-ranking and nationwide bone-tool exclusivity are not independently established here."
+  }
+]

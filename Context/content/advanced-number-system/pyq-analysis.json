@@ -1,0 +1,263 @@
+{
+  "analyses": [
+    {
+      "exam": "GROUP2",
+      "stage": "SCREENING",
+      "relevance": "CANONICAL",
+      "source_ids": [
+        "G2-S2024-A"
+      ],
+      "years": [
+        2024
+      ],
+      "questions_inspected": 15,
+      "direct_evidence_ids": [
+        "G2-S2024-A-Q133",
+        "G2-S2024-A-Q136",
+        "G2-S2024-A-Q141"
+      ],
+      "related_evidence_ids": [
+        "G2-S2024-A-Q122",
+        "G2-S2024-A-Q139"
+      ],
+      "formats": [
+        "ALPHABET_CODE_SUM",
+        "CRYPTARITHM",
+        "DEFINITION_AND_COUNTING",
+        "MISSING_DIGITS_PRODUCT",
+        "REDEFINED_OPERATION_PATTERN"
+      ],
+      "knowledge_reasoning": [
+        "Translate symbols once, accumulate systematically, and use a second grouping to verify the total.",
+        "Factor powers of2 and the factorial component, then compare the exact product with the supplied digit pattern.",
+        "Rewrite repeated digit blocks algebraically before substituting individual letters.",
+        "Test a candidate relationship on every supplied equality before applying it to the missing case.",
+        "Translate the custom definition into an OR, note overlap, then count its complement."
+      ],
+      "recurring_subconcepts": "The bounded sample does not establish a recurring cross-year sub-concept frequency.",
+      "distractors": [
+        "Close numerical alternatives expose omitted/repeated letters and off-by-one coding errors.",
+        "Nearby digit-sum answers are consistent with a carry error or wrong positional alignment.",
+        "Treating AB as A timesB or ignoring distinctness leads to false numeric patterns.",
+        "Ordinary bracket interpretation and a rule fitted to only one example are tempting errors.",
+        "Adding all three condition counts double-counts numbers satisfying more than one condition."
+      ],
+      "time_demands": "Researcher planning inference only: multistep representations require bookkeeping; no measured item timings or current exam-time allocation is established.",
+      "importance": "Observed 3 direct and 2 related mapped items in the explicitly inspected subset. Retain full syllabus breadth; no annual weightage estimate.",
+      "uncertainty": "EVIDENCE_LIMITED: selected pages, one historical year per examined stage; SI final official keys unverified; source formats are not current-notification authority."
+    },
+    {
+      "exam": "GROUP2",
+      "stage": "MAINS",
+      "relevance": "NOT_IN_CANONICAL_STAGE",
+      "source_ids": [],
+      "years": [],
+      "questions_inspected": 0,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [
+        "EVIDENCE_LIMITED: no authenticated topic sample inspected for this stage."
+      ],
+      "knowledge_reasoning": [
+        "Syllabus-grounded competency only; no stage-specific PYQ inference."
+      ],
+      "recurring_subconcepts": "The bounded sample does not establish a recurring cross-year sub-concept frequency.",
+      "distractors": [
+        "No observed options; do not manufacture historical distractors."
+      ],
+      "time_demands": "Researcher planning inference only: multistep representations require bookkeeping; no measured item timings or current exam-time allocation is established.",
+      "importance": "Observed 0 direct and 0 related mapped items in the explicitly inspected subset. Retain full syllabus breadth; no annual weightage estimate.",
+      "uncertainty": "NOT_IN_CANONICAL_STAGE: preserve this as a competency transfer possibility only, not a fabricated examination assignment or frequency."
+    },
+    {
+      "exam": "AP_SI",
+      "stage": "PRELIMS",
+      "relevance": "CANONICAL",
+      "source_ids": [],
+      "years": [],
+      "questions_inspected": 0,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [
+        "EVIDENCE_LIMITED: no authenticated topic sample inspected for this stage."
+      ],
+      "knowledge_reasoning": [
+        "Syllabus-grounded competency only; no stage-specific PYQ inference."
+      ],
+      "recurring_subconcepts": "The bounded sample does not establish a recurring cross-year sub-concept frequency.",
+      "distractors": [
+        "No observed options; do not manufacture historical distractors."
+      ],
+      "time_demands": "Researcher planning inference only: multistep representations require bookkeeping; no measured item timings or current exam-time allocation is established.",
+      "importance": "Observed 0 direct and 0 related mapped items in the explicitly inspected subset. Retain full syllabus breadth; no annual weightage estimate.",
+      "uncertainty": "EVIDENCE_LIMITED: selected pages, one historical year per examined stage; SI final official keys unverified; source formats are not current-notification authority."
+    },
+    {
+      "exam": "AP_SI",
+      "stage": "MAINS",
+      "relevance": "CANONICAL",
+      "source_ids": [],
+      "years": [],
+      "questions_inspected": 0,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [
+        "EVIDENCE_LIMITED: no authenticated topic sample inspected for this stage."
+      ],
+      "knowledge_reasoning": [
+        "Syllabus-grounded competency only; no stage-specific PYQ inference."
+      ],
+      "recurring_subconcepts": "The bounded sample does not establish a recurring cross-year sub-concept frequency.",
+      "distractors": [
+        "No observed options; do not manufacture historical distractors."
+      ],
+      "time_demands": "Researcher planning inference only: multistep representations require bookkeeping; no measured item timings or current exam-time allocation is established.",
+      "importance": "Observed 0 direct and 0 related mapped items in the explicitly inspected subset. Retain full syllabus breadth; no annual weightage estimate.",
+      "uncertainty": "EVIDENCE_LIMITED: selected pages, one historical year per examined stage; SI final official keys unverified; source formats are not current-notification authority."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "G2-S2024-A-Q122",
+      "source_document_id": "G2-S2024-A",
+      "exam": "GROUP2",
+      "year": 2024,
+      "stage": "SCREENING",
+      "paper": "GS & Mental Ability",
+      "series": "A",
+      "question_number": 122,
+      "page": 44,
+      "concept_id": "concept.reasoning.numbers",
+      "linked_concept_ids": [],
+      "relation": "RELATED",
+      "question_type": "ALPHABET_CODE_SUM",
+      "cognitive_depth": "MULTISTEP_EXACT_ARITHMETIC",
+      "difficulty": "Researcher assessment: moderate-to-difficult because bookkeeping dominates a simple addition rule",
+      "required_knowledge": "Letter-position coding, repeated-letter frequencies and exact addition.",
+      "required_reasoning": "Translate symbols once, accumulate systematically, and use a second grouping to verify the total.",
+      "distractor_pattern": "Close numerical alternatives expose omitted/repeated letters and off-by-one coding errors.",
+      "answer_key_status": "FINAL_OFFICIAL_KEY_VISUALLY_OBSERVED",
+      "analysis": "Final box marks option4. This is related coded addition, not a conventional letter-series question. Teach frequency-table bookkeeping as transfer practice; do not memorise this word or claim it recurs annually.",
+      "provenance_tier": "A",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Totals letter-position codes for a long supplied word.",
+      "source_excerpt_locator": "Rajesh codes the alphabets as numbers",
+      "historical_pattern": false,
+      "verified_answer_option_1based": 4
+    },
+    {
+      "evidence_id": "G2-S2024-A-Q133",
+      "source_document_id": "G2-S2024-A",
+      "exam": "GROUP2",
+      "year": 2024,
+      "stage": "SCREENING",
+      "paper": "GS & Mental Ability",
+      "series": "A",
+      "question_number": 133,
+      "page": 49,
+      "concept_id": "concept.reasoning.numbers",
+      "linked_concept_ids": [],
+      "relation": "DIRECT",
+      "question_type": "MISSING_DIGITS_PRODUCT",
+      "cognitive_depth": "PLACE_VALUE_AND_OPERATIONS",
+      "difficulty": "Researcher assessment: moderate when factoring is used; long multiplication creates avoidable error",
+      "required_knowledge": "Even-number products, factors, decimal place value and digit-sum checks.",
+      "required_reasoning": "Factor powers of2 and the factorial component, then compare the exact product with the supplied digit pattern.",
+      "distractor_pattern": "Nearby digit-sum answers are consistent with a carry error or wrong positional alignment.",
+      "answer_key_status": "FINAL_OFFICIAL_KEY_VISUALLY_OBSERVED",
+      "analysis": "Final box marks option4. Independent exact computation gives185794560 and the missing digits456, sum15. This supports place-value and operation teaching, not rote recall of the product.",
+      "provenance_tier": "A",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Finds a digit sum from missing digits in a product of consecutive even integers.",
+      "source_excerpt_locator": "2X4X6X8X10X12X14X16X18",
+      "historical_pattern": false,
+      "verified_answer_option_1based": 4
+    },
+    {
+      "evidence_id": "G2-S2024-A-Q136",
+      "source_document_id": "G2-S2024-A",
+      "exam": "GROUP2",
+      "year": 2024,
+      "stage": "SCREENING",
+      "paper": "GS & Mental Ability",
+      "series": "A",
+      "question_number": 136,
+      "page": 51,
+      "concept_id": "concept.reasoning.numbers",
+      "linked_concept_ids": [],
+      "relation": "DIRECT",
+      "question_type": "CRYPTARITHM",
+      "cognitive_depth": "POSITIONAL_REASONING",
+      "difficulty": "Researcher assessment: difficult for a beginner who reads concatenation as multiplication",
+      "required_knowledge": "AB means a two-digit numeral; repeated blocks expand with powers of10; distinct digit constraints.",
+      "required_reasoning": "Rewrite repeated digit blocks algebraically before substituting individual letters.",
+      "distractor_pattern": "Treating AB as A timesB or ignoring distinctness leads to false numeric patterns.",
+      "answer_key_status": "FINAL_OFFICIAL_KEY_VISUALLY_OBSERVED",
+      "analysis": "Final box marks option3. Independent structure check yields101,10101 and1001 as repetition multipliers; their sum11203 identifies the requested digit product6. Teach leading-zero/nonzero block assumptions explicitly and recheck the original constraints.",
+      "provenance_tier": "A",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Deduces a product of unknown digits from repeated-block multiplication and addition.",
+      "source_excerpt_locator": "AB x DED",
+      "historical_pattern": false,
+      "verified_answer_option_1based": 3
+    },
+    {
+      "evidence_id": "G2-S2024-A-Q139",
+      "source_document_id": "G2-S2024-A",
+      "exam": "GROUP2",
+      "year": 2024,
+      "stage": "SCREENING",
+      "paper": "GS & Mental Ability",
+      "series": "A",
+      "question_number": 139,
+      "page": 52,
+      "concept_id": "concept.reasoning.numbers",
+      "linked_concept_ids": [
+        "concept.reasoning.series"
+      ],
+      "relation": "RELATED",
+      "question_type": "REDEFINED_OPERATION_PATTERN",
+      "cognitive_depth": "RULE_INFERENCE",
+      "difficulty": "Researcher assessment: moderate-to-difficult; one-row guessing is unsafe",
+      "required_knowledge": "Arithmetic operations, brackets and validation of a proposed rule against all examples.",
+      "required_reasoning": "Test a candidate relationship on every supplied equality before applying it to the missing case.",
+      "distractor_pattern": "Ordinary bracket interpretation and a rule fitted to only one example are tempting errors.",
+      "answer_key_status": "FINAL_OFFICIAL_KEY_VISUALLY_OBSERVED",
+      "analysis": "Final box marks option3. One simple fitting relationship squares the middle value and subtracts the left value; it matches all supplied examples and gives58. Finite examples do not prove a mathematically unique function. This is RELATED transfer to basic operations and series reasoning, not a conventional arithmetic law.",
+      "provenance_tier": "A",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Infers a nonstandard numerical operation from several worked input-output examples.",
+      "source_excerpt_locator": "Some equations are solved",
+      "historical_pattern": false,
+      "verified_answer_option_1based": 3
+    },
+    {
+      "evidence_id": "G2-S2024-A-Q141",
+      "source_document_id": "G2-S2024-A",
+      "exam": "GROUP2",
+      "year": 2024,
+      "stage": "SCREENING",
+      "paper": "GS & Mental Ability",
+      "series": "A",
+      "question_number": 141,
+      "page": 52,
+      "concept_id": "concept.reasoning.numbers",
+      "linked_concept_ids": [],
+      "relation": "DIRECT",
+      "question_type": "DEFINITION_AND_COUNTING",
+      "cognitive_depth": "LOGICAL_SET_COUNTING",
+      "difficulty": "Researcher assessment: difficult without separating overlapping rules",
+      "required_knowledge": "Divisibility by9, digit sums, digit occurrence, inclusive intervals and union/complement.",
+      "required_reasoning": "Translate the custom definition into an OR, note overlap, then count its complement.",
+      "distractor_pattern": "Adding all three condition counts double-counts numbers satisfying more than one condition.",
+      "answer_key_status": "FINAL_OFFICIAL_KEY_VISUALLY_OBSERVED",
+      "analysis": "Final box marks option3. Independent enumeration gives72 excluded integers. Digit-sum9 is already contained in divisibility-by9, while containing a9 adds a partly overlapping set. Teach why the conditions are not independent before using a complement shortcut.",
+      "provenance_tier": "A",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Counts integers excluded by a custom connection-with9 definition.",
+      "source_excerpt_locator": "connected with 9",
+      "historical_pattern": false,
+      "verified_answer_option_1based": 3
+    }
+  ]
+}

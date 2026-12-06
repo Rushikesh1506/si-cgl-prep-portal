@@ -1,0 +1,594 @@
+{
+  "schema_version": 1,
+  "source": "Context/curriculum-registry/task-005b/TASK_005B_P01_P02_UI_PROJECTION.json",
+  "registrySource": "Context/content/course-registry.json",
+  "generatedBy": "scripts/build_academy_packet.py",
+  "packet": {
+    "id": "P01",
+    "nextPacketId": "P02",
+    "kind": "INSTRUCTIONAL",
+    "phase": "PRELIMINARY",
+    "sequence": 1,
+    "status": "PUBLISHED",
+    "published": true,
+    "approvalState": "APPROVED",
+    "progression": "COMPLETION_BASED",
+    "dailyGkGates": false
+  },
+  "groups": [
+    {
+      "id": "prelims",
+      "label": "Prelims · P01",
+      "examStage": "SCREENING",
+      "conceptIds": [
+        "concept.ind.history.harappa",
+        "concept.history.vedic",
+        "concept.geography.earth",
+        "concept.geography.interior",
+        "concept.society.family",
+        "concept.reasoning.numbers",
+        "concept.reasoning.series"
+      ]
+    },
+    {
+      "id": "mains-foundation",
+      "label": "Mains foundation · in P01",
+      "examStage": "MAINS",
+      "note": "These are the mains-orientation topics inside the P01 completion packet. The later M01 week in the 32-week sequence is not unlocked here.",
+      "conceptIds": [
+        "concept.ap-history.prehistory",
+        "concept.ind.const.framing",
+        "concept.polity.nature",
+        "concept.economy.income",
+        "concept.science.policy"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "conceptId": "concept.ap-history.prehistory",
+      "registryConceptId": "concept.ap-history.prehistory",
+      "title": "Pre-historic cultures of Andhra, archaeological sources and chronology",
+      "subject": "ap-history",
+      "subjectLabel": "History",
+      "examStage": "MAINS",
+      "unitIds": [
+        "unit.group2.mains.ah1"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/ap-prehistory-expanded",
+      "chapterId": "ap-prehistory-expanded",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.economy.income",
+      "registryConceptId": "concept.national-income",
+      "title": "National income concepts and measurement: GDP/GVA, gross/net, domestic/national, nominal/real",
+      "subject": "economy",
+      "subjectLabel": "Economy",
+      "examStage": "MAINS",
+      "unitIds": [
+        "unit.group2.mains.ec1",
+        "unit.si.prelims.gs5",
+        "unit.si.mains.gs5"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/national-income",
+      "chapterId": "national-income",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.geography.earth",
+      "registryConceptId": "concept.geography.earth",
+      "title": "Earth in the solar system; location, motion and map foundations",
+      "subject": "geography",
+      "subjectLabel": "Geography",
+      "examStage": "SCREENING",
+      "unitIds": [
+        "unit.group2.screen.pg1",
+        "unit.si.prelims.gs4",
+        "unit.si.mains.gs4"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/solar-earth",
+      "chapterId": "solar-earth",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.geography.interior",
+      "registryConceptId": "concept.geography.interior",
+      "title": "Earth interior, rocks and tectonic foundations",
+      "subject": "geography",
+      "subjectLabel": "Geography",
+      "examStage": "SCREENING",
+      "unitIds": [
+        "unit.group2.screen.pg1",
+        "unit.si.prelims.gs4",
+        "unit.si.mains.gs4"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/interior-rocks-tectonics",
+      "chapterId": "interior-rocks-tectonics",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.history.vedic",
+      "registryConceptId": "concept.history.vedic",
+      "title": "Early and later Vedic society, economy, religion, texts and chronology",
+      "subject": "history",
+      "subjectLabel": "History",
+      "examStage": "SCREENING",
+      "unitIds": [
+        "unit.group2.screen.ph1",
+        "unit.si.prelims.gs3",
+        "unit.si.mains.gs3"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/vedic-age",
+      "chapterId": "vedic-age",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.ind.history.harappa",
+      "registryConceptId": "concept.ind.history.harappa",
+      "title": "Indus Valley cities, economy, society, art and archaeological inference",
+      "subject": "history",
+      "subjectLabel": "History",
+      "examStage": "SCREENING",
+      "unitIds": [
+        "unit.group2.screen.ph1",
+        "unit.si.prelims.gs3",
+        "unit.si.mains.gs3"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/harappa",
+      "chapterId": "harappa",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.ind.const.framing",
+      "registryConceptId": "concept.const-framing",
+      "title": "Constitutional development, framing and Preamble",
+      "subject": "polity",
+      "subjectLabel": "Polity",
+      "examStage": "MAINS",
+      "unitIds": [
+        "unit.group2.mains.co1",
+        "unit.si.prelims.gs5",
+        "unit.si.mains.gs5"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "REFERENCE_ONLY",
+      "contentFolder": "Context/content/const-framing",
+      "chapterId": "const-framing",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.polity.nature",
+      "registryConceptId": "concept.polity-nature",
+      "title": "Nature and salient features of the Indian Constitution",
+      "subject": "polity",
+      "subjectLabel": "Polity",
+      "examStage": "MAINS",
+      "unitIds": [
+        "unit.group2.mains.co1",
+        "unit.si.prelims.gs5",
+        "unit.si.mains.gs5"
+      ],
+      "prerequisites": [
+        "concept.ind.const.framing"
+      ],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/polity-nature",
+      "chapterId": "polity-nature",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.reasoning.numbers",
+      "registryConceptId": "concept.advanced-number-system",
+      "title": "Number system, order of magnitude, basic operations and estimation",
+      "subject": "reasoning",
+      "subjectLabel": "Mental Ability",
+      "examStage": "SCREENING",
+      "unitIds": [
+        "unit.group2.screen.pm3",
+        "unit.si.prelims.arith",
+        "unit.si.mains.arith"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/advanced-number-system",
+      "chapterId": "advanced-number-system",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.reasoning.series",
+      "registryConceptId": "concept.advanced-series",
+      "title": "Number series, letter series and odd man out",
+      "subject": "reasoning",
+      "subjectLabel": "Mental Ability",
+      "examStage": "SCREENING",
+      "unitIds": [
+        "unit.group2.screen.pm2",
+        "unit.si.prelims.reason",
+        "unit.si.mains.reason"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/advanced-series",
+      "chapterId": "advanced-series",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    },
+    {
+      "conceptId": "concept.science.policy",
+      "registryConceptId": "concept.science.policy",
+      "title": "National S&T policy, recent STI policy, national strategies/missions and emerging technology frontiers",
+      "subject": "science",
+      "subjectLabel": "Science & Technology",
+      "examStage": "MAINS",
+      "unitIds": [
+        "unit.group2.mains.st1",
+        "unit.si.prelims.gs1",
+        "unit.si.mains.gs1"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/science-policy-premium",
+      "chapterId": "science-policy-premium",
+      "playable": false,
+      "academicStatus": "OWNER_REVIEW_REQUIRED",
+      "availability": "INCOMPLETE",
+      "notReadyReason": "lesson.json blocks are metadata/scope snippets; full teaching HTML is not in this folder (often referenced via fragment_path outside Context/content). Question bank is present in this folder and is not used as a substitute lesson."
+    },
+    {
+      "conceptId": "concept.society.family",
+      "registryConceptId": "concept.society.family",
+      "title": "Structure of Indian society: family, marriage and kinship",
+      "subject": "society",
+      "subjectLabel": "Indian Society",
+      "examStage": "SCREENING",
+      "unitIds": [
+        "unit.group2.screen.ps1"
+      ],
+      "prerequisites": [],
+      "frozenReadiness": "NOT_AUTHORED",
+      "contentFolder": "Context/content/indian-society-family",
+      "chapterId": "indian-society-family",
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
+    }
+  ],
+  "independentGkConceptIds": [
+    "concept.current-affairs.ap",
+    "concept.current-affairs.india",
+    "concept.current-affairs.world"
+  ],
+  "requirements": {
+    "diagnostic": [
+      {
+        "id": "requirement.block.P01.0119",
+        "kind": "DIAGNOSTIC",
+        "minutes": [
+          30,
+          30
+        ],
+        "questionAppearances": [
+          30,
+          30
+        ],
+        "examStage": "SCREENING",
+        "contentStatus": "NOT_AUTHORED_OR_NOT_PREMIUM_APPROVED",
+        "mappedEngine": false
+      },
+      {
+        "id": "requirement.block.P01.0120",
+        "kind": "DIAGNOSTIC",
+        "minutes": [
+          20,
+          20
+        ],
+        "questionAppearances": [
+          20,
+          20
+        ],
+        "examStage": "SCREENING",
+        "contentStatus": "NOT_AUTHORED_OR_NOT_PREMIUM_APPROVED",
+        "mappedEngine": false
+      }
+    ],
+    "assessment": [
+      {
+        "id": "requirement.block.P01.0121",
+        "kind": "ASSESSMENT",
+        "minutes": [
+          20,
+          20
+        ],
+        "questionAppearances": [
+          20,
+          20
+        ],
+        "examStage": "MIXED_SCREENING_MAINS_TRAINING",
+        "contentStatus": "NOT_AUTHORED_OR_NOT_PREMIUM_APPROVED",
+        "mappedEngine": false
+      }
+    ],
+    "revision": [
+      {
+        "id": "requirement.block.P01.0069",
+        "kind": "REVISION",
+        "minutes": [
+          15,
+          30
+        ],
+        "questionAppearances": [
+          0,
+          0
+        ],
+        "examStage": "SCREENING",
+        "contentStatus": "NOT_AUTHORED_OR_NOT_PREMIUM_APPROVED",
+        "mappedEngine": false
+      },
+      {
+        "id": "requirement.block.P01.0070",
+        "kind": "REVISION",
+        "minutes": [
+          15,
+          30
+        ],
+        "questionAppearances": [
+          0,
+          0
+        ],
+        "examStage": "SCREENING",
+        "contentStatus": "NOT_AUTHORED_OR_NOT_PREMIUM_APPROVED",
+        "mappedEngine": false
+      },
+      {
+        "id": "requirement.block.P01.0071",
+        "kind": "REVISION",
+        "minutes": [
+          15,
+          30
+        ],
+        "questionAppearances": [
+          0,
+          0
+        ],
+        "examStage": "SCREENING",
+        "contentStatus": "NOT_AUTHORED_OR_NOT_PREMIUM_APPROVED",
+        "mappedEngine": false
+      }
+    ]
+  },
+  "subjectLibrary": [
+    {
+      "id": "ap-history",
+      "label": "History",
+      "conceptIds": [
+        "concept.ap-history.andhra-chola",
+        "concept.ap-history.andhra-movement",
+        "concept.ap-history.awakening",
+        "concept.ap-history.company",
+        "concept.ap-history.events1956-2014",
+        "concept.ap-history.ikshvaku",
+        "concept.ap-history.medieval-culture",
+        "concept.ap-history.medieval-polity",
+        "concept.ap-history.national-culture",
+        "concept.ap-history.nationalism",
+        "concept.ap-history.peasants-left",
+        "concept.ap-history.prehistory",
+        "concept.ap-history.press-library",
+        "concept.ap-history.revolt1857",
+        "concept.ap-history.satavahana",
+        "concept.ap-history.vengi",
+        "concept.ap-history.vijayanagara",
+        "concept.ap-history.visalandhra",
+        "concept.ap-history.vishnukundin"
+      ]
+    },
+    {
+      "id": "current-affairs",
+      "label": "Current Affairs",
+      "conceptIds": [
+        "concept.current-affairs.ap",
+        "concept.current-affairs.india",
+        "concept.current-affairs.world"
+      ]
+    },
+    {
+      "id": "economy",
+      "label": "Economy",
+      "conceptIds": [
+        "concept.economy.agri-finance",
+        "concept.economy.agri-production",
+        "concept.economy.ap-agri",
+        "concept.economy.ap-budget",
+        "concept.economy.ap-industry",
+        "concept.economy.ap-services",
+        "concept.economy.ap-structure",
+        "concept.economy.banks-inflation",
+        "concept.economy.bop-fdi",
+        "concept.economy.fiscal-tax",
+        "concept.economy.income",
+        "concept.economy.industry",
+        "concept.economy.money",
+        "concept.economy.planning",
+        "concept.economy.policy-integration",
+        "concept.economy.services",
+        "concept.economy.structure"
+      ]
+    },
+    {
+      "id": "geography",
+      "label": "Geography",
+      "conceptIds": [
+        "concept.geography.atmosphere",
+        "concept.geography.earth",
+        "concept.geography.hazards",
+        "concept.geography.human-development",
+        "concept.geography.india-relief",
+        "concept.geography.industries",
+        "concept.geography.interior",
+        "concept.geography.landforms",
+        "concept.geography.migration",
+        "concept.geography.monsoon",
+        "concept.geography.oceans",
+        "concept.geography.population-groups",
+        "concept.geography.resources",
+        "concept.geography.soil-forest",
+        "concept.geography.transport-trade"
+      ]
+    },
+    {
+      "id": "history",
+      "label": "History",
+      "conceptIds": [
+        "concept.history.bhakti-sufi",
+        "concept.history.british-rise",
+        "concept.history.buddha-jaina",
+        "concept.history.chola",
+        "concept.history.europeans",
+        "concept.history.gupta",
+        "concept.history.harsha",
+        "concept.history.integration",
+        "concept.history.maratha",
+        "concept.history.maurya",
+        "concept.history.mughal",
+        "concept.history.national-early",
+        "concept.history.national-mass",
+        "concept.history.reform",
+        "concept.history.revolt1857",
+        "concept.history.sultanate",
+        "concept.history.vedic",
+        "concept.ind.history.harappa"
+      ]
+    },
+    {
+      "id": "polity",
+      "label": "Polity",
+      "conceptIds": [
+        "concept.ind.const.art19",
+        "concept.ind.const.fr-scope",
+        "concept.ind.const.framing",
+        "concept.polity.amendment",
+        "concept.polity.art20-22",
+        "concept.polity.bodies",
+        "concept.polity.commissions",
+        "concept.polity.decentralisation",
+        "concept.polity.dpsp-duty",
+        "concept.polity.elections",
+        "concept.polity.executive",
+        "concept.polity.federal",
+        "concept.polity.judiciary",
+        "concept.polity.legislatures",
+        "concept.polity.local-government",
+        "concept.polity.nature",
+        "concept.polity.organs",
+        "concept.polity.rights-remedies"
+      ]
+    },
+    {
+      "id": "reasoning",
+      "label": "Mental Ability",
+      "conceptIds": [
+        "concept.reasoning.analogies",
+        "concept.reasoning.arguments",
+        "concept.reasoning.clocks-calendars",
+        "concept.reasoning.coding-relations",
+        "concept.reasoning.data",
+        "concept.reasoning.decision-problems",
+        "concept.reasoning.distance",
+        "concept.reasoning.interest",
+        "concept.reasoning.logic",
+        "concept.reasoning.mensuration",
+        "concept.reasoning.numbers",
+        "concept.reasoning.partnership",
+        "concept.reasoning.profit-loss",
+        "concept.reasoning.ratio-percent",
+        "concept.reasoning.series",
+        "concept.reasoning.shapes",
+        "concept.reasoning.similarities-differences",
+        "concept.reasoning.spatial",
+        "concept.reasoning.visual-memory",
+        "concept.reasoning.work"
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Science & Technology",
+      "conceptIds": [
+        "concept.science.biodiversity",
+        "concept.science.climate",
+        "concept.science.defence",
+        "concept.science.eco-tech",
+        "concept.science.ecology",
+        "concept.science.energy",
+        "concept.science.energy-policy",
+        "concept.science.general-science",
+        "concept.science.health",
+        "concept.science.ict",
+        "concept.science.nuclear",
+        "concept.science.policy",
+        "concept.science.pollution",
+        "concept.science.space",
+        "concept.science.sustainability",
+        "concept.science.waste",
+        "concept.science.wildlife"
+      ]
+    },
+    {
+      "id": "society",
+      "label": "Indian Society",
+      "conceptIds": [
+        "concept.society.caste-tribe",
+        "concept.society.casteism",
+        "concept.society.communal-regional",
+        "concept.society.family",
+        "concept.society.welfare-other",
+        "concept.society.welfare-sc-st-bc",
+        "concept.society.women-child",
+        "concept.society.women-structure",
+        "concept.society.youth"
+      ]
+    }
+  ]
+}

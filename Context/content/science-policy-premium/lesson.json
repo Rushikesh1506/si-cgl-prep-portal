@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "slug": "science-policy-premium",
+  "concept_id": "concept.science.policy",
+  "title": "National Science & Technology Policy, Missions and Emerging Frontiers",
+  "subject": "Science & Technology",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "fragment_path": "Context/drafts/science-policy-premium.html",
+  "prerequisites": [
+    "No coding, advanced mathematics, laboratory or policy-study background assumed.",
+    "Basic familiarity with energy, data, government departments and research is introduced in S01."
+  ],
+  "learning_objectives": [
+    "Compare 1958/1983/2003/2013 policies and distinguish Draft STIP 2020 proposals from adopted policy.",
+    "Map institutions by mandate, legal basis and implementation role.",
+    "Explain selected quantum, HPC, AI, biotechnology, deep-ocean and hydrogen mechanisms with limitations.",
+    "Audit dated targets, funding and outcome claims and solve unfamiliar application questions."
+  ],
+  "blocks": [
+    {
+      "id": "science-policy-premium-b01",
+      "title": "Understanding science, technology and public purpose",
+      "minutes": 13,
+      "scope": "Start with a familiar problem: a village clinic needs a reliable way to keep vaccines cold during power cuts. Science asks how heat moves; technology applies that knowledge in a de",
+      "sourceIds": [
+        "sci-sti2013",
+        "sci-csir"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b02",
+      "title": "Four adopted policy milestones: 1958 → 1983 → 2003 → 2013",
+      "minutes": 13,
+      "scope": "Read the timeline as a sequence of emphases that build on one another. **1958 — Scientific Policy Resolution:** the Government of India resolution was adopted in Parliament on 4 Ma",
+      "sourceIds": [
+        "sci-spr",
+        "sci-tps",
+        "sci-sti2013",
+        "sci-2003"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b03",
+      "title": "Draft Fifth STI Policy (2020): proposal, consultation, status",
+      "minutes": 13,
+      "scope": "DST and the Office of the Principal Scientific Adviser initiated a fifth-policy process in 2020. DST placed version 1.4 for public consultation after a four-track process and descr",
+      "sourceIds": [
+        "sci-draft2020",
+        "sci-draft-pib",
+        "sci-policy-current"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b04",
+      "title": "Institutions: mandate before acronym",
+      "minutes": 13,
+      "scope": "A ministry is a political-administrative portfolio; a department is an executive organisation under a ministry; a council may be a research organisation with labs; a laboratory con",
+      "sourceIds": [
+        "sci-dst",
+        "sci-dbt",
+        "sci-dsir",
+        "sci-csir",
+        "sci-anrf",
+        "sci-ai"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b05",
+      "title": "Funding, intellectual property and translation",
+      "minutes": 13,
+      "scope": "Research passes through a chain: a need or question → proposal and peer/expert assessment → grant/appropriation → research and data → reproducible result → prototype or validated p",
+      "sourceIds": [
+        "sci-anrf",
+        "sci-rdi",
+        "sci-csir"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b06",
+      "title": "National Quantum Mission: quantum principles and four domains",
+      "minutes": 13,
+      "scope": "A classical bit is read as 0 or 1. A qubit is a physical quantum system whose state can be a superposition of basis states; measurement yields a classical outcome with probabilitie",
+      "sourceIds": [
+        "sci-nqm",
+        "sci-nqm-progress",
+        "sci-nqm-comm",
+        "sci-quantum"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b07",
+      "title": "National Supercomputing Mission: parallel work",
+      "minutes": 13,
+      "scope": "A supercomputer links processors so a large problem can be split into parts, computed simultaneously where dependencies allow, and recombined. Parallelism can shorten some workload",
+      "sourceIds": [
+        "sci-nsm",
+        "sci-nsm-status"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b08",
+      "title": "IndiaAI Mission: model lifecycle and responsible use",
+      "minutes": 13,
+      "scope": "Artificial intelligence (AI) is a broad set of methods that perform tasks associated with perception, prediction, language or decision support. Machine learning (ML) fits patterns ",
+      "sourceIds": [
+        "sci-ai",
+        "sci-ai-progress",
+        "sci-nist-ai"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b09",
+      "title": "Biotechnology, BioE3 and bio-manufacturing",
+      "minutes": 13,
+      "scope": "DNA stores biological information; a gene is a DNA sequence with a functional role, often specifying a product or regulating activity. Biotechnology uses cells, enzymes or biologic",
+      "sourceIds": [
+        "sci-bioe3",
+        "sci-bioe3-progress",
+        "sci-synbio"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b10",
+      "title": "Deep Ocean Mission and Samudrayaan: pressure, vehicle, evidence",
+      "minutes": 13,
+      "scope": "Pressure in a fluid increases with depth because more water lies above the object. A human-rated submersible therefore needs a pressure-resistant hull, life support, communications",
+      "sourceIds": [
+        "sci-dom",
+        "sci-dom-progress"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b11",
+      "title": "National Green Hydrogen Mission: electricity-to-molecule chain",
+      "minutes": 13,
+      "scope": "Electrolysis uses electrical energy to split water: 2H₂O → 2H₂ + O₂. The electrolyser is a converter; it does not create free energy. If the electricity is renewable and the full p",
+      "sourceIds": [
+        "sci-ghm",
+        "sci-gh-standard",
+        "sci-gh-progress"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b12",
+      "title": "Emerging technology comparison: mechanism before promise",
+      "minutes": 13,
+      "scope": "AI finds patterns in data and predicts/generates outputs; quantum technology controls quantum states for computing, communication, sensing or materials; nanotechnology engineers ma",
+      "sourceIds": [
+        "sci-nano",
+        "sci-nanosafety",
+        "sci-nist-ai",
+        "sci-synbio",
+        "sci-quantum"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b13",
+      "title": "Policy, mission, agency and evidence: compare without conflation",
+      "minutes": 13,
+      "scope": "Policy sets public direction and principles; a strategy prioritises routes; a mission/programme organises time-bound action, funding and responsibilities; an institution has an end",
+      "sourceIds": [
+        "sci-source-method",
+        "sci-ai-progress",
+        "sci-nqm-progress",
+        "sci-dom-progress"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b14",
+      "title": "APPSC examination workshop: a repeatable elimination routine",
+      "minutes": 18,
+      "scope": "1) Circle the command word (correct, incorrect, NOT, best). 2) Label each statement as concept, institution, status, date or outcome. 3) Check the source/status date. 4) Eliminate ",
+      "sourceIds": [
+        "sci-nqm-progress",
+        "sci-ai-progress",
+        "sci-dom-progress"
+      ]
+    },
+    {
+      "id": "science-policy-premium-b15",
+      "title": "Master revision, PYQ evidence and closed-book retrieval",
+      "minutes": 18,
+      "scope": "Four-policy spine: 1958 scientific capacity; 1983 indigenous technology; 2003 science/technology linked to development; 2013 innovation and delivery made explicit. Draft STIP 2020 ",
+      "sourceIds": [
+        "sci-pyq",
+        "sci-spr",
+        "sci-tps",
+        "sci-sti2013",
+        "sci-draft2020",
+        "sci-nqm",
+        "sci-ai",
+        "sci-bioe3",
+        "sci-dom",
+        "sci-ghm"
+      ]
+    }
+  ],
+  "scope_map": [
+    {
+      "requirement": "Understanding science, technology and public purpose",
+      "blockIds": [
+        "science-policy-premium-b01"
+      ]
+    },
+    {
+      "requirement": "Four adopted policy milestones: 1958 → 1983 → 2003 → 2013",
+      "blockIds": [
+        "science-policy-premium-b02"
+      ]
+    },
+    {
+      "requirement": "Draft Fifth STI Policy (2020): proposal, consultation, status",
+      "blockIds": [
+        "science-policy-premium-b03"
+      ]
+    },
+    {
+      "requirement": "Institutions: mandate before acronym",
+      "blockIds": [
+        "science-policy-premium-b04"
+      ]
+    },
+    {
+      "requirement": "Funding, intellectual property and translation",
+      "blockIds": [
+        "science-policy-premium-b05"
+      ]
+    },
+    {
+      "requirement": "National Quantum Mission: quantum principles and four domains",
+      "blockIds": [
+        "science-policy-premium-b06"
+      ]
+    },
+    {
+      "requirement": "National Supercomputing Mission: parallel work",
+      "blockIds": [
+        "science-policy-premium-b07"
+      ]
+    },
+    {
+      "requirement": "IndiaAI Mission: model lifecycle and responsible use",
+      "blockIds": [
+        "science-policy-premium-b08"
+      ]
+    },
+    {
+      "requirement": "Biotechnology, BioE3 and bio-manufacturing",
+      "blockIds": [
+        "science-policy-premium-b09"
+      ]
+    },
+    {
+      "requirement": "Deep Ocean Mission and Samudrayaan: pressure, vehicle, evidence",
+      "blockIds": [
+        "science-policy-premium-b10"
+      ]
+    },
+    {
+      "requirement": "National Green Hydrogen Mission: electricity-to-molecule chain",
+      "blockIds": [
+        "science-policy-premium-b11"
+      ]
+    },
+    {
+      "requirement": "Emerging technology comparison: mechanism before promise",
+      "blockIds": [
+        "science-policy-premium-b12"
+      ]
+    },
+    {
+      "requirement": "Policy, mission, agency and evidence: compare without conflation",
+      "blockIds": [
+        "science-policy-premium-b13"
+      ]
+    },
+    {
+      "requirement": "APPSC examination workshop: a repeatable elimination routine",
+      "blockIds": [
+        "science-policy-premium-b14"
+      ]
+    },
+    {
+      "requirement": "Master revision, PYQ evidence and closed-book retrieval",
+      "blockIds": [
+        "science-policy-premium-b15"
+      ]
+    }
+  ],
+  "source_ids": [
+    "sci-spr",
+    "sci-tps",
+    "sci-2003",
+    "sci-sti2013",
+    "sci-draft2020",
+    "sci-draft-release",
+    "sci-draft-pib",
+    "sci-policy-current",
+    "sci-dst",
+    "sci-dbt",
+    "sci-dsir",
+    "sci-csir",
+    "sci-anrf",
+    "sci-rdi",
+    "sci-nqm",
+    "sci-nqm-progress",
+    "sci-nqm-comm",
+    "sci-quantum",
+    "sci-nsm",
+    "sci-nsm-status",
+    "sci-ai",
+    "sci-ai-progress",
+    "sci-source-method",
+    "sci-nist-ai",
+    "sci-bioe3",
+    "sci-bioe3-progress",
+    "sci-synbio",
+    "sci-dom",
+    "sci-dom-progress",
+    "sci-ghm",
+    "sci-gh-standard",
+    "sci-gh-progress",
+    "sci-nano",
+    "sci-nanosafety",
+    "sci-pyq"
+  ],
+  "workload_minutes": {
+    "learning": 210,
+    "worked_examples": 55,
+    "practice": 60,
+    "revision": 30
+  },
+  "limitations": [
+    "EVIDENCE_LIMITED: selected Group 2 Mains 2025 sample has six related questions and zero direct exact-topic observations; no frequency inference.",
+    "AP SI mapping is canonical, but direct topic-specific AP SI PYQ evidence is not established here.",
+    "Current mission figures are dated official reports, not an independent real-time dashboard.",
+    "Draft STIP adoption search is bounded; no adoption instrument was located in reviewed official sources.",
+    "Sibling detailed concepts remain outside this standalone policy chapter.",
+    "Independent review confirmed the current rationale-quality blocker; local Chromium QA passed. Final content approval remains on hold."
+  ]
+}

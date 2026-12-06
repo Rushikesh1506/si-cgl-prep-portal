@@ -1,0 +1,3022 @@
+[
+  {
+    "id": "b1.family.q01",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Four unrelated trainees share a kitchen and living expenses. Which conclusion is best supported?",
+    "options": [
+      "They cannot form a household unless they are related.",
+      "They must form a patrilineal lineage.",
+      "They form a household; a family relationship is not established by these facts.",
+      "They must be a joint family because they share a kitchen."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b02",
+    "remediationBlockId": "family-b02",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "SCENARIO",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-KINSHIP"
+    ],
+    "explanation": {
+      "correct": "Shared domestic arrangements support household classification, but do not establish kinship.",
+      "perOption": [
+        "Households can include unrelated people.",
+        "No descent rule or common ancestry is supplied.",
+        "Shared domestic arrangements support household classification, but do not establish kinship.",
+        "Sharing a kitchen alone does not prove the wider kin organisation of a joint family."
+      ],
+      "approach": "Identify the residential unit before making a kinship inference.",
+      "misconception": "HOUSEHOLD_VS_FAMILY",
+      "remediation": "Three unrelated workers rent and share meals. Check: household facts do not establish a lineage or joint family."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s2-2",
+        "s3-3",
+        "s9-4"
+      ],
+      "factsTaught": "s2-2 | s3-3 | s9-4",
+      "wrongOptionElimination": "A: Households can include unrelated people. | B: No descent rule or common ancestry is supplied. | C: Sharing a kitchen alone does not prove the wider kin organisation of a joint family.",
+      "supportingLessonBlockIds": [
+        "family-b03",
+        "family-b09"
+      ]
+    },
+    "misconceptionTag": "HOUSEHOLD_VS_FAMILY",
+    "supportingLessonBlockIds": [
+      "family-b03",
+      "family-b09"
+    ],
+    "questionFamily": "conceptual",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q02",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Asha describes the family in which she was brought up. Which term identifies this life-position?",
+    "options": [
+      "Family of procreation",
+      "Polyandry",
+      "Family of orientation",
+      "Neolocal residence"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b02",
+    "remediationBlockId": "family-b02",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "FACTUAL",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-MARRIAGE",
+      "S-HMA"
+    ],
+    "explanation": {
+      "correct": "Orientation identifies the family into which one is born or brought up.",
+      "perOption": [
+        "Procreation refers to a family formed through a conjugal/parental relationship, not the stated upbringing position.",
+        "Polyandry concerns multiple simultaneous husbands, not this family position.",
+        "Orientation identifies the family into which one is born or brought up.",
+        "Neolocal classifies postmarital residence, not upbringing."
+      ],
+      "approach": "Ask whether the clue concerns upbringing, formation of a new family, residence or spouses.",
+      "misconception": "ORIENTATION_VS_PROCREATION",
+      "remediation": "A person describes the conjugal/parental family they formed. Check: family of procreation in conventional terminology, not their upbringing position."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s2-5",
+        "s3-4",
+        "s6-2"
+      ],
+      "factsTaught": "s2-5 | s3-4 | s6-2",
+      "wrongOptionElimination": "A: Neolocal classifies postmarital residence, not upbringing. | C: Polyandry concerns multiple simultaneous husbands, not this family position. | D: Procreation refers to a family formed through a conjugal/parental relationship, not the stated upbringing position.",
+      "supportingLessonBlockIds": [
+        "family-b03",
+        "family-b06"
+      ]
+    },
+    "misconceptionTag": "ORIENTATION_VS_PROCREATION",
+    "supportingLessonBlockIds": [
+      "family-b03",
+      "family-b06"
+    ],
+    "questionFamily": "comparison",
+    "practiceUse": "corrective",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q03",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A person remarries only after an earlier marriage legally ended, with one spouse at a time. What classification fits the stated sequence?",
+    "options": [
+      "Matriliny necessarily",
+      "Serial monogamy",
+      "Simultaneous polygyny",
+      "Polyandry necessarily"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b06",
+    "remediationBlockId": "family-b06",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "SCENARIO",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "Successive one-spouse unions fit serial monogamy.",
+      "perOption": [
+        "The facts concern marital sequence, not transmission of descent.",
+        "Successive one-spouse unions fit serial monogamy.",
+        "The spouses are not simultaneous; the relevant condition for polygyny is absent.",
+        "Nothing establishes one woman having multiple simultaneous husbands."
+      ],
+      "approach": "Count simultaneous spouses, not lifetime weddings.",
+      "misconception": "SIMULTANEOUS_VS_SEQUENTIAL",
+      "remediation": "Two marriages overlap in time in the stated case. Check: do not label that serial monogamy; classify the simultaneous arrangement."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s6-1",
+        "s6-2",
+        "s9-2"
+      ],
+      "factsTaught": "s6-1 | s6-2 | s9-2",
+      "wrongOptionElimination": "A: The spouses are not simultaneous; the relevant condition for polygyny is absent. | C: The facts concern marital sequence, not transmission of descent. | D: Nothing establishes one woman having multiple simultaneous husbands.",
+      "supportingLessonBlockIds": [
+        "family-b09"
+      ]
+    },
+    "misconceptionTag": "SIMULTANEOUS_VS_SEQUENTIAL",
+    "supportingLessonBlockIds": [
+      "family-b09"
+    ],
+    "questionFamily": "conceptual",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "b1.family.q04",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "In a comparative sociological description, one woman has two husbands simultaneously. Which term fits?",
+    "options": [
+      "Monogamy",
+      "Patrilocality",
+      "Polyandry",
+      "Polygyny"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b06",
+    "remediationBlockId": "family-b06",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "FACTUAL",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "Polyandry identifies one woman with multiple simultaneous husbands; this classification alone does not decide legal validity.",
+      "perOption": [
+        "Monogamy has one spouse at a time.",
+        "Patrilocality is residence near the husband’s family, not spouse number.",
+        "Polyandry identifies one woman with multiple simultaneous husbands; this classification alone does not decide legal validity.",
+        "Polygyny concerns one man with multiple wives, not the stated arrangement."
+      ],
+      "approach": "Use the spouse-number criterion and keep legal validity separate.",
+      "misconception": "MARRIAGE_FORM",
+      "remediation": "One man has several simultaneous wives in a comparative description. Check: polygyny; residence and legality remain separate."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s6-2",
+        "s3-4"
+      ],
+      "factsTaught": "s6-2 | s3-4",
+      "wrongOptionElimination": "A: Polygyny concerns one man with multiple wives, not the stated arrangement. | B: Monogamy has one spouse at a time. | D: Patrilocality is residence near the husband’s family, not spouse number.",
+      "supportingLessonBlockIds": [
+        "family-b03"
+      ]
+    },
+    "misconceptionTag": "MARRIAGE_FORM",
+    "supportingLessonBlockIds": [
+      "family-b03"
+    ],
+    "questionFamily": "conceptual",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q05",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A fictional community requires marriage inside community R but outside one’s own clan. A person marries another R member from a different clan. Which statement fits?",
+    "options": [
+      "The marriage must be outside community R.",
+      "Both rules are endogamy at the same group level.",
+      "Community endogamy and clan exogamy coexist.",
+      "The facts establish current legal validity under every Indian marriage law."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN"
+    ],
+    "explanation": {
+      "correct": "The outer community boundary is retained while the inner clan boundary is crossed.",
+      "perOption": [
+        "The community rule requires the opposite: a partner within R.",
+        "The clan rule expressly requires marriage outside one’s own clan.",
+        "The outer community boundary is retained while the inner clan boundary is crossed.",
+        "Social classification does not establish universal legal validity."
+      ],
+      "approach": "Name the outer and inner boundaries separately.",
+      "misconception": "GROUP_LEVEL",
+      "remediation": "Inside community S but outside clan C. Check: community endogamy+clan exogamy at different levels."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-1",
+        "s7-2",
+        "s7-4"
+      ],
+      "factsTaught": "s7-1 | s7-2 | s7-4",
+      "wrongOptionElimination": "B: Social classification does not establish universal legal validity. | C: The community rule requires the opposite: a partner within R. | D: The clan rule expressly requires marriage outside one’s own clan.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "GROUP_LEVEL",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "application",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "b1.family.q06",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which pair is affinal under the stated ordinary kinship classification?",
+    "options": [
+      "Two cousins related through their parents",
+      "Two biological siblings",
+      "A parent and biological child",
+      "Two spouses"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b08",
+    "remediationBlockId": "family-b08",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "COMPARISON",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "Spouses are linked by marriage, the defining affinal relation here.",
+      "perOption": [
+        "The cousin tie described is through birth/descent.",
+        "Sibling relations are reckoned through birth/descent, not a marriage link between the siblings.",
+        "The stated parent-child tie is consanguineal.",
+        "Spouses are linked by marriage, the defining affinal relation here."
+      ],
+      "approach": "Identify whether the connecting edge is marriage or descent.",
+      "misconception": "AFFINAL_VS_CONSANGUINEAL",
+      "remediation": "Ego and ego’s biological sister. Check: consanguineal, not a marriage link."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-2",
+        "s8-3"
+      ],
+      "factsTaught": "s8-2 | s8-3",
+      "wrongOptionElimination": "A: The cousin tie described is through birth/descent. | B: The stated parent-child tie is consanguineal. | D: Sibling relations are reckoned through birth/descent, not a marriage link between the siblings.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "AFFINAL_VS_CONSANGUINEAL",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "application",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "b1.family.q07",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A diagram contains grandparents, their children and one granddaughter. How many generations are explicitly represented?",
+    "options": [
+      "Two",
+      "It cannot be determined because the granddaughter’s surname is missing",
+      "Three",
+      "One"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b08",
+    "remediationBlockId": "family-b08",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "DIAGRAM_REASONING",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "Grandparents, their children and the granddaughter occupy three levels.",
+      "perOption": [
+        "This omits the grandparents or granddaughter level.",
+        "Generations follow the stated parent-child relations; a surname is unnecessary.",
+        "Grandparents, their children and the granddaughter occupy three levels.",
+        "Grandparents and their descendants occupy more than one generational level."
+      ],
+      "approach": "Label each vertical parent-child level before counting people.",
+      "misconception": "GENERATION_COUNT",
+      "remediation": "Parents and children only are drawn. Check: two represented generations; number of people is not generation count."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-1"
+      ],
+      "factsTaught": "s8-1",
+      "wrongOptionElimination": "A: This omits the grandparents or granddaughter level. | C: Grandparents and their descendants occupy more than one generational level. | D: Generations follow the stated parent-child relations; a surname is unnecessary.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "GENERATION_COUNT",
+    "supportingLessonBlockIds": [],
+    "visualId": "F03",
+    "questionFamily": "application",
+    "practiceUse": "spaced",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q08",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Ego’s mother and another person’s mother are sisters. How are their children classified relative to each other?",
+    "options": [
+      "Cross-cousins because both children may have different genders",
+      "Affines by definition",
+      "Parallel cousins",
+      "Spouses by definition"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b08",
+    "remediationBlockId": "family-b08",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "KINSHIP_PATH",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "Children of two sisters are parallel cousins.",
+      "perOption": [
+        "The children’s genders do not decide cross versus parallel; the parents are same-sex siblings.",
+        "The relationship is through the sibling-parent path, not marriage.",
+        "Children of two sisters are parallel cousins.",
+        "No marriage relation is stated between the children."
+      ],
+      "approach": "Inspect the parents’ sibling link, not the cousins’ genders.",
+      "misconception": "CROSS_PARALLEL",
+      "remediation": "The connecting parents are two brothers. Check: parallel cousins even if their children have different genders."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-5"
+      ],
+      "factsTaught": "s8-5",
+      "wrongOptionElimination": "B: No marriage relation is stated between the children. | C: The children’s genders do not decide cross versus parallel; the parents are same-sex siblings. | D: The relationship is through the sibling-parent path, not marriage.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "CROSS_PARALLEL",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "application",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q09",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Ego’s father and another child’s mother are siblings. Which conclusion is supported?",
+    "options": [
+      "The children are cross-cousins.",
+      "The children are parallel cousins because they share a grandparent.",
+      "The children must legally be permitted to marry.",
+      "The families must follow matrilineal descent."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b08",
+    "remediationBlockId": "family-b08",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "KINSHIP_PATH",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN",
+      "S-NCERT",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "The connecting parents are brother and sister, so their children are cross-cousins.",
+      "perOption": [
+        "The connecting parents are brother and sister, so their children are cross-cousins.",
+        "Sharing a grandparent does not replace the same-sex/opposite-sex sibling criterion.",
+        "A kinship category does not determine current legal permission.",
+        "No descent-transmission rule is given."
+      ],
+      "approach": "Trace father→his sister→her child, then classify the link.",
+      "misconception": "KINSHIP_NOT_PERMISSION",
+      "remediation": "The connecting parents are brother and sister. Check: cross-cousins; legal permission still needs its own test."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-5",
+        "s7-4",
+        "s9-2"
+      ],
+      "factsTaught": "s8-5 | s7-4 | s9-2",
+      "wrongOptionElimination": "A: A kinship category does not determine current legal permission. | B: No descent-transmission rule is given. | D: Sharing a grandparent does not replace the same-sex/opposite-sex sibling criterion.",
+      "supportingLessonBlockIds": [
+        "family-b07",
+        "family-b09"
+      ]
+    },
+    "misconceptionTag": "KINSHIP_NOT_PERMISSION",
+    "supportingLessonBlockIds": [
+      "family-b07",
+      "family-b09"
+    ],
+    "questionFamily": "application",
+    "practiceUse": "corrective",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q10",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Children enter their mother’s lineage, while a senior maternal uncle exercises authority. Which conclusion follows?",
+    "options": [
+      "Descent must be patrilineal because a man has authority.",
+      "Women must exercise all political power.",
+      "The couple must live near the wife’s parents.",
+      "Descent is matrilineal, but matriarchy does not follow."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b09",
+    "remediationBlockId": "family-b09",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "MULTI_AXIS",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "The maternal transmitting line establishes matriliny; the authority clue does not turn it into matriarchy.",
+      "perOption": [
+        "Authority and descent are distinct axes; male authority does not change the stated maternal line.",
+        "Maternal descent does not establish universal female authority.",
+        "No postmarital residence rule is stated.",
+        "The maternal transmitting line establishes matriliny; the authority clue does not turn it into matriarchy."
+      ],
+      "approach": "Classify descent first, then independently read authority and residence.",
+      "misconception": "MATRILINY_NOT_MATRIARCHY",
+      "remediation": "Maternal membership with shared authority. Check: matrilineal descent; shared power does not make descent paternal."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s9-2",
+        "s9-5",
+        "s10-3"
+      ],
+      "factsTaught": "s9-2 | s9-5 | s10-3",
+      "wrongOptionElimination": "B: Authority and descent are distinct axes; male authority does not change the stated maternal line. | C: No postmarital residence rule is stated. | D: Maternal descent does not establish universal female authority.",
+      "supportingLessonBlockIds": [
+        "family-b10"
+      ]
+    },
+    "misconceptionTag": "MATRILINY_NOT_MATRIARCHY",
+    "supportingLessonBlockIds": [
+      "family-b10"
+    ],
+    "questionFamily": "conceptual",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "b1.family.q11",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Spouses establish a new home apart from either set of parents. Which residence term applies?",
+    "options": [
+      "Matrilineal",
+      "Patrilocal",
+      "Neolocal",
+      "Polygyny"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b10",
+    "remediationBlockId": "family-b10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "FACTUAL",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-NCERT",
+      "S-MARRIAGE",
+      "S-HMA"
+    ],
+    "explanation": {
+      "correct": "A new separate residence is neolocal.",
+      "perOption": [
+        "Matrilineal is a descent rule, not residence.",
+        "Patrilocal means residence with/near the husband’s family, not the stated separate arrangement.",
+        "A new separate residence is neolocal.",
+        "Polygyny concerns simultaneous spouse number."
+      ],
+      "approach": "Answer only the residence axis asked.",
+      "misconception": "RESIDENCE_AXIS",
+      "remediation": "Spouses live near the husband’s parents. Check: patrilocal; no automatic inheritance rule."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s10-1",
+        "s9-2",
+        "s6-2"
+      ],
+      "factsTaught": "s10-1 | s9-2 | s6-2",
+      "wrongOptionElimination": "B: Polygyny concerns simultaneous spouse number. | C: Patrilocal means residence with/near the husband’s family, not the stated separate arrangement. | D: Matrilineal is a descent rule, not residence.",
+      "supportingLessonBlockIds": [
+        "family-b09",
+        "family-b06"
+      ]
+    },
+    "misconceptionTag": "RESIDENCE_AXIS",
+    "supportingLessonBlockIds": [
+      "family-b09",
+      "family-b06"
+    ],
+    "questionFamily": "application",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "b1.family.q12",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A survey records smaller urban households. Which conclusion goes beyond that evidence alone?",
+    "options": [
+      "Further evidence is needed about care and property relations.",
+      "Every family obligation and wider kin tie has ended.",
+      "Some residential arrangements may have changed.",
+      "The measured household size is smaller under the survey definition."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b04",
+    "remediationBlockId": "family-b04",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "EVIDENCE_INFERENCE",
+    "sourceIds": [
+      "S-NCERT",
+      "S-IGNOU"
+    ],
+    "explanation": {
+      "correct": "Smaller households alone do not prove the disappearance of all support, property or kin relations.",
+      "perOption": [
+        "Additional evidence is appropriately required for those other dimensions.",
+        "Smaller households alone do not prove the disappearance of all support, property or kin relations.",
+        "The measured change can concern residence without settling every function.",
+        "This restates the observation rather than exceeding it."
+      ],
+      "approach": "Separate what was measured from what is being inferred.",
+      "misconception": "STRUCTURE_VS_FUNCTION",
+      "remediation": "Small resident units still send remittances. Check: household size does not measure all kin support."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s4-2",
+        "s4-3",
+        "s4-4"
+      ],
+      "factsTaught": "s4-2 | s4-3 | s4-4",
+      "wrongOptionElimination": "A: Additional evidence is appropriately required for those other dimensions. | C: This restates the observation rather than exceeding it. | D: The measured change can concern residence without settling every function.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "STRUCTURE_VS_FUNCTION",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "tricky",
+    "practiceUse": "corrective",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "b1.family.q13",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Under the HMA sapinda counting rule taught here, the person concerned is counted as which generation?",
+    "options": [
+      "Not counted",
+      "Third in every line",
+      "Second",
+      "First"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "STATUTORY_FACT",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN"
+    ],
+    "explanation": {
+      "correct": "Section 3(f) expressly counts the person concerned as the first generation.",
+      "perOption": [
+        "Excluding self contradicts the statutory counting convention.",
+        "The third-generation limit through the mother is not the generation assigned to self.",
+        "Starting with a parent as first causes this off-by-one error.",
+        "Section 3(f) expressly counts the person concerned as the first generation."
+      ],
+      "approach": "Fix self=1 before tracing either ascent line.",
+      "misconception": "SAPINDA_OFF_BY_ONE",
+      "remediation": "Count self→mother→mother’s mother. Check:1→2→3."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-5"
+      ],
+      "factsTaught": "s7-5",
+      "wrongOptionElimination": "A: Starting with a parent as first causes this off-by-one error. | B: Excluding self contradicts the statutory counting convention. | D: The third-generation limit through the mother is not the generation assigned to self.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "SAPINDA_OFF_BY_ONE",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "conceptual",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q14",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which correctly states the general HMA sapinda ascent limits, counting the person as generation 1?",
+    "options": [
+      "Five through mother and three through father",
+      "Two through both parents",
+      "Unlimited through both parents",
+      "Three through mother and five through father"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "STATUTORY_COMPARISON",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN"
+    ],
+    "explanation": {
+      "correct": "Section 3(f) uses third inclusive through mother and fifth inclusive through father.",
+      "perOption": [
+        "This reverses the maternal and paternal limits.",
+        "This truncates both statutory limits.",
+        "The statutory definition supplies finite limits.",
+        "Section 3(f) uses third inclusive through mother and fifth inclusive through father."
+      ],
+      "approach": "Pair each number with its line, not merely remember 3 and 5.",
+      "misconception": "SAPINDA_LINE_REVERSAL",
+      "remediation": "Count self→father→paternal grandparent→great-grandparent. Check:1→2→3→4."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-5"
+      ],
+      "factsTaught": "s7-5",
+      "wrongOptionElimination": "A: This truncates both statutory limits. | B: The statutory definition supplies finite limits. | C: This reverses the maternal and paternal limits.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "SAPINDA_LINE_REVERSAL",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "application",
+    "practiceUse": "corrective",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q15",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Two parties otherwise within the HMA sapinda prohibition rely only on a recent personal preference of their relatives. Which response follows from the lesson?",
+    "options": [
+      "Any family preference automatically overrides Section 5(v).",
+      "A legally recognised custom governing each must be established; a recent preference is not sufficient proof.",
+      "The marriage’s legal validity follows solely from the anthropological label cross-cousin.",
+      "Sapinda rules never permit a custom exception."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "RULE_EXCEPTION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN"
+    ],
+    "explanation": {
+      "correct": "The statutory custom conditions and applicability to each party must be established; the given clue alone is insufficient.",
+      "perOption": [
+        "The exception is not an automatic right for every preference.",
+        "The statutory custom conditions and applicability to each party must be established; the given clue alone is insufficient.",
+        "An anthropological category is not a complete legal-validity test.",
+        "Section 5(v) expressly recognises a conditional custom/usage exception."
+      ],
+      "approach": "State general rule, identify the exception, then test its conditions.",
+      "misconception": "CUSTOM_NOT_CASUAL_PREFERENCE",
+      "remediation": "Relatives announce a new preference today. Check: that alone does not establish the legally qualifying custom governing both parties."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-4",
+        "s7-5"
+      ],
+      "factsTaught": "s7-4 | s7-5",
+      "wrongOptionElimination": "A: An anthropological category is not a complete legal-validity test. | B: The exception is not an automatic right for every preference. | C: Section 5(v) expressly recognises a conditional custom/usage exception.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "CUSTOM_NOT_CASUAL_PREFERENCE",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "application",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q16",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why is “this kinship pattern occurs in India, therefore HMA governs every such marriage” unsound?",
+    "options": [
+      "Because all customary practices are automatically legal",
+      "Because HMA has no applicability provisions",
+      "Because kinship never concerns marriage",
+      "Because social occurrence does not establish the applicable legal regime or its conditions"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN"
+    ],
+    "explanation": {
+      "correct": "The law’s scope and conditions must be identified separately from the social description.",
+      "perOption": [
+        "Social occurrence does not supply legal permission or satisfy every condition.",
+        "Section 2 expressly addresses applicability.",
+        "Kinship and marriage do intersect; that is not the problem with the inference.",
+        "The law’s scope and conditions must be identified separately from the social description."
+      ],
+      "approach": "Separate descriptive evidence from legal scope.",
+      "misconception": "DESCRIPTION_VS_LAW",
+      "remediation": "A community pattern is described but no governing law given. Check: do not automatically apply HMA to every person or union."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-4"
+      ],
+      "factsTaught": "s7-4",
+      "wrongOptionElimination": "B: Kinship and marriage do intersect; that is not the problem with the inference. | C: Section 2 expressly addresses applicability. | D: Social occurrence does not supply legal permission or satisfy every condition.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "DESCRIPTION_VS_LAW",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "conceptual",
+    "practiceUse": "spaced",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q17",
+    "version": 3,
+    "status": "PUBLISHED",
+    "stem": "A spouse lives elsewhere for work with the other spouse’s agreement. Why does that fact alone not establish HMA desertion?",
+    "options": [
+      "Any physical separation lasting two years must count as desertion even if mutually agreed for a reasonable cause.",
+      "Two years of living apart automatically ends the marriage, without a petition or decree.",
+      "Physical separation alone does not establish the statutory conditions of desertion.",
+      "Agreement to live apart is itself a completed mutual-consent divorce under HMA Section13B."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b11",
+    "remediationBlockId": "family-b11",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "SCENARIO",
+    "sourceIds": [
+      "S-NCERT",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-HEENA",
+      "S-PATTERN"
+    ],
+    "explanation": {
+      "correct": "The statutory explanation involves more than location, including absence of reasonable cause/consent as applicable.",
+      "perOption": [
+        "Duration alone is insufficient; the statutory explanation also concerns reasonable cause and consent. The stated agreement defeats this automatic inference.",
+        "A divorce ground is not automatic dissolution; the relevant legal process is still required.",
+        "The statutory explanation involves more than location, including absence of reasonable cause/consent as applicable.",
+        "Consent to a work arrangement is not a completed divorce decree under the prescribed mutual-consent process."
+      ],
+      "approach": "Check the legal elements before inferring from residence.",
+      "misconception": "SEPARATION_NOT_DESERTION",
+      "remediation": "Spouses agree to separate temporarily for study. Check: absence alone does not establish the statutory desertion elements."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s11-5"
+      ],
+      "factsTaught": "s11-5",
+      "wrongOptionElimination": "A: Duration alone is insufficient; the statutory explanation also concerns reasonable cause and consent. The stated agreement defeats this automatic inference. | B: A divorce ground is not automatic dissolution; the relevant legal process is still required. | D: Consent to a work arrangement is not a completed divorce decree under the prescribed mutual-consent process.",
+      "supportingLessonBlockIds": []
+    },
+    "misconceptionTag": "SEPARATION_NOT_DESERTION",
+    "supportingLessonBlockIds": [],
+    "questionFamily": "application",
+    "practiceUse": "spaced",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q18",
+    "version": 3,
+    "status": "PUBLISHED",
+    "stem": "Which pairing keeps historical description separate from present legal permission?",
+    "options": [
+      "Sambandham—historically situated Nayar kinship/marital discussion, not universal current legal permission",
+      "Niyoga—a historical procreation custom whose mention in an academic textbook is sufficient proof that it is lawful today.",
+      "Sororate—a widow’s union with her deceased husband’s brother, whose name alone does not determine current legal permission.",
+      "Levirate—a widower’s union with his deceased wife’s sister, whose historical description alone does not settle legality."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b11",
+    "remediationBlockId": "family-b11",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "HISTORICAL_CLASSIFICATION",
+    "sourceIds": [
+      "S-NCERT",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-HEENA",
+      "S-PATTERN",
+      "S-IGNOU"
+    ],
+    "explanation": {
+      "correct": "The source is an ethnographic historical account; contemporary universality/legal validity does not follow.",
+      "perOption": [
+        "The source is an ethnographic historical account; contemporary universality/legal validity does not follow.",
+        "A historical academic description is not a current legal permission; the relevant legal framework and facts still matter.",
+        "The legal caution is sound, but the relationship is levirate. Sororate concerns a widower and his deceased wife’s sister.",
+        "The legal caution is sound, but this relationship is sororate. Levirate concerns a widow and her deceased husband’s brother."
+      ],
+      "approach": "Ask whether the term describes a historical practice, family form or legal test.",
+      "misconception": "HISTORICAL_NOT_CURRENT_PERMISSION",
+      "remediation": "A widow’s union with her deceased husband’s brother is historically described. Check: levirate, not a blanket statement about present legal validity."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s11-4",
+        "s11-2"
+      ],
+      "factsTaught": "s11-4 | s11-2",
+      "wrongOptionElimination": "B: A historical academic description is not a current legal permission; the relevant legal framework and facts still matter. | C: The legal caution is sound, but the relationship is levirate. Sororate concerns a widower and his deceased wife’s sister. | D: The legal caution is sound, but this relationship is sororate. Levirate concerns a widow and her deceased husband’s brother.",
+      "supportingLessonBlockIds": [
+        "family-b03"
+      ]
+    },
+    "misconceptionTag": "HISTORICAL_NOT_CURRENT_PERMISSION",
+    "supportingLessonBlockIds": [
+      "family-b03"
+    ],
+    "questionFamily": "comparison",
+    "practiceUse": "optional",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "b1.family.q19",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A fictional family traces membership through fathers, lives near the wife’s parents and shares property under an unspecified rule. Which combined answer is warranted?",
+    "options": [
+      "Patrilineal descent and matrilocal residence; the inheritance rule cannot be inferred",
+      "Matrilineal descent and maternal-only inheritance",
+      "Matrilineal descent and patrilocal residence",
+      "Patrilocal residence and legally valid marriage under every regime"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b10",
+    "remediationBlockId": "family-b10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "INTEGRATED_APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "The paternal transmitting line and wife-side residence answer the two given axes; property sharing does not supply a full succession rule.",
+      "perOption": [
+        "The paternal transmitting line and wife-side residence answer the two given axes; property sharing does not supply a full succession rule.",
+        "The maternal descent assertion contradicts the facts, and inheritance was not specified.",
+        "Both axes reverse the stated clues.",
+        "The residence clue is reversed and legal validity is not established."
+      ],
+      "approach": "Use an axis grid and leave genuinely unstated facts undecided.",
+      "misconception": "AXIS_AND_MISSING_FACTS",
+      "remediation": "Membership through mothers, new separate home, property unspecified. Check: matrilineal+neolocal; inheritance unknown."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s10-3",
+        "s10-4",
+        "s9-5"
+      ],
+      "factsTaught": "s10-3 | s10-4 | s9-5",
+      "wrongOptionElimination": "A: Both axes reverse the stated clues. | B: The residence clue is reversed and legal validity is not established. | D: The maternal descent assertion contradicts the facts, and inheritance was not specified.",
+      "supportingLessonBlockIds": [
+        "family-b09"
+      ]
+    },
+    "misconceptionTag": "AXIS_AND_MISSING_FACTS",
+    "supportingLessonBlockIds": [
+      "family-b09"
+    ],
+    "questionFamily": "comparison",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "b1.family.q20",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which statement best handles a court document recording mediation in a historical personal-law challenge?",
+    "options": [
+      "A 2024 question’s recently qualifier must always describe the latest position today.",
+      "An interim procedural direction is distinct from a final general holding; the dated source cannot alone establish the latest outcome.",
+      "Mediation proves the disputed practice has been finally invalidated for everyone.",
+      "Mediation proves the disputed practice has been finally upheld for everyone."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L5",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original practice MCQ, not an authentic PYQ; facts/methods informed by cited sources and 008 Apatterns."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "family-b11",
+    "remediationBlockId": "family-b11",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "SOURCE_REASONING",
+    "sourceIds": [
+      "S-NCERT",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-HEENA",
+      "S-PATTERN",
+      "S-IGNOU"
+    ],
+    "explanation": {
+      "correct": "The document type and date limit the inference; a latest-status claim needs its own verification.",
+      "perOption": [
+        "Recently is relative to the paper’s historical context, not automatically today.",
+        "The document type and date limit the inference; a latest-status claim needs its own verification.",
+        "It is not a final universal invalidation either.",
+        "Referral to mediation is not a final universal constitutional approval."
+      ],
+      "approach": "Read document type, date and what the court actually decided.",
+      "misconception": "PROCEDURE_NOT_FINAL_HOLDING",
+      "remediation": "An office report records a scheduling/mediation step. Check: read the exact procedural act; it is not a final universal merits decision."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s11-5",
+        "s12-6"
+      ],
+      "factsTaught": "s11-5 | s12-6",
+      "wrongOptionElimination": "A: Referral to mediation is not a final universal constitutional approval. | B: It is not a final universal invalidation either. | D: Recently is relative to the paper’s historical context, not automatically today.",
+      "supportingLessonBlockIds": [
+        "family-b12"
+      ]
+    },
+    "misconceptionTag": "PROCEDURE_NOT_FINAL_HOLDING",
+    "supportingLessonBlockIds": [
+      "family-b12"
+    ],
+    "questionFamily": "tricky",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q21",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement describes an institution rather than merely identifying a particular group?",
+    "options": [
+      "Socially organised norms and roles concerning family responsibilities",
+      "The identified residents of one rented flat",
+      "A list of the members of one sibling group",
+      "The four named people of a particular family"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b01",
+    "remediationBlockId": "family-b01",
+    "misconceptionTag": "INSTITUTION_VS_GROUP",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "This describes the enduring organised pattern of norms/roles.",
+      "perOption": [
+        "This describes the enduring organised pattern of norms/roles.",
+        "This identifies a particular living unit, not its general institutional norms.",
+        "This identifies members of a group, not the system of roles.",
+        "This identifies particular people, a group rather than the institutional pattern."
+      ],
+      "approach": "Separate a pattern organising relationships from the particular people participating in it.",
+      "misconception": "This identifies particular people, a group rather than the institutional pattern.",
+      "remediation": "Classify a named class of students versus education as a social institution. Check: group versus institutional pattern."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s1-2",
+        "s1-3"
+      ],
+      "factsTaught": "s1-2 | s1-3",
+      "wrongOptionElimination": "B: This identifies a particular living unit, not its general institutional norms. | C: This identifies members of a group, not the system of roles. | D: This identifies particular people, a group rather than the institutional pattern.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "questionFamily": "recognition",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "family.q22",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A couple and their child form the entire immediate resident family unit in the stated case. Which composition label fits?",
+    "options": [
+      "Extended across an additional generation",
+      "Joint solely because three people share food",
+      "Nuclear",
+      "Matrilineal solely because one resident is a mother"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b03",
+    "remediationBlockId": "family-b03",
+    "misconceptionTag": "COMPOSITION_NOT_RESIDENT_COUNT",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "The stated immediate conjugal/parent–child unit fits nuclear composition.",
+      "perOption": [
+        "No additional-generation kin are included in the given resident unit.",
+        "Food-sharing alone does not establish wider joint kin organisation.",
+        "The stated immediate conjugal/parent–child unit fits nuclear composition.",
+        "A mother’s presence does not state a descent rule."
+      ],
+      "approach": "Use the composition criterion and reject labels that need unprovided organisation or descent facts.",
+      "misconception": "No additional-generation kin are included in the given resident unit.",
+      "remediation": "A grandparent joins a parent and child. Check: the resident arrangement is extended despite having only three people."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s3-1",
+        "s3-2",
+        "s3-3",
+        "s3-4"
+      ],
+      "factsTaught": "s3-1 | s3-2 | s3-3 | s3-4",
+      "wrongOptionElimination": "A: No additional-generation kin are included in the given resident unit. | B: Food-sharing alone does not establish wider joint kin organisation. | D: A mother’s presence does not state a descent rule.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "questionFamily": "recognition",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "family.q23",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which pair illustrates a family relationship without being a marriage between the two people named?",
+    "options": [
+      "The two partners in a stated marital relationship",
+      "An adoptive parent and adopted child",
+      "Two spouses in a recognised union",
+      "A person and the spouse they have just married"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b05",
+    "remediationBlockId": "family-b05",
+    "misconceptionTag": "FAMILY_NOT_ONLY_MARRIAGE",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-HMA"
+    ],
+    "explanation": {
+      "correct": "Adoption can establish a parent–child family tie, not marriage between them.",
+      "perOption": [
+        "A marital relationship expressly identifies a spousal union.",
+        "Adoption can establish a parent–child family tie, not marriage between them.",
+        "This pair is directly linked as spouses by marriage.",
+        "This is again a marriage between the named people."
+      ],
+      "approach": "Identify the relationship connecting the pair, not whether marriage exists elsewhere in the wider family.",
+      "misconception": "This pair is directly linked as spouses by marriage.",
+      "remediation": "Is a sibling relationship itself a spousal relationship? Check: no; family includes more than marriage."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s5-1",
+        "s5-4"
+      ],
+      "factsTaught": "s5-1 | s5-4",
+      "wrongOptionElimination": "A: A marital relationship expressly identifies a spousal union. | C: This pair is directly linked as spouses by marriage. | D: This is again a marriage between the named people.",
+      "supportingLessonBlockIds": [
+        "family-b02"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b02"
+    ],
+    "questionFamily": "recognition",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "family.q24",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A stated rule requires marriage outside one’s own clan. What does it describe at the clan level?",
+    "options": [
+      "Monogamy",
+      "Neolocal residence",
+      "Endogamy",
+      "Exogamy"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "misconceptionTag": "GROUP_BOUNDARY_LEVEL",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "The partner must cross the specified clan boundary.",
+      "perOption": [
+        "Monogamy counts simultaneous spouses, not group boundaries.",
+        "Neolocal describes where spouses live, not partner-group membership.",
+        "Endogamy would require remaining within that specified group.",
+        "The partner must cross the specified clan boundary."
+      ],
+      "approach": "Name the boundary first, then ask within or outside.",
+      "misconception": "Endogamy would require remaining within that specified group.",
+      "remediation": "A rule instead requires a spouse within community T. Check: community endogamy, which may coexist with clan exogamy."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-1",
+        "s7-2",
+        "s3-4",
+        "s6-1"
+      ],
+      "factsTaught": "s7-1 | s7-2 | s3-4 | s6-1",
+      "wrongOptionElimination": "A: Monogamy counts simultaneous spouses, not group boundaries. | B: Neolocal describes where spouses live, not partner-group membership. | C: Endogamy would require remaining within that specified group.",
+      "supportingLessonBlockIds": [
+        "family-b03",
+        "family-b06"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b03",
+      "family-b06"
+    ],
+    "questionFamily": "recognition",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q25",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which distinction between lineage and clan is used in this lesson?",
+    "options": [
+      "Lineage members can trace genealogical links; clan members may claim common descent without tracing every link.",
+      "A clan is always a list of unrelated co-residents; lineage means any shared kitchen.",
+      "Both terms automatically establish every legal inheritance right.",
+      "Lineage names residence; clan names the person with authority."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b09",
+    "remediationBlockId": "family-b09",
+    "misconceptionTag": "LINEAGE_VS_CLAN",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "This is the demonstrated-versus-claimed descent distinction used here.",
+      "perOption": [
+        "This is the demonstrated-versus-claimed descent distinction used here.",
+        "Both terms concern descent-group organisation, not just unrelated residence.",
+        "Legal property rights require the applicable rule and facts.",
+        "These are descent-group terms, not residence/authority labels."
+      ],
+      "approach": "Identify what type of common ancestry claim is established.",
+      "misconception": "Both terms concern descent-group organisation, not just unrelated residence.",
+      "remediation": "A surname is shared but no ancestry is demonstrated. Check: that alone does not prove a traced lineage or legal kin relation."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s9-4",
+        "s9-5"
+      ],
+      "factsTaught": "s9-4 | s9-5",
+      "wrongOptionElimination": "B: Both terms concern descent-group organisation, not just unrelated residence. | C: Legal property rights require the applicable rule and facts. | D: These are descent-group terms, not residence/authority labels.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "questionFamily": "recognition",
+    "practiceUse": "spaced",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q26",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Under the sociological convention stated in the lesson, which is primary kin to ego?",
+    "options": [
+      "Ego’s spouse’s parent",
+      "Ego’s sibling",
+      "Ego’s parent’s parent",
+      "Ego’s mother’s brother"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b08",
+    "remediationBlockId": "family-b08",
+    "misconceptionTag": "KIN_DEGREE_NOT_DRAWN_EDGES",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "Siblings are direct primary kin in this relational convention.",
+      "perOption": [
+        "The spouse’s parent is secondary and affinal here.",
+        "Siblings are direct primary kin in this relational convention.",
+        "The grandparent is primary kin of a primary parent, secondary here.",
+        "A mother’s brother is primary kin of ego’s primary kin, secondary here."
+      ],
+      "approach": "Use the stated social-relationship convention, not the number of drawn parent-edge segments.",
+      "misconception": "A mother’s brother is primary kin of ego’s primary kin, secondary here.",
+      "remediation": "A pedigree connects siblings through a common parent. Does that make siblings secondary? Check: no; they remain primary in this convention."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-2",
+        "s8-4"
+      ],
+      "factsTaught": "s8-2 | s8-4",
+      "wrongOptionElimination": "A: The spouse’s parent is secondary and affinal here. | C: The grandparent is primary kin of a primary parent, secondary here. | D: A mother’s brother is primary kin of ego’s primary kin, secondary here.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "questionFamily": "recognition",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q27",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which account best recognises family’s economic role?",
+    "options": [
+      "A family’s economic activity means no non-family institution can provide care.",
+      "Income pooling and unpaid caregiving can both help sustain domestic life.",
+      "Economic cooperation proves every member has equal decision power.",
+      "Only paid wages count; childcare cannot have an economic role."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b02",
+    "remediationBlockId": "family-b02",
+    "misconceptionTag": "ECONOMIC_FUNCTION_VS_AUTHORITY",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "Paid and unpaid contributions can both support living arrangements.",
+      "perOption": [
+        "Family functions can overlap with services and other institutions.",
+        "Paid and unpaid contributions can both support living arrangements.",
+        "Resource-sharing does not itself establish equality of control.",
+        "Unpaid care can enable employment and sustain household life."
+      ],
+      "approach": "Separate contribution, authority and exclusivity instead of inferring one from another.",
+      "misconception": "Unpaid care can enable employment and sustain household life.",
+      "remediation": "A grandparent provides unpaid childcare while parents work. Check: this can support the family economy without proving equal authority."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s2-3",
+        "s2-4"
+      ],
+      "factsTaught": "s2-3 | s2-4",
+      "wrongOptionElimination": "A: Family functions can overlap with services and other institutions. | C: Resource-sharing does not itself establish equality of control. | D: Unpaid care can enable employment and sustain household life.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "questionFamily": "conceptual",
+    "practiceUse": "mandatory",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "family.q28",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A survey records three residents in a home but does not record help from relatives elsewhere. What is the soundest interpretation?",
+    "options": [
+      "It proves all extended kin obligations have ended.",
+      "It measures resident composition; wider support needs additional evidence.",
+      "It proves the home has no contact with grandparents.",
+      "It proves exactly three people belong to the entire family network."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b04",
+    "remediationBlockId": "family-b04",
+    "misconceptionTag": "MEASURED_RESIDENCE_NOT_ALL_KIN",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-NCERT",
+      "S-IGNOU"
+    ],
+    "explanation": {
+      "correct": "The variable measured is residence, not every support relationship.",
+      "perOption": [
+        "No such obligation measure was supplied.",
+        "The variable measured is residence, not every support relationship.",
+        "Unrecorded contact is not demonstrated absence.",
+        "Family networks may extend across homes."
+      ],
+      "approach": "Match the conclusion to the variable actually measured.",
+      "misconception": "No such obligation measure was supplied.",
+      "remediation": "A separate interview records remittances from an aunt. Does it change the earlier count of residents? Check: not necessarily; it adds network information."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s4-2",
+        "s4-4",
+        "s2-2"
+      ],
+      "factsTaught": "s4-2 | s4-4 | s2-2",
+      "wrongOptionElimination": "A: No such obligation measure was supplied. | C: Unrecorded contact is not demonstrated absence. | D: Family networks may extend across homes.",
+      "supportingLessonBlockIds": [
+        "family-b02"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b02"
+    ],
+    "questionFamily": "conceptual",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q29",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which comparison of extended and joint family is most careful?",
+    "options": [
+      "The two labels always determine a specific descent rule and every property right.",
+      "Sharing food among unrelated trainees necessarily proves joint family.",
+      "Every three-person household is extended and every four-person one is joint.",
+      "Extended highlights inclusion of additional kin; joint often also highlights shared organisation/resources, and usages overlap."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b03",
+    "remediationBlockId": "family-b03",
+    "misconceptionTag": "COMPOSITION_VS_JOINT_ORGANISATION",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "This states the criteria and acknowledges overlapping definitions.",
+      "perOption": [
+        "Other axes and legal rights require their own facts.",
+        "A household need not be a family, so food-sharing alone is insufficient.",
+        "Resident numbers alone do not establish the kin structure.",
+        "This states the criteria and acknowledges overlapping definitions."
+      ],
+      "approach": "Read the definition used in the stem; do not invent a rigid universal size threshold.",
+      "misconception": "Resident numbers alone do not establish the kin structure.",
+      "remediation": "Two related households share specified property/obligations but live apart. Check: separate residence alone does not establish the end of wider joint organisation."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s3-2",
+        "s3-3",
+        "s3-5"
+      ],
+      "factsTaught": "s3-2 | s3-3 | s3-5",
+      "wrongOptionElimination": "A: Other axes and legal rights require their own facts. | B: A household need not be a family, so food-sharing alone is insufficient. | C: Resident numbers alone do not establish the kin structure.",
+      "supportingLessonBlockIds": [
+        "family-b02",
+        "family-b04"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b02",
+      "family-b04"
+    ],
+    "questionFamily": "comparison",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q30",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Case A has one spouse at each time across successive legally ended marriages. Case B has one man with two simultaneous wives. How do they compare descriptively?",
+    "options": [
+      "A: polyandry; B: monogamy",
+      "A: serial monogamy; B: polygyny",
+      "A: polygyny; B: serial monogamy",
+      "A: matrilineal descent; B: patrilocal residence"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b06",
+    "remediationBlockId": "family-b06",
+    "misconceptionTag": "SUCCESSIVE_VS_SIMULTANEOUS_SPOUSES",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "A is successive and B has multiple simultaneous wives.",
+      "perOption": [
+        "Neither label matches the stated spouse pattern.",
+        "A is successive and B has multiple simultaneous wives.",
+        "This reverses the simultaneous-versus-successive distinction.",
+        "The cases state spouse counts, not descent or home location."
+      ],
+      "approach": "Construct a time line before counting concurrent spouses.",
+      "misconception": "This reverses the simultaneous-versus-successive distinction.",
+      "remediation": "One woman has two simultaneous husbands in a comparative description. Check: polyandry; legal validity is a separate question."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s6-1",
+        "s6-2",
+        "s6-3"
+      ],
+      "factsTaught": "s6-1 | s6-2 | s6-3",
+      "wrongOptionElimination": "A: Neither label matches the stated spouse pattern. | C: This reverses the simultaneous-versus-successive distinction. | D: The cases state spouse counts, not descent or home location.",
+      "supportingLessonBlockIds": [
+        "family-b03"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b03"
+    ],
+    "questionFamily": "comparison",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q31",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which statement correctly separates descent and inheritance?",
+    "options": [
+      "A person inheriting any asset from a mother proves all membership is exclusively matrilineal.",
+      "Descent concerns recognised ancestry/group membership; inheritance concerns transmission of property under relevant rules.",
+      "Living near a father proves every asset passes only father-to-son.",
+      "A male decision-maker changes a stated maternal descent rule into paternal descent."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b09",
+    "remediationBlockId": "family-b09",
+    "misconceptionTag": "DESCENT_NOT_ALL_INHERITANCE",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "The concepts can be linked in a setting but have distinct defining questions.",
+      "perOption": [
+        "One property transfer is not a complete descent-group rule.",
+        "The concepts can be linked in a setting but have distinct defining questions.",
+        "Residence cannot establish every property rule.",
+        "Authority does not overwrite the stated membership transmission."
+      ],
+      "approach": "Ask membership, property, location or power; use the clue relevant to each.",
+      "misconception": "One property transfer is not a complete descent-group rule.",
+      "remediation": "A daughter inherits a specified asset in a patrilineal setting. Must the description be contradictory? Check: no; identify the actual property rule."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s9-1",
+        "s9-2",
+        "s9-5",
+        "s3-4"
+      ],
+      "factsTaught": "s9-1 | s9-2 | s9-5 | s3-4",
+      "wrongOptionElimination": "A: One property transfer is not a complete descent-group rule. | C: Residence cannot establish every property rule. | D: Authority does not overwrite the stated membership transmission.",
+      "supportingLessonBlockIds": [
+        "family-b03",
+        "family-b10"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b03",
+      "family-b10"
+    ],
+    "questionFamily": "comparison",
+    "practiceUse": "spaced",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q32",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Consider: I. Matrilineal descent can coexist with male authority. II. Matrilocal residence alone proves matrilineal descent. III. Shared authority may be limited to specified decisions. Which are supported?",
+    "options": [
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "I, II and III"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b10",
+    "remediationBlockId": "family-b10",
+    "misconceptionTag": "MATRILINY_NOT_MATRIARCHY",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "STATEMENT_BASED",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "I separates membership from authority; III recognises decision-specific facts; II wrongly substitutes location for descent.",
+      "perOption": [
+        "II is unsupported andIII should not be excluded.",
+        "II is unsupported andI is supported.",
+        "I separates membership from authority; III recognises decision-specific facts; II wrongly substitutes location for descent.",
+        "IncludingII makes the combination false."
+      ],
+      "approach": "Judge each proposition on its own axis rather than accepting a familiar maternal prefix.",
+      "misconception": "II is unsupported andIII should not be excluded.",
+      "remediation": "A woman manages one household budget. Does this establish female dominance in the whole society? Check: no."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s10-2",
+        "s10-3",
+        "s9-2"
+      ],
+      "factsTaught": "s10-2 | s10-3 | s9-2",
+      "wrongOptionElimination": "A: II is unsupported andIII should not be excluded. | B: II is unsupported andI is supported. | D: IncludingII makes the combination false.",
+      "supportingLessonBlockIds": [
+        "family-b09"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b09"
+    ],
+    "questionFamily": "tricky",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q33",
+    "version": 2,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Two parties claim that a same-clan custom alone proves all legal conditions for their marriage are satisfied. Which response is best?",
+    "options": [
+      "Satisfying a sapinda exception necessarily disposes of all prohibited-degree and other conditions.",
+      "Identify the governing law and each applicable condition; social classification or one claimed custom alone is insufficient.",
+      "Any recent approval by relatives necessarily satisfies the HMA custom definition.",
+      "Clan classification automatically overrides every statute for everyone."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "misconceptionTag": "CUSTOM_NOT_COMPLETE_VALIDITY",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN"
+    ],
+    "explanation": {
+      "correct": "The law and its separate conditions must be identified; the custom must meet relevant requirements.",
+      "perOption": [
+        "The two conditions and other requirements must be considered separately.",
+        "The law and its separate conditions must be identified; the custom must meet relevant requirements.",
+        "Section 3(a)requires more than a casual recent preference.",
+        "This invents a universal overriding rule."
+      ],
+      "approach": "Separate social label, statutory applicability, prohibition and qualified exception.",
+      "misconception": "This invents a universal overriding rule.",
+      "remediation": "Assume HMA applies and a qualifying custom permits the sapinda relationship, but no information establishes the separate prohibited-degree condition. Does the first exception prove full validity? Check: no; the separate conditions and all other relevant requirements still need checking."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-3",
+        "s7-4",
+        "s7-5"
+      ],
+      "factsTaught": "s7-3 | s7-4 | s7-5",
+      "wrongOptionElimination": "A: The two conditions and other requirements must be considered separately. | C: Section 3(a)requires more than a casual recent preference. | D: This invents a universal overriding rule.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "questionFamily": "tricky",
+    "practiceUse": "corrective",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q34",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A historical account describes Nayar matrilineal organisation and sambandham in Kerala. Which inference goes beyond that source alone?",
+    "options": [
+      "The account is situated in a community and historical context.",
+      "A historical social description is not by itself a complete current legal test.",
+      "Matrilineal organisation should be distinguished from matriarchal authority.",
+      "Every present-day Nayar follows the same arrangement and all women therefore control every decision."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b11",
+    "remediationBlockId": "family-b11",
+    "misconceptionTag": "HISTORICAL_NOT_UNIVERSAL_PRESENT",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "STATEMENT_BASED",
+    "sourceIds": [
+      "S-NCERT",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-HEENA",
+      "S-PATTERN",
+      "S-IGNOU"
+    ],
+    "explanation": {
+      "correct": "This converts a historical example into a universal present claim and wrongly equates descent with authority.",
+      "perOption": [
+        "This properly states the evidence boundary.",
+        "This correctly separates description from legal validity.",
+        "This is a taught distinction, not an overclaim.",
+        "This converts a historical example into a universal present claim and wrongly equates descent with authority."
+      ],
+      "approach": "Mark the request for the overclaim; check time, scope and classification axis.",
+      "misconception": "This properly states the evidence boundary.",
+      "remediation": "Can a regional preference be treated as a compulsory rule for all residents of that region? Check: no; community, time and evidence matter."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s11-1",
+        "s11-2",
+        "s9-5",
+        "s10-2"
+      ],
+      "factsTaught": "s11-1 | s11-2 | s9-5 | s10-2",
+      "wrongOptionElimination": "A: This properly states the evidence boundary. | B: This correctly separates description from legal validity. | C: This is a taught distinction, not an overclaim.",
+      "supportingLessonBlockIds": [
+        "family-b09",
+        "family-b10"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b09",
+      "family-b10"
+    ],
+    "questionFamily": "tricky",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q35",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "After a housing move, three related couples occupy separate flats. They continue a specifically stated common property arrangement and regular two-way care transfers. Which conclusion is warranted?",
+    "options": [
+      "The move proves all Indian families inevitably abandon wider relationships.",
+      "Residence has separated, but the stated wider joint organisation/support has not automatically ended.",
+      "The households must remain one resident unit because kin obligations continue.",
+      "Separate flats prove the common property and transfers have ceased despite the stated facts."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b04",
+    "remediationBlockId": "family-b04",
+    "misconceptionTag": "RESIDENCE_VS_JOINT_NETWORK",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-NCERT",
+      "S-IGNOU"
+    ],
+    "explanation": {
+      "correct": "The case explicitly distinguishes residential units from continuing resources and support.",
+      "perOption": [
+        "A single case does not establish a nationwide inevitable path.",
+        "The case explicitly distinguishes residential units from continuing resources and support.",
+        "Continuing kin organisation does not make separate homes one co-resident unit.",
+        "This contradicts the explicit continuing arrangements."
+      ],
+      "approach": "Track which variables changed and which are explicitly unchanged; do not replace facts with a familiar decline story.",
+      "misconception": "This contradicts the explicit continuing arrangements.",
+      "remediation": "Change the case so no property rule is supplied, but care continues. Check: care is established; common property remains unknown."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s4-2",
+        "s4-3",
+        "s4-4",
+        "s3-3"
+      ],
+      "factsTaught": "s4-2 | s4-3 | s4-4 | s3-3",
+      "wrongOptionElimination": "A: A single case does not establish a nationwide inevitable path. | C: Continuing kin organisation does not make separate homes one co-resident unit. | D: This contradicts the explicit continuing arrangements.",
+      "supportingLessonBlockIds": [
+        "family-b03"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b03"
+    ],
+    "questionFamily": "fresh_transfer",
+    "practiceUse": "mandatory",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q36",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "In F 03, Arun’s link to Neel/Maya is explicitly adoptive, while Tara’s and Rohan’s birth links are stated. What can the diagram establish about Arun and Rohan?",
+    "options": [
+      "They must be spouses because the link is not biological.",
+      "There are recognised adoptive-family connections, but shared biological ancestry between them is not established by the drawn adoption link.",
+      "Arun cannot have any genuine family relationship unless birth descent is shown.",
+      "Adoption proves Arun is biologically descended from Neel’s parents."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b08",
+    "remediationBlockId": "family-b08",
+    "misconceptionTag": "ADOPTION_NOT_BIOLOGICAL_ASSERTION",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "Read the edge type: adoption establishes a family tie without asserting biological ancestry.",
+      "perOption": [
+        "Absence of a biological claim does not create a marriage edge.",
+        "Read the edge type: adoption establishes a family tie without asserting biological ancestry.",
+        "This wrongly excludes adoptive family ties.",
+        "This silently replaces the adoption edge with biological descent."
+      ],
+      "approach": "Read the legend before extending a genealogy; do not convert recognised kinship into an unstated biological claim.",
+      "misconception": "This silently replaces the adoption edge with biological descent.",
+      "remediation": "If a new solid birth link is explicitly supplied instead, can ancestry inference change? Check: yes; the conclusion follows the declared edge, not the person’s name."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-1",
+        "s8-3",
+        "s8-5"
+      ],
+      "factsTaught": "s8-1 | s8-3 | s8-5",
+      "wrongOptionElimination": "A: Absence of a biological claim does not create a marriage edge. | C: This wrongly excludes adoptive family ties. | D: This silently replaces the adoption edge with biological descent.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "visualId": "F03",
+    "questionFamily": "fresh_transfer",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q37",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "In a fictional matrilineal group N, son K belongs through his mother. K has a child with a woman from matrilineal group P; the case says children take their mother’s group. K lives near his parents. Which follows?",
+    "options": [
+      "The child must belong to both exclusive groups solely because K resides near his parents.",
+      "K cannot be a member of a matrilineal group because he is male.",
+      "K’s child must belong toNbecause K belongs toN.",
+      "K can belong toN while his child belongs toP; K’s home location does not change the stated transmission rule."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b09",
+    "remediationBlockId": "family-b09",
+    "misconceptionTag": "MEMBERSHIP_VS_TRANSMISSION",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "Both sexes may belong, but membership passes through the specified mother; the child’s mother is from P.",
+      "perOption": [
+        "Residence neither creates bilateral membership nor overrides the stated rule.",
+        "Matrilineal does not mean women-only membership.",
+        "This substitutes paternal transmission for the stated maternal rule.",
+        "Both sexes may belong, but membership passes through the specified mother; the child’s mother is from P."
+      ],
+      "approach": "Name the child’s mother, apply the explicit membership rule, and keep the father’s membership/residence separate.",
+      "misconception": "This substitutes paternal transmission for the stated maternal rule.",
+      "remediation": "A daughter fromNhas a child under the same maternal rule. Check: her child takes N through her; inheritance remains unspecified."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s9-1",
+        "s9-2",
+        "s9-3",
+        "s10-3"
+      ],
+      "factsTaught": "s9-1 | s9-2 | s9-3 | s10-3",
+      "wrongOptionElimination": "A: Residence neither creates bilateral membership nor overrides the stated rule. | B: Matrilineal does not mean women-only membership. | C: This substitutes paternal transmission for the stated maternal rule.",
+      "supportingLessonBlockIds": [
+        "family-b10"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b10"
+    ],
+    "visualId": "F04",
+    "questionFamily": "fresh_transfer",
+    "practiceUse": "spaced",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q38",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Jaya’s spouse has a brother. Under this lesson’s ordinary tie and primary/secondary conventions, how is that brother related to Jaya?",
+    "options": [
+      "Consanguineal and secondary merely because the two brothers share birth ties",
+      "Consanguineal and primary because all siblings of spouses become birth siblings",
+      "Affinal and primary merely because the spouse is primary",
+      "Affinal and secondary"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b08",
+    "remediationBlockId": "family-b08",
+    "misconceptionTag": "EGO_PATH_AND_KIN_DEGREE",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "From Jaya: spouse is primary, the spouse’s primary sibling is secondary; the connection is through marriage.",
+      "perOption": [
+        "The brothers’ tie to one another is not Jaya’s connecting tie to the brother.",
+        "Marriage does not establish biological siblinghood between Jaya and the spouse’s brother.",
+        "The spouse’s primary status does not automatically make all that spouse’s relatives Jaya’s primary kin.",
+        "From Jaya: spouse is primary, the spouse’s primary sibling is secondary; the connection is through marriage."
+      ],
+      "approach": "Keep the reference person fixed: ego→spouse→spouse’s brother; then classify tie type and relational degree separately.",
+      "misconception": "The spouse’s primary status does not automatically make all that spouse’s relatives Jaya’s primary kin.",
+      "remediation": "Jaya instead names a biological sister. Check: consanguineal and primary in the stated convention."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-2",
+        "s8-4"
+      ],
+      "factsTaught": "s8-2 | s8-4",
+      "wrongOptionElimination": "A: The brothers’ tie to one another is not Jaya’s connecting tie to the brother. | B: Marriage does not establish biological siblinghood between Jaya and the spouse’s brother. | C: The spouse’s primary status does not automatically make all that spouse’s relatives Jaya’s primary kin.",
+      "supportingLessonBlockIds": []
+    },
+    "supportingLessonBlockIds": [],
+    "questionFamily": "fresh_transfer",
+    "practiceUse": "corrective",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q39",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "A fictional group uses registered community membership Rand requires a partner within R but outside one’s clan. P from clan A selects Q outside R; Q then moves into R’s village without acquiring R membership. What follows?",
+    "options": [
+      "Changing address does not satisfy community endogamy; the stipulated membership boundary remains uncrossed in the required way.",
+      "Moving into the village automatically makes the partner endogamous despite the explicit membership rule.",
+      "Clan exogamy by itself proves community endogamy regardless of Q’s membership.",
+      "The village move alone establishes every legal condition for the marriage."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b07",
+    "remediationBlockId": "family-b07",
+    "misconceptionTag": "MEMBERSHIP_NOT_ADDRESS",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-MARRIAGE",
+      "S-HMA",
+      "S-PATTERN",
+      "S-KINSHIP",
+      "S-NCERT"
+    ],
+    "explanation": {
+      "correct": "The rule concerns group membership, not street address; the case explicitly says Q has not acquired R membership.",
+      "perOption": [
+        "The rule concerns group membership, not street address; the case explicitly says Q has not acquired R membership.",
+        "This ignores the stipulated distinction between membership and residence.",
+        "The clan and community tests are separate; one cannot replace the other.",
+        "Residence does not establish applicable law or its conditions."
+      ],
+      "approach": "Apply each named boundary to membership facts; remove the residential red herring.",
+      "misconception": "This ignores the stipulated distinction between membership and residence.",
+      "remediation": "Both partners are Rmembers from different clans, but live elsewhere. Check: the stated group rules can still both be satisfied; residence alone is not the membership test."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-1",
+        "s7-2",
+        "s7-3",
+        "s10-3"
+      ],
+      "factsTaught": "s7-1 | s7-2 | s7-3 | s10-3",
+      "wrongOptionElimination": "B: This ignores the stipulated distinction between membership and residence. | C: The clan and community tests are separate; one cannot replace the other. | D: Residence does not establish applicable law or its conditions.",
+      "supportingLessonBlockIds": [
+        "family-b10"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b10"
+    ],
+    "visualId": "F06",
+    "questionFamily": "fresh_transfer",
+    "practiceUse": "optional",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q40",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which complete classification routine is sound?",
+    "options": [
+      "Identify the requested axis, mark its relevant clue, test the nearest alternative, and leave unstated dimensions unknown.",
+      "Use residence to infer every descent and inheritance rule.",
+      "Treat a recognised social practice as proof of legal validity under all Indian laws.",
+      "Classify every shared kitchen as a joint family before reading kinship facts."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b12",
+    "remediationBlockId": "family-b12",
+    "misconceptionTag": "AXIS_CLUE_COUNTEREXAMPLE",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-HMA",
+      "S-PATTERN",
+      "S-MARRIAGE",
+      "S-KINSHIP"
+    ],
+    "explanation": {
+      "correct": "This is the Axis–Clue–Counterexample method with disciplined missing-information handling.",
+      "perOption": [
+        "This is the Axis–Clue–Counterexample method with disciplined missing-information handling.",
+        "These dimensions require independent clues.",
+        "Social description is not universal legal permission.",
+        "Unrelated residents may share a kitchen."
+      ],
+      "approach": "Test whether each step adds only a conclusion supported by its own evidence.",
+      "misconception": "These dimensions require independent clues.",
+      "remediation": "A case supplies spouse number only. Check: classify that form; do not invent residence or descent."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s12-1",
+        "s12-2",
+        "s2-2",
+        "s10-3",
+        "s7-4"
+      ],
+      "factsTaught": "s12-1 | s12-2 | s2-2 | s10-3 | s7-4",
+      "wrongOptionElimination": "B: These dimensions require independent clues. | C: Social description is not universal legal permission. | D: Unrelated residents may share a kitchen.",
+      "supportingLessonBlockIds": [
+        "family-b02",
+        "family-b07",
+        "family-b10"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b02",
+      "family-b07",
+      "family-b10"
+    ],
+    "questionFamily": "revision",
+    "practiceUse": "mixed",
+    "practiceRole": "GUIDED"
+  },
+  {
+    "id": "family.q41",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Ego’s father and another child’s father are brothers. Which conclusion is justified?",
+    "options": [
+      "The children are cross-cousins because either child might be a girl.",
+      "The children must be affines because their fathers have spouses.",
+      "The children are parallel cousins; their genders do not decide that category.",
+      "The relationship proves that their marriage is permitted under every legal framework."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b12",
+    "remediationBlockId": "family-b12",
+    "misconceptionTag": "PARENT_SIBLINGS_NOT_COUSIN_GENDER",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-HMA",
+      "S-PATTERN",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-DEGREES"
+    ],
+    "explanation": {
+      "correct": "Connecting parents are same-sex siblings, two brothers.",
+      "perOption": [
+        "Cross/parallel depends on the connecting parents, not the children’s genders.",
+        "The given connection is through sibling parents, not a marriage between the cousins.",
+        "Connecting parents are same-sex siblings, two brothers.",
+        "Kinship classification alone does not settle legal permission."
+      ],
+      "approach": "Draw father→his brother→child and use the connecting-parent criterion.",
+      "misconception": "Cross/parallel depends on the connecting parents, not the children’s genders.",
+      "remediation": "Replace the fathers with a father and his sister. Check: cross-cousins."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s8-5",
+        "s7-4"
+      ],
+      "factsTaught": "s8-5 | s7-4",
+      "wrongOptionElimination": "A: Cross/parallel depends on the connecting parents, not the children’s genders. | B: The given connection is through sibling parents, not a marriage between the cousins. | D: Kinship classification alone does not settle legal permission.",
+      "supportingLessonBlockIds": [
+        "family-b08",
+        "family-b07"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b08",
+      "family-b07"
+    ],
+    "questionFamily": "revision",
+    "practiceUse": "mixed",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q42",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Membership passes through mothers; spouses live near the wife’s parents; the case gives no decision-making facts. Which is warranted?",
+    "options": [
+      "Patrilineal because the spouses are married.",
+      "Matrilineal and necessarily female dominance in all public life.",
+      "Neolocal because the residence is not the husband’s family home.",
+      "Matrilineal and matrilocal; authority is not established."
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b12",
+    "remediationBlockId": "family-b12",
+    "misconceptionTag": "RESIDENCE_NOT_AUTHORITY",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-HMA",
+      "S-PATTERN",
+      "S-KINSHIP"
+    ],
+    "explanation": {
+      "correct": "Maternal transmission and wife-side location support separate labels; authority needs its own clue.",
+      "perOption": [
+        "Marriage does not change the explicitly stated maternal line.",
+        "This adds an unsupported power conclusion.",
+        "Wife-side parental residence is matrilocal, not a separate neolocal home.",
+        "Maternal transmission and wife-side location support separate labels; authority needs its own clue."
+      ],
+      "approach": "Use a three-column grid and mark the authority cell unknown.",
+      "misconception": "This adds an unsupported power conclusion.",
+      "remediation": "Change only residence to a new separate home. Check: matrilineal+neolocal; authority still unknown."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s9-2",
+        "s10-1",
+        "s10-3"
+      ],
+      "factsTaught": "s9-2 | s10-1 | s10-3",
+      "wrongOptionElimination": "A: Marriage does not change the explicitly stated maternal line. | B: This adds an unsupported power conclusion. | C: Wife-side parental residence is matrilocal, not a separate neolocal home.",
+      "supportingLessonBlockIds": [
+        "family-b09",
+        "family-b10"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b09",
+      "family-b10"
+    ],
+    "questionFamily": "revision",
+    "practiceUse": "mixed",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q43",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which HMA statutory-counting statement matches the rule taught here?",
+    "options": [
+      "Self is generation 1; maternal ascent extends through 3 inclusive and paternal ascent through 5 inclusive.",
+      "The counting rule alone determines every marriage’s legal validity.",
+      "Both parental lines have an identical fifth-generation limit under the quoted provision.",
+      "Mother starts at 1 and self is excluded from both counts."
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b12",
+    "remediationBlockId": "family-b12",
+    "misconceptionTag": "STATUTORY_SELF_EQUALS_ONE",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-HMA",
+      "S-PATTERN",
+      "S-MARRIAGE"
+    ],
+    "explanation": {
+      "correct": "This preserves the reference point and different inclusive limits.",
+      "perOption": [
+        "This preserves the reference point and different inclusive limits.",
+        "Other conditions, exceptions, scope and facts remain relevant.",
+        "The stated maternal limit is third, not fifth.",
+        "The statute counts the person concerned as first."
+      ],
+      "approach": "Write self=1 before counting, and distinguish a definition from a complete validity test.",
+      "misconception": "The statute counts the person concerned as first.",
+      "remediation": "Self→father→paternal grandfather. Check:1→2→3."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s7-4",
+        "s7-5"
+      ],
+      "factsTaught": "s7-4 | s7-5",
+      "wrongOptionElimination": "B: Other conditions, exceptions, scope and facts remain relevant. | C: The stated maternal limit is third, not fifth. | D: The statute counts the person concerned as first.",
+      "supportingLessonBlockIds": [
+        "family-b07"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b07"
+    ],
+    "questionFamily": "revision",
+    "practiceUse": "mixed",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q44",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which inference from migration evidence is most careful?",
+    "options": [
+      "Smaller homes prove all kinship and shared obligations have vanished nationally.",
+      "A woman-headed home alone proves matriarchy throughout its community.",
+      "A change in resident composition may coexist with continuing care and remittances; each variable needs evidence.",
+      "A spouse’s agreed work migration automatically establishes HMA desertion."
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b12",
+    "remediationBlockId": "family-b12",
+    "misconceptionTag": "MIGRATION_NOT_ALL_RELATIONS",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-HMA",
+      "S-PATTERN",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HEENA"
+    ],
+    "explanation": {
+      "correct": "This distinguishes observed residence from wider support and other unmeasured dimensions.",
+      "perOption": [
+        "The conclusion exceeds both the variable and sample.",
+        "One household’s management is not societal female dominance.",
+        "This distinguishes observed residence from wider support and other unmeasured dimensions.",
+        "Consent and the statutory elements matter; work absence alone is insufficient."
+      ],
+      "approach": "Check the unit, variable and legal/social dimension of each claim.",
+      "misconception": "The conclusion exceeds both the variable and sample.",
+      "remediation": "Grandparents move in for childcare after a job change. Check: some migration/employment-linked changes can increase household size."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s4-3",
+        "s4-4",
+        "s11-3",
+        "s11-5"
+      ],
+      "factsTaught": "s4-3 | s4-4 | s11-3 | s11-5",
+      "wrongOptionElimination": "A: The conclusion exceeds both the variable and sample. | B: One household’s management is not societal female dominance. | D: Consent and the statutory elements matter; work absence alone is insufficient.",
+      "supportingLessonBlockIds": [
+        "family-b04",
+        "family-b11"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b04",
+      "family-b11"
+    ],
+    "questionFamily": "revision",
+    "practiceUse": "mixed",
+    "practiceRole": "INDEPENDENT"
+  },
+  {
+    "id": "family.q45",
+    "version": 1,
+    "status": "PUBLISHED",
+    "ownerReviewStatus": "APPROVED",
+    "stem": "Which evidence-handling statement is correct?",
+    "options": [
+      "A 2024 paper’s word recently necessarily describes the latest legal position today.",
+      "A historical practice, an interim court direction and a present universal legal rule are different kinds of claims.",
+      "A mediation direction finally validates every challenged practice for everyone.",
+      "One community example proves the same form is universal in its whole region."
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.society.family"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice for this independent concept,not an authentic PYQ."
+    },
+    "lessonBlockId": "family-b12",
+    "remediationBlockId": "family-b12",
+    "misconceptionTag": "SOURCE_TYPE_DATE_SCOPE",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "SCREENING"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "S-IGNOU",
+      "S-NCERT",
+      "S-HMA",
+      "S-PATTERN",
+      "S-KINSHIP",
+      "S-MARRIAGE",
+      "S-HEENA"
+    ],
+    "explanation": {
+      "correct": "Document type, time and scope determine the inference each source supports.",
+      "perOption": [
+        "Recently is relative to the historical paper; currentness needs a new check.",
+        "Document type, time and scope determine the inference each source supports.",
+        "Mediation is a procedural step, not universal final approval.",
+        "Regional and community variation preclude this automatic universalisation."
+      ],
+      "approach": "State what the source actually establishes before extending it in time or population.",
+      "misconception": "Mediation is a procedural step, not universal final approval.",
+      "remediation": "An old ethnography describes a custom. Check: report its period/community; do not assume modern legality or universal prevalence."
+    },
+    "traceability": {
+      "teachingAnchors": [
+        "s11-1",
+        "s11-2",
+        "s11-5",
+        "s12-6"
+      ],
+      "factsTaught": "s11-1 | s11-2 | s11-5 | s12-6",
+      "wrongOptionElimination": "A: Recently is relative to the historical paper; currentness needs a new check. | C: Mediation is a procedural step, not universal final approval. | D: Regional and community variation preclude this automatic universalisation.",
+      "supportingLessonBlockIds": [
+        "family-b11"
+      ]
+    },
+    "supportingLessonBlockIds": [
+      "family-b11"
+    ],
+    "questionFamily": "revision",
+    "practiceUse": "mixed",
+    "practiceRole": "INDEPENDENT"
+  }
+]

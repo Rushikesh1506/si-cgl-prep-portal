@@ -1,0 +1,2362 @@
+[
+  {
+    "id": "b1.science-policy.q01",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which example is the clearest innovation outcome?",
+    "options": [
+      "A paper explaining heat transfer",
+      "A prototype fridge tested once in a lab",
+      "A reliable vaccine cold-chain service adopted by clinics with reduced spoilage evidence",
+      "A policy that mentions cold storage"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b01",
+    "remediationBlockId": "science-policy-premium-b01",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "RECOGNITION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-sti2013"
+    ],
+    "explanation": {
+      "correct": "A reliable vaccine cold-chain service adopted by clinics with reduced spoilage evidence is correct because the stem’s evidence satisfies the tested criterion (science/technology/innovation) taught in S01.",
+      "perOption": [
+        "Incorrect: A paper explaining heat transfer. The stem is testing science/technology/innovation. This alternative asserts a different claim from the one supported by the evidence: A reliable vaccine cold-chain service adopted by clinics with reduced spoilage evidence. Because the stem supplies no evidence for “A paper explaining heat transfer”, eliminate it. Recheck the specific rule in S01.",
+        "Incorrect: A prototype fridge tested once in a lab. The stem is testing science/technology/innovation. This alternative asserts a different claim from the one supported by the evidence: A reliable vaccine cold-chain service adopted by clinics with reduced spoilage evidence. Because the stem supplies no evidence for “A prototype fridge tested once in a lab”, eliminate it. Recheck the specific rule in S01.",
+        "Correct: A reliable vaccine cold-chain service adopted by clinics with reduced spoilage evidence. The stem asks about science/technology/innovation; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S01.",
+        "Incorrect: A policy that mentions cold storage. The stem is testing science/technology/innovation. This alternative asserts a different claim from the one supported by the evidence: A reliable vaccine cold-chain service adopted by clinics with reduced spoilage evidence. Because the stem supplies no evidence for “A policy that mentions cold storage”, eliminate it. Recheck the specific rule in S01."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S01. Do not add an unstated result.",
+      "misconception": "science/technology/innovation"
+    },
+    "traceability": {
+      "factsTaught": "Section S01: Understanding science, technology and public purpose",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: science/technology/innovation."
+    },
+    "misconceptionTag": "science/technology/innovation"
+  },
+  {
+    "id": "b1.science-policy.q02",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which sequence gives the four adopted policy milestones in chronological order?",
+    "options": [
+      "SPR 1958 → TPS 1983 → S&T Policy 2003 → STI Policy 2013",
+      "TPS 1983 → SPR 1958 → STI 2013 → S&T 2003",
+      "SPR 1958 → S&T 2003 → TPS 1983 → STI 2013",
+      "STI 2013 → S&T 2003 → TPS 1983 → SPR 1958"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b02",
+    "remediationBlockId": "science-policy-premium-b02",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "RECOGNITION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-spr"
+    ],
+    "explanation": {
+      "correct": "SPR 1958 → TPS 1983 → S&T Policy 2003 → STI Policy 2013 is correct because the stem’s evidence satisfies the tested criterion (policy chronology) taught in S02.",
+      "perOption": [
+        "Correct: SPR 1958 → TPS 1983 → S&T Policy 2003 → STI Policy 2013. The stem asks about policy chronology; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S02.",
+        "Incorrect: TPS 1983 → SPR 1958 → STI 2013 → S&T 2003. The stem is testing policy chronology. This alternative asserts a different claim from the one supported by the evidence: SPR 1958 → TPS 1983 → S&T Policy 2003 → STI Policy 2013. Because the stem supplies no evidence for “TPS 1983 → SPR 1958 → STI 2013 → S&T 2003”, eliminate it. Recheck the specific rule in S02.",
+        "Incorrect: SPR 1958 → S&T 2003 → TPS 1983 → STI 2013. The stem is testing policy chronology. This alternative asserts a different claim from the one supported by the evidence: SPR 1958 → TPS 1983 → S&T Policy 2003 → STI Policy 2013. Because the stem supplies no evidence for “SPR 1958 → S&T 2003 → TPS 1983 → STI 2013”, eliminate it. Recheck the specific rule in S02.",
+        "Incorrect: STI 2013 → S&T 2003 → TPS 1983 → SPR 1958. The stem is testing policy chronology. This alternative asserts a different claim from the one supported by the evidence: SPR 1958 → TPS 1983 → S&T Policy 2003 → STI Policy 2013. Because the stem supplies no evidence for “STI 2013 → S&T 2003 → TPS 1983 → SPR 1958”, eliminate it. Recheck the specific rule in S02."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S02. Do not add an unstated result.",
+      "misconception": "policy chronology"
+    },
+    "traceability": {
+      "factsTaught": "Section S02: Four adopted policy milestones: 1958 → 1983 → 2003 → 2013",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: policy chronology."
+    },
+    "misconceptionTag": "policy chronology"
+  },
+  {
+    "id": "b1.science-policy.q03",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which document title belongs to 1983?",
+    "options": [
+      "Scientific Policy Resolution",
+      "Science, Technology and Innovation Policy",
+      "Draft Fifth STI Policy",
+      "Technology Policy Statement"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b02",
+    "remediationBlockId": "science-policy-premium-b02",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "RECOGNITION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-tps"
+    ],
+    "explanation": {
+      "correct": "Technology Policy Statement is correct because the stem’s evidence satisfies the tested criterion (policy title-year) taught in S02.",
+      "perOption": [
+        "Incorrect: Scientific Policy Resolution. The stem is testing policy title-year. This alternative asserts a different claim from the one supported by the evidence: Technology Policy Statement. Because the stem supplies no evidence for “Scientific Policy Resolution”, eliminate it. Recheck the specific rule in S02.",
+        "Incorrect: Science, Technology and Innovation Policy. The stem is testing policy title-year. This alternative asserts a different claim from the one supported by the evidence: Technology Policy Statement. Because the stem supplies no evidence for “Science, Technology and Innovation Policy”, eliminate it. Recheck the specific rule in S02.",
+        "Incorrect: Draft Fifth STI Policy. The stem is testing policy title-year. This alternative asserts a different claim from the one supported by the evidence: Technology Policy Statement. Because the stem supplies no evidence for “Draft Fifth STI Policy”, eliminate it. Recheck the specific rule in S02.",
+        "Correct: Technology Policy Statement. The stem asks about policy title-year; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S02."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S02. Do not add an unstated result.",
+      "misconception": "policy title-year"
+    },
+    "traceability": {
+      "factsTaught": "Section S02: Four adopted policy milestones: 1958 → 1983 → 2003 → 2013",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: policy title-year."
+    },
+    "misconceptionTag": "policy title-year"
+  },
+  {
+    "id": "b1.science-policy.q04",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which domain is one of the four National Quantum Mission areas?",
+    "options": [
+      "Ocean climate services",
+      "Quantum sensing and metrology",
+      "Green hydrogen production",
+      "AI application development"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b06",
+    "remediationBlockId": "science-policy-premium-b06",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "RECOGNITION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-nqm"
+    ],
+    "explanation": {
+      "correct": "Quantum sensing and metrology is correct because the stem’s evidence satisfies the tested criterion (NQM domains) taught in S06.",
+      "perOption": [
+        "Incorrect: Ocean climate services. The stem is testing NQM domains. This alternative asserts a different claim from the one supported by the evidence: Quantum sensing and metrology. Because the stem supplies no evidence for “Ocean climate services”, eliminate it. Recheck the specific rule in S06.",
+        "Correct: Quantum sensing and metrology. The stem asks about NQM domains; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S06.",
+        "Incorrect: Green hydrogen production. The stem is testing NQM domains. This alternative asserts a different claim from the one supported by the evidence: Quantum sensing and metrology. Because the stem supplies no evidence for “Green hydrogen production”, eliminate it. Recheck the specific rule in S06.",
+        "Incorrect: AI application development. The stem is testing NQM domains. This alternative asserts a different claim from the one supported by the evidence: Quantum sensing and metrology. Because the stem supplies no evidence for “AI application development”, eliminate it. Recheck the specific rule in S06."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S06. Do not add an unstated result.",
+      "misconception": "NQM domains"
+    },
+    "traceability": {
+      "factsTaught": "Section S06: National Quantum Mission: quantum principles and four domains",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: NQM domains."
+    },
+    "misconceptionTag": "NQM domains"
+  },
+  {
+    "id": "b1.science-policy.q05",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which is the stated expansion of BioE3?",
+    "options": [
+      "Biotechnology for Energy, Equity and Exports",
+      "Bioengineering for Economy, Education and Ecology",
+      "Biotechnology for Economy, Environment and Employment",
+      "Biological Energy, Employment and Electronics"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b09",
+    "remediationBlockId": "science-policy-premium-b09",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "RECOGNITION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-bioe3"
+    ],
+    "explanation": {
+      "correct": "Biotechnology for Economy, Environment and Employment is correct because the stem’s evidence satisfies the tested criterion (BioE3 expansion) taught in S09.",
+      "perOption": [
+        "Incorrect: Biotechnology for Energy, Equity and Exports. The stem is testing BioE3 expansion. This alternative asserts a different claim from the one supported by the evidence: Biotechnology for Economy, Environment and Employment. Because the stem supplies no evidence for “Biotechnology for Energy, Equity and Exports”, eliminate it. Recheck the specific rule in S09.",
+        "Incorrect: Bioengineering for Economy, Education and Ecology. The stem is testing BioE3 expansion. This alternative asserts a different claim from the one supported by the evidence: Biotechnology for Economy, Environment and Employment. Because the stem supplies no evidence for “Bioengineering for Economy, Education and Ecology”, eliminate it. Recheck the specific rule in S09.",
+        "Correct: Biotechnology for Economy, Environment and Employment. The stem asks about BioE3 expansion; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S09.",
+        "Incorrect: Biological Energy, Employment and Electronics. The stem is testing BioE3 expansion. This alternative asserts a different claim from the one supported by the evidence: Biotechnology for Economy, Environment and Employment. Because the stem supplies no evidence for “Biological Energy, Employment and Electronics”, eliminate it. Recheck the specific rule in S09."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S09. Do not add an unstated result.",
+      "misconception": "BioE3 expansion"
+    },
+    "traceability": {
+      "factsTaught": "Section S09: Biotechnology, BioE3 and bio-manufacturing",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: BioE3 expansion."
+    },
+    "misconceptionTag": "BioE3 expansion"
+  },
+  {
+    "id": "b1.science-policy.q06",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "India’s Green Hydrogen Standard uses which well-to-gate threshold?",
+    "options": [
+      "2 kg CO₂-eq/kg H₂",
+      "20 kg CO₂-eq/kg H₂",
+      "2 kg H₂ per kg CO₂",
+      "No emissions boundary"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b11",
+    "remediationBlockId": "science-policy-premium-b11",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "RECOGNITION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-gh-standard"
+    ],
+    "explanation": {
+      "correct": "2 kg CO₂-eq/kg H₂ is correct because the stem’s evidence satisfies the tested criterion (green hydrogen threshold) taught in S11.",
+      "perOption": [
+        "Correct: 2 kg CO₂-eq/kg H₂. The stem asks about green hydrogen threshold; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S11.",
+        "Incorrect: 20 kg CO₂-eq/kg H₂. The stem is testing green hydrogen threshold. This alternative asserts a different claim from the one supported by the evidence: 2 kg CO₂-eq/kg H₂. Because the stem supplies no evidence for “20 kg CO₂-eq/kg H₂”, eliminate it. Recheck the specific rule in S11.",
+        "Incorrect: 2 kg H₂ per kg CO₂. The stem is testing green hydrogen threshold. This alternative asserts a different claim from the one supported by the evidence: 2 kg CO₂-eq/kg H₂. Because the stem supplies no evidence for “2 kg H₂ per kg CO₂”, eliminate it. Recheck the specific rule in S11.",
+        "Incorrect: No emissions boundary. The stem is testing green hydrogen threshold. This alternative asserts a different claim from the one supported by the evidence: 2 kg CO₂-eq/kg H₂. Because the stem supplies no evidence for “No emissions boundary”, eliminate it. Recheck the specific rule in S11."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S11. Do not add an unstated result.",
+      "misconception": "green hydrogen threshold"
+    },
+    "traceability": {
+      "factsTaught": "Section S11: National Green Hydrogen Mission: electricity-to-molecule chain",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: green hydrogen threshold."
+    },
+    "misconceptionTag": "green hydrogen threshold"
+  },
+  {
+    "id": "b1.science-policy.q07",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Why can basic research matter even when it does not produce an immediate product?",
+    "options": [
+      "It is automatically a commercial innovation",
+      "It builds knowledge and methods that later work may apply",
+      "It removes the need for applied research",
+      "It proves public benefit before use"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b01",
+    "remediationBlockId": "science-policy-premium-b01",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-sti2013"
+    ],
+    "explanation": {
+      "correct": "It builds knowledge and methods that later work may apply is correct because the stem’s evidence satisfies the tested criterion (basic/applied research) taught in S01.",
+      "perOption": [
+        "Incorrect: It is automatically a commercial innovation. The stem is testing basic/applied research. This alternative asserts a different claim from the one supported by the evidence: It builds knowledge and methods that later work may apply. Because the stem supplies no evidence for “It is automatically a commercial innovation”, eliminate it. Recheck the specific rule in S01.",
+        "Correct: It builds knowledge and methods that later work may apply. The stem asks about basic/applied research; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S01.",
+        "Incorrect: It removes the need for applied research. The stem is testing basic/applied research. This alternative asserts a different claim from the one supported by the evidence: It builds knowledge and methods that later work may apply. Because the stem supplies no evidence for “It removes the need for applied research”, eliminate it. Recheck the specific rule in S01.",
+        "Incorrect: It proves public benefit before use. The stem is testing basic/applied research. This alternative asserts a different claim from the one supported by the evidence: It builds knowledge and methods that later work may apply. Because the stem supplies no evidence for “It proves public benefit before use”, eliminate it. Recheck the specific rule in S01."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S01. Do not add an unstated result.",
+      "misconception": "basic/applied research"
+    },
+    "traceability": {
+      "factsTaught": "Section S01: Understanding science, technology and public purpose",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: basic/applied research."
+    },
+    "misconceptionTag": "basic/applied research"
+  },
+  {
+    "id": "b1.science-policy.q08",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which statement best captures the shift from 1958 to 1983?",
+    "options": [
+      "1958 created IndiaAI; 1983 created ANRF",
+      "1983 replaced every scientific goal with import bans",
+      "The policies had identical titles and stated priorities",
+      "1958 focused on scientific capacity; 1983 gave sharper emphasis to indigenous technological capability"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b02",
+    "remediationBlockId": "science-policy-premium-b02",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-tps"
+    ],
+    "explanation": {
+      "correct": "1958 focused on scientific capacity; 1983 gave sharper emphasis to indigenous technological capability is correct because the stem’s evidence satisfies the tested criterion (historical comparison) taught in S02.",
+      "perOption": [
+        "Incorrect: 1958 created IndiaAI; 1983 created ANRF. The stem is testing historical comparison. This alternative asserts a different claim from the one supported by the evidence: 1958 focused on scientific capacity; 1983 gave sharper emphasis to indigenous technological capability. Because the stem supplies no evidence for “1958 created IndiaAI; 1983 created ANRF”, eliminate it. Recheck the specific rule in S02.",
+        "Incorrect: 1983 replaced every scientific goal with import bans. The stem is testing historical comparison. This alternative asserts a different claim from the one supported by the evidence: 1958 focused on scientific capacity; 1983 gave sharper emphasis to indigenous technological capability. Because the stem supplies no evidence for “1983 replaced every scientific goal with import bans”, eliminate it. Recheck the specific rule in S02.",
+        "Incorrect: The policies had identical titles and stated priorities. The stem is testing historical comparison. This alternative asserts a different claim from the one supported by the evidence: 1958 focused on scientific capacity; 1983 gave sharper emphasis to indigenous technological capability. Because the stem supplies no evidence for “The policies had identical titles and stated priorities”, eliminate it. Recheck the specific rule in S02.",
+        "Correct: 1958 focused on scientific capacity; 1983 gave sharper emphasis to indigenous technological capability. The stem asks about historical comparison; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S02."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S02. Do not add an unstated result.",
+      "misconception": "historical comparison"
+    },
+    "traceability": {
+      "factsTaught": "Section S02: Four adopted policy milestones: 1958 → 1983 → 2003 → 2013",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: historical comparison."
+    },
+    "misconceptionTag": "historical comparison"
+  },
+  {
+    "id": "b1.science-policy.q09",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A DST page hosts a document labelled “Draft STIP 2020.” What can that fact establish by itself?",
+    "options": [
+      "The proposal was implemented in every department",
+      "No later decision could exist",
+      "The inspected text is an official draft; adoption requires a further record",
+      "Every later mission was created by the draft"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b03",
+    "remediationBlockId": "science-policy-premium-b03",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-draft-release"
+    ],
+    "explanation": {
+      "correct": "The inspected text is an official draft; adoption requires a further record is correct because the stem’s evidence satisfies the tested criterion (draft status) taught in S03.",
+      "perOption": [
+        "Incorrect: The proposal was implemented in every department. The stem is testing draft status. This alternative asserts a different claim from the one supported by the evidence: The inspected text is an official draft; adoption requires a further record. Because the stem supplies no evidence for “The proposal was implemented in every department”, eliminate it. Recheck the specific rule in S03.",
+        "Incorrect: No later decision could exist. The stem is testing draft status. This alternative asserts a different claim from the one supported by the evidence: The inspected text is an official draft; adoption requires a further record. Because the stem supplies no evidence for “No later decision could exist”, eliminate it. Recheck the specific rule in S03.",
+        "Correct: The inspected text is an official draft; adoption requires a further record. The stem asks about draft status; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S03.",
+        "Incorrect: Every later mission was created by the draft. The stem is testing draft status. This alternative asserts a different claim from the one supported by the evidence: The inspected text is an official draft; adoption requires a further record. Because the stem supplies no evidence for “Every later mission was created by the draft”, eliminate it. Recheck the specific rule in S03."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S03. Do not add an unstated result.",
+      "misconception": "draft status"
+    },
+    "traceability": {
+      "factsTaught": "Section S03: Draft Fifth STI Policy (2020): proposal, consultation, status",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: draft status."
+    },
+    "misconceptionTag": "draft status"
+  },
+  {
+    "id": "b1.science-policy.q10",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which distinction is most accurate?",
+    "options": [
+      "DSIR is a department; CSIR is an R&D organisation under it",
+      "CSIR is a regulator; each CSIR laboratory is a ministry",
+      "ANRF is a CSIR laboratory",
+      "DST is a research grant that issues patents"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b04",
+    "remediationBlockId": "science-policy-premium-b04",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-dsir"
+    ],
+    "explanation": {
+      "correct": "DSIR is a department; CSIR is an R&D organisation under it is correct because the stem’s evidence satisfies the tested criterion (institution roles) taught in S04.",
+      "perOption": [
+        "Correct: DSIR is a department; CSIR is an R&D organisation under it. The stem asks about institution roles; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S04.",
+        "Incorrect: CSIR is a regulator; each CSIR laboratory is a ministry. The stem is testing institution roles. This alternative asserts a different claim from the one supported by the evidence: DSIR is a department; CSIR is an R&D organisation under it. Because the stem supplies no evidence for “CSIR is a regulator; each CSIR laboratory is a ministry”, eliminate it. Recheck the specific rule in S04.",
+        "Incorrect: ANRF is a CSIR laboratory. The stem is testing institution roles. This alternative asserts a different claim from the one supported by the evidence: DSIR is a department; CSIR is an R&D organisation under it. Because the stem supplies no evidence for “ANRF is a CSIR laboratory”, eliminate it. Recheck the specific rule in S04.",
+        "Incorrect: DST is a research grant that issues patents. The stem is testing institution roles. This alternative asserts a different claim from the one supported by the evidence: DSIR is a department; CSIR is an R&D organisation under it. Because the stem supplies no evidence for “DST is a research grant that issues patents”, eliminate it. Recheck the specific rule in S04."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S04. Do not add an unstated result.",
+      "misconception": "institution roles"
+    },
+    "traceability": {
+      "factsTaught": "Section S04: Institutions: mandate before acronym",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: institution roles."
+    },
+    "misconceptionTag": "institution roles"
+  },
+  {
+    "id": "b1.science-policy.q11",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "What does a qubit measurement generally provide to a classical observer?",
+    "options": [
+      "A readable list of every possible answer",
+      "An automatic correction of all hardware errors",
+      "A guarantee of faster computation",
+      "A classical outcome sampled according to the state’s probabilities"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b06",
+    "remediationBlockId": "science-policy-premium-b06",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-quantum"
+    ],
+    "explanation": {
+      "correct": "A classical outcome sampled according to the state’s probabilities is correct because the stem’s evidence satisfies the tested criterion (measurement) taught in S06.",
+      "perOption": [
+        "Incorrect: A readable list of every possible answer. The stem is testing measurement. This alternative asserts a different claim from the one supported by the evidence: A classical outcome sampled according to the state’s probabilities. Because the stem supplies no evidence for “A readable list of every possible answer”, eliminate it. Recheck the specific rule in S06.",
+        "Incorrect: An automatic correction of all hardware errors. The stem is testing measurement. This alternative asserts a different claim from the one supported by the evidence: A classical outcome sampled according to the state’s probabilities. Because the stem supplies no evidence for “An automatic correction of all hardware errors”, eliminate it. Recheck the specific rule in S06.",
+        "Incorrect: A guarantee of faster computation. The stem is testing measurement. This alternative asserts a different claim from the one supported by the evidence: A classical outcome sampled according to the state’s probabilities. Because the stem supplies no evidence for “A guarantee of faster computation”, eliminate it. Recheck the specific rule in S06.",
+        "Correct: A classical outcome sampled according to the state’s probabilities. The stem asks about measurement; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S06."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S06. Do not add an unstated result.",
+      "misconception": "measurement"
+    },
+    "traceability": {
+      "factsTaught": "Section S06: National Quantum Mission: quantum principles and four domains",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: measurement."
+    },
+    "misconceptionTag": "measurement"
+  },
+  {
+    "id": "b1.science-policy.q12",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Why does adding processors not always make an HPC task proportionally faster?",
+    "options": [
+      "More processors make the model assumptions true",
+      "Communication and serial dependencies can limit parallel speed-up",
+      "Processors can only calculate one number per day",
+      "Parallel computing forbids sharing intermediate results"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b07",
+    "remediationBlockId": "science-policy-premium-b07",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-nsm"
+    ],
+    "explanation": {
+      "correct": "Communication and serial dependencies can limit parallel speed-up is correct because the stem’s evidence satisfies the tested criterion (parallel limits) taught in S07.",
+      "perOption": [
+        "Incorrect: More processors make the model assumptions true. The stem is testing parallel limits. This alternative asserts a different claim from the one supported by the evidence: Communication and serial dependencies can limit parallel speed-up. Because the stem supplies no evidence for “More processors make the model assumptions true”, eliminate it. Recheck the specific rule in S07.",
+        "Correct: Communication and serial dependencies can limit parallel speed-up. The stem asks about parallel limits; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S07.",
+        "Incorrect: Processors can only calculate one number per day. The stem is testing parallel limits. This alternative asserts a different claim from the one supported by the evidence: Communication and serial dependencies can limit parallel speed-up. Because the stem supplies no evidence for “Processors can only calculate one number per day”, eliminate it. Recheck the specific rule in S07.",
+        "Incorrect: Parallel computing forbids sharing intermediate results. The stem is testing parallel limits. This alternative asserts a different claim from the one supported by the evidence: Communication and serial dependencies can limit parallel speed-up. Because the stem supplies no evidence for “Parallel computing forbids sharing intermediate results”, eliminate it. Recheck the specific rule in S07."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S07. Do not add an unstated result.",
+      "misconception": "parallel limits"
+    },
+    "traceability": {
+      "factsTaught": "Section S07: National Supercomputing Mission: parallel work",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: parallel limits."
+    },
+    "misconceptionTag": "parallel limits"
+  },
+  {
+    "id": "b1.science-policy.q13",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which statement correctly distinguishes AI training from inference?",
+    "options": [
+      "Training adjusts model parameters from data; inference applies a trained model to new input",
+      "Training is only hardware assembly; inference is policy consultation",
+      "Training proves fairness; inference removes privacy risks",
+      "They are identical stages with different names"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b08",
+    "remediationBlockId": "science-policy-premium-b08",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-nist-ai"
+    ],
+    "explanation": {
+      "correct": "Training adjusts model parameters from data; inference applies a trained model to new input is correct because the stem’s evidence satisfies the tested criterion (AI lifecycle) taught in S08.",
+      "perOption": [
+        "Correct: Training adjusts model parameters from data; inference applies a trained model to new input. The stem asks about AI lifecycle; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S08.",
+        "Incorrect: Training is only hardware assembly; inference is policy consultation. The stem is testing AI lifecycle. This alternative asserts a different claim from the one supported by the evidence: Training adjusts model parameters from data; inference applies a trained model to new input. Because the stem supplies no evidence for “Training is only hardware assembly; inference is policy consultation”, eliminate it. Recheck the specific rule in S08.",
+        "Incorrect: Training proves fairness; inference removes privacy risks. The stem is testing AI lifecycle. This alternative asserts a different claim from the one supported by the evidence: Training adjusts model parameters from data; inference applies a trained model to new input. Because the stem supplies no evidence for “Training proves fairness; inference removes privacy risks”, eliminate it. Recheck the specific rule in S08.",
+        "Incorrect: They are identical stages with different names. The stem is testing AI lifecycle. This alternative asserts a different claim from the one supported by the evidence: Training adjusts model parameters from data; inference applies a trained model to new input. Because the stem supplies no evidence for “They are identical stages with different names”, eliminate it. Recheck the specific rule in S08."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S08. Do not add an unstated result.",
+      "misconception": "AI lifecycle"
+    },
+    "traceability": {
+      "factsTaught": "Section S08: IndiaAI Mission: model lifecycle and responsible use",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: AI lifecycle."
+    },
+    "misconceptionTag": "AI lifecycle"
+  },
+  {
+    "id": "b1.science-policy.q14",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Why does biomanufacturing scale-up require additional controls beyond proving a lab culture can make a product?",
+    "options": [
+      "Living systems never vary across batches",
+      "A lab result legally certifies every factory",
+      "Contamination, batch consistency, containment and cost can change at scale",
+      "Scale-up removes the need for safety review"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b09",
+    "remediationBlockId": "science-policy-premium-b09",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-synbio"
+    ],
+    "explanation": {
+      "correct": "Contamination, batch consistency, containment and cost can change at scale is correct because the stem’s evidence satisfies the tested criterion (biomanufacturing scale) taught in S09.",
+      "perOption": [
+        "Incorrect: Living systems never vary across batches. The stem is testing biomanufacturing scale. This alternative asserts a different claim from the one supported by the evidence: Contamination, batch consistency, containment and cost can change at scale. Because the stem supplies no evidence for “Living systems never vary across batches”, eliminate it. Recheck the specific rule in S09.",
+        "Incorrect: A lab result legally certifies every factory. The stem is testing biomanufacturing scale. This alternative asserts a different claim from the one supported by the evidence: Contamination, batch consistency, containment and cost can change at scale. Because the stem supplies no evidence for “A lab result legally certifies every factory”, eliminate it. Recheck the specific rule in S09.",
+        "Correct: Contamination, batch consistency, containment and cost can change at scale. The stem asks about biomanufacturing scale; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S09.",
+        "Incorrect: Scale-up removes the need for safety review. The stem is testing biomanufacturing scale. This alternative asserts a different claim from the one supported by the evidence: Contamination, batch consistency, containment and cost can change at scale. Because the stem supplies no evidence for “Scale-up removes the need for safety review”, eliminate it. Recheck the specific rule in S09."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S09. Do not add an unstated result.",
+      "misconception": "biomanufacturing scale"
+    },
+    "traceability": {
+      "factsTaught": "Section S09: Biotechnology, BioE3 and bio-manufacturing",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: biomanufacturing scale."
+    },
+    "misconceptionTag": "biomanufacturing scale"
+  },
+  {
+    "id": "b1.science-policy.q15",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Why does deep-sea engineering require a pressure-resistant human-rated hull?",
+    "options": [
+      "Water pressure falls to zero below sunlight",
+      "Fluid pressure increases with depth and loads the vehicle structure",
+      "Only communications are affected by depth",
+      "A submersible experiences no external forces"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b10",
+    "remediationBlockId": "science-policy-premium-b10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-dom"
+    ],
+    "explanation": {
+      "correct": "Fluid pressure increases with depth and loads the vehicle structure is correct because the stem’s evidence satisfies the tested criterion (pressure mechanism) taught in S10.",
+      "perOption": [
+        "Incorrect: Water pressure falls to zero below sunlight. The stem is testing pressure mechanism. This alternative asserts a different claim from the one supported by the evidence: Fluid pressure increases with depth and loads the vehicle structure. Because the stem supplies no evidence for “Water pressure falls to zero below sunlight”, eliminate it. Recheck the specific rule in S10.",
+        "Correct: Fluid pressure increases with depth and loads the vehicle structure. The stem asks about pressure mechanism; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S10.",
+        "Incorrect: Only communications are affected by depth. The stem is testing pressure mechanism. This alternative asserts a different claim from the one supported by the evidence: Fluid pressure increases with depth and loads the vehicle structure. Because the stem supplies no evidence for “Only communications are affected by depth”, eliminate it. Recheck the specific rule in S10.",
+        "Incorrect: A submersible experiences no external forces. The stem is testing pressure mechanism. This alternative asserts a different claim from the one supported by the evidence: Fluid pressure increases with depth and loads the vehicle structure. Because the stem supplies no evidence for “A submersible experiences no external forces”, eliminate it. Recheck the specific rule in S10."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S10. Do not add an unstated result.",
+      "misconception": "pressure mechanism"
+    },
+    "traceability": {
+      "factsTaught": "Section S10: Deep Ocean Mission and Samudrayaan: pressure, vehicle, evidence",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: pressure mechanism."
+    },
+    "misconceptionTag": "pressure mechanism"
+  },
+  {
+    "id": "b1.science-policy.q16",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A proposed electrolysis plant uses renewable electricity. Which check is still needed before its hydrogen is called green?",
+    "options": [
+      "Assume every electrolyser has zero emissions",
+      "Count the oxygen output as renewable electricity",
+      "Treat the mission target as a certification",
+      "Measure emissions across the official production boundary"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b11",
+    "remediationBlockId": "science-policy-premium-b11",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-gh-standard"
+    ],
+    "explanation": {
+      "correct": "Measure emissions across the official production boundary is correct because the stem’s evidence satisfies the tested criterion (electrolysis mechanism) taught in S11.",
+      "perOption": [
+        "Incorrect: Assume every electrolyser has zero emissions. The stem is testing electrolysis mechanism. This alternative asserts a different claim from the one supported by the evidence: Measure emissions across the official production boundary. Because the stem supplies no evidence for “Assume every electrolyser has zero emissions”, eliminate it. Recheck the specific rule in S11.",
+        "Incorrect: Count the oxygen output as renewable electricity. The stem is testing electrolysis mechanism. This alternative asserts a different claim from the one supported by the evidence: Measure emissions across the official production boundary. Because the stem supplies no evidence for “Count the oxygen output as renewable electricity”, eliminate it. Recheck the specific rule in S11.",
+        "Incorrect: Treat the mission target as a certification. The stem is testing electrolysis mechanism. This alternative asserts a different claim from the one supported by the evidence: Measure emissions across the official production boundary. Because the stem supplies no evidence for “Treat the mission target as a certification”, eliminate it. Recheck the specific rule in S11.",
+        "Correct: Measure emissions across the official production boundary. The stem asks about electrolysis mechanism; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S11."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S11. Do not add an unstated result.",
+      "misconception": "electrolysis mechanism"
+    },
+    "traceability": {
+      "factsTaught": "Section S11: National Green Hydrogen Mission: electricity-to-molecule chain",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: electrolysis mechanism."
+    },
+    "misconceptionTag": "electrolysis mechanism"
+  },
+  {
+    "id": "b1.science-policy.q17",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A committee wants to test whether an AI model performs equally well on rural and urban road images. What should it do?",
+    "options": [
+      "Increase the training score and assume equal performance",
+      "Delete errors from the report",
+      "Evaluate held-out, representative samples and compare subgroup errors",
+      "Use only the examples used in training"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b08",
+    "remediationBlockId": "science-policy-premium-b08",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-nist-ai"
+    ],
+    "explanation": {
+      "correct": "Evaluate held-out, representative samples and compare subgroup errors is correct because the stem’s evidence satisfies the tested criterion (transfer/generalisation) taught in S08.",
+      "perOption": [
+        "Incorrect: Increase the training score and assume equal performance. The stem is testing transfer/generalisation. This alternative asserts a different claim from the one supported by the evidence: Evaluate held-out, representative samples and compare subgroup errors. Because the stem supplies no evidence for “Increase the training score and assume equal performance”, eliminate it. Recheck the specific rule in S08.",
+        "Incorrect: Delete errors from the report. The stem is testing transfer/generalisation. This alternative asserts a different claim from the one supported by the evidence: Evaluate held-out, representative samples and compare subgroup errors. Because the stem supplies no evidence for “Delete errors from the report”, eliminate it. Recheck the specific rule in S08.",
+        "Correct: Evaluate held-out, representative samples and compare subgroup errors. The stem asks about transfer/generalisation; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S08.",
+        "Incorrect: Use only the examples used in training. The stem is testing transfer/generalisation. This alternative asserts a different claim from the one supported by the evidence: Evaluate held-out, representative samples and compare subgroup errors. Because the stem supplies no evidence for “Use only the examples used in training”, eliminate it. Recheck the specific rule in S08."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S08. Do not add an unstated result.",
+      "misconception": "transfer/generalisation"
+    },
+    "traceability": {
+      "factsTaught": "Section S08: IndiaAI Mission: model lifecycle and responsible use",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: transfer/generalisation."
+    },
+    "misconceptionTag": "transfer/generalisation"
+  },
+  {
+    "id": "b1.science-policy.q18",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "An official notice announces an electrolyser-manufacturing award of 1 GW/year capacity. Which follow-up evidence tests operating output?",
+    "options": [
+      "The award announcement alone",
+      "Commissioning/production records and verified annual capacity utilisation",
+      "A policy objective from 2013",
+      "A patent count from an unrelated lab"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b11",
+    "remediationBlockId": "science-policy-premium-b11",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-gh-progress"
+    ],
+    "explanation": {
+      "correct": "Commissioning/production records and verified annual capacity utilisation is correct because the stem’s evidence satisfies the tested criterion (award vs output) taught in S11.",
+      "perOption": [
+        "Incorrect: The award announcement alone. The stem is testing award vs output. This alternative asserts a different claim from the one supported by the evidence: Commissioning/production records and verified annual capacity utilisation. Because the stem supplies no evidence for “The award announcement alone”, eliminate it. Recheck the specific rule in S11.",
+        "Correct: Commissioning/production records and verified annual capacity utilisation. The stem asks about award vs output; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S11.",
+        "Incorrect: A policy objective from 2013. The stem is testing award vs output. This alternative asserts a different claim from the one supported by the evidence: Commissioning/production records and verified annual capacity utilisation. Because the stem supplies no evidence for “A policy objective from 2013”, eliminate it. Recheck the specific rule in S11.",
+        "Incorrect: A patent count from an unrelated lab. The stem is testing award vs output. This alternative asserts a different claim from the one supported by the evidence: Commissioning/production records and verified annual capacity utilisation. Because the stem supplies no evidence for “A patent count from an unrelated lab”, eliminate it. Recheck the specific rule in S11."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S11. Do not add an unstated result.",
+      "misconception": "award vs output"
+    },
+    "traceability": {
+      "factsTaught": "Section S11: National Green Hydrogen Mission: electricity-to-molecule chain",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: award vs output."
+    },
+    "misconceptionTag": "award vs output"
+  },
+  {
+    "id": "b1.science-policy.q19",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A device team measures magnetic fields using quantum effects. Which NQM domain is the closest match?",
+    "options": [
+      "Quantum sensing and metrology",
+      "Quantum communication only",
+      "Materials policy consultation",
+      "Supercomputing mission"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b06",
+    "remediationBlockId": "science-policy-premium-b06",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-nqm"
+    ],
+    "explanation": {
+      "correct": "Quantum sensing and metrology is correct because the stem’s evidence satisfies the tested criterion (mission matching) taught in S06.",
+      "perOption": [
+        "Correct: Quantum sensing and metrology. The stem asks about mission matching; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S06.",
+        "Incorrect: Quantum communication only. The stem is testing mission matching. This alternative asserts a different claim from the one supported by the evidence: Quantum sensing and metrology. Because the stem supplies no evidence for “Quantum communication only”, eliminate it. Recheck the specific rule in S06.",
+        "Incorrect: Materials policy consultation. The stem is testing mission matching. This alternative asserts a different claim from the one supported by the evidence: Quantum sensing and metrology. Because the stem supplies no evidence for “Materials policy consultation”, eliminate it. Recheck the specific rule in S06.",
+        "Incorrect: Supercomputing mission. The stem is testing mission matching. This alternative asserts a different claim from the one supported by the evidence: Quantum sensing and metrology. Because the stem supplies no evidence for “Supercomputing mission”, eliminate it. Recheck the specific rule in S06."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S06. Do not add an unstated result.",
+      "misconception": "mission matching"
+    },
+    "traceability": {
+      "factsTaught": "Section S06: National Quantum Mission: quantum principles and four domains",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: mission matching."
+    },
+    "misconceptionTag": "mission matching"
+  },
+  {
+    "id": "b1.science-policy.q20",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A state department wishes to use a public research result but needs a field partner and maintenance plan. Which stage is missing?",
+    "options": [
+      "Another policy title",
+      "A second abstract with no testing",
+      "Automatic evidence that the result has failed",
+      "Translation/adoption links among researcher, implementer and users"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b05",
+    "remediationBlockId": "science-policy-premium-b05",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-csir"
+    ],
+    "explanation": {
+      "correct": "Translation/adoption links among researcher, implementer and users is correct because the stem’s evidence satisfies the tested criterion (research translation) taught in S05.",
+      "perOption": [
+        "Incorrect: Another policy title. The stem is testing research translation. This alternative asserts a different claim from the one supported by the evidence: Translation/adoption links among researcher, implementer and users. Because the stem supplies no evidence for “Another policy title”, eliminate it. Recheck the specific rule in S05.",
+        "Incorrect: A second abstract with no testing. The stem is testing research translation. This alternative asserts a different claim from the one supported by the evidence: Translation/adoption links among researcher, implementer and users. Because the stem supplies no evidence for “A second abstract with no testing”, eliminate it. Recheck the specific rule in S05.",
+        "Incorrect: Automatic evidence that the result has failed. The stem is testing research translation. This alternative asserts a different claim from the one supported by the evidence: Translation/adoption links among researcher, implementer and users. Because the stem supplies no evidence for “Automatic evidence that the result has failed”, eliminate it. Recheck the specific rule in S05.",
+        "Correct: Translation/adoption links among researcher, implementer and users. The stem asks about research translation; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S05."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S05. Do not add an unstated result.",
+      "misconception": "research translation"
+    },
+    "traceability": {
+      "factsTaught": "Section S05: Funding, intellectual property and translation",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: research translation."
+    },
+    "misconceptionTag": "research translation"
+  },
+  {
+    "id": "b1.science-policy.q21",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Researchers design microbes to produce a chemical and plan pilot manufacture. Which issue set is most directly relevant?",
+    "options": [
+      "Quantum-key distribution distance",
+      "Containment, contamination control, reproducibility and process scale-up",
+      "Ocean submersible hull pressure only",
+      "AI compute procurement alone"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b09",
+    "remediationBlockId": "science-policy-premium-b09",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-synbio"
+    ],
+    "explanation": {
+      "correct": "Containment, contamination control, reproducibility and process scale-up is correct because the stem’s evidence satisfies the tested criterion (biology application) taught in S09.",
+      "perOption": [
+        "Incorrect: Quantum-key distribution distance. The stem is testing biology application. This alternative asserts a different claim from the one supported by the evidence: Containment, contamination control, reproducibility and process scale-up. Because the stem supplies no evidence for “Quantum-key distribution distance”, eliminate it. Recheck the specific rule in S09.",
+        "Correct: Containment, contamination control, reproducibility and process scale-up. The stem asks about biology application; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S09.",
+        "Incorrect: Ocean submersible hull pressure only. The stem is testing biology application. This alternative asserts a different claim from the one supported by the evidence: Containment, contamination control, reproducibility and process scale-up. Because the stem supplies no evidence for “Ocean submersible hull pressure only”, eliminate it. Recheck the specific rule in S09.",
+        "Incorrect: AI compute procurement alone. The stem is testing biology application. This alternative asserts a different claim from the one supported by the evidence: Containment, contamination control, reproducibility and process scale-up. Because the stem supplies no evidence for “AI compute procurement alone”, eliminate it. Recheck the specific rule in S09."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S09. Do not add an unstated result.",
+      "misconception": "biology application"
+    },
+    "traceability": {
+      "factsTaught": "Section S09: Biotechnology, BioE3 and bio-manufacturing",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: biology application."
+    },
+    "misconceptionTag": "biology application"
+  },
+  {
+    "id": "b1.science-policy.q22",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A new unmanned vehicle maps deep seabed features. Which inference is strongest?",
+    "options": [
+      "It proves the human mission has completed",
+      "It automatically meets every DOM vertical",
+      "It supports ocean survey/exploration; it is not evidence that a crewed 6,000 m dive occurred",
+      "It proves commercial mining is safe"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b10",
+    "remediationBlockId": "science-policy-premium-b10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-dom-progress"
+    ],
+    "explanation": {
+      "correct": "It supports ocean survey/exploration; it is not evidence that a crewed 6,000 m dive occurred is correct because the stem’s evidence satisfies the tested criterion (uncrewed vs crewed) taught in S10.",
+      "perOption": [
+        "Incorrect: It proves the human mission has completed. The stem is testing uncrewed vs crewed. This alternative asserts a different claim from the one supported by the evidence: It supports ocean survey/exploration; it is not evidence that a crewed 6,000 m dive occurred. Because the stem supplies no evidence for “It proves the human mission has completed”, eliminate it. Recheck the specific rule in S10.",
+        "Incorrect: It automatically meets every DOM vertical. The stem is testing uncrewed vs crewed. This alternative asserts a different claim from the one supported by the evidence: It supports ocean survey/exploration; it is not evidence that a crewed 6,000 m dive occurred. Because the stem supplies no evidence for “It automatically meets every DOM vertical”, eliminate it. Recheck the specific rule in S10.",
+        "Correct: It supports ocean survey/exploration; it is not evidence that a crewed 6,000 m dive occurred. The stem asks about uncrewed vs crewed; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S10.",
+        "Incorrect: It proves commercial mining is safe. The stem is testing uncrewed vs crewed. This alternative asserts a different claim from the one supported by the evidence: It supports ocean survey/exploration; it is not evidence that a crewed 6,000 m dive occurred. Because the stem supplies no evidence for “It proves commercial mining is safe”, eliminate it. Recheck the specific rule in S10."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S10. Do not add an unstated result.",
+      "misconception": "uncrewed vs crewed"
+    },
+    "traceability": {
+      "factsTaught": "Section S10: Deep Ocean Mission and Samudrayaan: pressure, vehicle, evidence",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: uncrewed vs crewed."
+    },
+    "misconceptionTag": "uncrewed vs crewed"
+  },
+  {
+    "id": "b1.science-policy.q23",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A 1,000-km quantum-secure communication demonstration is reported against a 2,000-km target. Which statement is justified?",
+    "options": [
+      "A dated 1,000-km demonstration was reported; the full target remains distinct",
+      "The 2,000-km target was achieved",
+      "All quantum communication is now commercial",
+      "The demonstration proves quantum computers are fault tolerant"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b06",
+    "remediationBlockId": "science-policy-premium-b06",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-nqm-comm"
+    ],
+    "explanation": {
+      "correct": "A dated 1,000-km demonstration was reported; the full target remains distinct is correct because the stem’s evidence satisfies the tested criterion (target vs milestone) taught in S06.",
+      "perOption": [
+        "Correct: A dated 1,000-km demonstration was reported; the full target remains distinct. The stem asks about target vs milestone; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S06.",
+        "Incorrect: The 2,000-km target was achieved. The stem is testing target vs milestone. This alternative asserts a different claim from the one supported by the evidence: A dated 1,000-km demonstration was reported; the full target remains distinct. Because the stem supplies no evidence for “The 2,000-km target was achieved”, eliminate it. Recheck the specific rule in S06.",
+        "Incorrect: All quantum communication is now commercial. The stem is testing target vs milestone. This alternative asserts a different claim from the one supported by the evidence: A dated 1,000-km demonstration was reported; the full target remains distinct. Because the stem supplies no evidence for “All quantum communication is now commercial”, eliminate it. Recheck the specific rule in S06.",
+        "Incorrect: The demonstration proves quantum computers are fault tolerant. The stem is testing target vs milestone. This alternative asserts a different claim from the one supported by the evidence: A dated 1,000-km demonstration was reported; the full target remains distinct. Because the stem supplies no evidence for “The demonstration proves quantum computers are fault tolerant”, eliminate it. Recheck the specific rule in S06."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S06. Do not add an unstated result.",
+      "misconception": "target vs milestone"
+    },
+    "traceability": {
+      "factsTaught": "Section S06: National Quantum Mission: quantum principles and four domains",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: target vs milestone."
+    },
+    "misconceptionTag": "target vs milestone"
+  },
+  {
+    "id": "b1.science-policy.q24",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which pair is correctly matched?",
+    "options": [
+      "CSIR—statutory funder; ANRF—laboratory network",
+      "MeitY—ocean science nodal ministry; MoES—IndiaAI implementer",
+      "DST—parent of ISRO and DRDO",
+      "ANRF—statutory research funding/strategic direction; CSIR—multi-lab research organisation"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b04",
+    "remediationBlockId": "science-policy-premium-b04",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "pool": "mandatory",
+    "sourceIds": [
+      "sci-anrf"
+    ],
+    "explanation": {
+      "correct": "ANRF—statutory research funding/strategic direction; CSIR—multi-lab research organisation is correct because the stem’s evidence satisfies the tested criterion (institution comparison) taught in S04.",
+      "perOption": [
+        "Incorrect: CSIR—statutory funder; ANRF—laboratory network. The stem is testing institution comparison. This alternative asserts a different claim from the one supported by the evidence: ANRF—statutory research funding/strategic direction; CSIR—multi-lab research organisation. Because the stem supplies no evidence for “CSIR—statutory funder; ANRF—laboratory network”, eliminate it. Recheck the specific rule in S04.",
+        "Incorrect: MeitY—ocean science nodal ministry; MoES—IndiaAI implementer. The stem is testing institution comparison. This alternative asserts a different claim from the one supported by the evidence: ANRF—statutory research funding/strategic direction; CSIR—multi-lab research organisation. Because the stem supplies no evidence for “MeitY—ocean science nodal ministry; MoES—IndiaAI implementer”, eliminate it. Recheck the specific rule in S04.",
+        "Incorrect: DST—parent of ISRO and DRDO. The stem is testing institution comparison. This alternative asserts a different claim from the one supported by the evidence: ANRF—statutory research funding/strategic direction; CSIR—multi-lab research organisation. Because the stem supplies no evidence for “DST—parent of ISRO and DRDO”, eliminate it. Recheck the specific rule in S04.",
+        "Correct: ANRF—statutory research funding/strategic direction; CSIR—multi-lab research organisation. The stem asks about institution comparison; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S04."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S04. Do not add an unstated result.",
+      "misconception": "institution comparison"
+    },
+    "traceability": {
+      "factsTaught": "Section S04: Institutions: mandate before acronym",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: institution comparison."
+    },
+    "misconceptionTag": "institution comparison"
+  },
+  {
+    "id": "b1.science-policy.q25",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which comparison of a policy and a mission is sound?",
+    "options": [
+      "A policy is always a laboratory; a mission is always a regulator",
+      "Every mission is a constitutional amendment",
+      "A policy sets direction; a mission organises action toward specified goals",
+      "They are interchangeable labels for a grant"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b13",
+    "remediationBlockId": "science-policy-premium-b13",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-source-method"
+    ],
+    "explanation": {
+      "correct": "A policy sets direction; a mission organises action toward specified goals is correct because the stem’s evidence satisfies the tested criterion (policy/mission) taught in S13.",
+      "perOption": [
+        "Incorrect: A policy is always a laboratory; a mission is always a regulator. The stem is testing policy/mission. This alternative asserts a different claim from the one supported by the evidence: A policy sets direction; a mission organises action toward specified goals. Because the stem supplies no evidence for “A policy is always a laboratory; a mission is always a regulator”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: Every mission is a constitutional amendment. The stem is testing policy/mission. This alternative asserts a different claim from the one supported by the evidence: A policy sets direction; a mission organises action toward specified goals. Because the stem supplies no evidence for “Every mission is a constitutional amendment”, eliminate it. Recheck the specific rule in S13.",
+        "Correct: A policy sets direction; a mission organises action toward specified goals. The stem asks about policy/mission; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S13.",
+        "Incorrect: They are interchangeable labels for a grant. The stem is testing policy/mission. This alternative asserts a different claim from the one supported by the evidence: A policy sets direction; a mission organises action toward specified goals. Because the stem supplies no evidence for “They are interchangeable labels for a grant”, eliminate it. Recheck the specific rule in S13."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S13. Do not add an unstated result.",
+      "misconception": "policy/mission"
+    },
+    "traceability": {
+      "factsTaught": "Section S13: Policy, mission, agency and evidence: compare without conflation",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: policy/mission."
+    },
+    "misconceptionTag": "policy/mission"
+  },
+  {
+    "id": "b1.science-policy.q26",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which contrast best describes a capacity target versus achieved output?",
+    "options": [
+      "Target states intended future capacity; output requires measured production over a period",
+      "Both mean the same thing",
+      "A target proves expenditure",
+      "Output can be inferred from a logo launch"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b13",
+    "remediationBlockId": "science-policy-premium-b13",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPARISON",
+    "pool": "optional",
+    "sourceIds": [
+      "sci-gh-progress"
+    ],
+    "explanation": {
+      "correct": "Target states intended future capacity; output requires measured production over a period is correct because the stem’s evidence satisfies the tested criterion (target/output) taught in S13.",
+      "perOption": [
+        "Correct: Target states intended future capacity; output requires measured production over a period. The stem asks about target/output; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S13.",
+        "Incorrect: Both mean the same thing. The stem is testing target/output. This alternative asserts a different claim from the one supported by the evidence: Target states intended future capacity; output requires measured production over a period. Because the stem supplies no evidence for “Both mean the same thing”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: A target proves expenditure. The stem is testing target/output. This alternative asserts a different claim from the one supported by the evidence: Target states intended future capacity; output requires measured production over a period. Because the stem supplies no evidence for “A target proves expenditure”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: Output can be inferred from a logo launch. The stem is testing target/output. This alternative asserts a different claim from the one supported by the evidence: Target states intended future capacity; output requires measured production over a period. Because the stem supplies no evidence for “Output can be inferred from a logo launch”, eliminate it. Recheck the specific rule in S13."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S13. Do not add an unstated result.",
+      "misconception": "target/output"
+    },
+    "traceability": {
+      "factsTaught": "Section S13: Policy, mission, agency and evidence: compare without conflation",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: target/output."
+    },
+    "misconceptionTag": "target/output"
+  },
+  {
+    "id": "b1.science-policy.q27",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which inference about Draft STIP 2020 is invalid?",
+    "options": [
+      "It was offered for consultation, so its exact proposals should be described as draft proposals",
+      "Because it was offered for consultation, the draft proposals automatically became binding duties for every department",
+      "A later programme may have a separate approval basis",
+      "Consultation and adoption are separate steps"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b03",
+    "remediationBlockId": "science-policy-premium-b03",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TRICKY",
+    "pool": "corrective",
+    "sourceIds": [
+      "sci-draft-pib"
+    ],
+    "explanation": {
+      "correct": "Correct: Consultation invites comments on a proposed text; it is not itself the decision that adopts the final policy. The option adds a binding-duty consequence that the consultation record does not establish.",
+      "perOption": [
+        "Incorrect: This correctly identifies the consultation version as a draft. Attribute its proposals to the draft instead of presenting them as adopted policy.",
+        "Correct: Consultation invites comments on a proposed text; it is not itself the decision that adopts the final policy. The option adds a binding-duty consequence that the consultation record does not establish.",
+        "Incorrect: A later programme can have its own approval instrument. Its separate basis neither proves nor creates adoption of Draft STIP 2020.",
+        "Incorrect: Consultation and adoption are distinct stages. A request for comments informs a decision; it is not evidence that the decision has already been made."
+      ],
+      "approach": "Read “invalid” or “NOT established” literally. Separate the evidence stated in the stem from any status or outcome added by an option.",
+      "misconception": "draft status"
+    },
+    "traceability": {
+      "factsTaught": "Section S03: Draft Fifth STI Policy (2020): proposal, consultation, status",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: draft status."
+    },
+    "misconceptionTag": "draft status"
+  },
+  {
+    "id": "b1.science-policy.q28",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A 4 February 2026 PIB release reports completed design/system engineering, subsystems realised, and wet tests in Jan–Feb 2025. Which claim is NOT established by those reported milestones?",
+    "options": [
+      "The source reports an engineering milestone",
+      "The source reports subsystem progress and wet testing",
+      "The source identifies the reporting date and test period",
+      "A crewed mission to 6,000 metres has already been completed"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b10",
+    "remediationBlockId": "science-policy-premium-b10",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TRICKY",
+    "pool": "corrective",
+    "sourceIds": [
+      "sci-dom"
+    ],
+    "explanation": {
+      "correct": "Correct: The reported engineering and test milestones do not report a completed crewed dive. This option converts progress into an unreported outcome.",
+      "perOption": [
+        "Incorrect: This is established: the stem directly says the release reports completed design/system engineering.",
+        "Incorrect: This is established: the stem expressly reports realised subsystems and wet tests in Jan–Feb 2025.",
+        "Incorrect: This is established: the stem gives the PIB release date and wet-test period.",
+        "Correct: The reported engineering and test milestones do not report a completed crewed dive. This option converts progress into an unreported outcome."
+      ],
+      "approach": "Read “invalid” or “NOT established” literally. Separate the evidence stated in the stem from any status or outcome added by an option.",
+      "misconception": "reported milestone vs completed mission"
+    },
+    "traceability": {
+      "factsTaught": "Section S10: Deep Ocean Mission and Samudrayaan: pressure, vehicle, evidence",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: reported milestone vs completed mission."
+    },
+    "misconceptionTag": "reported milestone vs completed mission"
+  },
+  {
+    "id": "b1.science-policy.q29",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Which claim about nanomaterials is scientifically safest?",
+    "options": [
+      "The material’s composition, dimensions, exposure and tested performance matter; “nano” alone proves neither safety nor harm",
+      "Every nanoscale material is harmless",
+      "A 100 nm object is 100 m long",
+      "Size can never affect material properties"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b12",
+    "remediationBlockId": "science-policy-premium-b12",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TRICKY",
+    "pool": "corrective",
+    "sourceIds": [
+      "sci-nanosafety"
+    ],
+    "explanation": {
+      "correct": "The material’s composition, dimensions, exposure and tested performance matter; “nano” alone proves neither safety nor harm is correct because the stem’s evidence satisfies the tested criterion (nano/safety) taught in S12.",
+      "perOption": [
+        "Correct: The material’s composition, dimensions, exposure and tested performance matter; “nano” alone proves neither safety nor harm. The stem asks about nano/safety; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S12.",
+        "Incorrect: Every nanoscale material is harmless. The stem is testing nano/safety. This alternative asserts a different claim from the one supported by the evidence: The material’s composition, dimensions, exposure and tested performance matter; “nano” alone proves neither safety nor harm. Because the stem supplies no evidence for “Every nanoscale material is harmless”, eliminate it. Recheck the specific rule in S12.",
+        "Incorrect: A 100 nm object is 100 m long. The stem is testing nano/safety. This alternative asserts a different claim from the one supported by the evidence: The material’s composition, dimensions, exposure and tested performance matter; “nano” alone proves neither safety nor harm. Because the stem supplies no evidence for “A 100 nm object is 100 m long”, eliminate it. Recheck the specific rule in S12.",
+        "Incorrect: Size can never affect material properties. The stem is testing nano/safety. This alternative asserts a different claim from the one supported by the evidence: The material’s composition, dimensions, exposure and tested performance matter; “nano” alone proves neither safety nor harm. Because the stem supplies no evidence for “Size can never affect material properties”, eliminate it. Recheck the specific rule in S12."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S12. Do not add an unstated result.",
+      "misconception": "nano/safety"
+    },
+    "traceability": {
+      "factsTaught": "Section S12: Emerging technology comparison: mechanism before promise",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: nano/safety."
+    },
+    "misconceptionTag": "nano/safety"
+  },
+  {
+    "id": "b1.science-policy.q30",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "An approved outlay is cited as proof that all money has been spent. What is the error?",
+    "options": [
+      "It confuses training with inference",
+      "It confuses a lab with a council",
+      "It confuses authorisation/commitment with release and expenditure",
+      "It confuses quantum sensing with materials"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b13",
+    "remediationBlockId": "science-policy-premium-b13",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TRICKY",
+    "pool": "corrective",
+    "sourceIds": [
+      "sci-anrf"
+    ],
+    "explanation": {
+      "correct": "It confuses authorisation/commitment with release and expenditure is correct because the stem’s evidence satisfies the tested criterion (financial status) taught in S13.",
+      "perOption": [
+        "Incorrect: It confuses training with inference. The stem is testing financial status. This alternative asserts a different claim from the one supported by the evidence: It confuses authorisation/commitment with release and expenditure. Because the stem supplies no evidence for “It confuses training with inference”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: It confuses a lab with a council. The stem is testing financial status. This alternative asserts a different claim from the one supported by the evidence: It confuses authorisation/commitment with release and expenditure. Because the stem supplies no evidence for “It confuses a lab with a council”, eliminate it. Recheck the specific rule in S13.",
+        "Correct: It confuses authorisation/commitment with release and expenditure. The stem asks about financial status; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S13.",
+        "Incorrect: It confuses quantum sensing with materials. The stem is testing financial status. This alternative asserts a different claim from the one supported by the evidence: It confuses authorisation/commitment with release and expenditure. Because the stem supplies no evidence for “It confuses quantum sensing with materials”, eliminate it. Recheck the specific rule in S13."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S13. Do not add an unstated result.",
+      "misconception": "financial status"
+    },
+    "traceability": {
+      "factsTaught": "Section S13: Policy, mission, agency and evidence: compare without conflation",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: financial status."
+    },
+    "misconceptionTag": "financial status"
+  },
+  {
+    "id": "b1.science-policy.q31",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A new “smart crop clinic” combines satellite images, an ML model and a soil sensor. Which analysis best transfers this lesson?",
+    "options": [
+      "Call every component quantum because it is advanced",
+      "Identify each mechanism, responsible institution, test data, field limits and measured outcome separately",
+      "Assume the model is fair because it uses images",
+      "Attribute every result to whichever ministry appears in the project name"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b12",
+    "remediationBlockId": "science-policy-premium-b12",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FRESH_TRANSFER",
+    "pool": "corrective",
+    "sourceIds": [
+      "sci-nist-ai"
+    ],
+    "explanation": {
+      "correct": "Identify each mechanism, responsible institution, test data, field limits and measured outcome separately is correct because the stem’s evidence satisfies the tested criterion (unfamiliar integrated transfer) taught in S12.",
+      "perOption": [
+        "Incorrect: Call every component quantum because it is advanced. The stem is testing unfamiliar integrated transfer. This alternative asserts a different claim from the one supported by the evidence: Identify each mechanism, responsible institution, test data, field limits and measured outcome separately. Because the stem supplies no evidence for “Call every component quantum because it is advanced”, eliminate it. Recheck the specific rule in S12.",
+        "Correct: Identify each mechanism, responsible institution, test data, field limits and measured outcome separately. The stem asks about unfamiliar integrated transfer; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S12.",
+        "Incorrect: Assume the model is fair because it uses images. The stem is testing unfamiliar integrated transfer. This alternative asserts a different claim from the one supported by the evidence: Identify each mechanism, responsible institution, test data, field limits and measured outcome separately. Because the stem supplies no evidence for “Assume the model is fair because it uses images”, eliminate it. Recheck the specific rule in S12.",
+        "Incorrect: Attribute every result to whichever ministry appears in the project name. The stem is testing unfamiliar integrated transfer. This alternative asserts a different claim from the one supported by the evidence: Identify each mechanism, responsible institution, test data, field limits and measured outcome separately. Because the stem supplies no evidence for “Attribute every result to whichever ministry appears in the project name”, eliminate it. Recheck the specific rule in S12."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S12. Do not add an unstated result.",
+      "misconception": "unfamiliar integrated transfer"
+    },
+    "traceability": {
+      "factsTaught": "Section S12: Emerging technology comparison: mechanism before promise",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: unfamiliar integrated transfer."
+    },
+    "misconceptionTag": "unfamiliar integrated transfer"
+  },
+  {
+    "id": "b1.science-policy.q32",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A district announces a “quantum-inspired AI water system” but reports no measured water-quality data. What is the strongest conclusion?",
+    "options": [
+      "The system must use a qubit",
+      "The water is safe because the name includes AI",
+      "A mission target has been achieved",
+      "The label alone does not establish a quantum mechanism or water-quality benefit; request methods and measured outputs"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b13",
+    "remediationBlockId": "science-policy-premium-b13",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FRESH_TRANSFER",
+    "pool": "corrective",
+    "sourceIds": [
+      "sci-source-method"
+    ],
+    "explanation": {
+      "correct": "The label alone does not establish a quantum mechanism or water-quality benefit; request methods and measured outputs is correct because the stem’s evidence satisfies the tested criterion (claim audit) taught in S13.",
+      "perOption": [
+        "Incorrect: The system must use a qubit. The stem is testing claim audit. This alternative asserts a different claim from the one supported by the evidence: The label alone does not establish a quantum mechanism or water-quality benefit; request methods and measured outputs. Because the stem supplies no evidence for “The system must use a qubit”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: The water is safe because the name includes AI. The stem is testing claim audit. This alternative asserts a different claim from the one supported by the evidence: The label alone does not establish a quantum mechanism or water-quality benefit; request methods and measured outputs. Because the stem supplies no evidence for “The water is safe because the name includes AI”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: A mission target has been achieved. The stem is testing claim audit. This alternative asserts a different claim from the one supported by the evidence: The label alone does not establish a quantum mechanism or water-quality benefit; request methods and measured outputs. Because the stem supplies no evidence for “A mission target has been achieved”, eliminate it. Recheck the specific rule in S13.",
+        "Correct: The label alone does not establish a quantum mechanism or water-quality benefit; request methods and measured outputs. The stem asks about claim audit; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S13."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S13. Do not add an unstated result.",
+      "misconception": "claim audit"
+    },
+    "traceability": {
+      "factsTaught": "Section S13: Policy, mission, agency and evidence: compare without conflation",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: claim audit."
+    },
+    "misconceptionTag": "claim audit"
+  },
+  {
+    "id": "b1.science-policy.q33",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A biofoundry offers shared pilot equipment to startups. Which statement is warranted?",
+    "options": [
+      "All startups using it have approved medicines",
+      "It can support development/testing access; commercial scale and safe production require further evidence",
+      "The facility itself proves employment targets were met",
+      "It replaces biosafety and quality controls"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b09",
+    "remediationBlockId": "science-policy-premium-b09",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FRESH_TRANSFER",
+    "pool": "spaced",
+    "sourceIds": [
+      "sci-bioe3"
+    ],
+    "explanation": {
+      "correct": "It can support development/testing access; commercial scale and safe production require further evidence is correct because the stem’s evidence satisfies the tested criterion (facility vs outcome) taught in S09.",
+      "perOption": [
+        "Incorrect: All startups using it have approved medicines. The stem is testing facility vs outcome. This alternative asserts a different claim from the one supported by the evidence: It can support development/testing access; commercial scale and safe production require further evidence. Because the stem supplies no evidence for “All startups using it have approved medicines”, eliminate it. Recheck the specific rule in S09.",
+        "Correct: It can support development/testing access; commercial scale and safe production require further evidence. The stem asks about facility vs outcome; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S09.",
+        "Incorrect: The facility itself proves employment targets were met. The stem is testing facility vs outcome. This alternative asserts a different claim from the one supported by the evidence: It can support development/testing access; commercial scale and safe production require further evidence. Because the stem supplies no evidence for “The facility itself proves employment targets were met”, eliminate it. Recheck the specific rule in S09.",
+        "Incorrect: It replaces biosafety and quality controls. The stem is testing facility vs outcome. This alternative asserts a different claim from the one supported by the evidence: It can support development/testing access; commercial scale and safe production require further evidence. Because the stem supplies no evidence for “It replaces biosafety and quality controls”, eliminate it. Recheck the specific rule in S09."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S09. Do not add an unstated result.",
+      "misconception": "facility vs outcome"
+    },
+    "traceability": {
+      "factsTaught": "Section S09: Biotechnology, BioE3 and bio-manufacturing",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: facility vs outcome."
+    },
+    "misconceptionTag": "facility vs outcome"
+  },
+  {
+    "id": "b1.science-policy.q34",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A mission announces 100 sensor units distributed, but no data on working units or users is available. What is known?",
+    "options": [
+      "Distribution count is an activity/output; sustained use and benefit remain unmeasured",
+      "The mission has failed",
+      "Benefit is proven for all households",
+      "The target and outcome are identical"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b13",
+    "remediationBlockId": "science-policy-premium-b13",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FRESH_TRANSFER",
+    "pool": "spaced",
+    "sourceIds": [
+      "sci-source-method"
+    ],
+    "explanation": {
+      "correct": "Distribution count is an activity/output; sustained use and benefit remain unmeasured is correct because the stem’s evidence satisfies the tested criterion (activity/outcome) taught in S13.",
+      "perOption": [
+        "Correct: Distribution count is an activity/output; sustained use and benefit remain unmeasured. The stem asks about activity/outcome; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S13.",
+        "Incorrect: The mission has failed. The stem is testing activity/outcome. This alternative asserts a different claim from the one supported by the evidence: Distribution count is an activity/output; sustained use and benefit remain unmeasured. Because the stem supplies no evidence for “The mission has failed”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: Benefit is proven for all households. The stem is testing activity/outcome. This alternative asserts a different claim from the one supported by the evidence: Distribution count is an activity/output; sustained use and benefit remain unmeasured. Because the stem supplies no evidence for “Benefit is proven for all households”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: The target and outcome are identical. The stem is testing activity/outcome. This alternative asserts a different claim from the one supported by the evidence: Distribution count is an activity/output; sustained use and benefit remain unmeasured. Because the stem supplies no evidence for “The target and outcome are identical”, eliminate it. Recheck the specific rule in S13."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S13. Do not add an unstated result.",
+      "misconception": "activity/outcome"
+    },
+    "traceability": {
+      "factsTaught": "Section S13: Policy, mission, agency and evidence: compare without conflation",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: activity/outcome."
+    },
+    "misconceptionTag": "activity/outcome"
+  },
+  {
+    "id": "b1.science-policy.q35",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A research team splits a flood model across 500 processors. Runtime barely changes. Which explanation should be investigated first?",
+    "options": [
+      "The number of processors proves the answer is incorrect",
+      "Parallel computation cannot model floods",
+      "Communication, serial sections, memory or load imbalance may limit scaling",
+      "More processors automatically create more accurate rainfall data"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b07",
+    "remediationBlockId": "science-policy-premium-b07",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FRESH_TRANSFER",
+    "pool": "mixed",
+    "sourceIds": [
+      "sci-nsm"
+    ],
+    "explanation": {
+      "correct": "Communication, serial sections, memory or load imbalance may limit scaling is correct because the stem’s evidence satisfies the tested criterion (HPC transfer) taught in S07.",
+      "perOption": [
+        "Incorrect: The number of processors proves the answer is incorrect. The stem is testing HPC transfer. This alternative asserts a different claim from the one supported by the evidence: Communication, serial sections, memory or load imbalance may limit scaling. Because the stem supplies no evidence for “The number of processors proves the answer is incorrect”, eliminate it. Recheck the specific rule in S07.",
+        "Incorrect: Parallel computation cannot model floods. The stem is testing HPC transfer. This alternative asserts a different claim from the one supported by the evidence: Communication, serial sections, memory or load imbalance may limit scaling. Because the stem supplies no evidence for “Parallel computation cannot model floods”, eliminate it. Recheck the specific rule in S07.",
+        "Correct: Communication, serial sections, memory or load imbalance may limit scaling. The stem asks about HPC transfer; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S07.",
+        "Incorrect: More processors automatically create more accurate rainfall data. The stem is testing HPC transfer. This alternative asserts a different claim from the one supported by the evidence: Communication, serial sections, memory or load imbalance may limit scaling. Because the stem supplies no evidence for “More processors automatically create more accurate rainfall data”, eliminate it. Recheck the specific rule in S07."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S07. Do not add an unstated result.",
+      "misconception": "HPC transfer"
+    },
+    "traceability": {
+      "factsTaught": "Section S07: National Supercomputing Mission: parallel work",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: HPC transfer."
+    },
+    "misconceptionTag": "HPC transfer"
+  },
+  {
+    "id": "b1.science-policy.q36",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "A green-hydrogen plant uses renewable power but the claim excludes compression emissions from its boundary. Which response is best?",
+    "options": [
+      "Accept it because electricity is renewable",
+      "Reject every biomass route categorically",
+      "Treat the plant nameplate capacity as its emission intensity",
+      "Check against the official well-to-gate boundary, which includes compression, before certifying the claim"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b11",
+    "remediationBlockId": "science-policy-premium-b11",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FRESH_TRANSFER",
+    "pool": "mixed",
+    "sourceIds": [
+      "sci-gh-standard"
+    ],
+    "explanation": {
+      "correct": "Check against the official well-to-gate boundary, which includes compression, before certifying the claim is correct because the stem’s evidence satisfies the tested criterion (standard application) taught in S11.",
+      "perOption": [
+        "Incorrect: Accept it because electricity is renewable. The stem is testing standard application. This alternative asserts a different claim from the one supported by the evidence: Check against the official well-to-gate boundary, which includes compression, before certifying the claim. Because the stem supplies no evidence for “Accept it because electricity is renewable”, eliminate it. Recheck the specific rule in S11.",
+        "Incorrect: Reject every biomass route categorically. The stem is testing standard application. This alternative asserts a different claim from the one supported by the evidence: Check against the official well-to-gate boundary, which includes compression, before certifying the claim. Because the stem supplies no evidence for “Reject every biomass route categorically”, eliminate it. Recheck the specific rule in S11.",
+        "Incorrect: Treat the plant nameplate capacity as its emission intensity. The stem is testing standard application. This alternative asserts a different claim from the one supported by the evidence: Check against the official well-to-gate boundary, which includes compression, before certifying the claim. Because the stem supplies no evidence for “Treat the plant nameplate capacity as its emission intensity”, eliminate it. Recheck the specific rule in S11.",
+        "Correct: Check against the official well-to-gate boundary, which includes compression, before certifying the claim. The stem asks about standard application; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S11."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S11. Do not add an unstated result.",
+      "misconception": "standard application"
+    },
+    "traceability": {
+      "factsTaught": "Section S11: National Green Hydrogen Mission: electricity-to-molecule chain",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: standard application."
+    },
+    "misconceptionTag": "standard application"
+  },
+  {
+    "id": "b1.science-policy.q37",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Recall: which status sequence prevents overclaiming a mission result?",
+    "options": [
+      "Approval → funding release/spend → activity → technical performance → outcome evidence",
+      "Target → assumed achievement → assumed public benefit",
+      "Acronym → ministry guess → result",
+      "Patent → automatic deployment → universal access"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b13",
+    "remediationBlockId": "science-policy-premium-b13",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "pool": "spaced",
+    "sourceIds": [
+      "sci-source-method"
+    ],
+    "explanation": {
+      "correct": "Approval → funding release/spend → activity → technical performance → outcome evidence is correct because the stem’s evidence satisfies the tested criterion (status ladder) taught in S13.",
+      "perOption": [
+        "Correct: Approval → funding release/spend → activity → technical performance → outcome evidence. The stem asks about status ladder; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S13.",
+        "Incorrect: Target → assumed achievement → assumed public benefit. The stem is testing status ladder. This alternative asserts a different claim from the one supported by the evidence: Approval → funding release/spend → activity → technical performance → outcome evidence. Because the stem supplies no evidence for “Target → assumed achievement → assumed public benefit”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: Acronym → ministry guess → result. The stem is testing status ladder. This alternative asserts a different claim from the one supported by the evidence: Approval → funding release/spend → activity → technical performance → outcome evidence. Because the stem supplies no evidence for “Acronym → ministry guess → result”, eliminate it. Recheck the specific rule in S13.",
+        "Incorrect: Patent → automatic deployment → universal access. The stem is testing status ladder. This alternative asserts a different claim from the one supported by the evidence: Approval → funding release/spend → activity → technical performance → outcome evidence. Because the stem supplies no evidence for “Patent → automatic deployment → universal access”, eliminate it. Recheck the specific rule in S13."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S13. Do not add an unstated result.",
+      "misconception": "status ladder"
+    },
+    "traceability": {
+      "factsTaught": "Section S13: Policy, mission, agency and evidence: compare without conflation",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: status ladder."
+    },
+    "misconceptionTag": "status ladder"
+  },
+  {
+    "id": "b1.science-policy.q38",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Recall: which is the best four-policy memory ladder?",
+    "options": [
+      "1958 AI; 1983 quantum; 2003 BioE3; 2013 IndiaAI",
+      "1958 scientific capacity; 1983 indigenous technology; 2003 S&T-development linkage; 2013 innovation/delivery",
+      "1958 mission; 1983 statute; 2003 department; 2013 laboratory",
+      "All four have identical emphasis"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b15",
+    "remediationBlockId": "science-policy-premium-b15",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "pool": "spaced",
+    "sourceIds": [
+      "sci-sti2013"
+    ],
+    "explanation": {
+      "correct": "1958 scientific capacity; 1983 indigenous technology; 2003 S&T-development linkage; 2013 innovation/delivery is correct because the stem’s evidence satisfies the tested criterion (policy recall) taught in S15.",
+      "perOption": [
+        "Incorrect: 1958 AI; 1983 quantum; 2003 BioE3; 2013 IndiaAI. The stem is testing policy recall. This alternative asserts a different claim from the one supported by the evidence: 1958 scientific capacity; 1983 indigenous technology; 2003 S&T-development linkage; 2013 innovation/delivery. Because the stem supplies no evidence for “1958 AI; 1983 quantum; 2003 BioE3; 2013 IndiaAI”, eliminate it. Recheck the specific rule in S15.",
+        "Correct: 1958 scientific capacity; 1983 indigenous technology; 2003 S&T-development linkage; 2013 innovation/delivery. The stem asks about policy recall; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S15.",
+        "Incorrect: 1958 mission; 1983 statute; 2003 department; 2013 laboratory. The stem is testing policy recall. This alternative asserts a different claim from the one supported by the evidence: 1958 scientific capacity; 1983 indigenous technology; 2003 S&T-development linkage; 2013 innovation/delivery. Because the stem supplies no evidence for “1958 mission; 1983 statute; 2003 department; 2013 laboratory”, eliminate it. Recheck the specific rule in S15.",
+        "Incorrect: All four have identical emphasis. The stem is testing policy recall. This alternative asserts a different claim from the one supported by the evidence: 1958 scientific capacity; 1983 indigenous technology; 2003 S&T-development linkage; 2013 innovation/delivery. Because the stem supplies no evidence for “All four have identical emphasis”, eliminate it. Recheck the specific rule in S15."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S15. Do not add an unstated result.",
+      "misconception": "policy recall"
+    },
+    "traceability": {
+      "factsTaught": "Section S15: Master revision, PYQ evidence and closed-book retrieval",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: policy recall."
+    },
+    "misconceptionTag": "policy recall"
+  },
+  {
+    "id": "b1.science-policy.q39",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Recall: which three stages describe AI at a basic level?",
+    "options": [
+      "Training is deployment; evaluation is funding; inference is hardware assembly",
+      "All three mean data collection",
+      "Inference proves fairness without testing",
+      "Training fits parameters from examples; evaluation tests performance; inference applies a trained model to new input"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b08",
+    "remediationBlockId": "science-policy-premium-b08",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "pool": "spaced",
+    "sourceIds": [
+      "sci-nist-ai"
+    ],
+    "explanation": {
+      "correct": "Training fits parameters from examples; evaluation tests performance; inference applies a trained model to new input is correct because the stem’s evidence satisfies the tested criterion (AI recall) taught in S08.",
+      "perOption": [
+        "Incorrect: Training is deployment; evaluation is funding; inference is hardware assembly. The stem is testing AI recall. This alternative asserts a different claim from the one supported by the evidence: Training fits parameters from examples; evaluation tests performance; inference applies a trained model to new input. Because the stem supplies no evidence for “Training is deployment; evaluation is funding; inference is hardware assembly”, eliminate it. Recheck the specific rule in S08.",
+        "Incorrect: All three mean data collection. The stem is testing AI recall. This alternative asserts a different claim from the one supported by the evidence: Training fits parameters from examples; evaluation tests performance; inference applies a trained model to new input. Because the stem supplies no evidence for “All three mean data collection”, eliminate it. Recheck the specific rule in S08.",
+        "Incorrect: Inference proves fairness without testing. The stem is testing AI recall. This alternative asserts a different claim from the one supported by the evidence: Training fits parameters from examples; evaluation tests performance; inference applies a trained model to new input. Because the stem supplies no evidence for “Inference proves fairness without testing”, eliminate it. Recheck the specific rule in S08.",
+        "Correct: Training fits parameters from examples; evaluation tests performance; inference applies a trained model to new input. The stem asks about AI recall; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S08."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S08. Do not add an unstated result.",
+      "misconception": "AI recall"
+    },
+    "traceability": {
+      "factsTaught": "Section S08: IndiaAI Mission: model lifecycle and responsible use",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: AI recall."
+    },
+    "misconceptionTag": "AI recall"
+  },
+  {
+    "id": "b1.science-policy.q40",
+    "version": 1,
+    "status": "DRAFT",
+    "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
+    "stem": "Recall: which statement best summarises the PYQ evidence boundary?",
+    "options": [
+      "Six direct questions prove yearly science-policy frequency",
+      "AP SI has the same six questions",
+      "Six selected Group 2 Mains 2025 questions are related observations; the bounded sample found no direct exact-topic question",
+      "No direct Group 2 item means the syllabus topic may be omitted"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.science.policy"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original authored practice; not an authentic PYQ."
+    },
+    "lessonBlockId": "science-policy-premium-b15",
+    "remediationBlockId": "science-policy-premium-b15",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "PRELIMS"
+      },
+      {
+        "exam": "AP_SI",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REVISION",
+    "pool": "spaced",
+    "sourceIds": [
+      "sci-pyq"
+    ],
+    "explanation": {
+      "correct": "Six selected Group 2 Mains 2025 questions are related observations; the bounded sample found no direct exact-topic question is correct because the stem’s evidence satisfies the tested criterion (PYQ evidence boundary) taught in S15.",
+      "perOption": [
+        "Incorrect: Six direct questions prove yearly science-policy frequency. The stem is testing PYQ evidence boundary. This alternative asserts a different claim from the one supported by the evidence: Six selected Group 2 Mains 2025 questions are related observations; the bounded sample found no direct exact-topic question. Because the stem supplies no evidence for “Six direct questions prove yearly science-policy frequency”, eliminate it. Recheck the specific rule in S15.",
+        "Incorrect: AP SI has the same six questions. The stem is testing PYQ evidence boundary. This alternative asserts a different claim from the one supported by the evidence: Six selected Group 2 Mains 2025 questions are related observations; the bounded sample found no direct exact-topic question. Because the stem supplies no evidence for “AP SI has the same six questions”, eliminate it. Recheck the specific rule in S15.",
+        "Correct: Six selected Group 2 Mains 2025 questions are related observations; the bounded sample found no direct exact-topic question. The stem asks about PYQ evidence boundary; this option directly satisfies that criterion. The decisive evidence is the distinction taught in S15.",
+        "Incorrect: No direct Group 2 item means the syllabus topic may be omitted. The stem is testing PYQ evidence boundary. This alternative asserts a different claim from the one supported by the evidence: Six selected Group 2 Mains 2025 questions are related observations; the bounded sample found no direct exact-topic question. Because the stem supplies no evidence for “No direct Group 2 item means the syllabus topic may be omitted”, eliminate it. Recheck the specific rule in S15."
+      ],
+      "approach": "Identify the command word, write down the evidence the stem actually gives, and compare each option with the criterion in S15. Do not add an unstated result.",
+      "misconception": "PYQ evidence boundary"
+    },
+    "traceability": {
+      "factsTaught": "Section S15: Master revision, PYQ evidence and closed-book retrieval",
+      "wrongOptionElimination": "Each alternative is contrasted with the stated evidence and criterion: PYQ evidence boundary."
+    },
+    "misconceptionTag": "PYQ evidence boundary"
+  }
+]

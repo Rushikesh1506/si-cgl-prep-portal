@@ -1,0 +1,46 @@
+{
+  "IMG01": {
+    "file": "assets/constitution-signatures-page.jpg",
+    "title": "Constitution of India (calligraphic) 467.jpg",
+    "description": "Page frame of the Constitution of India (Original Calligraphed and Illuminated Version) bearing the signatures of Constituent Assembly members, from the hand-written, illuminated copy produced in 1949-50.",
+    "author": "Constituent Assembly of India (text calligraphed by Prem Behari Narain Raizada; illumination by Nandalal Bose's team)",
+    "date": "1949",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Constitution_of_India_(calligraphic)_467.jpg",
+    "license": "Public domain in India (PD-India) / EdictGov-India (reproduction permitted under Section 52(1)(q), Indian Copyright Act 1957); US public domain as a government edict.",
+    "uploader": "Hrishikes, 24 February 2019",
+    "used_in_chapter_as": "IMG01 - original Constitution manuscript / historical document, placed in Section 1 (Constitutional Supremacy)."
+  },
+  "IMG02": {
+    "file": "assets/lok-sabha-chamber.jpg",
+    "title": "Inside view of Lok Sabha chamber in New Parliament building.jpg",
+    "description": "Interior view of the Lok Sabha chamber in India's New Parliament Building, New Delhi, photographed 27 May 2023.",
+    "author": "Ministry of Parliamentary Affairs, Government of India (source: Press Information Bureau, ID 132690)",
+    "date": "27 May 2023",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg",
+    "license": "Government Open Data License - India (GODL); reviewed by Commons administrator Sikander, 14 May 2024.",
+    "uploader": "Ratekreel, 27 May 2023",
+    "used_in_chapter_as": "IMG02 - actual Parliament chamber, placed in Section 6 (Parliamentary Form of Government)."
+  },
+  "IMG03": {
+    "file": "assets/supreme-court-building.jpg",
+    "title": "Supreme Court of India - 200705.jpg",
+    "description": "The Supreme Court of India building, Tilak Marg, New Delhi, photographed from about 170 metres outside the perimeter wall, May 2007.",
+    "author": "Legaleagle86 (English Wikipedia)",
+    "date": "May 2007",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705.jpg",
+    "license": "CC BY-SA 3.0 (also offered under GFDL 1.2+); attribution to Legaleagle86 at en.wikipedia.",
+    "uploader": "File Upload Bot (Magnus Manske), moved from en.wikipedia",
+    "used_in_chapter_as": "IMG03 - actual Supreme Court of India building, placed in Section 11 (Independent Judiciary and Judicial Review)."
+  },
+  "IMG04": {
+    "file": "assets/constitution-part12-page.jpg",
+    "title": "Constitution of India (calligraphic) 233.jpg",
+    "description": "Page frame of the Constitution of India (Original Calligraphed and Illuminated Version), linked on Wikisource to Part XII, Chapter I (Finance, Property, Contracts and Suits) of the djvu pagination. NOTE (disclosed, not overclaimed): this page is from Part XII on Union-State financial relations, not specifically the Seventh Schedule; it is used here as an authentic manuscript page illustrating Centre-State constitutional text, captioned accurately rather than claimed as the Schedule itself.",
+    "author": "Constituent Assembly of India",
+    "date": "1949",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Constitution_of_India_(calligraphic)_233.jpg",
+    "license": "Public domain in India (PD-India) / EdictGov-India; US public domain as a government edict.",
+    "uploader": "Hrishikes, 18 February 2019",
+    "used_in_chapter_as": "IMG04 - constitutional document page relevant to Union-State (federal) relations, placed in Section 4 (Federalism and Union of States)."
+  }
+}

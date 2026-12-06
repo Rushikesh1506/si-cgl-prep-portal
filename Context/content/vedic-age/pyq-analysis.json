@@ -1,0 +1,183 @@
+{
+  "status": "EVIDENCE_LIMITED",
+  "method": "Reused Task008A inspected evidence; no new paper or official-key claim",
+  "analyses": [
+    {
+      "exam": "GROUP2",
+      "stage": "SCREENING",
+      "relevance": "CANONICAL",
+      "source_ids": [
+        "G2-S2024-A"
+      ],
+      "years": [
+        2024
+      ],
+      "questions_inspected": 3,
+      "direct_evidence_ids": [
+        "G2-S2024-A-Q018"
+      ],
+      "related_evidence_ids": [],
+      "formats": [
+        "SINGLE_BEST_FACT"
+      ],
+      "knowledge_reasoning": [
+        "Literary versus inscriptional sources and the external inscriptional comparison for Vedic divine names. Match the named deities to an inscription, not to any well-known Indian inscription."
+      ],
+      "recurring_subconcepts": [
+        "Recurrence cannot be established from this one-year-per-stage sample.",
+        "Identify the inscription naming a specified cluster of Vedic deities."
+      ],
+      "distractors": [
+        "Well-known inscription names from other historical contexts are plausible but unsupported alternatives."
+      ],
+      "time_demands": "No per-item response times measured. Fact recognition may be quick after mastery; statement sets require separate checking. Use future timed pilots, not an invented exam average.",
+      "importance": "Observed 1 direct matches in 3 inspected question positions for this stage/window; this is a purposive sample, not paper weightage or annual frequency.",
+      "uncertainty": "EVIDENCE_LIMITED: small purposive sample and incomplete paper inspection. Historical SI format is not the current marking scheme. No cross-exam transfer of frequency or difficulty is justified."
+    },
+    {
+      "exam": "GROUP2",
+      "stage": "MAINS",
+      "relevance": "TRANSFER_ONLY",
+      "source_ids": [
+        "G2-M2025-I-A"
+      ],
+      "years": [
+        2025
+      ],
+      "questions_inspected": 8,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [
+        "EVIDENCE_LIMITED: no matched item in the explicitly inspected window"
+      ],
+      "knowledge_reasoning": [
+        "Do not manufacture tested depth from a syllabus title."
+      ],
+      "recurring_subconcepts": [
+        "Recurrence cannot be established from this one-year-per-stage sample."
+      ],
+      "distractors": [
+        "No observed topic-specific distractor pattern established."
+      ],
+      "time_demands": "No per-item response times measured. Fact recognition may be quick after mastery; statement sets require separate checking. Use future timed pilots, not an invented exam average.",
+      "importance": "Observed 0 direct matches in 8 inspected question positions for this stage/window; this is a purposive sample, not paper weightage or annual frequency.",
+      "uncertainty": "EVIDENCE_LIMITED: small purposive sample and incomplete paper inspection. Historical SI format is not the current marking scheme. This stage has no canonical membership for this concept; transfer is optional and must not create a new required assignment."
+    },
+    {
+      "exam": "AP_SI",
+      "stage": "PRELIMS",
+      "relevance": "CANONICAL",
+      "source_ids": [
+        "SI-P2023-II-C"
+      ],
+      "years": [
+        2023
+      ],
+      "questions_inspected": 13,
+      "direct_evidence_ids": [
+        "SI-P2023-II-C-Q031"
+      ],
+      "related_evidence_ids": [],
+      "formats": [
+        "SINGLE_BEST_FACT"
+      ],
+      "knowledge_reasoning": [
+        "Early Vedic pastoral vocabulary and differentiated functions of named officials. Match function to term; do not confuse pastoral administration, clan leadership and charioteer/bard terminology."
+      ],
+      "recurring_subconcepts": [
+        "Recurrence cannot be established from this one-year-per-stage sample.",
+        "Identify the Rigvedic official associated with pastoral lands."
+      ],
+      "distractors": [
+        "Several genuine early-historical terms placed against one precisely specified function."
+      ],
+      "time_demands": "No per-item response times measured. Fact recognition may be quick after mastery; statement sets require separate checking. Use future timed pilots, not an invented exam average.",
+      "importance": "Observed 1 direct matches in 13 inspected question positions for this stage/window; this is a purposive sample, not paper weightage or annual frequency.",
+      "uncertainty": "EVIDENCE_LIMITED: small purposive sample and incomplete paper inspection. Historical SI format is not the current marking scheme. No cross-exam transfer of frequency or difficulty is justified."
+    },
+    {
+      "exam": "AP_SI",
+      "stage": "MAINS",
+      "relevance": "CANONICAL",
+      "source_ids": [
+        "SI-M2023-IV-A"
+      ],
+      "years": [
+        2023
+      ],
+      "questions_inspected": 5,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [
+        "EVIDENCE_LIMITED: no matched item in the explicitly inspected window"
+      ],
+      "knowledge_reasoning": [
+        "Do not manufacture tested depth from a syllabus title."
+      ],
+      "recurring_subconcepts": [
+        "Recurrence cannot be established from this one-year-per-stage sample."
+      ],
+      "distractors": [
+        "No observed topic-specific distractor pattern established."
+      ],
+      "time_demands": "No per-item response times measured. Fact recognition may be quick after mastery; statement sets require separate checking. Use future timed pilots, not an invented exam average.",
+      "importance": "Observed 0 direct matches in 5 inspected question positions for this stage/window; this is a purposive sample, not paper weightage or annual frequency.",
+      "uncertainty": "EVIDENCE_LIMITED: small purposive sample and incomplete paper inspection. Historical SI format is not the current marking scheme. No cross-exam transfer of frequency or difficulty is justified."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "G2-S2024-A-Q018",
+      "source_document_id": "G2-S2024-A",
+      "exam": "GROUP2",
+      "year": 2024,
+      "stage": "SCREENING",
+      "paper": "GS & Mental Ability",
+      "series": "A",
+      "question_number": 18,
+      "page": 8,
+      "concept_id": "concept.history.vedic",
+      "linked_concept_ids": [],
+      "relation": "DIRECT",
+      "question_type": "SINGLE_BEST_FACT",
+      "cognitive_depth": "RECALL_WITH_DISCRIMINATION",
+      "difficulty": "Researcher estimate: moderate; depends on site/source vocabulary, not calculation",
+      "required_knowledge": "Literary versus inscriptional sources and the external inscriptional comparison for Vedic divine names.",
+      "required_reasoning": "Match the named deities to an inscription, not to any well-known Indian inscription.",
+      "distractor_pattern": "Well-known inscription names from other historical contexts are plausible but unsupported alternatives.",
+      "answer_key_status": "FINAL_KEY_VISUALLY_VERIFIED",
+      "analysis": "Final boxed option3 observed. Teach source provenance and geographic context, not merely a four-deity mnemonic.",
+      "provenance_tier": "A",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Identify the inscription naming a specified cluster of Vedic deities.",
+      "source_excerpt_locator": "Boghazkoi",
+      "verified_answer_option": 3
+    },
+    {
+      "evidence_id": "SI-P2023-II-C-Q031",
+      "source_document_id": "SI-P2023-II-C",
+      "exam": "AP_SI",
+      "year": 2023,
+      "stage": "PRELIMS",
+      "paper": "II",
+      "series": "C",
+      "question_number": 31,
+      "page": 13,
+      "concept_id": "concept.history.vedic",
+      "linked_concept_ids": [],
+      "relation": "DIRECT",
+      "question_type": "SINGLE_BEST_FACT",
+      "cognitive_depth": "RECALL_WITH_DISCRIMINATION",
+      "difficulty": "Researcher estimate: moderate; depends on site/source vocabulary, not calculation",
+      "required_knowledge": "Early Vedic pastoral vocabulary and differentiated functions of named officials.",
+      "required_reasoning": "Match function to term; do not confuse pastoral administration, clan leadership and charioteer/bard terminology.",
+      "distractor_pattern": "Several genuine early-historical terms placed against one precisely specified function.",
+      "answer_key_status": "FINAL_KEY_NOT_LOCATED_PRELIMINARY_KEY_AVAILABLE",
+      "analysis": "Scanned question and all four options visually read. Candidate pen marks are ignored. Mirrored preliminary key is available but final key not located; no final correctness certification is asserted. Tag HISTORICAL_PATTERN.",
+      "provenance_tier": "B",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Identify the Rigvedic official associated with pastoral lands.",
+      "source_excerpt_locator": "Pastoral Lands"
+    }
+  ]
+}

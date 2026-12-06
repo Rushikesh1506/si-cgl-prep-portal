@@ -2,194 +2,110 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sign in — AP SI Prep Portal</title>
-<style>
-  :root{ --ink:#eafbf3; --muted:#9fc6b4; --line:rgba(255,255,255,.14);
-    --base:#061512; --base2:#07201a; --emerald:#1fdf8e; --gold:#f3c23c;
-    --green:#34d399; --red:#f87171; --radius:18px;
-    --glass:rgba(8,28,23,.58); --glass-line:rgba(255,255,255,.12); }
-  *{box-sizing:border-box}
-  html,body{height:100%}
-  body{margin:0;min-height:100vh;overflow:hidden;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
-    color:var(--ink);perspective:1400px}
-
-  .split{display:grid;grid-template-columns:1.15fr 1fr;min-height:100vh}
-  @media (max-width:900px){ .split{grid-template-columns:1fr} }
-
-  /* ================= LEFT: photo pane (slow Ken-Burns zoom) ================= */
-  .illus-pane{position:relative;overflow:hidden;background:#071a15}
-  .illus-pane .photo{position:absolute;inset:-3%;background-image:url("assets/study-room.jpg?v=1");
-    background-size:cover;background-position:center;animation:kenburns 24s ease-in-out infinite alternate}
-  @keyframes kenburns{0%{transform:scale(1) translate(0,0)}100%{transform:scale(1.08) translate(-1%,-1%)}}
-  .illus-pane .fade{position:absolute;inset:0;
-    background:linear-gradient(100deg, rgba(6,21,18,.58) 0%, rgba(6,21,18,.12) 45%, rgba(6,21,18,.8) 100%)}
-  @media (max-width:900px){ .illus-pane{min-height:30vh} }
-
-  /* ================= RIGHT: form pane - lively animated backdrop ================= */
-  .form-pane{position:relative;overflow:hidden;display:grid;place-items:center;padding:28px 20px;
-    background:var(--base2)}
-  /* "Big Waves"-style flowing diagonal bands - three seamlessly-tiling SVG
-     wave textures, each scrolling horizontally at a different speed, inside
-     a rotated wrapper so the bands read as diagonal like the reference. */
-  .wave-wrap{position:absolute;inset:-35% -20%;transform:rotate(-10deg);pointer-events:none}
-  .wave-layer{position:absolute;left:0;right:0;height:34%;background-repeat:repeat-x;background-position:0 0}
-  .wave1{top:12%;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300"><path d="M0,150 C100,70 300,230 400,150 C500,70 700,230 800,150 L800,300 L0,300 Z" fill="%23123d2e" opacity="0.65"/></svg>');
-    background-size:800px 100%;animation:waveScroll 26s linear infinite}
-  .wave2{top:38%;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300"><path d="M0,160 C150,80 350,240 500,160 C650,80 850,240 1000,160 L1000,300 L0,300 Z" fill="%23f3c23c" opacity="0.28"/></svg>');
-    background-size:1000px 100%;animation:waveScroll 34s linear infinite reverse}
-  .wave3{top:60%;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300"><path d="M0,140 C90,210 260,70 350,140 C440,210 610,70 700,140 L700,300 L0,300 Z" fill="%231fdf8e" opacity="0.4"/></svg>');
-    background-size:700px 100%;animation:waveScroll 19s linear infinite}
-  @keyframes waveScroll{from{background-position-x:0}to{background-position-x:-1000px}}
-
-  .onboard{width:100%;max-width:380px;margin-bottom:14px;padding:14px 16px;border-radius:14px;
-    background:rgba(243,194,60,.1);border:1px solid rgba(243,194,60,.3);
-    display:none;gap:10px;align-items:flex-start;position:relative;z-index:1}
-  .onboard.show{display:flex}
-  .onboard .ic{font-size:18px;line-height:1.3}
-  .onboard p{margin:0;font-size:.82rem;color:#ffe9b3;line-height:1.5}
-  .onboard b{color:#fff}
-  .onboard .close{position:absolute;top:8px;right:10px;background:none;border:none;color:#ffe9b3;
-    opacity:.7;cursor:pointer;font-size:14px;padding:4px}
-  .onboard .close:hover{opacity:1}
-
-  .stage{position:relative;z-index:1;transform-style:preserve-3d;transition:transform .12s ease-out}
-  .card{background:var(--glass);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);
-    border:1px solid var(--glass-line);border-radius:var(--radius);
-    box-shadow:0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.03) inset;
-    padding:34px 30px;width:100%;max-width:380px}
-  .brand{display:flex;align-items:center;gap:12px;margin-bottom:22px}
-  .brand-mark{font-size:24px;background:linear-gradient(135deg,var(--emerald),var(--gold));
-    color:#06201a;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;
-    box-shadow:0 8px 24px rgba(31,223,142,.4)}
-  h1{font-size:1.15rem;margin:0;letter-spacing:.2px}
-  p.sub{margin:4px 0 0;font-size:.82rem;color:var(--muted)}
-  .profiles{display:flex;flex-direction:column;gap:10px;margin:18px 0}
-  .profile-btn{padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;text-align:left;
-    background:rgba(255,255,255,.04);cursor:pointer;font-weight:700;font-size:.95rem;color:var(--ink);
-    transition:.15s}
-  .profile-btn small{display:block;font-weight:500;font-size:.74rem;color:var(--muted);margin-top:2px}
-  .profile-btn:hover{border-color:var(--emerald);background:rgba(31,223,142,.1)}
-  .profile-btn.active{border-color:var(--emerald);background:rgba(31,223,142,.16);
-    box-shadow:0 0 0 3px rgba(31,223,142,.18)}
-  .step2{display:none;margin-top:4px}
-  .step2.show{display:block}
-  .back-link{background:none;border:none;color:var(--muted);font-size:.8rem;cursor:pointer;padding:0;margin-bottom:10px}
-  .back-link:hover{color:var(--ink)}
-  .who{font-size:.95rem;font-weight:700;margin-bottom:2px}
-  label{display:block;font-size:.82rem;color:var(--muted);margin:14px 0 6px}
-  input[type=password],input[type=text]{width:100%;padding:12px 14px;border:1.5px solid var(--line);
-    border-radius:10px;font-size:1.3rem;letter-spacing:6px;text-align:center;
-    background:rgba(255,255,255,.05);color:var(--ink)}
-  input[type=password]:focus,input[type=text]:focus{outline:none;border-color:var(--emerald);
-    box-shadow:0 0 0 3px rgba(31,223,142,.22)}
-  .btn{width:100%;margin-top:18px;padding:12px;border:none;border-radius:10px;
-    background:linear-gradient(135deg,var(--emerald),var(--gold));color:#06201a;font-weight:800;
-    font-size:.95rem;cursor:pointer;box-shadow:0 10px 26px rgba(31,223,142,.35)}
-  .btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
-  .msg{margin-top:12px;font-size:.82rem;min-height:18px}
-  .msg.err{color:var(--red)}
-  .msg.ok{color:var(--green)}
-
-  @media (prefers-reduced-motion: reduce){
-    .stage{transform:none !important}
-    .photo,.wave1,.wave2,.wave3{animation:none !important}
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Sign in — ORBIT</title>
+<meta name="color-scheme" content="dark" />
+<link rel="stylesheet" href="orbit-login.css?v=2" />
+<link rel="modulepreload" href="vendor/three/three.module.min.js" />
+<link rel="modulepreload" href="orbit-scene.js?v=4" />
 </head>
 <body>
 
-<div class="split">
+<div class="space-fallback" aria-hidden="true">
+  <svg class="fallback-system" viewBox="-70 -42 140 84">
+    <g fill="none" stroke="rgba(200,208,255,.2)" stroke-width="0.25">
+      <ellipse rx="10.5" ry="4.4"/><ellipse rx="14" ry="5.9"/><ellipse rx="18" ry="7.6"/><ellipse rx="22" ry="9.2"/>
+      <ellipse rx="27.5" ry="11.5" stroke-dasharray="0.35 1.1" stroke="rgba(176,154,124,.45)"/>
+      <ellipse rx="33" ry="13.9"/><ellipse rx="42" ry="17.6"/><ellipse rx="50" ry="21"/><ellipse rx="57" ry="24"/>
+    </g>
+    <circle r="6.2" fill="#ffb14a"/>
+    <circle cx="-9.8" cy="1.5" r="1.05" fill="#b7b3aa"/>
+    <circle cx="-7.1" cy="-4.9" r="1.45" fill="#e6d2a4"/>
+    <circle cx="15.5" cy="3.7" r="1.55" fill="#3d7ec4"/>
+    <circle cx="21.3" cy="-2.2" r="1.15" fill="#c2653a"/>
+    <circle cx="-25.4" cy="-8.6" r="3.1" fill="#d7b48a"/>
+    <g transform="translate(17.2 -15.6)">
+      <ellipse rx="5.2" ry="1.3" fill="none" stroke="#e6d7b0" stroke-width="0.7"/>
+      <circle r="2.5" fill="#e6d7b0"/>
+    </g>
+    <circle cx="45" cy="-8.9" r="1.9" fill="#b7e0e4"/>
+    <circle cx="39.7" cy="-16.7" r="1.85" fill="#3a5ec8"/>
+  </svg>
+</div>
+<canvas id="orbitCanvas" aria-hidden="true"></canvas>
 
-  <div class="illus-pane" aria-hidden="true">
-    <div class="photo"></div>
-    <div class="fade"></div>
-  </div>
+<div class="orbit-hero" aria-hidden="true">
+  <h2>ORBIT</h2>
+  <p>A LEARNING ORBIT FOR HIGHER MASTERY</p>
+</div>
 
-  <div class="form-pane">
-    <div class="wave-wrap" aria-hidden="true">
-      <div class="wave-layer wave1"></div>
-      <div class="wave-layer wave2"></div>
-      <div class="wave-layer wave3"></div>
-    </div>
-    <div class="onboard" id="onboard">
-      <span class="ic">📊</span>
-      <p><b>First time here?</b> Sign in, then take the <b>Diagnostic Mock</b> from the
-        home page — it's built from a real previous-year paper and is the fastest way
-        to see exactly where you stand before planning anything.</p>
-      <button type="button" class="close" id="onboardClose" aria-label="Dismiss">✕</button>
-    </div>
+<main class="login-shell" id="loginShell">
+  <section class="glass" aria-labelledby="loginTitle">
+    <div class="glass-surface" aria-hidden="true"></div>
+    <div class="glass-content">
+      <div class="brand" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <defs><linearGradient id="bp" x1="10" y1="8" x2="38" y2="40"><stop stop-color="#b9a7ff"/><stop offset="1" stop-color="#5b4bc4"/></linearGradient></defs>
+          <circle cx="24" cy="24" r="11" fill="url(#bp)"/>
+          <ellipse cx="24" cy="24" rx="21" ry="7" transform="rotate(-20 24 24)" stroke="#6c5ce0" stroke-width="2"/>
+          <path d="M13 21a11 11 0 0 1 22 0" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>
+        </svg>
+        <span>ORBIT</span>
+      </div>
 
-    <div class="stage" id="stage">
-    <div class="card">
-      <div class="brand">
-        <div class="brand-mark">🎯</div>
-        <div>
-          <h1>AP SI Prep Portal</h1>
-          <p class="sub">Sign in to sync your progress</p>
+      <h1 id="loginTitle">Welcome back</h1>
+
+      <div class="step1" id="step1">
+        <p class="sub">Choose your profile to continue</p>
+        <div class="profiles" id="profiles">
+          <button type="button" class="profile-btn" data-name="KrishnaChetan" data-role="student">
+            <span class="avatar" aria-hidden="true">K</span>
+            <span><b>KrishnaChetan</b><small>Student</small></span>
+            <span class="chev" aria-hidden="true">›</span>
+          </button>
+          <button type="button" class="profile-btn" data-name="Rushikesh" data-role="developer">
+            <span class="avatar" aria-hidden="true">R</span>
+            <span><b>Rushikesh</b><small>Mentor</small></span>
+            <span class="chev" aria-hidden="true">›</span>
+          </button>
         </div>
       </div>
 
-      <div class="profiles" id="profiles">
-        <button class="profile-btn" data-name="KrishnaChetan" data-role="student">KrishnaChetan<small>Student</small></button>
-        <button class="profile-btn" data-name="Rushikesh" data-role="developer">Rushikesh<small>Developer</small></button>
-      </div>
-
       <div class="step2" id="step2">
-        <button type="button" class="back-link" id="backBtn">← Choose a different profile</button>
-        <p class="who" id="whoLabel"></p>
-        <label for="pin">4-digit PIN</label>
-        <input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" />
-        <button class="btn" id="goBtn" disabled>Verify &amp; sign in</button>
-        <p class="msg" id="msg"></p>
+        <p class="sub" id="whoLabel"></p>
+        <label class="pin-label" for="pin">Enter your 4-digit access PIN</label>
+        <div class="stones-wrap" id="stonesWrap">
+          <div class="stones" id="stones" aria-hidden="true">
+            <span class="stone s1"><i></i></span><span class="stone s2"><i></i></span><span class="stone s3"><i></i></span><span class="stone s4"><i></i></span>
+          </div>
+          <input id="pin" class="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4"
+                 autocomplete="off" spellcheck="false" aria-describedby="whoLabel" />
+        </div>
+        <button type="button" class="btn" id="goBtn" disabled>Continue securely <span aria-hidden="true">→</span></button>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+        <button type="button" class="back-link" id="backBtn">← Switch profile</button>
       </div>
+
+      <p class="foot">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5 2.5 3.6v4c0 3.2 2.3 5.8 5.5 6.9 3.2-1.1 5.5-3.7 5.5-6.9v-4L8 1.5Z" stroke="currentColor" stroke-width="1.3"/><path d="m5.6 8 1.7 1.7 3.2-3.4" stroke="currentColor" stroke-width="1.3"/></svg>
+        Secure access • Your learning space
+      </p>
     </div>
-    </div>
-  </div>
+  </section>
 
-</div>
+</main>
 
-<script>
-/* First-visit nudge toward the diagnostic assessment - shown once per
-   browser until dismissed or until the person signs in. */
-(function () {
-  "use strict";
-  const KEY = "si_seen_onboarding";
-  if (!localStorage.getItem(KEY)) {
-    document.getElementById("onboard").classList.add("show");
-  }
-  document.getElementById("onboardClose").addEventListener("click", () => {
-    localStorage.setItem(KEY, "1");
-    document.getElementById("onboard").classList.remove("show");
-  });
-})();
+<button type="button" class="skip-cinematic" id="skipCinematic">Skip animation</button>
+<div class="orbit-veil" id="orbitVeil" aria-hidden="true"></div>
 
-/* Decorative only: mouse-tracked 3D card tilt (the flowing wave background
-   is pure CSS, see .wave-layer above). No effect on the login logic below,
-   disabled under prefers-reduced-motion. */
-(function () {
-  "use strict";
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const stage = document.getElementById("stage");
-  let raf = null;
-  window.addEventListener("mousemove", (e) => {
-    if (raf) return;
-    raf = requestAnimationFrame(() => {
-      const dx = (e.clientX / window.innerWidth - 0.5) * 2;
-      const dy = (e.clientY / window.innerHeight - 0.5) * 2;
-      stage.style.transform = `rotateY(${dx * 5}deg) rotateX(${-dy * 5}deg)`;
-      raf = null;
-    });
-  });
-  window.addEventListener("mouseleave", () => { stage.style.transform = "rotateY(0) rotateX(0)"; });
-})();
-</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script src="supa-config.js"></script>
 <script src="supa.js"></script>
 <script>
 "use strict";
+const PIN_LEN = 4;
 let chosen = null, chosenRole = null, submitting = false;
+const step1El = document.getElementById("step1");
 const profilesEl = document.getElementById("profiles");
 const step2El = document.getElementById("step2");
 const whoEl = document.getElementById("whoLabel");
@@ -197,64 +113,196 @@ const pinEl = document.getElementById("pin");
 const goBtn = document.getElementById("goBtn");
 const msgEl = document.getElementById("msg");
 const backBtn = document.getElementById("backBtn");
+const stonesWrap = document.getElementById("stonesWrap");
+const stonesEl = document.getElementById("stones");
+const stoneEls = [...stonesEl.children];
 
 profilesEl.addEventListener("click", (e) => {
   const b = e.target.closest(".profile-btn");
   if (!b) return;
   chosen = b.dataset.name;
   chosenRole = b.dataset.role;
-  [...profilesEl.children].forEach((c) => c.classList.toggle("active", c === b));
-  whoEl.textContent = "Enter the PIN for " + chosen;
+  whoEl.textContent = "Signing in as " + chosen;
+  step1El.classList.add("hide");
   step2El.classList.add("show");
   pinEl.value = "";
   setMsg("");
+  renderStones();
   refreshBtn();
+  OrbitLayout.update();
   pinEl.focus();
 });
 
 backBtn.addEventListener("click", () => {
   chosen = null; chosenRole = null;
+  pinEl.value = "";
+  renderStones();
   step2El.classList.remove("show");
-  [...profilesEl.children].forEach((c) => c.classList.remove("active"));
+  step1El.classList.remove("hide");
   setMsg("");
+  OrbitLayout.update();
+  profilesEl.querySelector(".profile-btn").focus();
 });
 
 pinEl.addEventListener("input", () => {
-  pinEl.value = pinEl.value.replace(/\D/g, "").slice(0, 4);
+  pinEl.value = pinEl.value.replace(/\D/g, "").slice(0, PIN_LEN);
+  stonesWrap.classList.remove("error");
+  renderStones();
   refreshBtn();
-  if (pinEl.value.length === 4 && !submitting) doLogin();
+  if (pinEl.value.length === PIN_LEN && !submitting) doLogin();
 });
-function refreshBtn() { goBtn.disabled = !(chosen && pinEl.value.length === 4); }
+function refreshBtn() { goBtn.disabled = submitting || !(chosen && pinEl.value.length === PIN_LEN); }
+
+/* Stones only ever reflect how many digits are entered, never which ones. */
+function renderStones() {
+  const n = pinEl.value.length, focused = document.activeElement === pinEl;
+  stonesWrap.classList.toggle("focused", focused);
+  stoneEls.forEach((s, i) => {
+    s.classList.toggle("filled", i < n);
+    s.classList.toggle("active", focused && i === n);
+  });
+}
+function caretToEnd() { const n = pinEl.value.length; try { pinEl.setSelectionRange(n, n); } catch (e) { /* type=password may refuse */ } }
+pinEl.addEventListener("focus", () => { caretToEnd(); renderStones(); });
+pinEl.addEventListener("blur", renderStones);
+pinEl.addEventListener("click", caretToEnd);
+pinEl.addEventListener("keyup", (e) => { if (e.key.startsWith("Arrow") || e.key === "Home" || e.key === "End") caretToEnd(); });
 
 function setMsg(text, cls) { msgEl.textContent = text; msgEl.className = "msg" + (cls ? " " + cls : ""); }
 
 async function doLogin() {
-  if (!chosen || pinEl.value.length !== 4 || submitting) return;
+  if (!chosen || pinEl.value.length !== PIN_LEN || submitting) return;
   submitting = true;
   goBtn.disabled = true;
-  setMsg("Checking with Supabase…");
+  setMsg("Signing you in…");
+  let sess;
   try {
-    const sess = await Supa.login(chosen, pinEl.value, chosenRole);
-    localStorage.setItem("si_seen_onboarding", "1");
-    const firstLoginKey = "si_first_login_" + sess.name;
-    const isFirstLogin = !localStorage.getItem(firstLoginKey);
-    localStorage.setItem(firstLoginKey, "1");
-    let dest = "welcome.html";
-    if (sess.role === "developer") dest = "mentor.html";
-    else if (isFirstLogin) dest = "ap-mains-diagnostic.html?mock=mains2023_gs";
-    setMsg("Signed in as " + sess.name + (isFirstLogin && sess.role !== "developer"
-      ? " — let's see where you stand first…" : " — redirecting…"), "ok");
-    setTimeout(() => { window.location.href = dest; }, 350);
+    sess = await Supa.login(chosen, pinEl.value, chosenRole);
   } catch (e) {
     setMsg(e.message || "Sign-in failed", "err");
     pinEl.value = "";
     submitting = false;
+    renderStones();
     refreshBtn();
+    stonesWrap.classList.remove("error");
+    void stonesWrap.offsetWidth;
+    stonesWrap.classList.add("error");
     pinEl.focus();
+    return;
   }
+  let dest = "course.html#/home";
+  const isMentorRole = sess.role === "developer" || sess.role === "parent_mentor";
+  if (isMentorRole) dest = "mentor.html";
+  setMsg("Signed in as " + sess.name + " — redirecting…", "ok");
+  OrbitCinematic.launch(dest);
 }
 goBtn.addEventListener("click", doLogin);
 pinEl.addEventListener("keydown", (e) => { if (e.key === "Enter" && !goBtn.disabled) doLogin(); });
+
+/* ---------- ORBIT presentation (decorative; runs only after auth succeeds) ---------- */
+const OrbitLayout = (function () {
+  const rootStyle = document.documentElement.style;
+  const panel = document.querySelector(".glass");
+  function get() {
+    const W = window.innerWidth, H = window.innerHeight, mobile = W <= 760;
+    let sunX, sunY;
+    if (mobile) { sunX = W / 2; sunY = Math.max(96, Math.min(H * 0.2, panel.getBoundingClientRect().top + window.scrollY - 70)); }
+    else { const right = panel.getBoundingClientRect().right; sunX = right + (W - right) / 2; sunY = H * 0.53; }
+    return { W, H, sunX, sunY, mobile };
+  }
+  function update() {
+    const l = get();
+    rootStyle.setProperty("--sun-x", l.sunX + "px");
+    rootStyle.setProperty("--sun-y", l.sunY + "px");
+    return l;
+  }
+  window.addEventListener("resize", update);
+  update();
+  return { get, update };
+})();
+
+const OrbitCinematic = (function () {
+  const reduceMq = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const canvas = document.getElementById("orbitCanvas");
+  const veil = document.getElementById("orbitVeil");
+  const skipBtn = document.getElementById("skipCinematic");
+  let scene = null, launched = false;
+
+  const lowPower = window.innerWidth <= 760 || (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4;
+  const metrics = { requested: false, ready: false, failed: null, scene: null };
+  Object.defineProperty(window, "__orbitLoginMetrics", { value: metrics });
+
+  function boot() {
+    const conn = navigator.connection;
+    if (conn && conn.saveData) { metrics.failed = "save-data"; return; }
+    metrics.requested = true;
+    import("./orbit-scene.js?v=4")
+      .then((m) => m.createOrbitScene({ canvas, getLayout: OrbitLayout.get, lowPower, reducedMotion: reduceMq.matches }))
+      .then((s) => {
+        if (launched) { s.dispose(); return; }
+        scene = s;
+        metrics.ready = true;
+        metrics.scene = s.metrics;
+        document.body.classList.add("scene-ready");
+      })
+      .catch((e) => { metrics.failed = (e && e.message) || "error"; });
+  }
+  canvas.addEventListener("orbit:lost", () => { document.body.classList.remove("scene-ready"); scene = null; metrics.failed = "context-lost"; });
+  reduceMq.addEventListener?.("change", () => scene && scene.setReducedMotion(reduceMq.matches));
+  // Start immediately. The form is already parsed; waiting for idle was the
+  // gap where only the Sun was on screen.
+  boot();
+  window.addEventListener("pagehide", () => { if (scene) scene.dispose(); });
+  window.addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
+
+  function waitForScene(ms) {
+    if ((scene && scene.alive) || reduceMq.matches || metrics.failed || !metrics.requested) return Promise.resolve();
+    return new Promise((resolve) => {
+      const t0 = performance.now();
+      const tick = () => {
+        if ((scene && scene.alive) || metrics.failed || performance.now() - t0 > ms) resolve();
+        else setTimeout(tick, 80);
+      };
+      tick();
+    });
+  }
+  async function launch(dest) {
+    if (launched) return;
+    launched = true;
+    pinEl.value = "";
+    let gone = false;
+    const go = () => {
+      if (gone) return;
+      gone = true;
+      try { sessionStorage.setItem("orbit_arrival", "1"); } catch (e) { /* private mode */ }
+      window.location.href = dest;
+    };
+    const fadeThenGo = (ms) => { veil.style.transitionDuration = ms + "ms"; veil.classList.add("on"); setTimeout(go, ms + 60); };
+    setTimeout(go, 8000);
+    await waitForScene(8000);
+
+    if (reduceMq.matches || !scene || !scene.alive) { fadeThenGo(reduceMq.matches ? 300 : 600); return; }
+
+    pinEl.blur();
+    document.body.classList.add("is-arming", "is-launching");
+    const onKey = (e) => { if (e.key === "Escape") scene.skip(); };
+    document.addEventListener("keydown", onKey);
+    skipBtn.addEventListener("click", () => scene.skip(), { once: true });
+    const paintBloom = (p) => {
+      if (!p) return;
+      veil.style.transition = "none";
+      veil.style.setProperty("--flash-x", p.x + "px");
+      veil.style.setProperty("--flash-y", p.y + "px");
+      veil.style.opacity = String(Math.max(0, Math.min(1, p.amount)));
+    };
+    scene.playSuccess({
+      stones: stoneEls,
+      onDetach: () => stonesEl.classList.add("launched"),
+      onBloom: paintBloom,
+    }).then(() => setTimeout(go, 160), () => fadeThenGo(400));
+  }
+  return { launch };
+})();
 </script>
 </body>
 </html>

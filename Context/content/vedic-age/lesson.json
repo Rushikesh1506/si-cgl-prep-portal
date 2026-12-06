@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "slug": "vedic",
+  "concept_id": "concept.history.vedic",
+  "title": "Early & Later Vedic Age",
+  "subject": "history",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "fragment_path": "Context/drafts/vedic-age.html",
+  "prerequisites": [
+    "Teach BCE chronology, an outline of northwestern/northern India and oral versus written source first. Define pastoralism, agriculture, clan, ritual and political office without assuming prior Sanskrit knowledge.",
+    "Clarify that a text can preserve practices from different periods; composition, transmission and later manuscript dates are different."
+  ],
+  "learning_objectives": [
+    "Understand Early-to-Later Vedic changes in economy, settlement, political organisation, social differentiation and religious thought. Explain change with evidence, not an unqualified replacement story.",
+    "Distinguish text genre, named deity, official function and external inscriptional evidence; be able to justify why a statement belongs to a context."
+  ],
+  "blocks": [
+    {
+      "id": "vedic-b01",
+      "title": "Understanding the Vedic Age",
+      "minutes": 18,
+      "scope": "Early c.1500–1000 → Later c.1000–600 BCE; change in emphasis with important continuities.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-CULTURE",
+        "V-ECON"
+      ]
+    },
+    {
+      "id": "vedic-b02",
+      "title": "Sources of Vedic History",
+      "minutes": 18,
+      "scope": "Source type → context → direct observation → bounded inference.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-UNESCO",
+        "V-IRANICA",
+        "V-PYQ"
+      ]
+    },
+    {
+      "id": "vedic-b03",
+      "title": "The Four Vedas and Vedic Literature",
+      "minutes": 18,
+      "scope": "Four collections: Rig, Sama, Yajur, Atharva. Genres: collection, explanation, reflection, inquiry—not a rigid universal timeline.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-HERITAGE",
+        "V-UPANISHAD",
+        "V-CULTURE"
+      ]
+    },
+    {
+      "id": "vedic-b04",
+      "title": "Geography and Regional Developments",
+      "minutes": 18,
+      "scope": "Northwest → Kuru–Panchala → broader eastern horizon is an organising comparison, not a compulsory itinerary.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-CULTURE",
+        "V-ECON"
+      ]
+    },
+    {
+      "id": "vedic-b05",
+      "title": "Political Organisation",
+      "minutes": 18,
+      "scope": "Unit ≠ office ≠ assembly ≠ ritual. Check the category, then the function.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-OFFICE",
+        "V-IGNOU",
+        "V-SUTA",
+        "V-CULTURE"
+      ]
+    },
+    {
+      "id": "vedic-b06",
+      "title": "Economy and Occupations",
+      "minutes": 18,
+      "scope": "Herding + crops + crafts coexist; later agriculture strengthens. Surplus helps explain specialists and political claims.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-ECON",
+        "V-OFFICE"
+      ]
+    },
+    {
+      "id": "vedic-b07",
+      "title": "Society, Family and Varna",
+      "minutes": 18,
+      "scope": "Varna ≠ every jati; prescription ≠ census; learned women ≠ universal equality.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-OFFICE",
+        "V-ECON",
+        "V-PURUSHA",
+        "V-PASSAGE",
+        "V-UPANISHAD"
+      ]
+    },
+    {
+      "id": "vedic-b08",
+      "title": "Religion, Deities and Philosophy",
+      "minutes": 18,
+      "scope": "Deity ≠ rite ≠ idea. Hymns, elaborate rites and philosophical inquiry overlap.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-HERITAGE",
+        "V-UPANISHAD",
+        "V-CULTURE"
+      ]
+    },
+    {
+      "id": "vedic-b09",
+      "title": "Archaeological Connections",
+      "minutes": 18,
+      "scope": "Object → context/date → comparison → qualified inference. Do not skip the independent evidence needed for language.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-ECON",
+        "V-IRANICA"
+      ]
+    },
+    {
+      "id": "vedic-b10",
+      "title": "Early vs Later Vedic Master Comparison",
+      "minutes": 18,
+      "scope": "Recall six axes: place, texts, production, power, society, religion—then state one limit for each.",
+      "sourceIds": [
+        "V-NIOS",
+        "V-OFFICE",
+        "V-ECON",
+        "V-UPANISHAD"
+      ]
+    },
+    {
+      "id": "vedic-b11",
+      "title": "Important Exam Traps",
+      "minutes": 18,
+      "scope": "Category → exact association → statement-by-statement check → evidence limit.",
+      "sourceIds": [
+        "V-PYQ",
+        "V-NIOS",
+        "V-OFFICE",
+        "V-HERITAGE"
+      ]
+    },
+    {
+      "id": "vedic-b12",
+      "title": "Revision and Exam Practice",
+      "minutes": 18,
+      "scope": "Explain the correct association, reject each distractor and apply the distinction to a new case.",
+      "sourceIds": [
+        "V-PYQ",
+        "V-NIOS",
+        "V-OFFICE"
+      ]
+    }
+  ],
+  "scope_map": [
+    {
+      "requirement": "Understanding the Vedic Age",
+      "blockIds": [
+        "vedic-b01"
+      ]
+    },
+    {
+      "requirement": "Sources of Vedic History",
+      "blockIds": [
+        "vedic-b02"
+      ]
+    },
+    {
+      "requirement": "The Four Vedas and Vedic Literature",
+      "blockIds": [
+        "vedic-b03"
+      ]
+    },
+    {
+      "requirement": "Geography and Regional Developments",
+      "blockIds": [
+        "vedic-b04"
+      ]
+    },
+    {
+      "requirement": "Political Organisation",
+      "blockIds": [
+        "vedic-b05"
+      ]
+    },
+    {
+      "requirement": "Economy and Occupations",
+      "blockIds": [
+        "vedic-b06"
+      ]
+    },
+    {
+      "requirement": "Society, Family and Varna",
+      "blockIds": [
+        "vedic-b07"
+      ]
+    },
+    {
+      "requirement": "Religion, Deities and Philosophy",
+      "blockIds": [
+        "vedic-b08"
+      ]
+    },
+    {
+      "requirement": "Archaeological Connections",
+      "blockIds": [
+        "vedic-b09"
+      ]
+    },
+    {
+      "requirement": "Early vs Later Vedic Master Comparison",
+      "blockIds": [
+        "vedic-b10"
+      ]
+    },
+    {
+      "requirement": "Important Exam Traps",
+      "blockIds": [
+        "vedic-b11"
+      ]
+    },
+    {
+      "requirement": "Revision and Exam Practice",
+      "blockIds": [
+        "vedic-b12"
+      ]
+    }
+  ],
+  "source_ids": [
+    "V-NIOS",
+    "V-ECON",
+    "V-OFFICE",
+    "V-SOCIAL",
+    "V-PURUSHA",
+    "V-HERITAGE",
+    "V-UNESCO",
+    "V-UPANISHAD",
+    "V-EXTERNAL",
+    "V-PYQ",
+    "V-IGNOU",
+    "V-SUTA",
+    "V-PASSAGE",
+    "V-MAP",
+    "V-CULTURE",
+    "V-IRANICA"
+  ],
+  "workload_minutes": {
+    "learning": 216,
+    "worked_examples": 60,
+    "practice": 75,
+    "review": 30,
+    "revision": 20
+  },
+  "limitations": [
+    "EVIDENCE_LIMITED: bounded authentic-PYQ samples, not annual weightage.",
+    "SI historical final-key availability limits remain; no invented official key.",
+    "Independent review and owner approval tracked separately; no production integration.",
+    "Workload is an author estimate, not measured novice performance."
+  ],
+  "visualScopeReconciliation": "Current owner prompt specifies the three assigned image candidates and five original diagrams. The PGW source map locates Indian regional archaeological contexts; Anatolia/Turkiye is explained explicitly as west of the Indian subcontinent, not plotted on that map. Prior blueprint source-location-map ambition is only partly fulfilled; no exact external-source locator map is claimed."
+}

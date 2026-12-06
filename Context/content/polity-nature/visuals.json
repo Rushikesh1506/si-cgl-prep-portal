@@ -1,0 +1,170 @@
+[
+  {
+    "id": "PN01",
+    "kind": "svg",
+    "file": "extracted-visuals/PN01.svg",
+    "sectionIndex": 0,
+    "title": "Supremacy hierarchy: Constitution over all organs",
+    "desc": "The Constitution sits above Parliament, the Executive and the Judiciary; each organ derives its power from and is limited by it; an ordinary law or executive act inconsistent with the Constitution is void under Article 13.",
+    "caption": "No organ, including Parliament, is above the Constitution — all three derive and are limited by it.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN02",
+    "kind": "svg",
+    "file": "extracted-visuals/PN02.svg",
+    "sectionIndex": 1,
+    "title": "Original (1949) vs current structure of the Constitution",
+    "desc": "The Constitution has grown since 1949 through amendments adding Parts, Articles and Schedules; the core structure (Preamble, Parts, Schedules, Articles) remains, but the counts are not frozen.",
+    "caption": "Growth happens by insertion (21A, Part IVA, 9th/10th/12th Schedules), not by renumbering the whole document from scratch.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN03",
+    "kind": "svg",
+    "file": "extracted-visuals/PN03.svg",
+    "sectionIndex": 2,
+    "title": "Constitutional sources: borrowed-features map",
+    "desc": "Each borrowing country contributed specific, named features, not a general 'inspiration' — the exam tests exact feature-to-country pairing.",
+    "caption": "One feature, one (or sometimes contested) source country — never guess the pairing from 'similar democracies.'",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN04",
+    "kind": "svg",
+    "file": "extracted-visuals/PN04.svg",
+    "sectionIndex": 3,
+    "title": "Union, State and Concurrent Lists (Seventh Schedule)",
+    "desc": "Three lists divide legislative subjects: Union List (Parliament only), State List (State legislatures, normally), Concurrent List (both, Union law prevails on repugnancy), plus a residuary power vested in the Union.",
+    "caption": "Three lists plus one residuary rule — the residuary-to-Union rule is the most frequently tested single fact here.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN05",
+    "kind": "svg",
+    "file": "extracted-visuals/PN05.svg",
+    "sectionIndex": 4,
+    "title": "Federal features vs centralising features (the two columns)",
+    "desc": "Each feature is sorted into exactly one column; classification as federal or unitary depends on whether BOTH levels hold independent authority in normal times, not on counting which column has more items.",
+    "caption": "Counting items in each column is the wrong test — independent authority at both levels in normal times is the actual classification rule.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN06",
+    "kind": "svg",
+    "file": "extracted-visuals/PN06.svg",
+    "sectionIndex": 5,
+    "title": "Parliamentary government: the confidence flow",
+    "desc": "The chain from an elected House to an accountable Council of Ministers, ending in collective responsibility to that House, is the operating mechanism of parliamentary government, not just a description.",
+    "caption": "This is a continuous accountability loop, not a one-time election event — confidence can be withdrawn at any time.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN07",
+    "kind": "svg",
+    "file": "extracted-visuals/PN07.svg",
+    "sectionIndex": 6,
+    "title": "Parliamentary vs Presidential: structural contrast",
+    "desc": "The defining structural difference is fusion vs separation of the executive from the legislature, not simply 'who is called President.'",
+    "caption": "Fusion-vs-separation of the executive from the legislature is the test — not the title 'President' appearing in both systems.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN08",
+    "kind": "svg",
+    "file": "extracted-visuals/PN08.svg",
+    "sectionIndex": 8,
+    "title": "Single citizenship with an integrated judiciary",
+    "desc": "India combines federal politics with single (not dual) citizenship and ONE integrated judicial hierarchy serving both Union and State law, unlike the USA's dual citizenship and dual court systems.",
+    "caption": "One pyramid, not two parallel ones — the integrated judiciary is a deliberate centralising design choice within a federal structure.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN09",
+    "kind": "svg",
+    "file": "extracted-visuals/PN09.svg",
+    "sectionIndex": 9,
+    "title": "Rights, DPSP and Duties: three Parts compared",
+    "desc": "Part III, Part IV and Part IVA differ in enforceability and direction (against the State vs addressed to the citizen) — the three must not be treated as one undifferentiated 'rights chapter.'",
+    "caption": "Enforceable (III) ≠ non-justiciable-but-fundamental (IV) ≠ citizen-addressed (IVA) — three distinct legal statuses.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN10",
+    "kind": "svg",
+    "file": "extracted-visuals/PN10.svg",
+    "sectionIndex": 12,
+    "title": "Amendment decision flow (Article 368 and its two other routes)",
+    "desc": "A proposed change to the Constitution follows one of three routes depending on what it touches — ordinary law, special majority, or special majority plus State ratification.",
+    "caption": "Three routes exist for three different kinds of change — match the subject matter to its required route, not the other way round.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN11",
+    "kind": "svg",
+    "file": "extracted-visuals/PN11.svg",
+    "sectionIndex": 12,
+    "title": "Basic structure: the outer limit on amending power",
+    "desc": "Parliament's Article 368 power is wide but bounded by an unwritten outer limit — the basic structure — identified case by case by the judiciary, not listed exhaustively in the constitutional text itself.",
+    "caption": "The basic structure is identified through case law, not a fixed textual list — don't treat it as a closed, enumerated set of Articles.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "PN12",
+    "kind": "svg",
+    "file": "extracted-visuals/PN12.svg",
+    "sectionIndex": 13,
+    "title": "Normal times vs Emergency: the centralisation swing",
+    "desc": "During a proclaimed Emergency, the normally federal distribution of power swings sharply toward the Union; this swing reverses once the Emergency ends — it is temporary, not a permanent reclassification.",
+    "caption": "The swing toward the Centre during Emergency is real but bounded (Art. 20/21 always protected) and automatically reversible.",
+    "source": "OWNER_REVIEW.html inline SVG, extracted unchanged"
+  },
+  {
+    "id": "IMG01",
+    "kind": "photo",
+    "file": "assets/constitution-signatures-page.jpg",
+    "sectionIndex": 0,
+    "title": "Page frame of the Constitution of India (Original Calligraphed and Illuminated Version) bearing the signatures of Constituent Assembly members, from the hand-written, illuminated copy produced in 1949-50",
+    "desc": "Page frame of the Constitution of India (Original Calligraphed and Illuminated Version) bearing the signatures of Constituent Assembly members, from the hand-written, illuminated copy produced in 1949-50.",
+    "caption": "The original, hand-calligraphed Constitution of India, signature page — the physical supreme-law document this chapter's teaching refers to.",
+    "attribution": "Public domain in India (PD-India) / EdictGov-India (reproduction permitted under Section 52(1)(q), Indian Copyright Act 1957); US public domain as a government edict. · Constituent Assembly of India (text calligraphed by Prem Behari Narain Raizada; illumination by Nandalal Bose's team)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitution_of_India_(calligraphic)_467.jpg",
+    "source": "image-licenses.json + OWNER_REVIEW.html figure"
+  },
+  {
+    "id": "IMG02",
+    "kind": "photo",
+    "file": "assets/lok-sabha-chamber.jpg",
+    "sectionIndex": 5,
+    "title": "Interior view of the Lok Sabha chamber in India's New Parliament Building, New Delhi, photographed 27 May 2023",
+    "desc": "Interior view of the Lok Sabha chamber in India's New Parliament Building, New Delhi, photographed 27 May 2023.",
+    "caption": "The Lok Sabha chamber, New Parliament Building, New Delhi (photographed 27 May 2023) — where the confidence relationship taught in this section is physically exercised.",
+    "attribution": "Government Open Data License - India (GODL); reviewed by Commons administrator Sikander, 14 May 2024. · Ministry of Parliamentary Affairs, Government of India (source: Press Information Bureau, ID 132690)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg",
+    "source": "image-licenses.json + OWNER_REVIEW.html figure"
+  },
+  {
+    "id": "IMG03",
+    "kind": "photo",
+    "file": "assets/supreme-court-building.jpg",
+    "sectionIndex": 10,
+    "title": "The Supreme Court of India building, Tilak Marg, New Delhi, photographed from about 170 metres outside the perimeter wall, May 2007",
+    "desc": "The Supreme Court of India building, Tilak Marg, New Delhi, photographed from about 170 metres outside the perimeter wall, May 2007.",
+    "caption": "The Supreme Court of India, Tilak Marg, New Delhi (photographed May 2007) — the apex court exercising the judicial review power taught in this section.",
+    "attribution": "CC BY-SA 3.0 (also offered under GFDL 1.2+); attribution to Legaleagle86 at en.wikipedia. · Legaleagle86 (English Wikipedia)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705.jpg",
+    "source": "image-licenses.json + OWNER_REVIEW.html figure"
+  },
+  {
+    "id": "IMG04",
+    "kind": "photo",
+    "file": "assets/constitution-part12-page.jpg",
+    "sectionIndex": 3,
+    "title": "Page frame of the Constitution of India (Original Calligraphed and Illuminated Version), linked on Wikisource to Part XII, Chapter I (Finance, Property, Contracts and Suits) of the djvu pagination",
+    "desc": "Page frame of the Constitution of India (Original Calligraphed and Illuminated Version), linked on Wikisource to Part XII, Chapter I (Finance, Property, Contracts and Suits) of the djvu pagination. NOTE (disclosed, not overclaimed): this page is from Part XII on Union-State financial relations, not specifically the Seventh Schedule; it is used here as an authentic manuscript page illustrating Centre-State constitutional text, captioned accurately rather than claimed as the Schedule itself.",
+    "caption": "An authentic page from the original illuminated Constitution, from Part XII on Union–State financial relations — shown as a genuine constitutional-text artifact relevant to Centre–State relations, not claimed as the Seventh Schedule itself.",
+    "attribution": "Public domain in India (PD-India) / EdictGov-India; US public domain as a government edict. · Constituent Assembly of India",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitution_of_India_(calligraphic)_233.jpg",
+    "source": "image-licenses.json + OWNER_REVIEW.html figure"
+  }
+]

@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "slug": "interior",
+  "concept_id": "concept.geography.interior",
+  "title": "Earth's Interior, Rocks & Tectonic Foundations",
+  "subject": "geography",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "fragment_path": "Context/drafts/interior-rocks-tectonics.html",
+  "owner_review_path": "Context/content/interior-rocks-tectonics/INTERIOR_REVIEW.html",
+  "canonical_unit_ids": [
+    "unit.group2.screen.pg1",
+    "unit.si.prelims.gs4",
+    "unit.si.mains.gs4"
+  ],
+  "prerequisites": [
+    "Solid/fluid, stress/strain, density, depth/radius introduced insection1; no prior geology assumed.",
+    "Read arrows and central angles before wave/boundary applications; comparisons and subtraction taught before numeric tasks."
+  ],
+  "learning_objectives": [
+    "Reconcile compositional/mechanical classifications.",
+    "Explain seismic evidence and its limits.",
+    "Classify rock formation and trace multiple cycle pathways.",
+    "Connect drift/spreading evidence, boundary processes and Himalayan collision."
+  ],
+  "blocks": [
+    {
+      "title": "Introduction — What Lies Beneath Earth's Surface?",
+      "id": "interior-b01",
+      "minutes": null,
+      "scope": "All explicit s1-* headings",
+      "sourceIds": [
+        "geo-interior",
+        "geo-mantle",
+        "G-NCERT"
+      ]
+    },
+    {
+      "title": "Sources of Information About Earth's Interior",
+      "id": "interior-b02",
+      "minutes": null,
+      "scope": "All explicit s2-* headings",
+      "sourceIds": [
+        "geo-interior",
+        "geo-evidence",
+        "G-NCERT"
+      ]
+    },
+    {
+      "title": "Earth's Internal Layers — Composition",
+      "id": "interior-b03",
+      "minutes": null,
+      "scope": "All explicit s3-* headings",
+      "sourceIds": [
+        "geo-interior",
+        "geo-mantle",
+        "geo-boundaries",
+        "G-STRUCTURE"
+      ]
+    },
+    {
+      "title": "Earth's Internal Layers — Mechanical Properties",
+      "id": "interior-b04",
+      "minutes": null,
+      "scope": "All explicit s4-* headings",
+      "sourceIds": [
+        "geo-mantle",
+        "geo-plates",
+        "G-STRUCTURE"
+      ]
+    },
+    {
+      "title": "Earthquakes and Basic Terminology",
+      "id": "interior-b05",
+      "minutes": null,
+      "scope": "All explicit s5-* headings",
+      "sourceIds": [
+        "geo-plates",
+        "geo-magnitude",
+        "geo-waves",
+        "G-NCERT"
+      ]
+    },
+    {
+      "title": "Seismic Waves — P, S and Surface Waves",
+      "id": "interior-b06",
+      "minutes": null,
+      "scope": "All explicit s6-* headings",
+      "sourceIds": [
+        "geo-waves",
+        "geo-interior",
+        "G-SURFACE"
+      ]
+    },
+    {
+      "title": "Seismic Shadow Zones and Earth's Core",
+      "id": "interior-b07",
+      "minutes": null,
+      "scope": "All explicit s7-* headings",
+      "sourceIds": [
+        "G-NCERT",
+        "G-SHADOW",
+        "G-LEHMANN",
+        "geo-waves"
+      ]
+    },
+    {
+      "title": "Minerals and Rocks — Foundations",
+      "id": "interior-b08",
+      "minutes": null,
+      "scope": "All explicit s8-* headings",
+      "sourceIds": [
+        "geo-rocks",
+        "geo-rockcycle",
+        "G-ROCKS"
+      ]
+    },
+    {
+      "title": "Igneous Rocks",
+      "id": "interior-b09",
+      "minutes": null,
+      "scope": "All explicit s9-* headings",
+      "sourceIds": [
+        "geo-rocks",
+        "G-ROCKS",
+        "G-DECCAN"
+      ]
+    },
+    {
+      "title": "Sedimentary and Metamorphic Rocks",
+      "id": "interior-b10",
+      "minutes": null,
+      "scope": "All explicit s10-* headings",
+      "sourceIds": [
+        "geo-rocks",
+        "geo-rockcycle",
+        "G-ROCKS"
+      ]
+    },
+    {
+      "title": "The Rock Cycle",
+      "id": "interior-b11",
+      "minutes": null,
+      "scope": "All explicit s11-* headings",
+      "sourceIds": [
+        "geo-rockcycle",
+        "G-ROCKCYCLE",
+        "G-ROCKS"
+      ]
+    },
+    {
+      "title": "Continental Drift, Sea-Floor Spreading and Plate Tectonics",
+      "id": "interior-b12",
+      "minutes": null,
+      "scope": "All explicit s12-* headings",
+      "sourceIds": [
+        "geo-evidence",
+        "geo-plates",
+        "G-BOUNDARIES",
+        "G-FIT"
+      ]
+    },
+    {
+      "title": "Plate Boundaries and India's Tectonic Setting",
+      "id": "interior-b13",
+      "minutes": null,
+      "scope": "All explicit s13-* headings",
+      "sourceIds": [
+        "G-BOUNDARIES",
+        "G-HIMALAYA",
+        "geo-plates",
+        "G-INTRAPLATE",
+        "G-UNDERTHRUST"
+      ]
+    },
+    {
+      "title": "Master Revision, Exam Traps and Assessment",
+      "id": "interior-b14",
+      "minutes": null,
+      "scope": "All explicit s14-* headings",
+      "sourceIds": [
+        "geo-interior",
+        "geo-waves",
+        "geo-rockcycle",
+        "geo-evidence",
+        "G-BOUNDARIES"
+      ]
+    }
+  ],
+  "source_ids": [
+    "geo-mantle",
+    "geo-interior",
+    "geo-waves",
+    "geo-plates",
+    "geo-rocks",
+    "geo-evidence",
+    "geo-magnitude",
+    "geo-rockcycle",
+    "geo-boundaries",
+    "G-NCERT",
+    "G-STRUCTURE",
+    "G-SURFACE",
+    "G-SHADOW",
+    "G-LEHMANN",
+    "G-ROCKS",
+    "G-ROCKCYCLE",
+    "G-BOUNDARIES",
+    "G-HIMALAYA",
+    "G-UNDERTHRUST",
+    "G-DRIFT",
+    "G-DECCAN",
+    "G-BGS-CLASS",
+    "G-INSIDE",
+    "G-INTRAPLATE",
+    "G-FIT"
+  ],
+  "questionIds": [
+    "b1.interior.q01",
+    "b1.interior.q02",
+    "b1.interior.q03",
+    "b1.interior.q04",
+    "b1.interior.q05",
+    "b1.interior.q06",
+    "b1.interior.q07",
+    "b1.interior.q08",
+    "b1.interior.q09",
+    "b1.interior.q10",
+    "b1.interior.q11",
+    "b1.interior.q12",
+    "b1.interior.q13",
+    "b1.interior.q14",
+    "b1.interior.q15",
+    "b1.interior.q16",
+    "b1.interior.q17",
+    "b1.interior.q18",
+    "b1.interior.q19",
+    "b1.interior.q20",
+    "interior.q21",
+    "interior.q22",
+    "interior.q23",
+    "interior.q24",
+    "interior.q25",
+    "interior.q26",
+    "interior.q27",
+    "interior.q28",
+    "interior.q29",
+    "interior.q30",
+    "interior.q31",
+    "interior.q32",
+    "interior.q33",
+    "interior.q34",
+    "interior.q35",
+    "interior.q36",
+    "interior.q37",
+    "interior.q38",
+    "interior.q39",
+    "interior.q40",
+    "interior.q41",
+    "interior.q42",
+    "interior.q43",
+    "interior.q44",
+    "interior.q45",
+    "interior.q46",
+    "interior.q47",
+    "interior.q48",
+    "interior.q49",
+    "interior.q50",
+    "interior.q51",
+    "interior.q52",
+    "interior.q53",
+    "interior.q54",
+    "interior.q55",
+    "interior.q56",
+    "interior.q57",
+    "interior.q58",
+    "interior.q59",
+    "interior.q60"
+  ],
+  "limitations": [
+    "EVIDENCE_LIMITED authentic PYQ sample; SI final key not certified.",
+    "Approximate school models and phase-specific shadow conventions declared.",
+    "Owner approval pending; no measured novice-learning outcome or live integration claimed."
+  ]
+}

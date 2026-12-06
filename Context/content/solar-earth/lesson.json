@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "slug": "earth",
+  "concept_id": "concept.geography.earth",
+  "title": "Earth, Solar System, Motions & Map Foundations",
+  "subject": "geography",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "fragment_path": "Context/drafts/solar-earth.html",
+  "prerequisites": [
+    "Begin with sphere, axis, orbit, direction and angle; diagnose whether the learner can read north/east, degrees and a simple globe. Teach these in the first resumable block rather than assume school recall.",
+    "Use fractions and signed differences only after a short prerequisite demonstration. Solar-time arithmetic needs division by15 and60, not trigonometry; introduce map scale as a ratio before distance conversion."
+  ],
+  "learning_objectives": [
+    "Separate Earth as a planet, rotation about an axis, revolution around the Sun and the observer’s coordinate system. The learner should explain an unfamiliar day/night or seasonal diagram verbally before naming its date.",
+    "Explain how latitude measures angular position north/south of the equator and longitude east/west of a reference meridian. A line on a map is a human reference, not a physical wall or a climate guarantee."
+  ],
+  "blocks": [
+    {
+      "id": "earth-b01",
+      "title": "Universe, Galaxy, Stars and Solar System",
+      "scope": "Universe contains galaxies; the Milky Way contains our solar system; the Sun is a star and Earth a planet.",
+      "sourceIds": [
+        "E-NASA",
+        "E-HIERARCHY"
+      ]
+    },
+    {
+      "id": "earth-b02",
+      "title": "The Eight Planets and Dwarf Planets",
+      "scope": "Order first; classify second; check the property asked. Pluto is a dwarf planet, not a vanished object.",
+      "sourceIds": [
+        "E-NASA",
+        "E-PLANET",
+        "E-TEMPERATURE",
+        "E-SIZES"
+      ]
+    },
+    {
+      "id": "earth-b03",
+      "title": "Earth, Moon, Satellites and Basic Celestial Phenomena",
+      "scope": "Shape/model; natural/artificial satellite; phase/view versus eclipse/shadow.",
+      "sourceIds": [
+        "E-ROTATION",
+        "E-MOON",
+        "E-ECLIPSE"
+      ]
+    },
+    {
+      "id": "earth-b04",
+      "title": "Rotation: Axis, Direction, Day and Night",
+      "scope": "Rotation: spin, west to east; North-Pole view counterclockwise; ordinary day/night.",
+      "sourceIds": [
+        "E-ROTATION",
+        "E-SEASONS"
+      ]
+    },
+    {
+      "id": "earth-b05",
+      "title": "Revolution: Axial Tilt, Seasons, Solstices and Equinoxes",
+      "scope": "Tilt + nearly parallel axes + revolution → changing solar angle/daylength; opposite hemispheric seasons.",
+      "sourceIds": [
+        "E-SEASONS",
+        "E-NOAA",
+        "E-EQUINOX",
+        "E-LEAP"
+      ]
+    },
+    {
+      "id": "earth-b06",
+      "title": "Latitude: Equator, Hemispheres and Important Parallels",
+      "scope": "0° equator;23.5° tropics;66.5° polar circles;90° poles, with N/S retained.",
+      "sourceIds": [
+        "E-COORD",
+        "E-LONG",
+        "E-LATITUDES",
+        "E-SEASONS"
+      ]
+    },
+    {
+      "id": "earth-b07",
+      "title": "Heat Zones of the Earth",
+      "scope": "Tropics bound possible overhead Sun; polar circles bound polar-day/night geometry; zone names are broad models.",
+      "sourceIds": [
+        "E-LATITUDES",
+        "E-SEASONS",
+        "E-NOAA"
+      ]
+    },
+    {
+      "id": "earth-b08",
+      "title": "Longitude: Prime Meridian, Meridians and Coordinates",
+      "scope": "Latitude first; longitude second; suffixes define hemispheres; meridians converge.",
+      "sourceIds": [
+        "E-COORD",
+        "E-LONG",
+        "E-LATITUDES"
+      ]
+    },
+    {
+      "id": "earth-b09",
+      "title": "Longitude and Time: Local Time, Standard Time and IST",
+      "scope": "Quantity → signed longitude difference →×4 min/° → time/date check; civil time requires its own offset.",
+      "sourceIds": [
+        "E-TIME",
+        "E-COORD",
+        "E-IDL",
+        "E-IST"
+      ]
+    },
+    {
+      "id": "earth-b10",
+      "title": "Maps: Types, Directions, Symbols, Scale and Distance",
+      "scope": "Title/key → north arrow → scale → same-unit calculation → sensible distance check.",
+      "sourceIds": [
+        "E-MAP",
+        "E-USGS",
+        "E-COORD",
+        "E-OS"
+      ]
+    },
+    {
+      "id": "earth-b11",
+      "title": "Exam Traps and Conceptual Comparisons",
+      "scope": "Quantity → reference → direction → units; then test the opposite hemisphere or a changed example.",
+      "sourceIds": [
+        "E-PYQ",
+        "E-SEASONS",
+        "E-TIME",
+        "E-MAP"
+      ]
+    },
+    {
+      "id": "earth-b12",
+      "title": "Revision, Worked Questions and Independent Assessment",
+      "scope": "Explain why the right answer fits and every distractor fails; apply the same method to changed data.",
+      "sourceIds": [
+        "E-PYQ",
+        "E-COORD",
+        "E-TIME",
+        "E-MAP",
+        "E-MOON"
+      ]
+    }
+  ],
+  "scope_map": [
+    {
+      "requirement": "Universe, Galaxy, Stars and Solar System",
+      "blockIds": [
+        "earth-b01"
+      ],
+      "questionIds": [
+        "t009.earth.q05",
+        "t009.earth.q56"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q05",
+        "t009.earth.q56"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q01",
+        "t009.earth.q04",
+        "t009.earth.q06"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "The Eight Planets and Dwarf Planets",
+      "blockIds": [
+        "earth-b02"
+      ],
+      "questionIds": [
+        "t009.earth.q01",
+        "t009.earth.q02",
+        "t009.earth.q03"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q01",
+        "t009.earth.q02",
+        "t009.earth.q03"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q06",
+        "t009.earth.q56"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Earth, Moon, Satellites and Basic Celestial Phenomena",
+      "blockIds": [
+        "earth-b03"
+      ],
+      "questionIds": [
+        "t009.earth.q06",
+        "t009.earth.q57"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q06",
+        "t009.earth.q57"
+      ],
+      "supportingQuestionIds": [],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Rotation: Axis, Direction, Day and Night",
+      "blockIds": [
+        "earth-b04"
+      ],
+      "questionIds": [
+        "t009.earth.q04",
+        "t009.earth.q13",
+        "t009.earth.q14",
+        "t009.earth.q15",
+        "t009.earth.q16",
+        "t009.earth.q17",
+        "t009.earth.q18"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q04",
+        "t009.earth.q13",
+        "t009.earth.q14",
+        "t009.earth.q15",
+        "t009.earth.q16",
+        "t009.earth.q17",
+        "t009.earth.q18"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q23",
+        "t009.earth.q57"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Revolution: Axial Tilt, Seasons, Solstices and Equinoxes",
+      "blockIds": [
+        "earth-b05"
+      ],
+      "questionIds": [
+        "t009.earth.q19",
+        "t009.earth.q20",
+        "t009.earth.q21",
+        "t009.earth.q22",
+        "t009.earth.q23",
+        "t009.earth.q26",
+        "t009.earth.q28",
+        "t009.earth.q29",
+        "t009.earth.q52",
+        "t009.earth.q53"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q19",
+        "t009.earth.q20",
+        "t009.earth.q21",
+        "t009.earth.q22",
+        "t009.earth.q23",
+        "t009.earth.q26",
+        "t009.earth.q28",
+        "t009.earth.q29",
+        "t009.earth.q52",
+        "t009.earth.q53"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q24",
+        "t009.earth.q25",
+        "t009.earth.q30",
+        "t009.earth.q50"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Latitude: Equator, Hemispheres and Important Parallels",
+      "blockIds": [
+        "earth-b06"
+      ],
+      "questionIds": [
+        "t009.earth.q07",
+        "t009.earth.q09",
+        "t009.earth.q25",
+        "t009.earth.q30"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q07",
+        "t009.earth.q09",
+        "t009.earth.q25",
+        "t009.earth.q30"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q08",
+        "t009.earth.q19",
+        "t009.earth.q27",
+        "t009.earth.q29",
+        "t009.earth.q34",
+        "t009.earth.q43",
+        "t009.earth.q44",
+        "t009.earth.q53",
+        "t009.earth.q55",
+        "t009.earth.q60"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Heat Zones of the Earth",
+      "blockIds": [
+        "earth-b07"
+      ],
+      "questionIds": [
+        "t009.earth.q24",
+        "t009.earth.q27"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q24",
+        "t009.earth.q27"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q21"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Longitude: Prime Meridian, Meridians and Coordinates",
+      "blockIds": [
+        "earth-b08"
+      ],
+      "questionIds": [
+        "t009.earth.q08",
+        "t009.earth.q10",
+        "t009.earth.q11",
+        "t009.earth.q12"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q08",
+        "t009.earth.q10",
+        "t009.earth.q11",
+        "t009.earth.q12"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q09",
+        "t009.earth.q37",
+        "t009.earth.q38",
+        "t009.earth.q41",
+        "t009.earth.q49",
+        "t009.earth.q50",
+        "t009.earth.q51",
+        "t009.earth.q54",
+        "t009.earth.q58"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Longitude and Time: Local Time, Standard Time and IST",
+      "blockIds": [
+        "earth-b09"
+      ],
+      "questionIds": [
+        "t009.earth.q31",
+        "t009.earth.q32",
+        "t009.earth.q33",
+        "t009.earth.q34",
+        "t009.earth.q35",
+        "t009.earth.q36",
+        "t009.earth.q37",
+        "t009.earth.q38",
+        "t009.earth.q39",
+        "t009.earth.q40",
+        "t009.earth.q41",
+        "t009.earth.q42",
+        "t009.earth.q51",
+        "t009.earth.q59"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q31",
+        "t009.earth.q32",
+        "t009.earth.q33",
+        "t009.earth.q34",
+        "t009.earth.q35",
+        "t009.earth.q36",
+        "t009.earth.q37",
+        "t009.earth.q38",
+        "t009.earth.q39",
+        "t009.earth.q40",
+        "t009.earth.q41",
+        "t009.earth.q42",
+        "t009.earth.q51",
+        "t009.earth.q59"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q11",
+        "t009.earth.q16",
+        "t009.earth.q50"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Maps: Types, Directions, Symbols, Scale and Distance",
+      "blockIds": [
+        "earth-b10"
+      ],
+      "questionIds": [
+        "t009.earth.q43",
+        "t009.earth.q44",
+        "t009.earth.q45",
+        "t009.earth.q46",
+        "t009.earth.q47",
+        "t009.earth.q48",
+        "t009.earth.q49",
+        "t009.earth.q54",
+        "t009.earth.q55",
+        "t009.earth.q58"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q43",
+        "t009.earth.q44",
+        "t009.earth.q45",
+        "t009.earth.q46",
+        "t009.earth.q47",
+        "t009.earth.q48",
+        "t009.earth.q49",
+        "t009.earth.q54",
+        "t009.earth.q55",
+        "t009.earth.q58"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q12",
+        "t009.earth.q60"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Exam Traps and Conceptual Comparisons",
+      "blockIds": [
+        "earth-b11"
+      ],
+      "questionIds": [
+        "t009.earth.q50",
+        "t009.earth.q60"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [
+        "t009.earth.q50",
+        "t009.earth.q60"
+      ],
+      "supportingQuestionIds": [
+        "t009.earth.q03",
+        "t009.earth.q46",
+        "t009.earth.q52",
+        "t009.earth.q54"
+      ],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    },
+    {
+      "requirement": "Revision, Worked Questions and Independent Assessment",
+      "blockIds": [
+        "earth-b12"
+      ],
+      "questionIds": [
+        "t009.earth.q01",
+        "t009.earth.q02",
+        "t009.earth.q03",
+        "t009.earth.q04",
+        "t009.earth.q05",
+        "t009.earth.q06",
+        "t009.earth.q07",
+        "t009.earth.q08",
+        "t009.earth.q09",
+        "t009.earth.q10",
+        "t009.earth.q11",
+        "t009.earth.q12",
+        "t009.earth.q13",
+        "t009.earth.q14",
+        "t009.earth.q15",
+        "t009.earth.q16",
+        "t009.earth.q17",
+        "t009.earth.q18",
+        "t009.earth.q19",
+        "t009.earth.q20",
+        "t009.earth.q21",
+        "t009.earth.q22",
+        "t009.earth.q23",
+        "t009.earth.q24",
+        "t009.earth.q25",
+        "t009.earth.q26",
+        "t009.earth.q27",
+        "t009.earth.q28",
+        "t009.earth.q29",
+        "t009.earth.q30",
+        "t009.earth.q31",
+        "t009.earth.q32",
+        "t009.earth.q33",
+        "t009.earth.q34",
+        "t009.earth.q35",
+        "t009.earth.q36",
+        "t009.earth.q37",
+        "t009.earth.q38",
+        "t009.earth.q39",
+        "t009.earth.q40",
+        "t009.earth.q41",
+        "t009.earth.q42",
+        "t009.earth.q43",
+        "t009.earth.q44",
+        "t009.earth.q45",
+        "t009.earth.q46",
+        "t009.earth.q47",
+        "t009.earth.q48",
+        "t009.earth.q49",
+        "t009.earth.q50",
+        "t009.earth.q51",
+        "t009.earth.q52",
+        "t009.earth.q53",
+        "t009.earth.q54",
+        "t009.earth.q55",
+        "t009.earth.q56",
+        "t009.earth.q57",
+        "t009.earth.q58",
+        "t009.earth.q59",
+        "t009.earth.q60"
+      ],
+      "status": "TAUGHT_AND_ASSESSED_PENDING_REVIEW",
+      "primaryQuestionIds": [],
+      "supportingQuestionIds": [],
+      "assessmentNote": "Primary items test the section focus; secondary links can supply prerequisite/elimination support and do not prove direct assessment of every subheading."
+    }
+  ],
+  "source_ids": [
+    "E-NASA",
+    "E-COORD",
+    "E-LONG",
+    "E-ROTATION",
+    "E-SEASONS",
+    "E-NOAA",
+    "E-EQUINOX",
+    "E-LATITUDES",
+    "E-TIME",
+    "E-IDL",
+    "E-MAP",
+    "E-USGS",
+    "E-PYQ",
+    "E-HIERARCHY",
+    "E-PLANET",
+    "E-TEMPERATURE",
+    "E-SIZES",
+    "E-MOON",
+    "E-ECLIPSE",
+    "E-LEAP",
+    "E-IST",
+    "E-OS"
+  ],
+  "limitations": [
+    "EVIDENCE_LIMITED authentic PYQ sample; no new official-key certification.",
+    "Mean solar/spherical school models declared.",
+    "No physical-device or measured learning claim; owner approval pending."
+  ],
+  "owner_review_path": "Context/content/solar-earth/SOLAR_REVIEW.html",
+  "concurrent_ui_note": "Separate prompt-compliant review version; concurrent OWNER_REVIEW.html/review.css/quiz.js layout edits preserved and not certified as the delivered version."
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "planet-sizes",
+    "usedInSection": "earth-b02",
+    "sourcePage": "https://science.nasa.gov/resource/solar-system-sizes/",
+    "localPath": "assets/planet-sizes.jpg",
+    "artist": "NASA/Lunar and Planetary Institute",
+    "license": "Educational/informational use under NASA media guidelines",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "changes": "Responsive display only; original downloaded file, no crop or retouch. Original lesson caption.",
+    "sha256": "f95962428325ae5ebbb8a875d478006f27b38ab798e4bde3f5730199a98ce910",
+    "bytes": 33930,
+    "dimensions": [
+      1280,
+      418
+    ]
+  },
+  {
+    "slug": "blue-marble",
+    "usedInSection": "earth-b03",
+    "sourcePage": "https://astro4edu.org/fr/resources/media/q124ZA8aq21/",
+    "localPath": "assets/blue-marble.jpg",
+    "artist": "NASA/Apollo 17 crew/Project Apollo Archive",
+    "license": "Public domain image",
+    "licenseUrl": "https://astro4edu.org/fr/resources/media/q124ZA8aq21/",
+    "changes": "Responsive display only; original downloaded file, no crop or retouch. Original lesson caption.",
+    "sha256": "e42f2650cd861c9f79c8ac6342adf465a11385a5f2d92b9db8b23962e85b06bc",
+    "bytes": 5969721,
+    "dimensions": [
+      3000,
+      3000
+    ]
+  },
+  {
+    "slug": "axial-tilt",
+    "usedInSection": "earth-b05",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Axial_Tilt_of_Earth.svg",
+    "localPath": "assets/axial-tilt.svg",
+    "artist": "GregorDS; original federal-government work per Commons record",
+    "license": "Public domain mark",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "Responsive display only; original downloaded file, no crop or retouch. Original lesson caption.",
+    "sha256": "d9b3164737580bd80efd6ff2608829c1e84859a318f3d1aa1f1f51ebafd0b443",
+    "bytes": 30404
+  },
+  {
+    "slug": "solar-model",
+    "usedInSection": "earth-b01",
+    "sourcePage": "https://science.nasa.gov/image-detail/solar-system-model/",
+    "localPath": "assets/solar-model.jpg",
+    "artist": "NASA/JPL-Caltech",
+    "license": "Educational/informational use under NASA media guidelines",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "changes": "Responsive display only; original downloaded file, no crop or retouch. Original lesson caption.",
+    "sha256": "0c12a0dfe008956eb2c08a299b9ad6281dc737e8cda5b02949af83e14a29b81a",
+    "bytes": 419103,
+    "dimensions": [
+      2925,
+      2229
+    ]
+  }
+]

@@ -1,0 +1,193 @@
+/* orbit-login.css — ORBIT sign-in: pearl-glass panel, crystal PIN stones and
+   the CSS space backdrop that is shown before (or instead of) WebGL. */
+:root{
+  --ink:#1b1d29; --ink-soft:#4a4e63; --ink-faint:#70758c;
+  --pearl:rgba(255,255,255,.78); --pearl-2:rgba(246,246,251,.6);
+  --gold:#ffb85c; --danger:#b4232f; --ok:#1d7a4f;
+  --sun-x:62vw; --sun-y:52vh;
+  --panel-left:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;overflow:hidden;background:#020309;color:var(--ink);
+  font-family:"Inter","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- space backdrop (no WebGL needed) ---------- */
+.space-fallback{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(circle at var(--sun-x) var(--sun-y), #fff4d6 0, #ffc867 2.6vmin, #ff9a2e 5.2vmin, rgba(255,128,36,.32) 8vmin, rgba(255,120,40,.08) 16vmin, transparent 30vmin),
+    radial-gradient(ellipse 60% 45% at 12% 18%, rgba(118,64,168,.32), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 88% 12%, rgba(70,60,160,.25), transparent 70%),
+    radial-gradient(ellipse 70% 50% at 80% 92%, rgba(36,64,150,.22), transparent 70%),
+    #02030a}
+.space-fallback::before{content:"";position:absolute;inset:0;opacity:.85;
+  background-image:
+    radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 120px 80px,#cdd8ff,transparent),
+    radial-gradient(1.5px 1.5px at 210px 160px,#fff,transparent),radial-gradient(1px 1px at 60px 190px,#ffe9c9,transparent),
+    radial-gradient(1px 1px at 170px 20px,#fff,transparent),radial-gradient(1.2px 1.2px at 250px 240px,#fff,transparent);
+  background-size:280px 260px}
+.fallback-system{position:absolute;left:var(--sun-x);top:var(--sun-y);width:min(96vw,1180px);height:auto;transform:translate(-50%,-52%);overflow:visible}
+#orbitCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:1;display:block;opacity:0;transition:opacity .28s linear}
+body.scene-ready #orbitCanvas{opacity:1}
+body.scene-ready .space-fallback{opacity:0;transition:opacity .28s linear}
+
+/* ---------- title ---------- */
+.orbit-hero{position:fixed;z-index:2;left:var(--sun-x);top:clamp(18px,5vh,56px);transform:translateX(-50%);
+  text-align:center;color:#fff;pointer-events:none;transition:opacity .6s ease}
+.orbit-hero::before{content:"";position:absolute;left:50%;top:-14px;width:min(46vw,560px);height:90px;transform:translateX(-50%);
+  border-radius:50%;border-top:1.5px solid rgba(255,214,150,.85);filter:drop-shadow(0 -2px 10px rgba(255,170,80,.7));
+  -webkit-mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
+.orbit-hero h2{margin:0;font-weight:300;font-size:clamp(30px,4.4vw,58px);letter-spacing:.55em;padding-left:.55em;
+  text-shadow:0 0 24px rgba(180,190,255,.35)}
+.orbit-hero p{margin:6px 0 0;font-size:clamp(10px,.9vw,12px);letter-spacing:.42em;padding-left:.42em;color:rgba(232,234,255,.82)}
+
+/* ---------- panel ---------- */
+.login-shell{position:fixed;z-index:3;left:var(--panel-left);top:50%;transform:translateY(-50%);
+  width:min(408px,calc(100vw - 40px));display:flex;flex-direction:column;gap:14px}
+.glass{position:relative;border-radius:32px;isolation:isolate}
+.glass-surface{position:absolute;inset:0;z-index:-1;border-radius:inherit;
+  background:
+    linear-gradient(150deg,rgba(255,255,255,.9) 0%,rgba(255,255,255,.62) 38%,rgba(244,244,250,.55) 62%,rgba(255,255,255,.78) 100%);
+  -webkit-backdrop-filter:blur(26px) saturate(150%);backdrop-filter:blur(26px) saturate(150%);
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 34px 90px rgba(0,0,0,.5),0 10px 30px rgba(0,0,0,.25),
+    inset 0 1px 0 rgba(255,255,255,1),inset 0 -24px 48px rgba(255,255,255,.35),inset 0 0 0 1px rgba(255,255,255,.35);
+  transition:opacity .55s ease,transform .7s cubic-bezier(.4,0,.2,1)}
+.glass-surface::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,.75) 0%,rgba(255,255,255,0) 26%,rgba(255,255,255,0) 58%,rgba(255,255,255,.4) 72%,rgba(255,255,255,0) 86%)}
+.glass-surface::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;
+  box-shadow:0 0 34px rgba(255,236,206,.28),0 0 2px rgba(255,255,255,.9)}
+.glass-content{position:relative;padding:34px 36px 26px}
+.glass-content > *, .step2 > *{transition:opacity .4s ease,transform .5s ease}
+
+.brand{display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:18px}
+.brand svg{width:44px;height:44px}
+.brand span{font-size:15px;font-weight:500;letter-spacing:.42em;padding-left:.42em;color:var(--ink)}
+h1{margin:0;font-size:26px;font-weight:650;letter-spacing:-.4px;color:var(--ink)}
+.sub{margin:6px 0 0;font-size:14px;color:var(--ink-soft)}
+
+.profiles{display:grid;gap:10px;margin:18px 0 6px}
+.profile-btn{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border-radius:18px;cursor:pointer;
+  border:1px solid rgba(255,255,255,.9);color:var(--ink);font:inherit;text-align:left;
+  background:linear-gradient(160deg,rgba(255,255,255,.85),rgba(238,238,246,.7));
+  box-shadow:0 6px 16px rgba(20,22,40,.12),inset 0 1px 0 #fff;transition:transform .18s ease,box-shadow .2s ease}
+.profile-btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(20,22,40,.18),inset 0 1px 0 #fff}
+.profile-btn:focus-visible{outline:2px solid #3d4160;outline-offset:2px}
+.profile-btn .avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#3a3527;
+  background:radial-gradient(circle at 35% 30%,#fff,#f1e3c6 60%,#d9c294);box-shadow:inset 0 -2px 4px rgba(120,90,40,.25)}
+.profile-btn b{display:block;font-size:15px;font-weight:650}
+.profile-btn small{display:block;font-size:12px;color:var(--ink-faint);margin-top:1px}
+.profile-btn .chev{margin-left:auto;color:var(--ink-faint)}
+
+.step2{display:none}
+.step2.show{display:block}
+.step1.hide{display:none}
+.back-link{background:none;border:none;color:var(--ink-soft);font:inherit;font-size:13px;cursor:pointer;padding:4px 0;margin:12px 0 0}
+.back-link:hover{color:var(--ink)}
+.back-link:focus-visible{outline:2px solid #3d4160;outline-offset:2px;border-radius:6px}
+.pin-label{display:block;margin:6px 0 0;font-size:14px;color:var(--ink-soft)}
+
+/* ---------- crystal stones ---------- */
+.stones-wrap{position:relative;margin:20px -4px 4px;padding:6px 4px;border-radius:22px}
+.stones{display:flex;justify-content:center;gap:clamp(10px,4vw,18px)}
+.stone{--shape:50%;--rot:0deg;position:relative;flex:0 0 auto;width:clamp(40px,13.5%,50px);aspect-ratio:1/1.1;
+  border-radius:var(--shape);transform:rotate(var(--rot));
+  background:
+    radial-gradient(110% 80% at 30% 20%,rgba(255,255,255,.98) 0 7%,rgba(255,255,255,.42) 22%,transparent 46%),
+    radial-gradient(80% 70% at 72% 86%,rgba(178,184,212,.5),transparent 62%),
+    linear-gradient(162deg,rgba(255,255,255,.82),rgba(222,224,238,.6) 52%,rgba(196,200,222,.66));
+  box-shadow:inset 0 2px 3px #fff,inset 0 -7px 11px rgba(110,116,150,.3),inset 5px 0 9px rgba(255,255,255,.45),
+    inset -3px -2px 6px rgba(150,140,170,.18),0 9px 18px rgba(28,28,56,.2),0 1px 0 rgba(255,255,255,.85);
+  transition:transform .28s cubic-bezier(.3,1.6,.5,1),box-shadow .35s ease,opacity .2s ease}
+.stone::before{content:"";position:absolute;left:18%;top:12%;width:34%;height:24%;border-radius:50%;
+  background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,0));transform:rotate(-24deg)}
+.stone::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(40deg,transparent 46%,rgba(255,255,255,.55) 49%,transparent 53%);opacity:.5}
+.stone i{position:absolute;inset:26%;border-radius:50%;opacity:0;transform:scale(.3);
+  background:radial-gradient(circle,#fffaf0 0,#ffd58e 30%,rgba(255,160,60,.55) 52%,rgba(255,140,40,0) 72%);
+  transition:opacity .3s ease,transform .38s cubic-bezier(.3,1.7,.5,1)}
+.s1{--shape:63% 37% 54% 46% / 55% 48% 52% 45%;--rot:-6deg}
+.s2{--shape:45% 55% 40% 60% / 60% 42% 58% 40%;--rot:5deg}
+.s3{--shape:52% 48% 66% 34% / 44% 60% 40% 56%;--rot:-2deg}
+.s4{--shape:38% 62% 47% 53% / 52% 38% 62% 48%;--rot:7deg}
+.s5{--shape:58% 42% 36% 64% / 47% 55% 45% 53%;--rot:-8deg}
+.s6{--shape:48% 52% 58% 42% / 62% 45% 55% 38%;--rot:3deg}
+.stone.filled{transform:rotate(var(--rot)) scale(1.04);
+  box-shadow:inset 0 2px 3px #fff,inset 0 -7px 11px rgba(150,110,60,.28),inset 5px 0 9px rgba(255,255,255,.5),
+    0 0 0 1px rgba(255,214,150,.55),0 0 20px rgba(255,180,80,.55),0 9px 18px rgba(60,40,10,.2)}
+.stone.filled i{opacity:1;transform:scale(1)}
+.stones-wrap.focused::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  box-shadow:0 0 0 1.5px rgba(61,65,96,.28)}
+.stones-wrap.focused .stone.active{
+  box-shadow:inset 0 2px 3px #fff,inset 0 -7px 11px rgba(110,116,150,.3),0 0 0 2px rgba(61,65,96,.55),
+    0 0 18px rgba(255,255,255,.95),0 9px 18px rgba(28,28,56,.2);
+  animation:stoneBreath 1.6s ease-in-out infinite}
+@keyframes stoneBreath{50%{transform:rotate(var(--rot)) scale(1.06)}}
+.stones-wrap.error .stones{animation:shake .45s ease}
+@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+/* The real control: a single password input over the stones, so typing,
+   paste, screen readers and the mobile numeric keypad all behave natively. */
+.pin-input{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;border:0;opacity:0;cursor:pointer;
+  font-size:16px;color:transparent;background:transparent;caret-color:transparent}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:18px;padding:14px 16px;
+  border-radius:999px;border:1px solid rgba(255,255,255,.95);cursor:pointer;color:var(--ink);font:inherit;font-size:15px;font-weight:600;
+  background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(236,236,244,.82));
+  box-shadow:0 10px 26px rgba(20,22,40,.18),inset 0 1px 0 #fff,inset 0 -3px 8px rgba(160,160,190,.18);transition:transform .15s ease,box-shadow .2s ease,opacity .2s}
+.btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 14px 30px rgba(20,22,40,.22),inset 0 1px 0 #fff}
+.btn:focus-visible{outline:2px solid #3d4160;outline-offset:3px}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.msg{min-height:20px;margin:12px 0 0;font-size:13px;color:var(--ink-soft);text-align:center}
+.msg.err{color:var(--danger)}
+.msg.ok{color:var(--ok)}
+.foot{display:flex;align-items:center;justify-content:center;gap:7px;margin:16px 0 0;font-size:12.5px;color:var(--ink-faint)}
+.foot svg{width:14px;height:14px}
+
+.onboard{display:none;position:relative;gap:10px;align-items:flex-start;padding:12px 38px 12px 14px;border-radius:18px;color:var(--ink);
+  background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(244,240,230,.7));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,.85);box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.onboard.show{display:flex}
+.onboard p{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink-soft)}
+.onboard b{color:var(--ink)}
+.onboard .close{position:absolute;top:6px;right:8px;background:none;border:none;color:var(--ink-soft);cursor:pointer;font-size:14px;padding:6px}
+
+/* ---------- cinematic states ---------- */
+.skip-cinematic{position:fixed;z-index:6;right:22px;bottom:22px;display:none;padding:9px 16px;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:13px;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.skip-cinematic:focus-visible{outline:2px solid #fff;outline-offset:2px}
+body.is-launching .skip-cinematic{display:block}
+body.is-launching .glass-surface{opacity:0;transform:translateX(-24px) scale(.97);-webkit-backdrop-filter:none;backdrop-filter:none}
+body.is-launching .glass-content > :not(.step2),
+body.is-launching .step2 > :not(.stones-wrap),
+body.is-launching .onboard,
+body.is-launching .orbit-hero{opacity:0;transform:translateY(-6px);pointer-events:none}
+body.is-launching .stones-wrap.focused::after{display:none}
+body.is-arming .stone{transform:rotate(var(--rot)) scale(1.06);animation:none;
+  box-shadow:inset 0 2px 3px #fff,inset 0 -7px 11px rgba(150,110,60,.28),0 0 0 1px rgba(255,214,150,.7),0 0 22px rgba(255,180,80,.8)}
+body.is-arming .stone i{opacity:1;transform:scale(1)}
+body.is-launching .stone{transform:rotate(var(--rot)) scale(1.08) translateY(-4px);animation:none}
+.stones.launched .stone{opacity:0;transition:none}
+.orbit-veil{position:fixed;inset:0;z-index:7;pointer-events:none;opacity:0;
+  background:radial-gradient(circle at var(--flash-x,62%) var(--flash-y,52%),#fffef9 0%,#fff6e4 18%,#ffe3b0 36%,rgba(245,232,208,.35) 58%,transparent 74%)}
+.orbit-veil.on{opacity:1;transition:opacity .4s ease}
+
+/* ---------- mobile ---------- */
+@media (max-width:760px){
+  body{overflow-y:auto}
+  .orbit-hero{display:none}
+  .login-shell{position:relative;left:auto;top:auto;transform:none;margin:max(34vh,210px) auto 28px;width:calc(100vw - 28px);max-width:420px}
+  .glass-content{padding:26px 22px 20px}
+  .brand{margin-bottom:12px}
+  .brand svg{width:36px;height:36px}
+  h1{font-size:23px}
+  .stones{gap:4px}
+}
+@media (max-width:360px){ .glass-content{padding:22px 16px 18px} }
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important}
+  #orbitCanvas,.glass-surface,.glass-content > *,.step2 > *,.stone,.stone i,.orbit-hero{transition:none !important}
+  .orbit-veil{transition:opacity .3s linear}
+}

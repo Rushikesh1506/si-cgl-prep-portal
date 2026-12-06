@@ -1,0 +1,162 @@
+{
+  "status": "EVIDENCE_LIMITED",
+  "method": "Reused Task008A inspected evidence; no new paper or official-key claim",
+  "analyses": [
+    {
+      "exam": "GROUP2",
+      "stage": "SCREENING",
+      "relevance": "CANONICAL",
+      "source_ids": [
+        "G2-S2024-A"
+      ],
+      "years": [
+        2024
+      ],
+      "questions_inspected": 30,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [],
+      "knowledge_reasoning": "No direct Earth/solar-system/motion/map-foundation question identified in the inspected30-item Geography section. This is a bounded non-match, not evidence the topic is absent from all papers.",
+      "recurring_subconcepts": [],
+      "distractors": [],
+      "time_demands": "Cover gives150minutes for150questions overall; this is context, not measured per-item solving time or a current-scheme rule. No item-level timing recorded.",
+      "importance": "One complete30-item Geography section sampled in one paper/year; no annual weightage or recurrence estimate. Preserve all syllabus clauses even when no direct match is observed.",
+      "uncertainty": "EVIDENCE_LIMITED: single year and only Geography section; AP SI Prelims and Group2Mains were not sampled for this concept; a separate13-question SI Mains sample is logged below. Deleted items excluded from usable scored-key claims."
+    },
+    {
+      "exam": "GROUP2",
+      "stage": "MAINS",
+      "relevance": "NOT_IN_CANONICAL_STAGE",
+      "source_ids": [],
+      "years": [],
+      "questions_inspected": 0,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [],
+      "knowledge_reasoning": "EVIDENCE_LIMITED: no authenticated topic question inspected for this stage yet. Syllabus-grounded reasoning requirements are specified in the blueprint, not asserted as observed frequency.",
+      "recurring_subconcepts": [],
+      "distractors": [],
+      "time_demands": "No observed per-question timing; planned practice should record attempted method and errors before assigning time targets.",
+      "importance": "Preserve full canonical syllabus coverage; this bounded evidence does not establish annual weightage.",
+      "uncertainty": "EVIDENCE_LIMITED. Zero inspected matching questions is not proof the examination never tests the concept."
+    },
+    {
+      "exam": "AP_SI",
+      "stage": "PRELIMS",
+      "relevance": "CANONICAL",
+      "source_ids": [],
+      "years": [],
+      "questions_inspected": 0,
+      "direct_evidence_ids": [],
+      "related_evidence_ids": [],
+      "formats": [],
+      "knowledge_reasoning": "EVIDENCE_LIMITED: no authenticated topic question inspected for this stage yet. Syllabus-grounded reasoning requirements are specified in the blueprint, not asserted as observed frequency.",
+      "recurring_subconcepts": [],
+      "distractors": [],
+      "time_demands": "No observed per-question timing; planned practice should record attempted method and errors before assigning time targets.",
+      "importance": "Preserve full canonical syllabus coverage; this bounded evidence does not establish annual weightage.",
+      "uncertainty": "EVIDENCE_LIMITED. Zero inspected matching questions is not proof the examination never tests the concept."
+    },
+    {
+      "exam": "AP_SI",
+      "stage": "MAINS",
+      "relevance": "CANONICAL",
+      "source_ids": [
+        "SI-M2023-IV-A"
+      ],
+      "years": [
+        2023
+      ],
+      "questions_inspected": 13,
+      "direct_evidence_ids": [
+        "SI-M2023-IV-A-Q122"
+      ],
+      "related_evidence_ids": [
+        "SI-M2023-IV-A-Q144"
+      ],
+      "formats": [
+        "ORDERING",
+        "NEGATIVE_STATEMENT"
+      ],
+      "knowledge_reasoning": "Observed planetary-order code translation; related insolation causal-factor distinction requires atmosphere context.",
+      "recurring_subconcepts": [
+        "One historical paper only; no repeated-year pattern established."
+      ],
+      "distractors": [
+        "Actual source permutations or neighbouring factual categories are described in each evidence record; no fabricated option text."
+      ],
+      "time_demands": "Historical bookletcover states200questions/180minutes; not currentSIrule or observed per-question speed. Targeted13-item sample only.",
+      "importance": "One direct and one related observation in a targeted13-question sample; no statistically defensible annual frequency.",
+      "uncertainty": "EVIDENCE_LIMITED: TierB reproducedquestionpaper; finalofficialkey notverified; historicalformat; targetedsample notfullpaper."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "SI-M2023-IV-A-Q122",
+      "source_document_id": "SI-M2023-IV-A",
+      "exam": "AP_SI",
+      "year": 2023,
+      "stage": "MAINS",
+      "paper": "IV",
+      "series": "A",
+      "question_number": 122,
+      "page": 34,
+      "concept_id": "concept.geography.earth",
+      "linked_concept_ids": [],
+      "relation": "DIRECT",
+      "question_type": "ORDERING",
+      "cognitive_depth": "FACTUAL_COMPARISON",
+      "difficulty": "Researcher assessment: basic-to-moderate; not measured psychometric difficulty.",
+      "required_knowledge": "Relative order of Mercury, Venus, Earth and Mars; reading a Roman-numeral code.",
+      "required_reasoning": "Convert known relative order into the correct code rather than choose a familiar numeral sequence.",
+      "distractor_pattern": "Permutations of the same four planets conceal order swaps.",
+      "answer_key_status": "FINAL_KEY_NOT_VERIFIED",
+      "analysis": "Question/options observed in reproduced booklet; no official final key verified. Teach solar-system order and code translation before practice. Do not label a remembered/researcher-solved option as the official answer.",
+      "provenance_tier": "B",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Orders four named planets by proximity to the Sun.",
+      "source_excerpt_locator": "nearness to the Sun",
+      "historical_pattern": "HISTORICAL_PATTERN"
+    },
+    {
+      "evidence_id": "SI-M2023-IV-A-Q144",
+      "source_document_id": "SI-M2023-IV-A",
+      "exam": "AP_SI",
+      "year": 2023,
+      "stage": "MAINS",
+      "paper": "IV",
+      "series": "A",
+      "question_number": 144,
+      "page": 38,
+      "concept_id": "concept.geography.earth",
+      "linked_concept_ids": [],
+      "relation": "RELATED",
+      "question_type": "NEGATIVE_STATEMENT",
+      "cognitive_depth": "FACTUAL_COMPARISON",
+      "difficulty": "Researcher assessment: basic-to-moderate; not measured psychometric difficulty.",
+      "required_knowledge": "Solar illumination, latitude and atmospheric controls; distinguish foundational geometry from climate factors.",
+      "required_reasoning": "Evaluate each factor’s causal relationship and inspect wording scope rather than pattern-match a geography term.",
+      "distractor_pattern": "Mixes coordinate and environmental factors under negative polarity.",
+      "answer_key_status": "FINAL_KEY_NOT_VERIFIED",
+      "analysis": "RELATED to Earth illumination, with atmosphere/climate as primary broader context. Source final key is unverified and wording may permit interpretive disputes; do not teach a forced single answer from this record.",
+      "provenance_tier": "B",
+      "observation_kind": "DIRECT_OBSERVATION_WITH_RESEARCHER_ANALYSIS",
+      "description": "Asks which listed factor does not influence insolation.",
+      "source_excerpt_locator": "influence the insolation",
+      "historical_pattern": "HISTORICAL_PATTERN"
+    }
+  ],
+  "freshAccessAttempts": [
+    {
+      "url": "https://psc.ap.gov.in/Documents/KEYS/112023/FinalKeys/Group-II_ScreeningTest_11_2023_FinalKey.pdf",
+      "result": "TIMEOUT",
+      "effect": "Saved official-source research reused; no fresh authentication claim."
+    },
+    {
+      "url": "https://slprb.ap.gov.in/",
+      "result": "TIMEOUT",
+      "effect": "No new official SI question/key evidence obtained."
+    }
+  ],
+  "newOfficialQuestionsAuthenticated": 0
+}

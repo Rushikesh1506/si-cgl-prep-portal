@@ -1,0 +1,139 @@
+[
+  {
+    "id": "G01",
+    "localPath": "assets/G01.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "571136f3d9308233e9a01eaac5995745cc4e277a33abbae3efaaf5c02312e5ff",
+    "caption": "Radii of mantle/core boundaries use the stated rounded model. The approximately 35 km illustrative crust cannot be resolved as a broad band; its outline is a visibility cue, not a scaled thickness."
+  },
+  {
+    "id": "G02",
+    "localPath": "assets/G02.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "b841a80a5955d674c226057281c92da7f62c7fd623560e8565971e2d449c6d98",
+    "caption": "Trace horizontally across the Moho: the lithosphere includes material on both sides. This comparison deliberately exaggerates shallow-layer thickness and is not a global depth scale."
+  },
+  {
+    "id": "G03",
+    "localPath": "assets/G03.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "6d510851769a46f942f176972dd8949a039f5effa2161874ba16d000f6e83117",
+    "caption": "Follow the vertical dashed line to locate the epicentre. The surface intersection of a dipping fault is a different point; wave fronts are schematic."
+  },
+  {
+    "id": "G04",
+    "localPath": "assets/G04.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "aabd4775070d984dd97e62837fdc535bd60ed11e4f5fd942611cd779d7fc5963",
+    "caption": "Compare the particle arrows with the travel arrow. The lower record illustrates a typical arrival sequence for comparable paths; reflected and converted phases make real records more complex."
+  },
+  {
+    "id": "G05",
+    "localPath": "assets/G05.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "472cc190e8490f0f2ddc3254e359258493dd17ad1ea72c3dff3b99b8c0b58d54",
+    "caption": "School ranges apply to direct body-phase interpretation, not all seismic energy. P bending creates its belt; liquid-core shear blockage explains the broad S shadow. Curves illustrate geometry rather than ray-traced travel-time predictions."
+  },
+  {
+    "id": "G06",
+    "localPath": "assets/G06.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "a571233b7456befc844d000e9c1c2e7e04ca943349b985501b3a61f8d0f2b600",
+    "caption": "Location and cooling history explain common textures. The chamber and crust are schematic; coarse rocks may later be exposed, and extrusive rocks can contain crystals."
+  },
+  {
+    "id": "G07",
+    "localPath": "assets/G07.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "31595369ae122e32372581a1c3a6eb59b63884aec5c62e5a5a34a2adc8028c81",
+    "caption": "The top route creates sedimentary rock through deposition and lithification. The lower route changes existing rock in the solid state; heat, pressure and fluids need not act equally in every setting."
+  },
+  {
+    "id": "G08",
+    "localPath": "assets/G08.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "c629a0612787e62556f52ba659a2dc77598ed69c72d17ec2f8d0973c3c435159",
+    "caption": "Use the numbered pathways taught below: granite to sediment/sandstone; limestone to marble; metamorphic rock to melt/igneous. Other routes also exist; this is a selective network, not an obligatory sequence."
+  },
+  {
+    "id": "G09",
+    "localPath": "assets/G09.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "7a013264cbc5908fe7511f15d8ff8dbedafcb7f1e611b97c05b4898dcaf34ac3",
+    "caption": "The same polarity interval is recorded on either side as new basalt cools. Geometry and ages are illustrative; real spreading can be asymmetric and rates vary."
+  },
+  {
+    "id": "G10",
+    "localPath": "assets/G10.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "7de2c70e3c63bbd06e47a5db55937feafdee8b2d3f0c6bcf87d285d1a7b215f6",
+    "caption": "Convergence has different outcomes depending on plate materials. Transform is shown from above so sideways slip is not falsely drawn as vertical movement. All geometry is schematic."
+  },
+  {
+    "id": "G11",
+    "localPath": "assets/G11.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "04e06da3740c13ac13d1136bfff6f334129962e5a4bc71b6b508186b95b099a6",
+    "caption": "A conceptual reconstruction, not a geographic map or precise time/distance scale. Ocean closure precedes continental collision; ongoing convergence and underthrusting explain continued deformation and earthquakes."
+  },
+  {
+    "id": "quartz",
+    "localPath": "assets/quartz.jpg",
+    "kind": "LICENSED_SPECIMEN",
+    "sha256": "d67f34fbedaac21c1fb3a2ee0687085640e76a500d437399fbbdec63e1792fe6",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:QuartzUSGOV.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "granite",
+    "localPath": "assets/granite.jpg",
+    "kind": "LICENSED_SPECIMEN",
+    "sha256": "3b49b4228ab23411c074b93e7d55ce3f142187c2fecb9ce8b5b27c6c3ae8b539",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Granite_closeup.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "basalt",
+    "localPath": "assets/basalt.jpg",
+    "kind": "LICENSED_SPECIMEN",
+    "sha256": "5a3faf3db417aa7c62ac1a6105a2e6eea8a8925f2bb1b6d1bb3b3c14a0058139",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:BasaltUSGOV.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "sandstone",
+    "localPath": "assets/sandstone.jpg",
+    "kind": "LICENSED_SPECIMEN",
+    "sha256": "09b97d5ffb40a1880d8f1fe98566f12b87e238c71e4f8cee5b1b1ca14b13b12e",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SandstoneUSGOV.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "marble",
+    "localPath": "assets/marble.jpg",
+    "kind": "LICENSED_SPECIMEN",
+    "sha256": "a18b86fe19c44f4e372ab01ce35cf0989c6e595228d42f3229867208664707ae",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:MarbleUSGOV.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "slate",
+    "localPath": "assets/slate.jpg",
+    "kind": "LICENSED_SPECIMEN",
+    "sha256": "b222e56d17562119a0fa33dc769252bc985c2fbb3746b367d96ece8b3478ac22",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Slate_(dark_Gray)_Student_sample.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "continental-fit",
+    "localPath": "assets/continental-fit-usgs.gif",
+    "kind": "ATTRIBUTED_REFERENCE_DIAGRAM",
+    "sourcePage": "https://pubs.usgs.gov/gip/dynamic/continents.html",
+    "originalUrl": "https://pubs.usgs.gov/gip/dynamic/graphics/Fig4.gif",
+    "license": "Public domain - USGS government source figure; no third-party credit on source page",
+    "credit": "US Geological Survey / This Dynamic Earth",
+    "changes": "Original retained, no crop/retouch",
+    "sha256": "6f0716aaf89cb91486adab2fddecfda03e233f441a9287377130d9c31765e82f",
+    "caption": "USGS rejoined-continents reconstruction: compare South America against Africa and follow matching fossil bands across the joins. Continental fit and fossils are separate, mutually supporting clues. This historical reconstruction is not a modern coordinate map, an exact shoreline fit, or a speed measurement."
+  }
+]

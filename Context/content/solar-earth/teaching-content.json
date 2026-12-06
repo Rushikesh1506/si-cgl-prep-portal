@@ -1,0 +1,480 @@
+[
+  {
+    "title": "Universe, Galaxy, Stars and Solar System",
+    "subtitle": "Start with an address in space, then distinguish the objects",
+    "body": "<h3>From the largest setting to our neighbourhood</h3><ol><li>The <strong>Universe</strong> includes space, time and everything in them. It is not another name for the Sun and its planets.</li><li>A <strong>galaxy</strong> is a huge gravitationally bound system containing stars, gas, dust and other matter. Gravity is the attraction between masses. Our galaxy is the <strong>Milky Way</strong>; it is one galaxy among many.</li><li>The <strong>solar system</strong> is our Sun and the bodies gravitationally associated with it, including eight planets, their moons, dwarf planets, asteroids and comets. It occupies a tiny part of the Milky Way.</li></ol><p>Imagine writing an address from a country to a city to a house. The levels are not interchangeable. Similarly, Earth belongs to the solar system, which belongs to the Milky Way, within the Universe. The nested-circle visual shows <em>membership</em>; its sizes and the placement of the Sun inside the circles are not an astronomical scale drawing.</p><h3>Star, planet and satellite</h3><p>A <strong>star</strong> produces energy through stellar processes; the Sun is our nearest star. In the Sun, nuclear fusion joins hydrogen into helium and releases energy. A <strong>planet</strong> such as Earth orbits the Sun and is visible mainly by reflected sunlight; it is not a small star simply because it looks bright. A <strong>natural satellite</strong> is a naturally occurring companion orbiting a larger body; our Moon orbits Earth. An artificial satellite is human-made. The word satellite describes the orbital relationship, not whether an object looks round in a photograph.</p><p><strong>Axis</strong> means an imaginary line about which a body spins; <strong>orbit</strong> means its path around another body. Keep these words ready: rotation will use the axis, revolution will use the orbit. A line through a spinning globe is not the same thing as the globe's route around a lamp.</p><h3>Galaxy versus constellation</h3><p>A <strong>constellation</strong> is a named region of the sky, commonly recognised through a pattern of stars as viewed from Earth. Stars appearing close in such a pattern can be at very different distances. A constellation is not necessarily a physically bound group, and it is not another solar system. The Milky Way is a galaxy; a familiar sky pattern is a different classification.</p><h3>Smaller bodies without a new astronomy course</h3><p><strong>Asteroids</strong> are predominantly rocky small bodies; the main asteroid belt lies between Mars and Jupiter. <strong>Comets</strong> contain volatile ices and dust and can develop a surrounding cloud and tails when heated near the Sun. Neither a comet nor an asteroid is a new ninth planet merely because it orbits the Sun. Classification needs more than the single clue “travels through space”.</p>",
+    "te": "మన చిరునామాలో ఊరు, జిల్లా, దేశం వేర్వేరు స్థాయులు. అలాగే సౌర కుటుంబం, పాలపుంత, విశ్వం ఒకటి కావు. సూర్యుడు ఒక నక్షత్రం. భూమి సూర్యుని చుట్టూ తిరిగే గ్రహం. చంద్రుడు భూమి చుట్టూ తిరిగే సహజ ఉపగ్రహం. దేనికి ఏది చెందుతుందో ముందుగా అర్థం చేసుకోండి.",
+    "rows": [
+      [
+        "Universe / galaxy",
+        "Whole cosmic setting / one gravitationally bound system"
+      ],
+      [
+        "Milky Way / solar system",
+        "Our galaxy / Sun and associated bodies"
+      ],
+      [
+        "Star / planet",
+        "Produces stellar energy / orbits Sun, mainly reflects sunlight"
+      ],
+      [
+        "Constellation",
+        "Sky region/pattern from our viewpoint; not necessarily a bound group"
+      ],
+      [
+        "Axis / orbit",
+        "Line of spin / travel path"
+      ]
+    ],
+    "worked": "A label reads “Sun: a star inside the Milky Way”. Retain both parts: a star is an object type, while Milky Way identifies its galaxy. Reject “therefore the Sun is the whole Milky Way”.",
+    "tryq": "A sky pattern contains stars at very different distances. Must it be a small galaxy?",
+    "answer": "No. A pattern as seen from one viewpoint does not establish a gravitationally bound system. Distinguish a constellation from a galaxy.",
+    "trap": "A bright point is not automatically a star; planets reflect sunlight. The Sun is not the centre of the Universe just because it is central to our solar-system model.",
+    "revision": "Universe contains galaxies; the Milky Way contains our solar system; the Sun is a star and Earth a planet.",
+    "sources": [
+      "E-NASA",
+      "E-HIERARCHY"
+    ]
+  },
+  {
+    "title": "The Eight Planets and Dwarf Planets",
+    "subtitle": "Learn order, classification and the one property being compared",
+    "body": "<h3>Order outward from the Sun</h3><p><strong>Mercury → Venus → Earth → Mars → Jupiter → Saturn → Uranus → Neptune.</strong> The numbering in the diagram encodes this order, not the planets' relative sizes. “Third from the Sun” describes Earth's position in the sequence; it does not mean third-largest.</p><p>Use the eight names as a spoken chain, then reconstruct it from a blank line. An exam may replace names with Roman numerals. Translate the given code only <em>after</em> writing the physical order: a familiar-looking numeral sequence is not evidence that its planet order is right.</p><h3>Rocky worlds and the two kinds of giants</h3><ol><li><strong>Terrestrial planets:</strong> Mercury, Venus, Earth and Mars are the four inner rocky planets, with solid surfaces.</li><li><strong>Gas giants:</strong> Jupiter and Saturn are the two larger outer giants, dominated by hydrogen and helium. They do not have an Earth-like solid surface where the visible cloud top sits.</li><li><strong>Ice giants:</strong> Uranus and Neptune are a different giant-planet class. “Ice giant” refers to composition in planetary science; it does not mean a simple solid ball of frozen water.</li></ol><h3>Major characteristics worth distinguishing</h3><p>Mercury is the closest and smallest of the eight planets. Venus, despite being farther out, has the hottest planetary surface because its dense atmosphere strongly retains heat. Earth has extensive liquid surface water; Mars is associated with its reddish appearance. Jupiter is the largest planet; Saturn has a conspicuous ring system. Uranus and Neptune are ice giants, and Neptune is the outermost of the eight. Saturn is not the only ringed planet: the other giant planets also have rings.</p><p>The supplied size-comparison image combines views of different worlds; it is not a photograph of them lined up together. It compares approximate <strong>body sizes</strong>, not orbital distances. Some older comparison artwork includes Pluto; its presence does not turn it into the ninth member of the eight-planet sequence.</p><h3>Why Pluto is a dwarf planet</h3><p>For the solar-system definition used here, a planet orbits the Sun, has enough self-gravity to be approximately round, and has become dynamically dominant in its orbital neighbourhood. A <strong>dwarf planet</strong> orbits the Sun and is approximately round, is not a satellite, but has not cleared its orbital neighbourhood in that sense. “Cleared” does not mean literally no small object ever shares the region.</p><p>Pluto meets the first two conditions but not the clearing condition, so it is a dwarf planet. It was not reclassified because it stopped orbiting the Sun or became a moon. <strong>Ceres</strong>, in the main asteroid belt, is another dwarf planet. Not every dwarf planet is beyond Neptune.</p>",
+    "te": "గ్రహాల క్రమం, వాటి పరిమాణం వేర్వేరు విషయాలు. సూర్యునికి దగ్గరగా ఉన్నది Mercury; అత్యంత వేడిగా ఉన్న గ్రహం Venus. రెండు ప్రశ్నలకు ఒకే జవాబు రావాల్సిన అవసరం లేదు. Pluto సూర్యుని చుట్టూ తిరుగుతూనే ఉంది. కానీ గ్రహ నిర్వచనంలోని అన్ని షరతులు నెరవేర్చదు కాబట్టి dwarf planet అంటాం.",
+    "rows": [
+      [
+        "1–4",
+        "Mercury, Venus, Earth, Mars: terrestrial"
+      ],
+      [
+        "5–6",
+        "Jupiter, Saturn: gas giants"
+      ],
+      [
+        "7–8",
+        "Uranus, Neptune: ice giants"
+      ],
+      [
+        "Closest / hottest / largest",
+        "Mercury / Venus / Jupiter"
+      ],
+      [
+        "Dwarf planet",
+        "Sun-orbiting, round, not a satellite; neighbourhood not cleared"
+      ]
+    ],
+    "worked": "Given I=Mars, II=Earth, III=Venus, IV=Mercury, first write Mercury–Venus–Earth–Mars. Replace each name with its code: IV–III–II–I. Do not order the Roman numerals numerically.",
+    "tryq": "A round object orbits the Sun in the asteroid belt and is not dynamically dominant there. Must it be a moon or a ninth major planet?",
+    "answer": "Neither follows. A round, non-satellite Sun-orbiting body with an uncleared neighbourhood can be a dwarf planet; Ceres shows why position beyond Neptune is not required.",
+    "trap": "Outermost is not largest; brightest-looking is not self-luminous; a size montage does not give real spacing.",
+    "revision": "Order first; classify second; check the property asked. Pluto is a dwarf planet, not a vanished object.",
+    "sources": [
+      "E-NASA",
+      "E-PLANET",
+      "E-TEMPERATURE",
+      "E-SIZES"
+    ]
+  },
+  {
+    "title": "Earth, Moon, Satellites and Basic Celestial Phenomena",
+    "subtitle": "Separate a body, a view of its lit surface and a shadow event",
+    "body": "<h3>Earth's shape and its reference model</h3><p>Earth is approximately spherical, slightly flattened at the poles and wider around the equator. This flattened-sphere description is an <strong>oblate spheroid</strong> approximation. A <strong>globe</strong> is a convenient spherical model. Neither means that every mountain, sea level and surface irregularity lies on one perfect mathematical sphere.</p><p>The <strong>axis</strong> is the imaginary line through the geographic North and South Poles. It is a reference for spin, not a visible rod. The <strong>equator</strong> lies midway between the poles in the reference globe and is perpendicular to the axis. The Apollo photograph shows the real planet's appearance; latitude/longitude lines are human reference lines, not painted lines visible from space.</p><h3>The Moon as a natural satellite</h3><p>The Moon orbits Earth and shines mainly by reflected sunlight. Human-made spacecraft can also orbit Earth, but they are <strong>artificial satellites</strong>. Orbital motion around a planet does not make a natural moon a dwarf planet: the solar-system dwarf-planet definition excludes satellites.</p><h3>Why the Moon has phases</h3><p>The Sun normally illuminates roughly half of the Moon. As the Moon travels around Earth, we see different portions of that sunlit half. Those changing appearances are its <strong>phases</strong>. At new moon the illuminated side faces mainly away from Earth; at full moon it faces mainly towards Earth; at the quarter phases we see about half of the Moon's apparent disc illuminated. “Quarter” refers to a stage of the cycle, not a claim that only one-quarter of its visible disc is bright.</p><p>Phases repeat in about <strong>29.5 days</strong>, approximately one new moon to the next. The same near face generally remains directed towards Earth because the Moon's rotation and orbital periods are closely matched; the Moon does rotate. Phases are not produced by Earth's shadow moving over the Moon every month.</p><h3>Solar versus lunar eclipse</h3><p>In a <strong>solar eclipse</strong>, the Moon comes between Sun and Earth and blocks some sunlight for observers within the relevant shadow region. In a <strong>lunar eclipse</strong>, Earth comes between Sun and Moon and the Moon passes into Earth's shadow. Solar eclipses require a new-moon alignment; lunar eclipses require a full-moon alignment. But not every new or full moon brings an eclipse: the Moon's orbital plane is tilted by about 5° to Earth's orbital plane, so most alignments pass above or below the required shadow geometry.</p><p>Read these orderings as alignment conditions, not a claim that all three bodies have equal size or equal spacing. The basic extension stops here; detailed tidal and atmospheric mechanisms belong elsewhere.</p>",
+    "te": "చంద్రుడి కళలు అంటే భూమి నీడ ప్రతిరోజూ చంద్రుడిని కప్పడం కాదు. చంద్రుడిపై వెలుగు పడిన భాగంలో మనకు కనిపించే మోతాదు మారుతుంది. గ్రహణంలో మాత్రం ఒక వస్తువు సూర్యకాంతిని అడ్డుకుంటుంది. అమావాస్య వచ్చిన ప్రతిసారీ సూర్యగ్రహణం రాదు; సరైన అమరిక కూడా అవసరం.",
+    "rows": [
+      [
+        "Earth",
+        "Approximately spherical; slightly flattened at poles"
+      ],
+      [
+        "Phase",
+        "Changing view of the Moon’s normally sunlit half"
+      ],
+      [
+        "Solar eclipse",
+        "Sun–Moon–Earth alignment; new moon required, not sufficient"
+      ],
+      [
+        "Lunar eclipse",
+        "Sun–Earth–Moon alignment; full moon required, not sufficient"
+      ],
+      [
+        "Satellite",
+        "Natural Moon versus human-made spacecraft"
+      ]
+    ],
+    "worked": "A half-lit lunar disc is photographed. Do not conclude “Earth covers its other half”. Ordinary quarter phases result from viewing geometry; an eclipse needs a particular shadow alignment.",
+    "tryq": "At full moon the Moon passes above Earth’s shadow rather than through it. Is the full moon impossible?",
+    "answer": "No. Full moon is a phase; lunar eclipse additionally requires the Moon to intersect Earth’s shadow. Its inclined orbit explains why the two are not automatic companions.",
+    "trap": "Quarter phase ≠ quarter of the visible disc lit. Moon phases ≠ monthly Earth-shadow eclipses.",
+    "revision": "Shape/model; natural/artificial satellite; phase/view versus eclipse/shadow.",
+    "sources": [
+      "E-ROTATION",
+      "E-MOON",
+      "E-ECLIPSE"
+    ]
+  },
+  {
+    "title": "Rotation: Axis, Direction, Day and Night",
+    "subtitle": "Explain the observation from a stated viewpoint",
+    "body": "<h3>Spin on an axis</h3><p>Rotation about Earth’s axis carries a location through the illuminated and dark portions, producing the ordinary day/night cycle. Earth spins <strong>west to east</strong>, counterclockwise when viewed from above the North Pole. Viewed above the South Pole the apparent rotation sense reverses. This viewpoint qualification prevents a memorised arrow from becoming a wrong answer.</p><p>The Sun appears to move broadly east to west across the sky because our observing platform rotates eastwards. The day/night boundary is the <strong>circle of illumination</strong>. Introductory time sums use the <strong>24-hour mean solar day</strong>. Rotation relative to distant stars is about 23 h 56 m (sidereal day); Earth’s orbital advance means it turns a little further to bring the Sun back to the meridian. Do not substitute the sidereal period into the school 15°/hour solar-time convention.</p><h3>What the illumination diagram shows</h3><p>Keep a lamp fixed and turn a globe. The side facing the lamp is lit; the opposite side is dark. A marked place moves into light (sunrise), through the lit side and out again (sunset). The lamp need not travel around the globe to explain this daily apparent motion.</p><p>The <strong>circle of illumination</strong> is the idealised boundary between the sunlit and dark hemispheres. “Hemisphere” means half a sphere. Roughly half the globe is sunlit at a time in this simple distant-Sun model; it does not follow that every point receives twelve hours of daylight every date. Tilt and seasonal geometry affect the daily path through light.</p><h3>Direction always needs a viewpoint</h3><p>From above the geographic North Pole, west-to-east rotation appears counterclockwise. From above the South Pole it appears clockwise. A person looking at the opposite end of the same rotating wheel sees the apparent direction reverse; the wheel has not changed its physical spin. Always read the figure's declared viewpoint before applying an arrow mnemonic.</p><h3>Mean solar day versus sidereal rotation</h3><p>The <strong>mean solar day</strong> is the averaged Sun-based day used for the classroom 24-hour rule. A <strong>sidereal day</strong> uses the distant stars as its reference and is about 23 hours 56 minutes. During a rotation, Earth also advances along its orbit, so a little additional turning is needed to face the Sun again. The two references answer different questions; neither figure makes the other automatically false.</p>",
+    "te": "బంతిపై ఒక గుర్తు పెట్టి దీపం ముందు తిప్పండి. గుర్తు వెలుతురులోకి వస్తే అక్కడ సూర్యోదయంగా ఊహించవచ్చు. దీపం బంతి చుట్టూ తిరగాల్సిన అవసరం లేదు. పై నుంచి చూస్తున్నామా, కింది నుంచి చూస్తున్నామా అనేదాన్ని బట్టి బాణం కనిపించే దిశ మారుతుంది. భూమి తిరిగే అసలు దిశ మాత్రం మారదు.",
+    "rows": [
+      [
+        "Rotation",
+        "Spin on axis; ordinary day/night"
+      ],
+      [
+        "Revolution",
+        "Orbit around Sun; approximately one year"
+      ],
+      [
+        "North-pole view",
+        "Counterclockwise terrestrial rotation"
+      ],
+      [
+        "Mean solar / sidereal day",
+        "24 h / about 23 h 56 m; different reference"
+      ],
+      [
+        "Circle of illumination",
+        "Ideal sunlit/dark boundary; not the equator or date line"
+      ]
+    ],
+    "worked": "A film changes from a North-Pole to South-Pole view and the arrow now appears clockwise. Only the viewpoint changed. Do not infer that Earth began rotating westward.",
+    "tryq": "If Earth kept rotating but its axis had no tilt, would ordinary day and night disappear?",
+    "answer": "No. Rotation still carries locations through sunlight and darkness. The tilt-driven annual illumination pattern would change, but the daily spin remains.",
+    "trap": "Use the 24-hour mean solar convention for introductory time sums, not the unqualified 23 h 56 m sidereal period.",
+    "revision": "Rotation: spin, west to east; North-Pole view counterclockwise; ordinary day/night.",
+    "sources": [
+      "E-ROTATION",
+      "E-SEASONS"
+    ]
+  },
+  {
+    "title": "Revolution: Axial Tilt, Seasons, Solstices and Equinoxes",
+    "subtitle": "Keep the axis direction fixed while following Earth around the Sun",
+    "body": "<h3>Orbit and the seasonal year</h3><p><strong>Revolution</strong> is Earth's movement around the Sun. The orbit is slightly elliptical—an ellipse is an oval-like curve—rather than an exact circle. A circular classroom orbit can still explain the main illumination geometry when it is labelled schematic and not to scale.</p><p>The seasonal cycle is measured by a <strong>tropical year</strong>, about <strong>365.2422 mean solar days</strong>. An ordinary calendar year has 365 days; a leap year has 366. The Gregorian rule adds a leap day in years divisible by 4, except century years must also be divisible by 400. Thus 2000 was a leap year and 2100 is not. The rule keeps the calendar close to the seasonal year; “every fourth year without exception” is incomplete.</p><h3>Which angle is 23.4°?</h3><p>Earth's axis is tilted about <strong>23.4° from the perpendicular to its orbital plane</strong>. A perpendicular is a line meeting the plane at 90°. The equivalent angle <strong>to the plane itself is about 66.6°</strong>, because 90−23.4=66.6. School diagrams often round these to 23.5° and 66.5°. State the reference line before comparing two angle labels.</p><p>During one orbit, the axis points in approximately the same spatial direction: the axes at the four positions are drawn parallel. It does not keep turning to point its north end at the Sun. That distinction makes opposite seasonal positions possible.</p><h3>Why seasons change</h3><p>When the north tilts sunward, much of the Northern Hemisphere receives higher solar angles and longer daylight: northern astronomical summer, southern winter. About six months later the relation reverses. More direct sunlight concentrates energy on a smaller area, while longer daylight increases the duration of incoming energy. Actual weather also depends on local conditions; an astronomical season is not a promise of identical weather everywhere.</p><p>Earth is nearest the Sun around early January, during northern winter. Distance varies and has effects, but it cannot be the principal explanation of opposite simultaneous hemispheric seasons: both hemispheres belong to the same planet at essentially the same orbital distance.</p><h3>Solstices and equinoxes</h3><p>A <strong>solstice</strong> is the annual northernmost or southernmost position of the overhead noon Sun, giving opposite daylength extremes in the hemispheres. Around the June solstice the overhead Sun is at the Tropic of Cancer; near the December solstice it is at the Tropic of Capricorn. The <strong>equinoxes</strong>, around March and September, occur when the Sun crosses the celestial equator; the overhead Sun is then at Earth's equator.</p><p>For introductory diagrams, day and night are approximately equal at an equinox. Actual sunrise/sunset intervals involve atmospheric refraction (light bending), the finite solar disc and polar geometry, so “exactly twelve hours at every location without exception” is too strong. Conventional school dates such as 21 June or 22 December are useful anchors, not immutable event times in every year and time zone.</p>",
+    "te": "భూమి అక్షం ఏడాది పొడవునా సూర్యుడివైపు తిరుగుతూ ఉండదు. దాని దిశ దాదాపు ఒకేలా ఉంటుంది. సూర్యుని చుట్టూ కదిలేటప్పుడు ఏ అర్ధగోళం సూర్యుడివైపు వాలుతుందో మారుతుంది. అందుకే ఒకదానికి వేసవి ఉన్నప్పుడు మరొకదానికి శీతాకాలం ఉంటుంది. దూరమే ప్రధాన కారణమైతే ఒకే భూమి రెండు అర్ధగోళాలకు ఇలా వ్యతిరేక ఋతువులు రావడం వివరించలేం.",
+    "rows": [
+      [
+        "Around 20–21 March",
+        "Equinox; overhead Sun at equator; NH spring/SH autumn"
+      ],
+      [
+        "Around 20–22 June",
+        "Northmost overhead Sun at Cancer; NH summer/SH winter"
+      ],
+      [
+        "Around 22–23 September",
+        "Equinox; NH autumn/SH spring"
+      ],
+      [
+        "Around 21–22 December",
+        "Southmost overhead Sun at Capricorn; NH winter/SH summer"
+      ],
+      [
+        "Tilt: precise reference",
+        "About 23.4° from normal;66.6° from plane; school rounding 23.5°/66.5°"
+      ],
+      [
+        "Tropical year / calendar",
+        "About 365.2422 days /365 or 366 whole days"
+      ]
+    ],
+    "worked": "On the four-position diagram, inspect the axes before the date labels. At the left position north leans towards the central Sun: June in this declared orientation. At the opposite right position it leans away: December. The upper/lower positions are equinox geometry, not measured orbital distances.",
+    "tryq": "A sketch makes every north-axis arrow point towards the Sun at all four positions. Why can it not represent the annual seasonal model?",
+    "answer": "It removes the approximately fixed spatial orientation. It would make the north continually sunward rather than alternating between sunward and away positions.",
+    "trap": "Revolution alone is insufficient: combine it with tilted, approximately fixed axis orientation. Compare the opposite hemisphere before accepting a distance-only claim.",
+    "revision": "Tilt + nearly parallel axes + revolution → changing solar angle/daylength; opposite hemispheric seasons.",
+    "sources": [
+      "E-SEASONS",
+      "E-NOAA",
+      "E-EQUINOX",
+      "E-LEAP"
+    ]
+  },
+  {
+    "title": "Latitude: Equator, Hemispheres and Important Parallels",
+    "subtitle": "Measure an angle north or south, not a road distance",
+    "body": "<h3>Prerequisite: what is an angle?</h3><p>Two rays from one point form an <strong>angle</strong>. A full turn is 360° and a quarter-turn is 90°. On a spherical cross-section, draw a radius from Earth's centre towards the equator and another towards a place. Their opening gives that place's latitude in the reference model. Degrees measure the opening; they are not kilometres along a road.</p><h3>Equator, parallels and poles</h3><p><strong>Latitude</strong> measures angular position north or south of the equator, from <strong>0° to 90°N/S</strong>. The equator is 0° and divides the Northern and Southern Hemispheres. The North Pole is 90°N; the South Pole is 90°S. A label 95°N is invalid; do not treat it as a very northern place.</p><p><strong>Parallels</strong> are circles joining places of the same latitude. They do not meet one another. On a spherical model, the equator is the largest latitude circle; circles become smaller towards the poles. A shared latitude does not guarantee identical weather, longitude or clock time. Position is one influence, not a complete climate description.</p><h3>The important parallels</h3><p>Using familiar school rounding: Tropic of Cancer <strong>23.5°N</strong>; Tropic of Capricorn <strong>23.5°S</strong>; Arctic Circle <strong>66.5°N</strong>; Antarctic Circle <strong>66.5°S</strong>. More precise contemporary approximations based on a 23.4° tilt are 23.4° and 66.6°. Do not mix a precise tilt convention with rounded latitude labels and then claim a contradiction.</p><p>The tropics bound the region where the noon Sun can be directly overhead. Polar circles mark the approximate threshold of polar-day/night geometry. Poleward of a polar circle does not mean exactly six months of daylight everywhere. The six-month picture is a special idealisation near the poles, not a uniform rule for all high latitudes.</p><h3>Angular minutes are not decimal digits</h3><p><strong>1°=60′</strong> and <strong>1′=60″</strong> in angular measurement. So 12°30′=12+30/60=12.5°, not 12.30°. A clock also uses minutes and seconds, but angular minutes and clock minutes are different quantities. This distinction will matter when converting a longitude difference into time.</p>",
+    "te": "అక్షాంశం అంటే భూమి మధ్య నుంచి చూసే కోణం. అది కిలోమీటర్ల దూరం కాదు. 12°30′లో 30ను నేరుగా దశాంశంగా రాయకండి. ఒక డిగ్రీలో 60 కోణ నిమిషాలు ఉంటాయి కాబట్టి 30′ అంటే అర డిగ్రీ. అందుకే అది 12.5° అవుతుంది.",
+    "rows": [
+      [
+        "Equator / poles",
+        "0° /90°N and 90°S"
+      ],
+      [
+        "Cancer / Capricorn",
+        "23.5°N /23.5°S, rounded school convention"
+      ],
+      [
+        "Arctic / Antarctic circles",
+        "66.5°N /66.5°S, rounded school convention"
+      ],
+      [
+        "Angular conversion",
+        "Degrees + angular minutes/60"
+      ],
+      [
+        "Same latitude",
+        "Same parallel, not necessarily same climate or time"
+      ]
+    ],
+    "worked": "To check 95°N, compare with the 90° maximum before doing anything else. To convert 12°30′, divide the angular minutes by 60:12+0.5=12.5°.",
+    "tryq": "A place lies at 40°N. Can its noon Sun ever be directly overhead in the school model?",
+    "answer": "No.40°N is north of the Tropic of Cancer, outside the tropical belt. Noon can be bright and warm there without the Sun being exactly overhead.",
+    "trap": "North/south belongs to latitude. A degree symbol is angular; the same number with km asks a different question.",
+    "revision": "0° equator;23.5° tropics;66.5° polar circles;90° poles, with N/S retained.",
+    "sources": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES",
+      "E-SEASONS"
+    ]
+  },
+  {
+    "title": "Heat Zones of the Earth",
+    "subtitle": "Connect latitude bands with the angle of sunlight",
+    "body": "<h3>Three labels, five broad belts</h3><ol><li>The <strong>torrid zone</strong> lies between the Tropics of Cancer and Capricorn. The noon Sun can be overhead within this belt at some time of year: usually twice annually for interior tropical latitudes and at the corresponding solstice on a tropic.</li><li>The <strong>temperate zones</strong> lie between each tropic and its polar circle: one northern and one southern belt. The noon Sun is never directly overhead here.</li><li>The <strong>frigid zones</strong> lie poleward of the Arctic and Antarctic Circles. Sunlight is generally received at low angles, with pronounced annual daylength variation including polar-day/night conditions at suitable dates and places.</li></ol><p>The names are broad teaching categories based on solar geometry. They do not promise a uniform temperature or identical weather at every place in a belt. Height, clouds, land/water and other conditions matter; detailed climate mechanisms are beyond this chapter.</p><h3>Why direct rays heat a smaller patch more strongly</h3><p>Imagine the same beam from a torch hitting a board. With the board square to the beam, the light occupies a smaller patch; tilt the board and the patch spreads out. For the same incoming beam energy, a larger receiving area gets less energy per unit area. The experiment explains <strong>solar angle</strong>; it does not imply that the Sun emits a different beam just because a map uses a new colour.</p><p>Daylength is the other key geometric control: longer daylight can increase the daily duration of energy input. An instant with a low Sun does not alone tell you the whole day's total energy. Distinguish instantaneous angle, length of day and actual measured weather.</p><h3>Apply a boundary rather than a slogan</h3><p>At 10°S a place is in the torrid zone; at 40°N it is in the northern temperate zone; at 75°S it is in the southern frigid zone. At 40°N, “summer” does not mean an overhead noon Sun: the tropic boundary still applies. At the equator, overhead Sun occurs near the equinoxes, not every noon of the year.</p>",
+    "te": "టార్చ్ వెలుగును కాగితంపై నేరుగా పడనివ్వండి. తర్వాత కాగితాన్ని వంచండి. అదే వెలుగు పెద్ద భాగంపై వ్యాపిస్తుంది. ప్రతి చిన్న భాగానికి అందే శక్తి తగ్గుతుంది. సూర్యకిరణాల కోణం ఎందుకు ముఖ్యమో ఇలా అర్థం చేసుకోవచ్చు. అయితే ఒకే ఉష్ణ మండలంలో ఉన్న అన్ని ఊళ్ల వాతావరణం ఒకటే అని అనుకోకండి.",
+    "rows": [
+      [
+        "Torrid",
+        "Between the two tropics"
+      ],
+      [
+        "Temperate",
+        "Tropic to polar circle, in each hemisphere"
+      ],
+      [
+        "Frigid",
+        "Polar circle to pole, in each hemisphere"
+      ],
+      [
+        "Heating mechanism",
+        "Same beam spread over smaller/larger area; daylight duration also matters"
+      ]
+    ],
+    "worked": "Classify 40°N by comparing it with 23.5°N and 66.5°N: it lies between them, so northern temperate. Eliminate “torrid” even if the question mentions hot summer weather.",
+    "tryq": "Two places at the same latitude have different cloud cover and altitude. Must their temperatures be equal?",
+    "answer": "No. Latitude helps describe solar geometry but does not determine all local weather or climate conditions.",
+    "trap": "Torrid does not mean overhead Sun every day. Frigid does not mean every site has exactly six months of daylight.",
+    "revision": "Tropics bound possible overhead Sun; polar circles bound polar-day/night geometry; zone names are broad models.",
+    "sources": [
+      "E-LATITUDES",
+      "E-SEASONS",
+      "E-NOAA"
+    ]
+  },
+  {
+    "title": "Longitude: Prime Meridian, Meridians and Coordinates",
+    "subtitle": "Use the correct reference and state the coordinate order",
+    "body": "<h3>Meridians and the prime reference</h3><p><strong>Longitude</strong> measures angular position east or west of the <strong>Prime Meridian</strong>, labelled 0°, conventionally associated with Greenwich. Its range is 0° to 180°E/W. A <strong>meridian</strong> is a pole-to-pole reference semicircle; its opposite semicircle completes a great circle. All meridians meet at the poles.</p><p>The 0° and 180° meridians together divide the conventional Eastern and Western Hemispheres. At 180°, E and W identify the same meridian. The International Date Line, discussed later, broadly follows that region but is a civil convention with deviations; it is not a perfectly identical geometric line everywhere.</p><h3>Two different angular measurements</h3><p>In the globe model, latitude is measured north/south from an equatorial reference in a meridian cross-section. Longitude is an east/west angle around the axis, measured in the equatorial plane between reference meridians. A coordinate pair needs <strong>both</strong> to locate most surface points. In this chapter the order is always <strong>latitude first, longitude second</strong>.</p><p>Thus(20°S,40°E) means a Southern/Eastern Hemisphere point. Swapping the entries is not harmless:40°E cannot be a north/south latitude label. A numerical magnitude alone is not enough; retain the hemisphere suffix and the quantity being measured.</p><h3>Why longitudes converge</h3><p>Parallels become smaller towards the poles while all meridians meet there. Therefore a 1° longitude gap corresponds to less ground distance near the poles than at the equator. It remains 1° of angular separation: the angle and the ground spacing answer different questions.</p><p>Two places on the same meridian have the same idealised local solar-time reference, though they can have different daylight durations and seasons if their latitudes differ. Two places on one parallel have the same latitude but may differ in solar time because their longitudes differ.</p><h3>Directions belong to a declared map orientation</h3><p>North→east→south→west gives successive clockwise quarter-turns on a compass diagram. If a page's north arrow points left, east is page-up, south page-right and west page-down. East is not always the right edge of every drawing. Use the coordinate diagram for position; use the north arrow for page direction.</p>",
+    "te": "ముందుగా ఏది అక్షాంశమో, ఏది రేఖాంశమో చూడండి. ఉత్తరం–దక్షిణం అక్షాంశానికి; తూర్పు–పడమర రేఖాంశానికి సంబంధించినవి. పటంలో పై భాగమే ఎప్పుడూ ఉత్తరం కాదు. ఉత్తర బాణం ఎడమవైపు ఉంటే తూర్పు పేజీలో పైవైపు ఉంటుంది. సంఖ్యలు సరిగ్గా చదివినా ఈ దిశ తప్పితే జవాబు మారిపోతుంది.",
+    "rows": [
+      [
+        "Latitude",
+        "0–90°N/S; reference equator; parallels"
+      ],
+      [
+        "Longitude",
+        "0–180°E/W; reference prime meridian; pole convergence"
+      ],
+      [
+        "(20°S,40°E)",
+        "Southern/Eastern; latitude first"
+      ],
+      [
+        "Same longitude",
+        "Same model solar time, not identical daylength"
+      ],
+      [
+        "North points left",
+        "East up; south right; west down"
+      ]
+    ],
+    "worked": "For(18°S,65°W), read the suffixes before drawing: S gives Southern, W gives Western. The magnitudes then position the point within those hemispheres. Do not add the two angles to produce a third coordinate.",
+    "tryq": "Two sites share 30°N but are 50° apart in longitude. Are their solar times necessarily identical?",
+    "answer": "No. They lie on the same parallel, but their different longitudes produce different local solar-time references. Shared latitude is not a clock rule.",
+    "trap": "Angular longitude ≠ constant kilometres. Same longitude ≠ same weather, daylight duration or civil zone.",
+    "revision": "Latitude first; longitude second; suffixes define hemispheres; meridians converge.",
+    "sources": [
+      "E-COORD",
+      "E-LONG",
+      "E-LATITUDES"
+    ]
+  },
+  {
+    "title": "Longitude and Time: Local Time, Standard Time and IST",
+    "subtitle": "Derive the rule and work from simple offsets to date-sensitive problems",
+    "body": "<h3>Why is local solar time later to the east?</h3><p>Earth rotates west to east. An eastern meridian reaches the Sun-facing noon position before a western meridian. At one instant, its local solar clock is therefore later: when Greenwich is at noon, a sufficiently eastern place has already passed its own noon. “Ahead” describes the displayed local time at the same instant, not a faster-running clock.</p><p>For the introductory <strong>mean local solar-time</strong> model:</p><ol><li>360° ÷24 hours = <strong>15° per hour</strong>.</li><li>60 clock minutes ÷15° = <strong>4 clock minutes per degree</strong>.</li><li><strong>Destination time = origin time +4×(destination longitude−origin longitude) minutes</strong>, with east positive and west negative.</li></ol><p>On the same side of Greenwich subtract magnitudes; on opposite sides, the magnitudes add when finding the separation. The signed method handles both without memorising two unrelated tricks. The 24-hour convention is a mean solar approximation; do not insert 23 h 56 m into this formula. Apparent sundial time also varies through the year; this lesson does not apply equation-of-time corrections.</p><h3>Five progressively harder worked examples</h3><ol><li><strong>Example 1: Greenwich 12:00 →30°E.</strong> Difference=+30−0=+30°. Time=30×4=120 min=2 h. Add eastward: <strong>14:00 (2 PM)</strong>. Fast check:30° is two 15° steps.</li><li><strong>Example 2:55°E 15:20 →25°E.</strong> Difference=+25−55=−30°. Time=−120 min.15:20−2 h=<strong>13:20</strong>. Both places are east of Greenwich, but the destination is west of the origin; subtract.</li><li><strong>Example 3:15°W 07:45 →30°E.</strong> Difference=+30−(−15)=+45°. Time=+180 min. Result=<strong>10:45</strong>. Fast check: opposite sides give 15+30 degrees, then determine direction.</li><li><strong>Example 4:6°45′ separation, destination east.</strong> Convert first:6+45/60=6.75°. Time=6.75×4=<strong>27 min ahead</strong>.6.45×4 incorrectly treats angular minutes as decimal digits.</li><li><strong>Example 5:25°E 22:50 Saturday →70°E.</strong> Difference=+45°; add 3 h.22:50+3 h=25:50, so subtract 24 h and advance the date: <strong>01:50 Sunday</strong>. The stated common-date convention controls this classroom problem.</li></ol><p><strong>Reverse calculation:</strong>80 clock minutes ÷4=20° longitude difference. Without a direction or “ahead/behind” clue, the magnitude alone does not decide east or west.</p><h3>IST is a shared civil reference</h3><p><strong>Standard time</strong> is an agreed civil clock reference. India uses<strong>82°30′E</strong> as its standard meridian, corresponding to<strong>UTC+05:30</strong>. A city west of it reaches mean solar noon later on the common IST clock. A city at 75°E has mean local solar time 30 minutes behind the standard meridian; at IST 12:00 its idealised mean local time is 11:30.</p><p>Do not infer real civil time abroad from longitude alone. Governments choose zones and may apply seasonal clock rules; political zone boundaries need not be 15° strips. This lesson sets no current foreign clock rule.</p><p>The <strong>International Date Line</strong> separates consecutive civil calendar dates. It runs approximately near 180° but bends for political/local convenience. Crossing it westwards advances the date by one day; eastwards retards it by one day, apart from elapsed travel time. Do not add a second date adjustment if the supplied time-zone conversion already accounts for it.</p><p><strong>Worked IST comparison:</strong> use the nominal standard-meridian model.82°30′E=82.5°E. At 75°E, longitude difference=75−82.5=−7.5°; time difference=−30 min. At IST 12:00, idealised mean local solar time there is<strong>11:30</strong>. Civil clocks in the two Indian cities still show the same IST. We are comparing local solar references, not telling the city to change its official clock.</p><h3>What a UTC offset means</h3><p><strong>UTC (Coordinated Universal Time)</strong> is the shared world time reference used to state civil-clock offsets. UTC+05:30 means a civil clock is 5 hours 30 minutes ahead of that reference; UTC−10 means 10 hours behind. An offset is supplied civil-time information, not a longitude to multiply by 4.</p><p>For a supplied-offset question, first subtract the origin offset to recover UTC, then add the destination offset. For example, an origin atUTC+10 reads 01:00 Tuesday: subtract 10 hours to get 15:00 Monday UTC. At the same instant, UTC−10 reads 05:00 Monday. This conversion already determines the calendar date, so an extra automatic date-line subtraction would be wrong. Add travel duration only when the question supplies it. These offsets are hypothetical exercise data, not current rules asserted for a named foreign country.</p><h3>Exam method and date-line discipline</h3><p>Write the requested time type first. For a solar-time exercise, set E positive/W negative, subtract destination−origin, multiply by 4, then normalise hours and date. For a civil-time problem, use supplied UTC offsets and travel duration instead. A country may choose a time zone that does not match every city's longitude.</p><p>The date-line crossing rule is a civil-calendar convention, not the physical cause of sunrise. Westward crossing adds a calendar day; eastward crossing subtracts one, ignoring elapsed travel. If the stated origin/destination offsets already account for the date change, do not apply a second automatic correction.</p>",
+    "te": "తూర్పుకు వెళ్తే సమయం కలపాలి అనే మాటను సందర్భంతో వాడాలి. రెండు ప్రదేశాల్లో ఏది తూర్పున ఉందో చూడండి; రెండూ Greenwichకు తూర్పున ఉన్నా, గమ్యస్థానం మొదటి చోటుకు పడమరగా ఉండవచ్చు. ముందు రేఖాంశాల తేడా రాయండి. తర్వాత ప్రతి డిగ్రీకి నాలుగు గడియార నిమిషాలు లెక్కించండి. ఇది స్థానిక సౌర సమయానికి. అధికారిక గడియార సమయానికి దేశం నిర్ణయించిన time zone కూడా అవసరం.",
+    "rows": [
+      [
+        "Origin 40°E → destination 55°E",
+        "+15° ×4 min/° = +60 min"
+      ],
+      [
+        "Origin 20°E → destination 10°W",
+        "−30° ×4 min/° = −120 min"
+      ],
+      [
+        "Origin 60°E noon →90°E",
+        "+120 min →14:00 solar time"
+      ],
+      [
+        "Assumption",
+        "24 h mean solar model; ignore equation-of-time corrections"
+      ],
+      [
+        "IST",
+        "82°30′E nominal standard meridian;UTC+05:30 civil offset"
+      ],
+      [
+        "Solar / civil",
+        "Longitude model / agreed zone or offset"
+      ],
+      [
+        "Midnight",
+        "Normalise hours and explicitly carry the date"
+      ]
+    ],
+    "worked": "If a problem gives a longitude and a civil clock abroad but no destination zone, stop: the physical longitude rule cannot invent a government’s civil offset. If it explicitly asks mean local solar time, use the signed formula.",
+    "tryq": "At 10°E it is 00:20 Wednesday in the stated mean local solar-time/common-date model. What is it at 5°W?",
+    "answer": "Difference=−5−10=−15°; time difference=−60 min.00:20−1 h is 23:20 Tuesday. Check the westward direction and borrow a date day.",
+    "trap": "East of Greenwich is not the same as east of the origin. Angular minutes are not clock minutes. Never double-count a date-line correction.",
+    "revision": "Quantity → signed longitude difference →×4 min/° → time/date check; civil time requires its own offset.",
+    "sources": [
+      "E-TIME",
+      "E-COORD",
+      "E-IDL",
+      "E-IST"
+    ]
+  },
+  {
+    "title": "Maps: Types, Directions, Symbols, Scale and Distance",
+    "subtitle": "Read the reference information before measuring",
+    "body": "<h3>Globe, map, sketch and plan</h3><p>A map is a scaled representation on a flat surface. Read its <strong>title, legend/key, orientation and scale</strong> before interpreting a symbol. A physical map emphasises relief/features; a political map boundaries; a thematic map a selected distribution. A sketch need not have accurate scale; a plan generally shows a small area in detail. A flat projection necessarily distorts some properties of a curved Earth; do not assume every map preserves area and distance everywhere.</p><p>A representative fraction<strong>1:n</strong> means 1 unit on the map represents n of the same units on the ground. Thus ground distance=map distance×n; map distance=ground distance÷n. Convert units consistently:100,000 cm=1 km. At 1:50,000,1 cm=0.5 km and 4 cm=2 km.</p><p>A <strong>large-scale</strong> map has a larger representative fraction/smaller denominator, usually more detail over a smaller area on the same sheet.1:25,000 is larger scale than 1:250,000. If an image is enlarged, its printed ratio statement no longer applies unchanged; a graphical scale bar enlarges with it and can remain useful when both resize together.</p><h3>Read an actual practice plan: MAP-A</h3><p>The diagram below is an <strong>invented local practice plan</strong>, not an actual geographical settlement. Its title, north arrow, legend and graphical scale are part of the question data. The north arrow points left. A solid line is a walking path, a dashed line a boundary and the triangle a lookout. These meanings come from its key, not a universal rule that every blue or triangular symbol means one feature.</p><p>Point P is supplied separately as(20°S,40°E), latitude first; these global coordinates are not inferred from the small local grid. The P→Q path goes page-up, which is east because north is left. Its printed length matches the 0–2 km bar, so it represents<strong>2 km</strong>. A half-bar path page-down would be<strong>1 km west</strong>. The map is a source of orientation and proportional lengths, not physical screen-centimetres.</p><h3>Two full scale calculations</h3><ol><li><strong>Ground distance:</strong> at 1:50,000, a 6 cm map path represents 6×50,000=300,000 cm. Since 100,000 cm=1 km, ground distance=<strong>3 km</strong>. Fast check:1 cm is 0.5 km;6×0.5=3 km.</li><li><strong>Map distance:</strong>7.5 km=750,000 cm. At 1:150,000, map distance=750,000÷150,000=<strong>5 cm</strong>. Do not multiply when the question asks to shrink ground distance onto a map.</li></ol><h3>Enlargement changes a numerical ratio</h3><p>If a map printed at 1:50,000 is uniformly enlarged to 200% of its original linear size, a 1 cm original feature becomes 2 cm on the copy while representing the same ground length. The new ratio is 1:25,000. A graphical scale enlarged with the map remains proportional: its labelled ground distance does not double merely because the ink length doubles. Non-uniform stretching can invalidate simple bar comparisons in affected directions.</p><p>A large denominator means a smaller fraction and a smaller-scale map.1:20,000 is a larger scale than 1:200,000. On the same-sized sheet it usually shows a smaller area in greater detail. Always state which length is on paper and which is on the ground.</p>",
+    "te": "పటంలో ఉన్న దూరం, నేలపై ఉన్న అసలు దూరం వేరు. 1:50,000 అంటే పటంలో ఒక సెంటీమీటరుకు నేలపై 50,000 సెంటీమీటర్లు. రెండు వైపులా ఒకే యూనిట్‌తో మొదలుపెట్టండి. చివరలో కిలోమీటర్లకు మార్చండి. పటాన్ని పెద్దగా ముద్రిస్తే పాత సంఖ్యా scale అలాగే ఉండదు. పటంతో పాటు పెద్దదైన scale bar మాత్రం నిష్పత్తిని కాపాడుతుంది.",
+    "rows": [
+      [
+        "1:25,000",
+        "1 cm represents 250 m; larger fraction"
+      ],
+      [
+        "1:250,000",
+        "1 cm represents 2.5 km; smaller fraction"
+      ],
+      [
+        "Orientation",
+        "North arrow controls direction, not page habit"
+      ],
+      [
+        "Symbol / legend",
+        "Read the key; symbol colour alone is insufficient"
+      ],
+      [
+        "MAP-A",
+        "North left;P→Q page-up/east;one 2 km bar"
+      ],
+      [
+        "Units",
+        "100,000 cm=1 km"
+      ],
+      [
+        "Ground / map length",
+        "Map length×denominator / ground length÷denominator"
+      ]
+    ],
+    "worked": "Before reading MAP-A, mark N left, E up, S right and W down. Then identify the solid route in its legend and compare the route with the bar. Direction, symbol and length are three separate checks.",
+    "tryq": "On MAP-A, a visitor walks page-down for half the labelled 0–2 km bar. What direction and ground distance is that?",
+    "answer": "West for 1 km: the north arrow fixes orientation and half of a 2 km bar represents 1 km. Do not substitute the earlier P→Q direction.",
+    "trap": "Blue is not a universal map key. Page-up is not always north. A resized numerical scale and a resized graphical scale behave differently.",
+    "revision": "Title/key → north arrow → scale → same-unit calculation → sensible distance check.",
+    "sources": [
+      "E-MAP",
+      "E-USGS",
+      "E-COORD",
+      "E-OS"
+    ]
+  },
+  {
+    "title": "Exam Traps and Conceptual Comparisons",
+    "subtitle": "Use counterexamples and units to eliminate tempting errors",
+    "body": "<h3>Compare the exact quantities</h3><p><strong>Rotation versus revolution:</strong> spin on an axis versus travel around the Sun. A tilted revolution model explains annual illumination; spin explains the ordinary daily cycle. Removing tilt does not remove rotation.</p><p><strong>Latitude versus longitude:</strong> north/south from the equator versus east/west from a prime meridian. Latitude is limited to 90°; longitude can reach 180°. A number 95° with an N suffix is invalid latitude, not a challenging time-calculation input.</p><p><strong>Solstice versus equinox:</strong> a northern/southern overhead-Sun extreme versus an equatorial crossing. “June summer” needs a Northern Hemisphere qualification; a Southern Hemisphere observer supplies the counterexample to “June is summer everywhere”.</p><h3>Identify the quantity, reference, direction and units</h3><p>Use a four-check route: <strong>quantity → reference → direction → units</strong>. Is the question about latitude, longitude, mean solar time, civil time, season, map distance or ground distance? What viewpoint, hemisphere and scale does the diagram state? Separate information supplied by the drawing from assumptions you imported.</p><p>For seasons, test the opposite hemisphere; for time, compute signed longitude difference; for maps, check whether the printed scale still applies. A correct numerical result cannot rescue an unstated time-zone assumption or an invalid latitude. Do not infer a full monsoon or tides mechanism from the illumination model: those belong to later concepts.</p><p>For a difficult statement set, evaluate each statement separately. “Two sites share longitude” supports a shared model solar-time reference; “therefore their daylight durations and weather match” adds unsupported claims. In a diagram, a parallel axis is an observable drawing property; a true astronomical distance cannot be measured from a drawing explicitly labelled not to scale.</p><h3>Observed evidence versus anticipated traps</h3><p>Saved SI Mains 2023 Q 122 provides evidence of planet ordering and code translation, from a reproduced original booklet with an unverified final official key. The saved Q 144 is related illumination/climate evidence with ambiguous wording; no forced scored answer is taught from it. The inspected 30-question Group 2 Screening 2024 Geography section had no direct match to this concept. That bounded non-match does not reduce the syllabus requirement.</p><p>The time-sign, coordinate-swap, Moon-shadow and resized-map examples in this chapter are <strong>original anticipated traps</strong>, not invented quotations of past exam questions. Current schemes, marks and frequencies are not inferred from old booklet covers.</p>",
+    "te": "సంఖ్యల లెక్క మొదలుపెట్టే ముందు ప్రశ్న ఏ పరిమాణాన్ని అడుగుతుందో చెప్పండి. సమయమా, కోణమా, పటంలోని దూరమా, నేలపై దూరమా? ఒక వాక్యం నిజమైతే దాని తర్వాత రాసిన నిర్ణయం కూడా నిజమే అనుకోకండి. అదే రేఖాంశం అంటే అదే ఋతువు లేదా అదే వాతావరణం అని కాదు.",
+    "rows": [
+      [
+        "Nearest / hottest",
+        "Mercury / Venus; different questions"
+      ],
+      [
+        "Mean solar / civil time",
+        "Longitude model / chosen zone"
+      ],
+      [
+        "Season / distance",
+        "Tilted illumination with revolution / not distance alone"
+      ],
+      [
+        "Large scale",
+        "Larger fraction, smaller denominator"
+      ],
+      [
+        "Phase / eclipse",
+        "View of lit lunar surface / shadow alignment"
+      ]
+    ],
+    "worked": "A resized map is used with its old printed ratio and a north-up assumption despite a left-pointing arrow. Correct both errors separately: update the ratio or use its resized bar, and follow the actual arrow.",
+    "tryq": "A June label appears on a diagram with every axis pointing towards the Sun. Should the label override the faulty geometry?",
+    "answer": "No. Check the physical model before memorised labels. Correct axes must retain approximately parallel orientation over the orbit.",
+    "trap": "A numerically correct sum cannot rescue the wrong time type, an impossible latitude or an ignored map arrow.",
+    "revision": "Quantity → reference → direction → units; then test the opposite hemisphere or a changed example.",
+    "sources": [
+      "E-PYQ",
+      "E-SEASONS",
+      "E-TIME",
+      "E-MAP"
+    ]
+  },
+  {
+    "title": "Revision, Worked Questions and Independent Assessment",
+    "subtitle": "Reconstruct the model, then attempt new situations",
+    "body": "<h3>Thirty-second recap</h3><p><strong>Address:</strong> Universe → Milky Way → solar system → Earth. <strong>Order:</strong> Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. <strong>Motion:</strong> spin gives day/night; tilted, approximately fixed axis with revolution gives seasonal illumination. <strong>Location:</strong> latitude N/S and longitude E/W. <strong>Time:</strong>4 clock minutes per longitude degree in the mean solar model. <strong>Maps:</strong> same units before multiplying/dividing a scale ratio.</p><h3>Formula sheet with its conditions</h3><ol><li>Degrees with angular minutes: degrees+minutes/60.</li><li>Signed solar-time difference in minutes=4×(destination longitude−origin longitude), E positive/W negative.</li><li>Longitude-difference magnitude=clock-minute difference/4; direction needs an additional clue.</li><li>Ground distance=map distance×scale denominator; map distance=ground distance/denominator, with identical units.</li><li>90°−23.4°=66.6° for the tilt-to-plane comparison; rounded school equivalents 23.5°/66.5°.</li></ol><h3>Closed-book recall: six tasks</h3><ol><li>Draw the hierarchy and explain why a constellation is not a galaxy.</li><li>Write eight planets in order and separate rocky/gas-giant/ice-giant classes.</li><li>Sketch the Sun–Moon–Earth and Sun–Earth–Moon eclipse alignments; explain why they do not happen every month.</li><li>Draw two parallel tilted axes on opposite sides of the Sun and state the seasonal contrast.</li><li>Mark the equator, tropics, polar circles, poles and prime meridian; explain one angle, not just a label.</li><li>Solve a new longitude pair and map-scale problem, preserving units and date direction.</li></ol><p>Return after a gap with changed coordinates, hemisphere or scale. This is a study suggestion, not a progress tracker or measured mastery test. Compare your own explanation with the teaching before memorising an answer letter.</p><h3>Worked versus independent questions</h3><p>Twelve guided MCQs are included in the sixty-question bank, leaving forty-eight independent items below. All are original practice; none is presented as an authentic historical PYQ. The canonical use allocation is 24 core,16 optional,8 corrective,8 spaced and 4 mixed. These labels organise practice; they do not set unlocks or an official exam quota.</p><p>Select one option and submit to see all four explanations, a solving strategy and a corrective route. On an error, explain what changed in a fresh example before trying again. This local review page saves no scores, confidence or progress and makes no claim of backend or live-site integration.</p>",
+    "te": "చదివిన తర్వాత పేజీ మూసి బొమ్మను మీరే గీయండి. దాన్ని గీసిన కారణం చెప్పండి. కొత్త రేఖాంశాలు ఇచ్చినా, అర్ధగోళం మార్చినా, scale మార్చినా అదే పద్ధతితో పరిష్కరించగలగాలి. జవాబు అక్షరం గుర్తుండటం మాత్రమే అవగాహనకు ఆధారం కాదు.",
+    "rows": [
+      [
+        "Motion",
+        "Axis/spin versus orbit/travel"
+      ],
+      [
+        "Position",
+        "Latitude first, longitude second"
+      ],
+      [
+        "Time",
+        "State model, signs, units and date"
+      ],
+      [
+        "Map",
+        "Read key and orientation before scale"
+      ],
+      [
+        "Repair",
+        "Changed example plus explanation, not repeated letter"
+      ]
+    ],
+    "worked": "A southern location and a northern location share a longitude near June solstice. Their model solar-time reference can match while their daylengths differ. Read each quantity separately; one shared coordinate does not make every property equal.",
+    "tryq": "Explain why a 0° latitude label alone cannot tell you a city’s civil clock time.",
+    "answer": "Latitude identifies the equator, not the city’s longitude or government-chosen time zone. A civil-time answer needs the relevant offset and reference time.",
+    "trap": "Do not turn suggested practice labels into new mandatory course counts. Correct feedback after a repeat does not prove retention.",
+    "revision": "Explain why the right answer fits and every distractor fails; apply the same method to changed data.",
+    "sources": [
+      "E-PYQ",
+      "E-COORD",
+      "E-TIME",
+      "E-MAP",
+      "E-MOON"
+    ]
+  }
+]

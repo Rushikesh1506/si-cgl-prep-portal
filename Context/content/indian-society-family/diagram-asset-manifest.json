@@ -1,0 +1,58 @@
+[
+  {
+    "id": "F01",
+    "localPath": "assets/F01.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "0928864109564cb347327fba74465292246a801dc1900c6246209fbfb190f61b",
+    "caption": "These are fictional examples, not stereotypes. Read the relationships and pooling criterion; more residents alone do not prove extension or jointness."
+  },
+  {
+    "id": "F02",
+    "localPath": "assets/F02.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "628e00e5bd2fe74d62c89021910415264f0eb8740eba8753ea787b76371e9de5",
+    "caption": "Classify the named connecting tie. Adoption is a real family relationship; it does not assert biological parentage. Statutory definitions may expressly include adoption."
+  },
+  {
+    "id": "F03",
+    "localPath": "assets/F03.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "9593c8bfb8b96308cca609e5a90c5c9b8ff750ab70a13fb67675969b4c6d72d0",
+    "caption": "Follow Tara’s father, his sister and her son to classify the cousin path. Arun’s adoptive tie must not be silently redrawn as biological. The three represented generations are counted by levels."
+  },
+  {
+    "id": "F04",
+    "localPath": "assets/F04.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "463db13922a4173943bed060318f3bd24d1d7df0194b79aa5dc52edc484cdb19",
+    "caption": "Highlight the transmitting parent at each step. Descent membership, transmission, inheritance and control are different questions."
+  },
+  {
+    "id": "F05",
+    "localPath": "assets/F05.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "bc11afc5bc2dd38e70003f7444f2f062b30cb0053f62b8d87296cb09738442f0",
+    "caption": "Read the spatial reference, not a surname or the person making decisions. Positions are schematic, not a geographic map."
+  },
+  {
+    "id": "F06",
+    "localPath": "assets/F06.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "cd6990bfe6ddc9129d50431d3ebc4eaf70c89c937955f16c7d2efd5754e8d0a8",
+    "caption": "Apply each rule at its named boundary. The diagram is a fictional social-rule example, not a legal marriage-permission map."
+  },
+  {
+    "id": "F07",
+    "localPath": "assets/F07.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "63cb30ecc40e90e25fc89a7bc37137a856b9474d229c17318ec17388b885e96d",
+    "caption": "Trace each arrow back to its own evidence. The three labels can coexist because they answer different questions."
+  },
+  {
+    "id": "F08",
+    "localPath": "assets/F08.svg",
+    "kind": "ORIGINAL_SVG",
+    "sha256": "c70f8d02eb70624ecfe7d660df2437dbd96a932e6c15a8ab7a37eee2911722da",
+    "caption": "The branches are alternatives for the question asked, not a sequence that forces one label on all dimensions. A household/composition question starts by identifying the resident or kin unit."
+  }
+]

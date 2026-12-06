@@ -1,0 +1,90 @@
+[
+  {
+    "code": "M01",
+    "title": "Final vs Intermediate",
+    "phrase": "“Used up to make something else → Intermediate. Bought for keeps/use → Final.”",
+    "formula": "A good/service is FINAL if the buyer does not resell or transform it this period; INTERMEDIATE if it is used up producing another good this period.",
+    "telugu": "ఎవరైనా కొనుగోలు చేసిన వస్తువును వేరే దెంతికిమి తయారు చేయడానికి వాడితే అది Intermediate; స్వంత వినియోగానికి కొన్నితే అది Final — వస్తువు ఒక్కటే అయినా, కొనుగోలుచేసిన వ్యక్తి ఉద్దేశ్యం మారుతుంది.",
+    "numerical_demo": "Flour bought by a bakery (to make bread for resale) = intermediate. Identical flour bought by a household (for home cooking) = final (WE01, Section 2.3).",
+    "limitation": "This test is about the BUYER'S intended use THIS period — it does not apply to a fixed asset bought for use over MULTIPLE years (that is investment, a third category, Section 12.1), and it does not apply to a resold used asset (Section 2.4, a different rule entirely).",
+    "recall_q": "Flour is bought by both a bakery and a household. How is each purchase classified?",
+    "recall_a": "Bakery's purchase = intermediate (used up making bread for resale). Household's purchase = final consumption (no resale)."
+  },
+  {
+    "code": "M02",
+    "title": "GDP vs GVA",
+    "phrase": "“Basic price is what the SELLER keeps. Market price is what the BUYER pays. Tax UP, Subsidy DOWN.”",
+    "formula": "GDP (market prices) = GVA (basic prices) + Taxes on products − Subsidies on products.",
+    "telugu": "ఉత్పత్తిదారుడికి వచ్చేది GVA (Basic Price); కొనుగోలుదారుడు చెల్లించేది GDP (Market Price). ఈ రెండింటి మధ్య వ్యత్యాసం పన్నులు (కలపాలి) మరియు సబ్సిడీలు (తీసివేయాలి) వల్ల వస్తుంది.",
+    "numerical_demo": "GVA at basic prices = ₹430 crore; net product taxes = ₹20 crore. GDP (market prices) = 430+20 = ₹450 crore (WE06, the master ledger).",
+    "limitation": "This bridge uses ONLY taxes/subsidies ON PRODUCTS (tied to a specific unit sold) — other production taxes (e.g., a tax on a firm's land/buildings regardless of sales) do NOT move through this specific basic→market bridge (Section 5.7).",
+    "recall_q": "GVA at basic prices is ₹800 crore, with a ₹70 crore product tax and ₹12 crore product subsidy. Find GDP at market prices.",
+    "recall_a": "GDP (mp) = 800+70−12 = ₹858 crore."
+  },
+  {
+    "code": "M03",
+    "title": "Gross vs Net",
+    "phrase": "“Gross wears a coat of worn-out capital. Net takes the coat off — subtract Depreciation.”",
+    "formula": "Net (any aggregate) = Gross (same aggregate) − Depreciation (Consumption of Fixed Capital). Applies equally to GDP→NDP and GNI→NNI.",
+    "telugu": "అరిగిపోయిన మూలధనాన్ని (Depreciation) తీసివేస్తే Gross నుండి Net వస్తుంది — ఇది Domestic (GDP→NDP) కిందా National (GNI→NNI) కిందా ఒకే నియమం.",
+    "numerical_demo": "GDP (mp) = ₹450 crore; Depreciation = ₹30 crore. NDP (mp) = 450−30 = ₹420 crore (WE07).",
+    "limitation": "Depreciation is always an ESTIMATE (based on asset-life conventions), never a directly observed transaction like a tax payment — treat any depreciation figure as inherently approximate, unlike a tax figure.",
+    "recall_q": "NDP at market prices is ₹420 crore and depreciation is ₹30 crore. Find GDP at market prices.",
+    "recall_a": "GDP = NDP + Depreciation = 420+30 = ₹450 crore (reverse direction: ADD, don't subtract again)."
+  },
+  {
+    "code": "M04",
+    "title": "Domestic vs National",
+    "phrase": "“Domestic asks WHERE. National asks WHO (owns the factor). Add NFIA — watch the sign!”",
+    "formula": "GNI = GDP + Net primary income from abroad (NFIA). NFIA can be positive OR negative.",
+    "telugu": "దేశీయం (Domestic) అంటే ఎక్కడ ఉత్పత్తి అయ్యింది అనే ప్రశ్న; జాతీయం (National) అంటే ఎవరు సంపాదించారు అనే ప్రశ్న. NFIA ఎప్పుడూ గుర్తుతో సహా కలపాలి.",
+    "numerical_demo": "GDP (mp) = ₹450 crore; NFIA = −₹15 crore (negative). GNI (mp) = 450+(−15) = ₹435 crore — LOWER than GDP (WE08).",
+    "limitation": "A positive NFIA does NOT automatically mean every resident is individually richer — it is an AGGREGATE flow (compensation + property income), not a statement about any one household's welfare.",
+    "recall_q": "GDP (mp) is ₹900 crore and NFIA is +₹30 crore. Find GNI (mp).",
+    "recall_a": "GNI = 900+30 = ₹930 crore (GNI > GDP here, because NFIA is positive)."
+  },
+  {
+    "code": "M05",
+    "title": "Product Tax/Subsidy Signs",
+    "phrase": "“Tax PUSHES price up (add it). Subsidy PULLS price down (subtract it).”",
+    "formula": "Market price = Basic price + Product tax − Product subsidy. Never apply both in the same direction.",
+    "telugu": "పన్ను ధరను పెంచుతుంది (కలపాలి); సబ్సిడీ ధరను తగ్గిస్తుంది (తీసివేయాలి) — ఈ రెండింటిని ఒకే దిశగా వాడకూడదు.",
+    "numerical_demo": "GVA basic=₹1,000 crore; product tax=₹90 crore; product subsidy=₹30 crore. GDP (mp) = 1,000+90−30 = ₹1,060 crore.",
+    "limitation": "If net product taxes are NEGATIVE (subsidies exceed taxes), GDP at market prices would be LOWER than GVA at basic prices — a frequently-missed sign reversal case (Section 5.6).",
+    "recall_q": "GVA basic is ₹500 crore. Government raises the subsidy on this output from ₹20 crore to ₹45 crore, with tax unchanged at ₹60 crore. How does GDP (mp) change?",
+    "recall_a": "Before: 500+60−20=540. After: 500+60−45=515. GDP (mp) FALLS by ₹25 crore — a bigger subsidy pulls market price further below basic price."
+  },
+  {
+    "code": "M06",
+    "title": "Nominal vs Real",
+    "phrase": "“Nominal wears THIS year's price tag. Real wears the BASE year's price tag — same quantity, different tag.”",
+    "formula": "Nominal GDP = Current price × Current quantity. Real GDP = Base-year price × Current quantity.",
+    "telugu": "ఈ సంవత్సరం ధరలతో లెక్కిస్తే Nominal GDP; బేస్ సంవత్సరం (స్థిర) ధరలతో లెక్కిస్తే Real GDP — రెండింటిలోనూ ఈ సంవత్సరం ఉత్పత్తి పరిమాణమే ఉంటుంది.",
+    "numerical_demo": "Year 2 Bread: ₹12×25 units. Nominal=300 (Year-2 price). Real=10×25=250 (Year-1 base price) — same quantity (25), different price tag (WE13/WE14).",
+    "limitation": "Nominal and Real GDP are EQUAL only in the base year itself (by definition) — a mismatch in the base year's own figures signals a calculation error, never an economic finding (Section 9.4).",
+    "recall_q": "Year 1 (base): a good priced ₹20, quantity 100 (nominal=real=2,000). Year 2: price ₹25, quantity 130. Find Year 2's real GDP.",
+    "recall_a": "Real GDP (Y2) = 20×130 = ₹2,600 (using the BASE year's price with Year 2's quantity)."
+  },
+  {
+    "code": "M07",
+    "title": "GDP Deflator",
+    "phrase": "“Nominal on TOP, Real on the BOTTOM, times 100 — never flip the fraction.”",
+    "formula": "GDP Deflator = (Nominal GDP ÷ Real GDP) × 100. Base-year deflator = 100 exactly.",
+    "telugu": "పైగా Nominal GDP, కింద Real GDP ఉంచి, 100తో గుణించాలి — ప్రియాగ ఄక్రమమిని ఎప్పుడూ తలకిందులుగా చేయకూడదు (PYQ Q35).",
+    "numerical_demo": "Year 2: Nominal GDP=₹780; Real GDP=₹650. Deflator = (780÷650)×100 = 120 (WE15).",
+    "limitation": "The deflator is a comprehensive, whole-economy index (covers everything in GDP); it is NOT the same as CPI, which uses a FIXED consumer basket and can include imported-goods prices (Section 10.9) — do not treat the two as interchangeable.",
+    "recall_q": "Nominal GDP is ₹780 and the deflator is 120. Find Real GDP.",
+    "recall_a": "Real GDP = Nominal ÷ (Deflator÷100) = 780÷1.2 = ₹650 (WE16 — divide, don't multiply, when reversing)."
+  },
+  {
+    "code": "M08",
+    "title": "Reading an Unfamiliar Calculation Question",
+    "phrase": "“WHERE is it counted? WHOSE income is it? GROSS or NET? CURRENT or CONSTANT prices? WHICH valuation basis?”",
+    "formula": "Label all five dimensions (domestic/national; gross/net; current/constant prices; basic/market/factor-cost valuation; final/intermediate classification) BEFORE attempting any calculation.",
+    "telugu": "ఏదైనా కొత్త ప్రశ్న వచ్చినప్పుడు, లెక్క ప్రారంభించే ముందు ఈ ప్రశ్నలు అడగాలి: ఎక్కడ? ఎవరిది? Grossా Netా? ఎప్పుడి ధరలా, స్థిర ధరలా? ఏ వాల్యుేషన్?",
+    "numerical_demo": "WE19/WE20 both begin by labelling: Domestic→National? (yes, NFIA involved) Gross→Net? (yes, Depreciation involved) — only after labelling both dimensions does the arithmetic begin.",
+    "limitation": "This checklist identifies WHICH formula applies; it does not replace actually verifying the arithmetic afterward (Section 14.12's second-path cross-check remains necessary even after correct labelling).",
+    "recall_q": "A question gives GVA (basic), a product tax, NFIA, and depreciation, then asks for the legacy 'National Income' figure. List the dimensions to label before calculating.",
+    "recall_a": "(1) Valuation: basic→market via tax. (2) Domestic→National via NFIA. (3) Gross→Net via depreciation. (4) Market→Factor-cost via net product tax again (the legacy step) — four dimensions, in this specific order (WE20)."
+  }
+]

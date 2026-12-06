@@ -1,0 +1,3983 @@
+[
+  {
+    "id": "b1.ap-prehistory.q01",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why is a period described as prehistoric in this lesson?",
+    "options": [
+      "Its people necessarily had no spoken language",
+      "Its reconstruction relies principally on material evidence without usable contemporary written records for that regional context",
+      "It began everywhere in the world in one identical year",
+      "It cannot be investigated through evidence"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s01-h1",
+    "remediationBlockId": "apx-s01-h1",
+    "misconceptionTag": "prehistory-versus-lack-of-intelligence-or-language",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "CONCEPTUAL",
+    "sourceIds": [
+      "A-UPPER",
+      "A-NAGAR",
+      "A-INTRO"
+    ],
+    "explanation": {
+      "correct": "Prehistory is an evidence-based category relative to the context and availability of usable writing.",
+      "perOption": [
+        "Absence of usable writing does not prove absence of spoken language.",
+        "Prehistory is an evidence-based category relative to the context and availability of usable writing.",
+        "The evidence boundary varies between regions and contexts.",
+        "Archaeology provides material evidence precisely for such periods."
+      ],
+      "approach": "Classify by source conditions rather than judging the people.",
+      "misconception": "prehistory versus lack of intelligence or language",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "రాతపూర్వక ఆధారాలు లేవంటే మాట్లాడే భాష లేదని అర్థం కాదు. ఆధారాల స్వభావం ఆధారంగా కాలాన్ని వర్గీకరిస్తాం.",
+      "transferPractice": "Another region has readable contemporary inscriptions. Must its period label equal this site’s label? No: classify each context by its own sources.",
+      "steps": [
+        "Classify by source conditions rather than judging the people.",
+        "Prehistory is an evidence-based category relative to the context and availability of usable writing."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block1 defines prehistory, protohistory and history as evidence categories.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: prehistory versus lack of intelligence or language. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Chronology",
+    "n": 1,
+    "lessonAnchors": [
+      "apx-s01-h1"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 1
+  },
+  {
+    "id": "b1.ap-prehistory.q02",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A pit cuts through an older layer. A metal object lies in the pit fill at the same depth as stone tools outside the pit. What is the safest conclusion?",
+    "options": [
+      "The pit is necessarily older than the layer it cuts",
+      "The object belongs to the pit-fill context; depth alone does not equate its age with the outside layer",
+      "Every object at that depth must have been deposited simultaneously",
+      "Metal and stone cannot occur in the same site"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h2",
+    "remediationBlockId": "apx-s02-h2",
+    "misconceptionTag": "depth-versus-context",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STRATIGRAPHY",
+    "sourceIds": [
+      "A-UPPER",
+      "A-NAGAR"
+    ],
+    "explanation": {
+      "correct": "The cut/fill relationship identifies a later context; matching depth is not matching depositional history.",
+      "perOption": [
+        "A feature cutting a deposit is later than the material it cuts, not earlier.",
+        "The cut/fill relationship identifies a later context; matching depth is not matching depositional history.",
+        "The later pit can introduce younger material deep into older deposits.",
+        "Sites and even assemblages can contain both materials; context controls interpretation."
+      ],
+      "approach": "Identify cut and fill before comparing depth.",
+      "misconception": "depth versus context",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "ఒకే లోతులో ఉన్నా pitలోని వస్తువు, బయట layerలోని వస్తువు ఒకే కాలం కావాల్సిన అవసరం లేదు. ముందుగా context చూడాలి.",
+      "transferPractice": "A wall foundation cuts both deposits. Is that cutting event earlier? No: the cutting event is later than the cut deposits.",
+      "steps": [
+        "Identify cut and fill before comparing depth.",
+        "The cut/fill relationship identifies a later context; matching depth is not matching depositional history."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block2 illustrates a later pit and the weakness of depth-only dating.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: depth versus context. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Evidence",
+    "n": 2,
+    "lessonAnchors": [
+      "apx-s02-h2"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 2
+  },
+  {
+    "id": "b1.ap-prehistory.q03",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which sample is suitable in principle for radiocarbon dating, subject to preservation and context checks?",
+    "options": [
+      "Securely associated charcoal",
+      "The shape of a slab-lined grave",
+      "A bare copper blade as metal",
+      "A clean unmodified stone flake with no organic residue"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h5",
+    "remediationBlockId": "apx-s02-h5",
+    "misconceptionTag": "sample-suitability-versus-object-proximity",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "METHOD_SELECTION",
+    "sourceIds": [
+      "A-C14",
+      "A-METHOD"
+    ],
+    "explanation": {
+      "correct": "Charcoal was once living plant material and can be a suitable organic radiocarbon sample.",
+      "perOption": [
+        "Charcoal was once living plant material and can be a suitable organic radiocarbon sample.",
+        "A structure’s shape is not an organic sample; other contextual evidence is required.",
+        "Metal itself is not a once-living carbon sample.",
+        "Bare stone does not directly record an organic carbon-14 age for manufacture."
+      ],
+      "approach": "Ask whether the sampled material was once living, then test association.",
+      "misconception": "sample suitability versus object proximity",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Charcoal సేంద్రీయ పదార్థం. దాని carbon dateని దగ్గరలోని ప్రతి రాయికి నేరుగా వర్తింపజేయకూడదు.",
+      "transferPractice": "A short-lived seed replaces loose charcoal. Does its date directly date a neighbouring stone? No; association still needs argument.",
+      "steps": [
+        "Ask whether the sampled material was once living, then test association.",
+        "Charcoal was once living plant material and can be a suitable organic radiocarbon sample."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block3 separates organic samples from bare stone, metal and structural form.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: sample suitability versus object proximity. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Evidence",
+    "n": 3,
+    "lessonAnchors": [
+      "apx-s02-h5"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 2
+  },
+  {
+    "id": "b1.ap-prehistory.q04",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A piece has been detached from a stone core; no elongation or retouched working edge is specified. Which general manufacturing term names the detached piece?",
+    "options": [
+      "A scraper specifically",
+      "A blade specifically",
+      "A flake",
+      "A core"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s04-h2",
+    "remediationBlockId": "apx-s04-h2",
+    "misconceptionTag": "core-versus-detached-piece",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TOOL_TERMINOLOGY",
+    "sourceIds": [
+      "A-UPPER"
+    ],
+    "explanation": {
+      "correct": "A flake is the general detached piece; it may later be selected or retouched.",
+      "perOption": [
+        "A scraper requires the relevant worked edge/form; no such modification is specified.",
+        "A blade is an elongated flake; that additional form has not been specified.",
+        "A flake is the general detached piece; it may later be selected or retouched.",
+        "The core is the stone from which pieces are detached, not the detached piece itself."
+      ],
+      "approach": "Use the broad manufacturing relation before inferring a more specific tool type.",
+      "misconception": "core versus detached piece",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Core నుంచి వేరుచేసిన భాగమే flake. తయారీ సమయంలో మిగిలిన coreతో దానిని కలపకండి.",
+      "transferPractice": "A detached flake is retouched into a scraper. Does retouch make it the original parent core? No.",
+      "steps": [
+        "Use the broad manufacturing relation before inferring a more specific tool type.",
+        "A flake is the general detached piece; it may later be selected or retouched."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block4 defines core, flake, blade and scraper.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: core versus detached piece. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Tools",
+    "n": 4,
+    "lessonAnchors": [
+      "apx-s04-h2"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 4
+  },
+  {
+    "id": "b1.ap-prehistory.q05",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A rectangular underground chamber is lined with stone slabs. What term best identifies that component?",
+    "options": [
+      "Microlith",
+      "Dolmen standing entirely above ground",
+      "Cist",
+      "Clay sarcophagus by itself"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h1",
+    "remediationBlockId": "apx-s12-h1",
+    "misconceptionTag": "burial-chamber-versus-container",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DIAGRAM_INTERPRETATION",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "A slab-lined underground box-like chamber fits the cist definition.",
+      "perOption": [
+        "A microlith is a small stone-tool component, not a burial chamber.",
+        "An above-ground dolmen has a different relation to the ground line.",
+        "A slab-lined underground box-like chamber fits the cist definition.",
+        "A sarcophagus is a coffin-like container and is not synonymous with the chamber’s stone lining."
+      ],
+      "approach": "Separate position relative to ground from container and tool categories.",
+      "misconception": "burial chamber versus container",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Cistలో రాతి పలకలతో చేసిన chamber ముఖ్యం. పైకి కనిపించే circle దాని లోపలి నిర్మాణాన్ని ఒక్కటే నిర్ధారించదు.",
+      "transferPractice": "An above-ground capstone chamber appears instead. Reassess dolmen rather than copying the cist identification.",
+      "steps": [
+        "Separate position relative to ground from container and tool categories.",
+        "A slab-lined underground box-like chamber fits the cist definition."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block8 provides the labelled comparison and definitions.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: burial chamber versus container. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Megaliths",
+    "n": 5,
+    "lessonAnchors": [
+      "apx-s12-h1"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 12
+  },
+  {
+    "id": "b1.ap-prehistory.q06",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A terracotta coffin-like container is found inside a slab-lined chamber. Which description is coherent?",
+    "options": [
+      "A cist must stand entirely above ground and therefore cannot contain a vessel",
+      "A sarcophagus container can be placed within a cist chamber",
+      "Finding an earthenware coffin excludes any surrounding stone-built chamber",
+      "The terms are interchangeable names for one construction component"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h6",
+    "remediationBlockId": "apx-s12-h6",
+    "misconceptionTag": "container-versus-enclosing-structure",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "COMPONENT_COMPARISON",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "Container and chamber are different components and can occur together.",
+      "perOption": [
+        "An underground slab-built chamber is compatible with the cist definition.",
+        "A container and a chamber can coexist in one burial arrangement.",
+        "The material of a container does not exclude a surrounding chamber.",
+        "Sarcophagus names a coffin-like container; cist names a stone-lined chamber."
+      ],
+      "approach": "Use two classification axes rather than forcing one label to replace the other.",
+      "misconception": "container versus enclosing structure",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Sarcophagus ఒక container; cist ఒక chamber. Containerని chamberలో ఉంచవచ్చు కాబట్టి రెండూ కలిసి ఉండవచ్చు.",
+      "transferPractice": "An urn lies inside a stone chamber. Identify both vessel and chamber; they are not mutually exclusive.",
+      "steps": [
+        "Use two classification axes rather than forcing one label to replace the other.",
+        "Container and chamber are different components and can occur together."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Blocks8 and11 explicitly explain combined components.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: container versus enclosing structure. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Megaliths",
+    "n": 6,
+    "lessonAnchors": [
+      "apx-s12-h6"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 12
+  },
+  {
+    "id": "b1.ap-prehistory.q07",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which would most strengthen an interpretation of repeated human activity in a cave?",
+    "options": [
+      "The fact that a cave is naturally dark",
+      "A patterned hearth context with modified tools and associated burnt material",
+      "A modern visitor calling it ancient",
+      "One animal bone with no contextual record"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h2",
+    "remediationBlockId": "apx-s05-h3",
+    "misconceptionTag": "natural-cave-evidence-versus-human-activity",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "EVIDENCE_EVALUATION",
+    "sourceIds": [
+      "A-UPPER"
+    ],
+    "explanation": {
+      "correct": "Several contextual traces of activity strengthen a human-use argument more than an isolated ambiguous object.",
+      "perOption": [
+        "Darkness is a cave condition, not proof of human occupation.",
+        "Several contextual traces of activity strengthen a human-use argument more than an isolated ambiguous object.",
+        "A label does not replace archaeological observations.",
+        "Bones can accumulate through natural or animal processes; context is missing."
+      ],
+      "approach": "Combine independent contextual indicators and consider alternatives.",
+      "misconception": "natural cave evidence versus human activity",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "ఒక్క bone కంటే hearth, మానవ మార్పులున్న tools, సరైన association కలిస్తే inference బలపడుతుంది.",
+      "transferPractice": "If bones show only carnivore damage with no secure human modification, the inference of tool-making is weaker.",
+      "steps": [
+        "Combine independent contextual indicators and consider alternatives.",
+        "Several contextual traces of activity strengthen a human-use argument more than an isolated ambiguous object."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block5 teaches hearths, modification, fauna and alternative accumulation processes.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: natural cave evidence versus human activity. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Mixed",
+    "n": 7,
+    "lessonAnchors": [
+      "apx-s02-h2",
+      "apx-s05-h3"
+    ],
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "b1.ap-prehistory.q08",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Why is it mistaken to study Nagarjunakonda only as a Buddhist site?",
+    "options": [
+      "A valley cannot contain more than one occupation phase",
+      "Every Buddhist object must itself be Palaeolithic",
+      "The valley and excavations also preserve prehistoric evidence from several cultural periods",
+      "Prehistoric people necessarily wrote the later Buddhist inscriptions"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s10-h2",
+    "remediationBlockId": "apx-s10-h3",
+    "misconceptionTag": "famous-later-period-versus-complete-site-biography",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "REGIONAL_SOURCE",
+    "sourceIds": [
+      "A-NAGAR",
+      "A-MUSEUM"
+    ],
+    "explanation": {
+      "correct": "Its later Buddhist fame does not erase documented StoneAge, Neolithic and megalithic evidence.",
+      "perOption": [
+        "Multiple occupations and phases are possible and documented in the wider locality.",
+        "Different periods require contextual separation; Buddhist objects do not become Palaeolithic.",
+        "Its later Buddhist fame does not erase documented StoneAge, Neolithic and megalithic evidence.",
+        "Later readable texts are not automatically prehistoric contemporary records."
+      ],
+      "approach": "Distinguish a site’s popular association from the full regional evidence sequence.",
+      "misconception": "famous later period versus complete site biography",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Nagarjunakondaలో ప్రసిద్ధ బౌద్ధ అవశేషాలతో పాటు పాత prehistoric evidence కూడా ఉంది.",
+      "transferPractice": "If one trench contains only historic material, does it erase earlier evidence elsewhere in the valley? No.",
+      "steps": [
+        "Distinguish a site’s popular association from the full regional evidence sequence.",
+        "Its later Buddhist fame does not erase documented StoneAge, Neolithic and megalithic evidence."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block6 explains the valley sequence and the museum’s varied periods.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: famous later period versus complete site biography. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Sites",
+    "n": 8,
+    "lessonAnchors": [
+      "apx-s10-h2",
+      "apx-s10-h3"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 10
+  },
+  {
+    "id": "b1.ap-prehistory.q09",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A secure assemblage contains both stone tools and copper objects. Which statement is justified?",
+    "options": [
+      "Metal use and stone-tool use could coexist",
+      "The assemblage is impossible because copper instantly ended stone use",
+      "Every stone object is necessarily older than every copper object regardless of context",
+      "The assemblage proves one named language"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s08-h1",
+    "remediationBlockId": "apx-s08-h1",
+    "misconceptionTag": "metal-use-versus-immediate-technological-replacement",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "TECHNOLOGICAL_TRANSITION",
+    "sourceIds": [
+      "A-NEOLITHIC"
+    ],
+    "explanation": {
+      "correct": "Chalcolithic contexts demonstrate that stone and copper technologies can be used together.",
+      "perOption": [
+        "Chalcolithic contexts demonstrate that stone and copper technologies can be used together.",
+        "Technological change is not an instant universal replacement.",
+        "Context and persistence prevent material alone from fixing relative age in every case.",
+        "Material categories do not identify a named language."
+      ],
+      "approach": "Reject an automatic replacement model; examine actual association.",
+      "misconception": "metal use versus immediate technological replacement",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "ఒకే secure contextలో stone, copper ఉంటే coexistence గురించి చెప్పవచ్చు. అన్ని stone tools మాయమయ్యాయని కాదు.",
+      "transferPractice": "If copper comes from a later intrusive pit, same-depth stone does not prove secure coexistence.",
+      "steps": [
+        "Reject an automatic replacement model; examine actual association.",
+        "Chalcolithic contexts demonstrate that stone and copper technologies can be used together."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block7 defines chalcolithic and overlapping practices.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: metal use versus immediate technological replacement. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Mixed",
+    "n": 9,
+    "lessonAnchors": [
+      "apx-s08-h1"
+    ],
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "b1.ap-prehistory.q10",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "For a question explicitly asking Belum’s current district, which answer follows the issuer source checked25October2026 in this pilot?",
+    "options": [
+      "Chittoor, transferring a southern Andhra research-region label to Belum",
+      "Kurnool, treating every older district label as permanently current",
+      "Nandyal, using the current district issuer location page",
+      "Guntur, transferring a Nagarjunakonda report heading to Belum"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s09-h5",
+    "remediationBlockId": "apx-s09-h6",
+    "misconceptionTag": "dated-administrative-label-versus-timeless-location",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "DATED_LOCATION",
+    "sourceIds": [
+      "A-BELUM",
+      "A-NAGAR"
+    ],
+    "explanation": {
+      "correct": "The current Nandyal district page locates Belum in its district; the claim is dated.",
+      "perOption": [
+        "A regional label associated with other southern sites does not identify Belum’s current district.",
+        "Older Kurnool wording can be historically correct but is not automatically the current administrative answer.",
+        "The current Nandyal district page locates Belum in its district; the claim is dated.",
+        "The1959Nagarjunakonda heading concerns another site and another historical district context."
+      ],
+      "approach": "Identify the site, requested date and authority separately.",
+      "misconception": "dated administrative label versus timeless location",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Belumకి current district Nandyal. పాత Kurnool ప్రాంతపు పేరు కనిపిస్తే దాన్ని source dateతో చదవాలి.",
+      "transferPractice": "If an older book calls Belum Kurnool, preserve its dated regional label and add the current Nandyal identification.",
+      "steps": [
+        "Identify the site, requested date and authority separately.",
+        "The current Nandyal district page locates Belum in its district; the claim is dated."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Blocks6 and9 distinguish historical regional labels from the current Belum source.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: dated administrative label versus timeless location. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Sites",
+    "n": 10,
+    "lessonAnchors": [
+      "apx-s09-h5",
+      "apx-s09-h6"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 9
+  },
+  {
+    "id": "b1.ap-prehistory.q11",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A single polished stone axe is recovered from a disturbed surface. What should NOT be concluded from that object alone?",
+    "options": [
+      "It is a modified stone object whose manufacture can be studied",
+      "Its surface context limits secure association with a dated occupation",
+      "Other evidence is needed to reconstruct subsistence",
+      "Its makers certainly grew every crop and occupied a permanent village at that exact spot"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s07-h1",
+    "remediationBlockId": "apx-s07-h2",
+    "misconceptionTag": "one-artefact-versus-entire-livelihood",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "LIMIT_OF_INFERENCE",
+    "sourceIds": [
+      "A-UPPER",
+      "A-NEOLITHIC"
+    ],
+    "explanation": {
+      "correct": "A single disturbed object cannot prove the complete subsistence system or permanent settlement at the findspot.",
+      "perOption": [
+        "The object’s manufacture can be described without making the larger social claim.",
+        "Disturbance and surface context are real limits on association.",
+        "Plant/animal remains and structures can strengthen a subsistence reconstruction.",
+        "A single disturbed object cannot prove the complete subsistence system or permanent settlement at the findspot."
+      ],
+      "approach": "Mark NOT; choose the overclaim rather than rejecting legitimate observations.",
+      "misconception": "one artefact versus entire livelihood",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "ఒక్క polished axeతో అన్ని పంటలు, పూర్తి గ్రామ ఆర్థిక వ్యవస్థ నిరూపితం కావు. Plant, animal, settlement evidence కావాలి.",
+      "transferPractice": "If crop seeds, storage and field evidence are added, cultivation becomes better supported; one axe alone was insufficient.",
+      "steps": [
+        "Mark NOT; choose the overclaim rather than rejecting legitimate observations.",
+        "A single disturbed object cannot prove the complete subsistence system or permanent settlement at the findspot."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Blocks2 and4 distinguish object identification from contextual/social inference.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: one artefact versus entire livelihood. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Tools",
+    "n": 11,
+    "lessonAnchors": [
+      "apx-s07-h1",
+      "apx-s07-h2"
+    ],
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "b1.ap-prehistory.q12",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which pairing is most suitable as a starting investigation?",
+    "options": [
+      "Thermoluminescence—firing history of suitable ceramic material",
+      "Stratigraphy—no attention to disturbance required",
+      "Radiocarbon—direct manufacture date of bare stone",
+      "Typology—an exact calendar year guaranteed by shape alone"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h6",
+    "remediationBlockId": "apx-s02-h6",
+    "misconceptionTag": "method-versus-dated-event",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "METHOD_COMPARISON",
+    "sourceIds": [
+      "A-C14",
+      "A-METHOD"
+    ],
+    "explanation": {
+      "correct": "Suitable heated ceramic material can be investigated through thermoluminescence under method assumptions.",
+      "perOption": [
+        "Suitable heated ceramic material can be investigated through thermoluminescence under method assumptions.",
+        "Cuts and disturbance are central to reading stratigraphy properly.",
+        "Radiocarbon requires suitable organic material and does not directly date shaping bare stone.",
+        "Typology aids comparison but does not guarantee an exact year."
+      ],
+      "approach": "Identify what event the method can address and what assumptions remain.",
+      "misconception": "method versus dated event",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Fired ceramicకి suitable conditionsలో TL ఉపయోగపడుతుంది. Heating eventని పరీక్షిస్తాం.",
+      "transferPractice": "If grains were last exposed to light instead of fired, consider OSL with suitability checks.",
+      "steps": [
+        "Identify what event the method can address and what assumptions remain.",
+        "Suitable heated ceramic material can be investigated through thermoluminescence under method assumptions."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block3’s method table explains suitability and limits.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: method versus dated event. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Evidence",
+    "n": 12,
+    "lessonAnchors": [
+      "apx-s02-h6"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 2
+  },
+  {
+    "id": "b1.ap-prehistory.q13",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Only a circle of surface boulders is visible. Which further conclusion requires excavation or other contextual evidence?",
+    "options": [
+      "The stones form a visible surface arrangement",
+      "The site may merit careful archaeological investigation",
+      "Whether a cist or an unlined pit lies beneath it",
+      "The arrangement can be recorded and mapped"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h4",
+    "remediationBlockId": "apx-s12-h4",
+    "misconceptionTag": "marker-versus-subterranean-structure",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "MONUMENT_INFERENCE",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "A surface marker does not identify the underlying chamber by itself.",
+      "perOption": [
+        "The visible arrangement is directly observable.",
+        "Investigation is a proportionate response to an observed feature.",
+        "A surface marker does not identify the underlying chamber by itself.",
+        "Recording and mapping do not require guessing what lies below."
+      ],
+      "approach": "Separate visible surface form from unobserved underground architecture.",
+      "misconception": "marker versus subterranean structure",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Stone circle surface marker మాత్రమే కావచ్చు. దాని కింద ఏముందో excavation లేకుండా ఖచ్చితంగా చెప్పలేం.",
+      "transferPractice": "If a cairn covers a cist, record both surface heap and underlying chamber.",
+      "steps": [
+        "Separate visible surface form from unobserved underground architecture.",
+        "A surface marker does not identify the underlying chamber by itself."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block8 explicitly separates a stone circle from a cist/pit beneath.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: marker versus subterranean structure. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Megaliths",
+    "n": 13,
+    "lessonAnchors": [
+      "apx-s12-h4"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 12
+  },
+  {
+    "id": "b1.ap-prehistory.q14",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "For linking a tool to a dated occupation, which find generally gives the stronger starting association?",
+    "options": [
+      "An isolated surface find mixed by ploughing",
+      "A tool sold without findspot or context",
+      "A similar-looking stone in a recent photograph",
+      "A tool from a documented undisturbed layer with associated dated material"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h5",
+    "remediationBlockId": "apx-s02-h7",
+    "misconceptionTag": "surface-discovery-versus-excavated-association",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "SOURCE_STRENGTH",
+    "sourceIds": [
+      "A-NAGAR",
+      "A-METHOD"
+    ],
+    "explanation": {
+      "correct": "Recorded stratigraphy and association give a stronger contextual basis, though dating assumptions still require checking.",
+      "perOption": [
+        "Ploughing can mix periods; the original layer is uncertain.",
+        "A sale without provenance removes the contextual link needed for the claim.",
+        "Resemblance in an image does not establish depositional association.",
+        "Recorded stratigraphy and association give a stronger contextual basis, though dating assumptions still require checking."
+      ],
+      "approach": "Choose recorded context rather than visual similarity or apparent age.",
+      "misconception": "surface discovery versus excavated association",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Date నమ్మదగినదైనా ఏ eventని date చేసిందో చూడాలి. Association లేకుంటే neighbouring objectకి age బదిలీ చేయకండి.",
+      "transferPractice": "If charcoal lies in an intrusive pit, it dates that sample/event, not automatically the older occupation.",
+      "steps": [
+        "Choose recorded context rather than visual similarity or apparent age.",
+        "Recorded stratigraphy and association give a stronger contextual basis, though dating assumptions still require checking."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block2 explains why context controls the strength of association.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: surface discovery versus excavated association. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Evidence",
+    "n": 14,
+    "lessonAnchors": [
+      "apx-s02-h5",
+      "apx-s02-h7"
+    ],
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "b1.ap-prehistory.q15",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Which research note uses the regional associations taught here cautiously?",
+    "options": [
+      "Kumati’s anthropomorphic form securely names the person commemorated",
+      "Every Andhra burial is a sarcophagus because one example exists",
+      "A regional association removes the need to distinguish cists from urns",
+      "Sankhavaram is a reported sarcophagus example in the historical Kadapa/Cuddapah region; it does not make all local burials sarcophagi"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h6",
+    "remediationBlockId": "apx-s12-h6",
+    "misconceptionTag": "regional-example-versus-exclusivity",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "FORM_REGION",
+    "sourceIds": [
+      "A-REGIONS",
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "A sourced example is retained while avoiding a universal district-wide or state-wide inference.",
+      "perOption": [
+        "A human-like marker does not provide a securely named identity.",
+        "A single example cannot establish the architecture of every burial.",
+        "Location and structural classification are separate questions.",
+        "A sourced example is retained while avoiding a universal district-wide or state-wide inference."
+      ],
+      "approach": "Check both the positive example and the limit on generalisation.",
+      "misconception": "regional example versus exclusivity",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Sankavaram ఒక documented example. దాన్ని మొత్తం Kadapa జిల్లాలోని ప్రతి burialకి ruleగా మార్చకండి.",
+      "transferPractice": "If an example occurs in another district, the first example remains valid but never established exclusivity.",
+      "steps": [
+        "Check both the positive example and the limit on generalisation.",
+        "A sourced example is retained while avoiding a universal district-wide or state-wide inference."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block8 gives qualified regional associations and defines the forms.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: regional example versus exclusivity. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Megaliths",
+    "n": 15,
+    "lessonAnchors": [
+      "apx-s12-h6"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 12
+  },
+  {
+    "id": "b1.ap-prehistory.q16",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A Neolithic community cultivates plants and also gathers wild food. Is the combination necessarily contradictory?",
+    "options": [
+      "No; food-producing and foraging activities can coexist",
+      "Yes; pottery proves the community never hunted",
+      "Yes; the first cultivated plant ends all gathering everywhere",
+      "No; therefore every such community had an identical diet"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s07-h1",
+    "remediationBlockId": "apx-s07-h1",
+    "misconceptionTag": "mixed-livelihoods-versus-rigid-stage-models",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "LIVELIHOOD_REASONING",
+    "sourceIds": [
+      "A-NEOLITHIC"
+    ],
+    "explanation": {
+      "correct": "Subsistence activities can coexist and vary by ecology and context.",
+      "perOption": [
+        "Subsistence activities can coexist and vary by ecology and context.",
+        "Pottery alone cannot establish the absence of hunting or a complete diet.",
+        "The lesson rejects an instant replacement model for livelihoods.",
+        "Coexistence does not imply uniform proportions or identical diets across sites."
+      ],
+      "approach": "Avoid treating a period label as a rule that forbids all older activities.",
+      "misconception": "mixed livelihoods versus rigid stage models",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "వ్యవసాయం వచ్చిన తర్వాత కూడా వేట, సేకరణ కొనసాగవచ్చు. జీవన పద్ధతులన్నీ ఒకేసారి మారవు.",
+      "transferPractice": "If foraging tools occur with crops, investigate mixed subsistence rather than declaring either impossible.",
+      "steps": [
+        "Avoid treating a period label as a rule that forbids all older activities.",
+        "Subsistence activities can coexist and vary by ecology and context."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block7 explains foraging, herding, cultivation and regional variation.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: mixed livelihoods versus rigid stage models. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Chronology",
+    "n": 16,
+    "lessonAnchors": [
+      "apx-s07-h1"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 7
+  },
+  {
+    "id": "b1.ap-prehistory.q17",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A valley contains sites from the Palaeolithic through historic periods. Which extra claim does NOT automatically follow?",
+    "options": [
+      "Specific stratigraphic relationships still need their own records",
+      "The wider valley can preserve evidence from several periods",
+      "Different excavated locations may contribute to a regional sequence",
+      "Every trench contains one uninterrupted, continuously superimposed sequence of all those periods"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s10-h1",
+    "remediationBlockId": "apx-s10-h2",
+    "misconceptionTag": "regional-cultural-sequence-versus-one-continuous-trench",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "SCALE_OF_SEQUENCE",
+    "sourceIds": [
+      "A-NAGAR",
+      "A-MUSEUM"
+    ],
+    "explanation": {
+      "correct": "A regional sequence can combine separate locations; continuity at every trench is a different and unsupported claim.",
+      "perOption": [
+        "Contextual records remain necessary even when the wider sequence is known.",
+        "A wider regional sequence is compatible with the stated evidence.",
+        "Different locations can legitimately contribute different parts of the regional history.",
+        "A regional sequence can combine separate locations; continuity at every trench is a different and unsupported claim."
+      ],
+      "approach": "Distinguish the scale of a valley synthesis from one trench’s deposits.",
+      "misconception": "regional cultural sequence versus one continuous trench",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Valleyలో అనేక periods ఉన్నాయంటే ప్రతి trenchలో అవన్నీ వరుసగా ఉన్నాయని కాదు.",
+      "transferPractice": "If a sealed section does show continuous layers, argue continuity for that section, not every regional trench.",
+      "steps": [
+        "Distinguish the scale of a valley synthesis from one trench’s deposits.",
+        "A regional sequence can combine separate locations; continuity at every trench is a different and unsupported claim."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block6 contrasts regional/valley and trench sequences.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: regional cultural sequence versus one continuous trench. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Sites",
+    "n": 17,
+    "lessonAnchors": [
+      "apx-s10-h1",
+      "apx-s10-h2"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 10
+  },
+  {
+    "id": "b1.ap-prehistory.q18",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A source has signs that exist but cannot yet be read securely. Which term can describe that kind of uneven textual access in this lesson’s comparison?",
+    "options": [
+      "Protohistoric",
+      "A guarantee that no writing exists",
+      "A synonym for the current administrative district",
+      "A proof that all material evidence is useless"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s01-h1",
+    "remediationBlockId": "apx-s01-h1",
+    "misconceptionTag": "undeciphered-text-versus-absent-material-evidence",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "SOURCE_CATEGORY",
+    "sourceIds": [
+      "A-UPPER",
+      "A-NAGAR",
+      "A-INTRO"
+    ],
+    "explanation": {
+      "correct": "Protohistory is used for such uneven textual access; Harappan writing is the comparison.",
+      "perOption": [
+        "Protohistory is used for such uneven textual access; Harappan writing is the comparison.",
+        "Undeciphered signs and absence of signs are not the same.",
+        "The evidence category does not name an administrative unit.",
+        "Material evidence remains valuable whether writing is readable or not."
+      ],
+      "approach": "Separate the condition of the written evidence from chronology or modern administration.",
+      "misconception": "undeciphered text versus absent material evidence",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Script ఉన్నా చదవలేకపోతే usable written evidence పరిమితమే. Protohistory ఒక source-related category.",
+      "transferPractice": "If a script becomes securely readable, classification may change; the people do not become more intelligent.",
+      "steps": [
+        "Separate the condition of the written evidence from chronology or modern administration.",
+        "Protohistory is used for such uneven textual access; Harappan writing is the comparison."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block1 defines the evidence categories and the Harappan comparison.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: undeciphered text versus absent material evidence. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Chronology",
+    "n": 18,
+    "lessonAnchors": [
+      "apx-s01-h1"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 1
+  },
+  {
+    "id": "b1.ap-prehistory.q19",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "Consider:I.A later literary story may be useful evidence for its own historical context. II.It automatically gives a contemporary eyewitness account of every prehistoric practice it mentions. Which is correct?",
+    "options": [
+      "I may be valid; II is not automatically justified",
+      "Both are automatically justified",
+      "II alone is justified",
+      "Neither source context nor archaeology is relevant"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s01-h3",
+    "remediationBlockId": "apx-s01-h3",
+    "misconceptionTag": "later-narrative-versus-contemporary-evidence",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "STATEMENT_BASED",
+    "sourceIds": [
+      "A-UPPER",
+      "A-NAGAR",
+      "A-INTRO"
+    ],
+    "explanation": {
+      "correct": "Sources can inform their own contexts, while a later narrative requires critical testing before claims about much earlier practices.",
+      "perOption": [
+        "Sources can inform their own contexts, while a later narrative requires critical testing before claims about much earlier practices.",
+        "II ignores date, genre and the absence of direct contemporary observation.",
+        "I is a reasonable limited statement; II is the unsupported leap.",
+        "Context is central to evaluating both literary and material evidence."
+      ],
+      "approach": "Test source date, genre and relationship to the event, not merely its subject matter.",
+      "misconception": "later narrative versus contemporary evidence",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "తర్వాత రాసిన గ్రంథం పూర్వకాలానికి ప్రత్యక్ష సాక్షి కాదు. తేదీ, provenance, independent evidence చూడాలి.",
+      "transferPractice": "If independent excavation confirms a literary claim, confidence increases through corroboration rather than fame.",
+      "steps": [
+        "Test source date, genre and relationship to the event, not merely its subject matter.",
+        "Sources can inform their own contexts, while a later narrative requires critical testing before claims about much earlier practices."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Block10 distinguishes reports, museum synthesis and later literary evidence.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: later narrative versus contemporary evidence. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Mixed",
+    "n": 19,
+    "lessonAnchors": [
+      "apx-s01-h3"
+    ],
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "b1.ap-prehistory.q20",
+    "version": 2,
+    "status": "PUBLISHED",
+    "stem": "A hypothetical excavation yields an urn inside a cist, a later pit cutting the layer, and charcoal from that pit. Which conclusion is best?",
+    "options": [
+      "The pit charcoal directly dates the geological age of every stone slab",
+      "The urn/cist are distinct components; the pit charcoal does not automatically date the earlier burial",
+      "The urn cannot be inside a cist because the names are mutually exclusive",
+      "The charcoal proves the burial belonged to one named ethnicity"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L5",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h2",
+    "remediationBlockId": "apx-s12-h5",
+    "misconceptionTag": "combined-structure-context-dating-overclaim",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "INTEGRATED_TRANSFER",
+    "sourceIds": [
+      "A-TYPES",
+      "A-C14",
+      "A-NAGAR"
+    ],
+    "explanation": {
+      "correct": "Structural components can coexist, and a later cut creates a separate dating context from the earlier burial.",
+      "perOption": [
+        "Carbon-14 concerns suitable organic material, not the geological age of the slabs.",
+        "Structural components can coexist, and a later cut creates a separate dating context from the earlier burial.",
+        "The lesson explicitly permits an urn/container within a chamber.",
+        "Neither charcoal nor structural form identifies a named ethnicity."
+      ],
+      "approach": "Combine component classification with stratigraphic and sample-association checks, keeping each inference bounded.",
+      "misconception": "combined structure/context/dating overclaim",
+      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "telugu": "Urn, chamber, later pit వేర్వేరు components. Later pit charcoal dateని burial మొత్తానికి బదిలీ చేయకండి.",
+      "transferPractice": "If charcoal comes from original sealed burial fill, association is stronger, though sample/event limits remain.",
+      "steps": [
+        "Combine component classification with stratigraphic and sample-association checks, keeping each inference bounded.",
+        "Structural components can coexist, and a later cut creates a separate dating context from the earlier burial."
+      ]
+    },
+    "traceability": {
+      "factsTaught": "Blocks2–3 and8 teach the separate distinctions; block11 integrates them.",
+      "wrongOptionElimination": "The linked lesson block and its earlier prerequisites distinguish: combined structure/context/dating overclaim. Compare each option with the taught rule; individual reasons are below."
+    },
+    "family": "Mixed",
+    "n": 20,
+    "lessonAnchors": [
+      "apx-s02-h2",
+      "apx-s02-h5",
+      "apx-s12-h5"
+    ],
+    "pool": "mandatory",
+    "assessmentPlacement": 12
+  },
+  {
+    "id": "apx.prehistory.q21",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 21,
+    "family": "Chronology",
+    "stem": "A regional survey reports occupation A around 2500 BCE and occupation B around 1500 BCE. Which reading is justified?",
+    "options": [
+      "Both dates are precise statewide boundaries",
+      "A is earlier; these approximate local dates do not establish one statewide transition year",
+      "The dates establish that the two occupations were simultaneous",
+      "B is earlier because1500 is a smaller number"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s03-h2",
+    "remediationBlockId": "apx-s03-h3",
+    "lessonAnchors": [
+      "apx-s03-h2",
+      "apx-s03-h3"
+    ],
+    "misconceptionTag": "Numerical order and archaeological scope are separate checks.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MUSEUM",
+      "A-CHRONO"
+    ],
+    "explanation": {
+      "correct": "The order and scope both match the reported evidence.",
+      "perOption": [
+        "Local approximate dates do not define all Andhra communities.",
+        "The order and scope both match the reported evidence.",
+        "The stated approximate dates differ by about a millennium.",
+        "Smaller BCE numbers are later, not earlier."
+      ],
+      "approach": "BCE years count down toward the Common Era:2500 BCE precedes1500 BCE.",
+      "steps": [
+        "BCE years count down toward the Common Era:2500 BCE precedes1500 BCE.",
+        "The statements concern regional occupations and use approximate dates.",
+        "Neither exact statewide boundaries nor simultaneity follows."
+      ],
+      "misconception": "Numerical order and archaeological scope are separate checks.",
+      "telugu": "BCEలో పెద్ద సంఖ్య ముందు కాలాన్ని సూచిస్తుంది. కానీ రెండు స్థానాల datesతో రాష్ట్రం అంతా ఒకే సంవత్సరంలో మారిపోయిందని చెప్పలేం. Order సరిగా చదివిన తర్వాత scope కూడా చూడాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If one phase is around 1000 BCE and another around 500 BCE, which is earlier? Check:1000 BCE."
+    },
+    "traceability": {
+      "factsTaught": "Section 3: Chronology of Prehistoric Andhra",
+      "wrongOptionElimination": "Numerical order and archaeological scope are separate checks."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 3
+  },
+  {
+    "id": "apx.prehistory.q22",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 22,
+    "family": "Chronology",
+    "stem": "The ASI museum account places Neolithic rural life at Nagarjunakonda around the third millennium BCE and a later iron-using megalithic phase around 1500 BCE. What should a student retain?",
+    "options": [
+      "Neolithic occupation must be later than the cited megalithic phase",
+      "A source-specific approximate sequence, not the exact beginning of every Andhra megalith",
+      "Nagarjunakonda had only Buddhist occupation",
+      "All megaliths everywhere began in 1500 BCE"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s03-h3",
+    "remediationBlockId": "apx-s10-h3",
+    "lessonAnchors": [
+      "apx-s03-h3",
+      "apx-s10-h3"
+    ],
+    "misconceptionTag": "An institutional summary is not an exact date for every trench.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MUSEUM"
+    ],
+    "explanation": {
+      "correct": "This preserves the museum chronology and its limits.",
+      "perOption": [
+        "Third-millennium BCE is earlier than1500 BCE.",
+        "This preserves the museum chronology and its limits.",
+        "The museum explicitly includes prehistoric phases.",
+        "The claim expands a local account into an unsupported universal."
+      ],
+      "approach": "The museum describes several periods in the locality/valley.",
+      "steps": [
+        "The museum describes several periods in the locality/valley.",
+        "The stated order is Neolithic before the cited megalithic phase.",
+        "The source gives approximate dates; its1500 BCE anchor is not a universal clock."
+      ],
+      "misconception": "An institutional summary is not an exact date for every trench.",
+      "telugu": "Museum ఇచ్చిన datesను ఆ ప్రాంతపు summaryగా గుర్తుంచుకోండి. “Around1500 BCE”ని అన్ని megaliths మొదలైన ఖచ్చిత సంవత్సరంగా మార్చకండి. Nagarjunakondaలో prehistory, later Buddhism వేరు phases.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "A museum lists several periods across a valley. Must every trench contain all of them? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 3: Chronology of Prehistoric Andhra + Section 10: Nagarjunakonda and Other Andhra Sites",
+      "wrongOptionElimination": "An institutional summary is not an exact date for every trench."
+    },
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q23",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 23,
+    "family": "Chronology",
+    "stem": "Published research describes microlithic technology at Jwalapuram 9 from roughly35000 years ago. Which rule must therefore be rejected?",
+    "options": [
+      "Microlithic technology can have a long local history",
+      "Every microlith anywhere is necessarily an exclusively Holocene Mesolithic object",
+      "Tool technology and a period label need contextual comparison",
+      "Regional sequences can overlap standard textbook categories"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s03-h1",
+    "remediationBlockId": "apx-s06-h4",
+    "lessonAnchors": [
+      "apx-s03-h1",
+      "apx-s06-h4"
+    ],
+    "misconceptionTag": "Small size is a technological clue, not a calendar stamp.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-JWAL"
+    ],
+    "explanation": {
+      "correct": "This universal dating shortcut contradicts the reported sequence.",
+      "perOption": [
+        "A long sequence is exactly what the research documents.",
+        "This universal dating shortcut contradicts the reported sequence.",
+        "Contextual comparison remains necessary.",
+        "Regional overlap is consistent with the evidence."
+      ],
+      "approach": "The published Jwalapuram 9 sequence includes Late Pleistocene microlithic material.",
+      "steps": [
+        "The published Jwalapuram 9 sequence includes Late Pleistocene microlithic material.",
+        "A technology occurring that early cannot be restricted universally to the Holocene.",
+        "This does not erase the usefulness of Mesolithic terminology; it limits automatic dating from a tool alone."
+      ],
+      "misconception": "Small size is a technological clue, not a calendar stamp.",
+      "telugu": "Microlith అంటే చిన్న పనిముట్టు. అది కనిపించగానే ఒకే Mesolithic date పెట్టకూడదు. Jwalapuram9లో ఇంకా పాత సందర్భాలూ ఉన్నాయి కాబట్టి layer, dating evidenceతో కలిపి నిర్ణయించాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Can an isolated small blade prove an exact year? Check:no; context and dating are needed."
+    },
+    "traceability": {
+      "factsTaught": "Section 3: Chronology of Prehistoric Andhra + Section 6: Mesolithic Life",
+      "wrongOptionElimination": "Small size is a technological clue, not a calendar stamp."
+    },
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q24",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 24,
+    "family": "Chronology",
+    "stem": "Two reports, published in 2008 and2026, both quote an age as17390 BP. Under the standard archaeological BP convention, what is the reference “present”?",
+    "options": [
+      "2008 for one report and2026 for the other",
+      "The year in which a museum opened",
+      "The year in which the student reads the report",
+      "1950; publication year does not reset the convention"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L1",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s03-h2",
+    "remediationBlockId": "apx-s03-h2",
+    "lessonAnchors": [
+      "apx-s03-h2"
+    ],
+    "misconceptionTag": "Do not confuse reference year, report year and calibrated date.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-METHOD",
+      "A-MCG"
+    ],
+    "explanation": {
+      "correct": "The reference year remains1950 in both reports.",
+      "perOption": [
+        "Report publication does not change the BP baseline.",
+        "A museum opening is not the BP reference.",
+        "Reading date is irrelevant to that convention.",
+        "The reference year remains1950 in both reports."
+      ],
+      "approach": "Conventional BP uses1950 as its reference.",
+      "steps": [
+        "Conventional BP uses1950 as its reference.",
+        "The publication year is a separate bibliographic fact.",
+        "A BP determination still requires its method, uncertainty and calibration context; it is not automatically a precise BCE date."
+      ],
+      "misconception": "Do not confuse reference year, report year and calibrated date.",
+      "telugu": "BPలో present అంటే మనం చదివే సంవత్సరం కాదు; convention ప్రకారం1950. Report కొత్తగా ప్రచురించారని పాత ageకి baseline మారదు. Method, calibration వివరాలు మరోసారి చూడాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Does a2026 reprint automatically recalibrate a laboratory BP age? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 1: What Is Prehistory? + Section 3: Chronology of Prehistoric Andhra",
+      "wrongOptionElimination": "Do not confuse reference year, report year and calibrated date."
+    },
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q25",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 25,
+    "family": "Chronology",
+    "stem": "Consider three proposed tests for a Chalcolithic association: I. Stone and copper in one securely studied deposit support coexistence. II. Copper in a later pit and stone outside it establish the same association merely because their depths match. III. Continued stone-tool use is compatible with copper use. Which are justified?",
+    "options": [
+      "I and II",
+      "I and III",
+      "I, II and III",
+      "II and III"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h2",
+    "remediationBlockId": "apx-s08-h1",
+    "lessonAnchors": [
+      "apx-s02-h2",
+      "apx-s08-h1"
+    ],
+    "misconceptionTag": "Material presence, production and period boundaries are different claims.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-METHOD",
+      "A-METAL"
+    ],
+    "explanation": {
+      "correct": "I uses a secure association and III allows technologies to coexist.",
+      "perOption": [
+        "II mistakes equal depth for one depositional context.",
+        "I uses a secure association and III allows technologies to coexist.",
+        "The intrusive-pit claim in II is the defect.",
+        "II remains unsupported; it cannot replace the valid secure association in I."
+      ],
+      "approach": "Separate association from depth: a cut defines a different context.",
+      "steps": [
+        "Separate association from depth: a cut defines a different context.",
+        "I is supported and II is not.",
+        "Stone does not have to disappear when copper appears, so III is supported."
+      ],
+      "misconception": "A material pairing needs a depositional relationship, not just matching depths.",
+      "telugu": "Stone, copper కలిసున్నాయా అనేటప్పుడు ఒకే contextలో ఉన్నాయా చూడాలి. Later pitలోని copperని బయట stoneతో depth ఆధారంగా కలపకండి. Stone వాడకం కొనసాగవచ్చు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If the copper is securely sealed with the stone instead of lying in the later pit, does coexistence become better supported? Yes; the contextual objection changes."
+    },
+    "traceability": {
+      "factsTaught": "apx-s02 + apx-s08",
+      "wrongOptionElimination": "A material pairing needs a depositional relationship, not just matching depths."
+    },
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q26",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 26,
+    "family": "Tools",
+    "stem": "A large bifacial cutting implement has a broad transverse working edge rather than a pointed tip. Which identification is best supported?",
+    "options": [
+      "Polished axe solely because it is large",
+      "Terracotta sarcophagus",
+      "Cleaver",
+      "Burin made on a blade"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s04-h3",
+    "remediationBlockId": "apx-s04-h3",
+    "lessonAnchors": [
+      "apx-s04-h3"
+    ],
+    "misconceptionTag": "A tool name must match its diagnostic feature, not only its size.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-LOWER"
+    ],
+    "explanation": {
+      "correct": "The described working edge supports a cleaver.",
+      "perOption": [
+        "Grinding/polishing evidence is not supplied.",
+        "A sarcophagus is a burial container, not a bifacial cutting tool.",
+        "The described working edge supports a cleaver.",
+        "A burin has a different chisel-like working edge and manufacture."
+      ],
+      "approach": "Inspect manufacture and working-edge form before assigning a label.",
+      "steps": [
+        "Inspect manufacture and working-edge form before assigning a label.",
+        "A broad transverse cutting edge is a diagnostic cleaver feature.",
+        "Size alone does not establish polishing, and a container is not a lithic tool."
+      ],
+      "misconception": "A tool name must match its diagnostic feature, not only its size.",
+      "telugu": "పెద్ద stone tool అని అన్నింటినీ handaxe అనకండి. ఇక్కడ broad transverse edge ముఖ్యమైన clue. Polished surface ఉందని చెప్పలేదు కాబట్టి polished axe అని కూడా ఊహించకూడదు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "A broad pointed biface lacks a transverse cleaver edge. What should you inspect next? Check:overall form, flaking and context before calling it a handaxe."
+    },
+    "traceability": {
+      "factsTaught": "Section 4: Lower Palaeolithic Cultures",
+      "wrongOptionElimination": "A tool name must match its diagnostic feature, not only its size."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 4
+  },
+  {
+    "id": "apx.prehistory.q27",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 27,
+    "family": "Tools",
+    "stem": "A detached stone piece is elongated, with approximately parallel sides and clear flake-removal features. Which description best preserves both its general and specific identity?",
+    "options": [
+      "A core is always the detached piece",
+      "A blade must be made of iron",
+      "A blade is an elongated kind of flake",
+      "A flake cannot be used after detachment"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s04-h2",
+    "remediationBlockId": "apx-s05-h2",
+    "lessonAnchors": [
+      "apx-s04-h2",
+      "apx-s05-h2"
+    ],
+    "misconceptionTag": "General and specific categories can both apply to one object.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-UPPER"
+    ],
+    "explanation": {
+      "correct": "The broader manufacturing category and the narrower form are compatible.",
+      "perOption": [
+        "The core is the parent piece from which removals are made.",
+        "Stone blades predate metal knives.",
+        "The broader manufacturing category and the narrower form are compatible.",
+        "Selected flakes can be used or retouched."
+      ],
+      "approach": "A flake is removed from a core.",
+      "steps": [
+        "A flake is removed from a core.",
+        "Elongated flake forms are classified as blades under lithic conventions.",
+        "The word blade does not by itself specify metal."
+      ],
+      "misconception": "General and specific categories can both apply to one object.",
+      "telugu": "Blade, flake రెండూ ఒకదానికొకటి విరుద్ధ labels కావు. Blade అనేది elongated flake. పేరు విని metal knifeలా ఊహించకుండా manufacture, shape చూడాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If elongation is not specified, which broader term is safest? Check:flake."
+    },
+    "traceability": {
+      "factsTaught": "Section 4: Lower Palaeolithic Cultures + Section 5: Middle and Upper Palaeolithic",
+      "wrongOptionElimination": "General and specific categories can both apply to one object."
+    },
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q28",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 28,
+    "family": "Tools",
+    "stem": "Several small backed stone pieces remain aligned in grooves of a securely associated handle fragment. What is the strongest functional interpretation?",
+    "options": [
+      "Their small size proves that they were toys",
+      "Small inserts could form part of composite equipment",
+      "They must all be accidental natural chips",
+      "The handle proves cultivation of a particular crop"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s06-h2",
+    "remediationBlockId": "apx-s06-h2",
+    "lessonAnchors": [
+      "apx-s06-h2"
+    ],
+    "misconceptionTag": "Sophistication is not measured by the size of a single stone insert.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MESOLITHIC"
+    ],
+    "explanation": {
+      "correct": "The alignment and worked form support a composite-tool interpretation.",
+      "perOption": [
+        "Small size does not prove a toy function.",
+        "The alignment and worked form support a composite-tool interpretation.",
+        "Repeated worked pieces in a handle are stronger evidence than an isolated natural chip.",
+        "A handle alone does not identify a crop."
+      ],
+      "approach": "Repeated placement in grooves supplies association beyond size alone.",
+      "steps": [
+        "Repeated placement in grooves supplies association beyond size alone.",
+        "Small worked inserts can combine with a handle into a larger implement.",
+        "The exact task still needs wear/residue/context analysis."
+      ],
+      "misconception": "Sophistication is not measured by the size of a single stone insert.",
+      "telugu": "చిన్న ముక్క ఒక్కటిని చూస్తే use చెప్పడం కష్టం. కానీ handle groovesలో వరుసగా ఉంటే composite equipmentకి బలమైన evidence. దానితో ఏ crop కోశారో మాత్రం వెంటనే చెప్పలేం.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Only one tiny flake is found on a disturbed surface. Can a hafting arrangement be reconstructed confidently? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 6: Mesolithic Life",
+      "wrongOptionElimination": "Sophistication is not measured by the size of a single stone insert."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 6
+  },
+  {
+    "id": "apx.prehistory.q29",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 29,
+    "family": "Tools",
+    "stem": "A stone implement is called a “handaxe” because of its flaked form. Which additional claim is NOT justified by that name alone?",
+    "options": [
+      "Its technological features can be studied",
+      "It was necessarily ground and polished in a Neolithic farming village",
+      "Its context may help assess chronology",
+      "Its raw material can be identified"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s04-h3",
+    "remediationBlockId": "apx-s07-h2",
+    "lessonAnchors": [
+      "apx-s04-h3",
+      "apx-s07-h2"
+    ],
+    "misconceptionTag": "Similar English names can conceal different manufacturing technologies.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-LOWER",
+      "A-NEOLITHIC"
+    ],
+    "explanation": {
+      "correct": "The name does not establish polishing, farming or a settlement type.",
+      "perOption": [
+        "Technology is a legitimate subject of analysis.",
+        "The name does not establish polishing, farming or a settlement type.",
+        "Context can strengthen chronological interpretation.",
+        "Raw-material examination is possible."
+      ],
+      "approach": "Lithic names describe form/manufacture, not an automatic entire lifeway.",
+      "steps": [
+        "Lithic names describe form/manufacture, not an automatic entire lifeway.",
+        "A flaked handaxe is not synonymous with a ground/polished axe.",
+        "A village and farming require independent contextual evidence."
+      ],
+      "misconception": "Similar English names can conceal different manufacturing technologies.",
+      "telugu": "Handaxeలో axe అన్న పదం ఉందని Neolithic polished axeతో కలపకండి. Flaking, grinding వేరు techniques. Village, farming వంటి conclusionsకు ఇంకో evidence కావాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "A ground edge is observed but the surface is disturbed. Does it prove a permanent village? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 4: Lower Palaeolithic Cultures + Section 7: Neolithic Cultures of Andhra",
+      "wrongOptionElimination": "Similar English names can conceal different manufacturing technologies."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 7
+  },
+  {
+    "id": "apx.prehistory.q30",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 30,
+    "family": "Tools",
+    "stem": "A pointed bone from a cave has possible gnaw marks but no secure record of deliberate shaping. Which research response is strongest?",
+    "options": [
+      "The cave name fixes the bone’s exact date",
+      "Pointed shape alone proves an arrowhead",
+      "Compare human modification with animal/natural processes before calling it an implement",
+      "Any animal damage proves humans never used bones anywhere"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s05-h3",
+    "remediationBlockId": "apx-s09-h3",
+    "lessonAnchors": [
+      "apx-s05-h3",
+      "apx-s09-h3"
+    ],
+    "misconceptionTag": "Positive identification and blanket rejection both need evidence.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-BILLA"
+    ],
+    "explanation": {
+      "correct": "This tests the competing formation processes without prejudging the object.",
+      "perOption": [
+        "The cave can contain deposits of different ages.",
+        "Shape alone is insufficient.",
+        "This tests the competing formation processes without prejudging the object.",
+        "One natural modification does not establish a universal negative."
+      ],
+      "approach": "Natural and animal processes can produce pointed or broken forms.",
+      "steps": [
+        "Natural and animal processes can produce pointed or broken forms.",
+        "Modification, use traces and depositional context need examination.",
+        "Uncertainty about one object does not disprove all bone working."
+      ],
+      "misconception": "Positive identification and blanket rejection both need evidence.",
+      "telugu": "ముల్లులా కనిపించే ఎముకను వెంటనే arrowhead అనకండి. Gnawing వల్ల కూడా ఆకారం రావచ్చు. ప్రతి specimen మీద modification, context చూసి నిర్ణయించాలి; అన్ని bone toolsని ఒకేసారి నిజం లేదా అబద్ధం అనడం సరైంది కాదు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "What would strengthen human-tool identification? Check:consistent deliberate working/use traces in a documented context."
+    },
+    "traceability": {
+      "factsTaught": "Section 5: Middle and Upper Palaeolithic + Section 9: Kurnool Caves — Detailed Archaeological Study",
+      "wrongOptionElimination": "Positive identification and blanket rejection both need evidence."
+    },
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q31",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 31,
+    "family": "Tools",
+    "stem": "An undisturbed concentration contains cores, refitting flakes, failed blanks and finished tools of the same raw material. What is better supported than by a lone finished tool?",
+    "options": [
+      "The makers’ named language",
+      "A named political ruler",
+      "Stone-tool manufacture at that locality",
+      "An exact calendar date without dating evidence"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s04-h2",
+    "remediationBlockId": "apx-s04-h2",
+    "lessonAnchors": [
+      "apx-s04-h2"
+    ],
+    "misconceptionTag": "An activity can be strongly supported while identity remains unknown.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-LOWER",
+      "A-UPPER"
+    ],
+    "explanation": {
+      "correct": "Several stages and refitting relationships support local manufacture.",
+      "perOption": [
+        "Lithic production does not name a language.",
+        "No political attribution follows.",
+        "Several stages and refitting relationships support local manufacture.",
+        "Context still needs chronological investigation."
+      ],
+      "approach": "Cores and removals represent stages of a manufacturing chain.",
+      "steps": [
+        "Cores and removals represent stages of a manufacturing chain.",
+        "Refits strengthen the relationship among those pieces.",
+        "The activity inference is stronger than identity or exact-year claims."
+      ],
+      "misconception": "An activity can be strongly supported while identity remains unknown.",
+      "telugu": "Finished tool బయట నుంచి తెచ్చి ఉండవచ్చు. కానీ cores, flakes, failed pieces కలిసి refit అయితే అక్కడే manufacture జరిగిందనే interpretation బలపడుతుంది. Makers పేరు, భాష మాత్రం తెలియదు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "One polished axe arrives through exchange. Does its presence alone locate the workshop? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 4: Lower Palaeolithic Cultures",
+      "wrongOptionElimination": "An activity can be strongly supported while identity remains unknown."
+    },
+    "pool": "optional",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q32",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 32,
+    "family": "Evidence",
+    "stem": "Which pairing correctly distinguishes two dating events, subject to suitable material and laboratory checks?",
+    "options": [
+      "TL and OSL—identical events in every sample",
+      "TL—the exact maker’s name; OSL—the language of a burial",
+      "TL—every bare stone tool’s manufacture directly; OSL—any object’s age without context",
+      "TL—heating of suitable material; OSL—last adequate light exposure of suitable sediment grains"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h5",
+    "remediationBlockId": "apx-s02-h6",
+    "lessonAnchors": [
+      "apx-s02-h5",
+      "apx-s02-h6"
+    ],
+    "misconceptionTag": "Name the event being estimated, not just the dating technique.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-METHOD",
+      "A-OSL"
+    ],
+    "explanation": {
+      "correct": "The event distinction is correct with the stated qualifications.",
+      "perOption": [
+        "The relevant resetting events differ.",
+        "These methods do not identify a person or language.",
+        "Neither is a context-free universal object clock.",
+        "The event distinction is correct with the stated qualifications."
+      ],
+      "approach": "Luminescence methods investigate stored signals in suitable minerals.",
+      "steps": [
+        "Luminescence methods investigate stored signals in suitable minerals.",
+        "Heating and light exposure reset different archaeological clocks under method conditions.",
+        "Sample and context determine whether the resulting event answers the archaeological question."
+      ],
+      "misconception": "Name the event being estimated, not just the dating technique.",
+      "telugu": "Method పేరు కంఠస్థం చేయడం మాత్రమే కాదు; ఏ event date అవుతుందో తెలుసుకోవాలి. Heating, light exposure వేరు. Sampleకి వచ్చిన dateని పక్కనున్న అన్ని వస్తువుల తయారీ dateగా పెట్టకండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Sediment was redeposited without full light exposure. What needs checking for OSL? Check:signal resetting and depositional context."
+    },
+    "traceability": {
+      "factsTaught": "Section 2: Archaeological Investigation and Dating",
+      "wrongOptionElimination": "Name the event being estimated, not just the dating technique."
+    },
+    "pool": "corrective",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q33",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 33,
+    "family": "Evidence",
+    "stem": "Charcoal from long-lived wood dates older than a short-lived seed in the same carefully studied fire context. Which possibility should be investigated before declaring the laboratory wrong?",
+    "options": [
+      "All materials burnt together must have identical growth histories",
+      "Carbon dating directly measured the stone hearth’s quarrying",
+      "The seed necessarily came from a future occupation",
+      "The wood’s growth age may predate its burning: an old-wood effect"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h5",
+    "remediationBlockId": "apx-s02-h7",
+    "lessonAnchors": [
+      "apx-s02-h5",
+      "apx-s02-h7"
+    ],
+    "misconceptionTag": "Material age and archaeological event age can differ.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-C14",
+      "A-METHOD"
+    ],
+    "explanation": {
+      "correct": "Different growth histories can explain different material ages.",
+      "perOption": [
+        "Growth history need not equal burning history.",
+        "Bare stone quarrying was not directly dated by charcoal.",
+        "A discrepancy does not prove later intrusion without evidence.",
+        "Different growth histories can explain different material ages."
+      ],
+      "approach": "Radiocarbon concerns sampled carbon, not a label applied to the whole feature.",
+      "steps": [
+        "Radiocarbon concerns sampled carbon, not a label applied to the whole feature.",
+        "Old wood may have grown long before the fire that burnt it.",
+        "Association and sample histories must be assessed alongside laboratory results."
+      ],
+      "misconception": "Material age and archaeological event age can differ.",
+      "telugu": "ఒకే fireలో కాలినా wood పెరిగిన సమయం, seed ఏర్పడిన సమయం వేరు కావచ్చు. Old wood వల్ల result పాతగా రావచ్చు. అందుకే lab result తప్పు అని వెంటనే అనకుండా sample history చూడాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Would a short-lived annual seed remove every contamination/context problem? Check:no; it reduces one issue, not all."
+    },
+    "traceability": {
+      "factsTaught": "Section 2: Archaeological Investigation and Dating",
+      "wrongOptionElimination": "Material age and archaeological event age can differ."
+    },
+    "pool": "corrective",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q34",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 34,
+    "family": "Evidence",
+    "stem": "In a hypothetical trench, grave G cuts layer L. Floor F seals the filled grave. Pit P cuts through that floor. Which relative order follows?",
+    "options": [
+      "L → F → G → P",
+      "P → F → G → L",
+      "L → G → F → P",
+      "G → L → P → F"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h2",
+    "remediationBlockId": "apx-s02-h2",
+    "lessonAnchors": [
+      "apx-s02-h2"
+    ],
+    "misconceptionTag": "Combine all feature relationships; depth alone does not reconstruct the sequence.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-NAGAR",
+      "A-METHOD"
+    ],
+    "explanation": {
+      "correct": "All three cross-cutting/sealing relations are respected.",
+      "perOption": [
+        "F cannot seal a grave that had not yet been cut/filled.",
+        "This reverses every relationship.",
+        "All three cross-cutting/sealing relations are respected.",
+        "The grave cannot predate the layer it cuts, and the floor cannot be later than its cutting pit."
+      ],
+      "approach": "A cut is later than the deposit it cuts: G is later than L.",
+      "steps": [
+        "A cut is later than the deposit it cuts: G is later than L.",
+        "A sealing floor is later than the filled feature below it: F is later than G.",
+        "P cuts F, so P is later than F. Combine the relations:L → G → F → P.",
+        "This establishes order, not exact calendar dates or equal durations."
+      ],
+      "misconception": "Combine all feature relationships; depth alone does not reconstruct the sequence.",
+      "telugu": "ఒక్క depth చూసి order పెట్టకండి. G అనేది Lను cuts చేస్తోంది కాబట్టి తర్వాతది. దాన్ని F seal చేసింది; Fను P మళ్లీ cuts చేసింది. ఈ మూడు relationships కలిపితే L→G→F→P వస్తుంది. Exact years మాత్రం ఇంకా తెలియవు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a new surface S seals P, where does S enter? Check:after P; L→G→F→P→S."
+    },
+    "traceability": {
+      "factsTaught": "Section 2: Archaeological Investigation and Dating + Section 12: Types of Megalithic Burials",
+      "wrongOptionElimination": "Combine all feature relationships; depth alone does not reconstruct the sequence."
+    },
+    "pool": "corrective",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q35",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 35,
+    "family": "Evidence",
+    "stem": "A report quotes17390 BP from burnt clay at Muchchatla Chintamanu Gavi. Which annotation best preserves the verified research detail?",
+    "options": [
+      "Reported TL determination on burnt clay from a specified context; not direct radiocarbon dating of every bone tool",
+      "Radiocarbon date of a bare stone blade",
+      "The modern cave’s geological formation date",
+      "Exact17390 BCE manufacture date for all Kurnool tools"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h6",
+    "remediationBlockId": "apx-s09-h4",
+    "lessonAnchors": [
+      "apx-s02-h6",
+      "apx-s09-h4"
+    ],
+    "misconceptionTag": "Keep material, method, unit and locality attached to an age.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MCG"
+    ],
+    "explanation": {
+      "correct": "The material, method and scope remain explicit.",
+      "perOption": [
+        "The material, method and scope remain explicit.",
+        "The sample was not a bare stone blade and the cited method was TL.",
+        "A cultural heating determination does not date cave formation.",
+        "The unit and the universal scope are both wrong."
+      ],
+      "approach": "The research paper identifies burnt clay and thermoluminescence.",
+      "steps": [
+        "The research paper identifies burnt clay and thermoluminescence.",
+        "BP is not BCE, and the sampled context is narrower than every artefact in the cave region.",
+        "The result estimates the relevant heating history under method assumptions."
+      ],
+      "misconception": "Keep material, method, unit and locality attached to an age.",
+      "telugu": "17390 అనే సంఖ్య ఒక్కటే గుర్తుంచుకుంటే trapలో పడతాం. Burnt clay, TL, BP అనే మూడు qualifiers కూడా కావాలి. ఇది అన్ని bone tools తయారైన ఖచ్చిత సంవత్సరం కాదు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Does the report date every Kurnool cave floor? Check:no; it concerns its specified sample/context."
+    },
+    "traceability": {
+      "factsTaught": "Section 2: Archaeological Investigation and Dating + Section 3: Chronology of Prehistoric Andhra + Section 9: Kurnool Caves — Detailed Archaeological Study",
+      "wrongOptionElimination": "Keep material, method, unit and locality attached to an age."
+    },
+    "pool": "corrective",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q36",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 36,
+    "family": "Sites",
+    "stem": "A catalogue treats Billa Surgam and Muchchatla Chintamanu Gavi as alternative spellings for one cave and transfers every excavated find between them. What is the central error?",
+    "options": [
+      "It proves both caves lack archaeological evidence",
+      "It merely converts BP to BCE",
+      "It correctly resolves all aliases",
+      "It conflates distinct archaeological locations"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s09-h1",
+    "remediationBlockId": "apx-s09-h4",
+    "lessonAnchors": [
+      "apx-s09-h1",
+      "apx-s09-h4"
+    ],
+    "misconceptionTag": "An alias list must not erase a distinct site.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-BILLA"
+    ],
+    "explanation": {
+      "correct": "The site identity, not merely spelling, has been confused.",
+      "perOption": [
+        "Conflation does not prove absence of evidence.",
+        "No dating-unit conversion resolves this error.",
+        "Spelling variants do not justify merging distinct cave names.",
+        "The site identity, not merely spelling, has been confused."
+      ],
+      "approach": "Billa Surgam/Billasurgam are spelling variants of one name.",
+      "steps": [
+        "Billa Surgam/Billasurgam are spelling variants of one name.",
+        "Muchchatla Chintamanu Gavi is a distinct location, not that alias.",
+        "Finds and investigations must remain attached to their documented sites."
+      ],
+      "misconception": "An alias list must not erase a distinct site.",
+      "telugu": "Billa Surgam, Billasurgam spelling variants కావచ్చు. కానీ Muchchatla Chintamanu Gavi అదే పేరుకి మరో spelling కాదు. Site evidenceని కలిపేస్తే discoveries, dates రెండూ తప్పిపోతాయి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Does changing “Billasurgam” to “Billa Surgam” necessarily create a new site? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 9: Kurnool Caves — Detailed Archaeological Study",
+      "wrongOptionElimination": "An alias list must not erase a distinct site."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 9
+  },
+  {
+    "id": "apx.prehistory.q37",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 37,
+    "family": "Sites",
+    "stem": "A2010 study uses Kurnool district for the Billa Surgam area; the current district administration lists Betamcherla in Nandyal. Which location card is best?",
+    "options": [
+      "Assume a new district name means the archaeological site physically moved",
+      "Replace the historical report’s text and claim it originally said Nandyal",
+      "Move the cave to Anantapuramu to avoid conflicting labels",
+      "Retain the study’s Kurnool label with its date and separately record the current Betamcherla/Nandyal context"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s09-h6",
+    "remediationBlockId": "apx-s13-h1",
+    "lessonAnchors": [
+      "apx-s09-h6",
+      "apx-s13-h1"
+    ],
+    "misconceptionTag": "A district name needs an administrative date.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-BILLA",
+      "A-NANDYAL",
+      "A-NMMA"
+    ],
+    "explanation": {
+      "correct": "Both documentary and present administrative evidence are preserved.",
+      "perOption": [
+        "Boundaries/labels change without moving the cave.",
+        "That would misquote the original.",
+        "The cited evidence does not place the cave in Anantapuramu.",
+        "Both documentary and present administrative evidence are preserved."
+      ],
+      "approach": "Source-year and current administration answer different questions.",
+      "steps": [
+        "Source-year and current administration answer different questions.",
+        "Historical Kurnool and current Nandyal can describe the same broad locality at different administrative dates.",
+        "Neither text replacement nor physical relocation follows."
+      ],
+      "misconception": "A district name needs an administrative date.",
+      "telugu": "Old reportలో Kurnool ఉండటం, current listలో Nandyal ఉండటం తప్పనిసరి contradiction కాదు. Report yearతో పాత labelను ఉంచి, current administrationని వేరుగా రాయాలి. Siteని మార్చకండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a question explicitly asks the 2010 paper’s district wording, which label is relevant? Check:Kurnool."
+    },
+    "traceability": {
+      "factsTaught": "Section 9: Kurnool Caves — Detailed Archaeological Study + Section 13: Archaeological Geography of Andhra Pradesh",
+      "wrongOptionElimination": "A district name needs an administrative date."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 13
+  },
+  {
+    "id": "apx.prehistory.q38",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 38,
+    "family": "Sites",
+    "stem": "Match localities with the cited evidence: I.Renigunta; II.Nagarjunakonda; III.Belum. P.Quartz/black-lydianite lithic discussion; Q.Krishna-valley multi-period excavations; R.Kolimigundla cave locality on the current Nandyal page. Choose the correct matching.",
+    "options": [
+      "I–P,II–R,III–Q",
+      "I–P,II–Q,III–R",
+      "I–R,II–Q,III–P",
+      "I–Q,II–P,III–R"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s10-h2",
+    "remediationBlockId": "apx-s13-h2",
+    "lessonAnchors": [
+      "apx-s10-h2",
+      "apx-s13-h2"
+    ],
+    "misconceptionTag": "One correct pair inside an option does not make all three correct.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-UPPER",
+      "A-MUSEUM",
+      "A-BELUM",
+      "A-TIRUPATI"
+    ],
+    "explanation": {
+      "correct": "All three source–locality links agree.",
+      "perOption": [
+        "Belum’s cave locator and Nagarjunakonda’s valley sequence have been exchanged.",
+        "All three source–locality links agree.",
+        "Belum’s locality and Renigunta’s lithic association have been exchanged.",
+        "Renigunta and Nagarjunakonda evidence have been exchanged."
+      ],
+      "approach": "The Upper Palaeolithic module links Renigunta with quartz and black lydianite:P.",
+      "steps": [
+        "The Upper Palaeolithic module links Renigunta with quartz and black lydianite:P.",
+        "ASI excavation/museum sources describe Nagarjunakonda’s Krishna-valley sequence:Q.",
+        "The current district source places Belum near Belum village, Kolimigundla:R.",
+        "Verify every pairing; recognising only one site cannot validate an entire matching option."
+      ],
+      "misconception": "One correct pair inside an option does not make all three correct.",
+      "telugu": "మూడు pairingsని విడిగా పరీక్షించాలి. Reniguntaకి lithic raw-material discussion, Nagarjunakondaకి Krishna-valley sequence, Belumకి Kolimigundla locator సరిపోతాయి. Familiar name ఒక్కటి గుర్తొచ్చిందని మొత్తం optionని ఎంచుకోకండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "What extra detail is needed before converting a historical Renigunta district label into a current one? Check:a dated current administrative source; the checked table lists Tirupati."
+    },
+    "traceability": {
+      "factsTaught": "Section 10: Nagarjunakonda and Other Andhra Sites + Section 13: Archaeological Geography of Andhra Pradesh",
+      "wrongOptionElimination": "One correct pair inside an option does not make all three correct."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 13
+  },
+  {
+    "id": "apx.prehistory.q39",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 39,
+    "family": "Sites",
+    "stem": "The museum page retains “Guntur” for Nagarjunakonda; a current government account locates it in Palnadu. Which approach avoids a district trap?",
+    "options": [
+      "Identify the site as a Kurnool cave because both preserve prehistory",
+      "Assume Palnadu proves the site was never in an older Guntur district",
+      "Use the museum’s older label as proof that present Palnadu cannot contain the site",
+      "Distinguish historical/source wording from present Palnadu administration while retaining the Krishna-valley locator"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s10-h1",
+    "remediationBlockId": "apx-s13-h2",
+    "lessonAnchors": [
+      "apx-s10-h1",
+      "apx-s13-h2"
+    ],
+    "misconceptionTag": "Museum address/legacy headings are not automatic current-boundary authority.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MUSEUM",
+      "A-PALNADU"
+    ],
+    "explanation": {
+      "correct": "The account preserves both source context and current locator.",
+      "perOption": [
+        "A shared prehistoric subject does not make the sites identical.",
+        "Present boundaries do not determine every past boundary.",
+        "An old label cannot override newer administrative evidence.",
+        "The account preserves both source context and current locator."
+      ],
+      "approach": "Nagarjunakonda’s Krishna-valley setting and older Guntur wording are source facts.",
+      "steps": [
+        "Nagarjunakonda’s Krishna-valley setting and older Guntur wording are source facts.",
+        "Current administration is separately corroborated.",
+        "A changed district label does not erase the earlier record or merge distinct sites."
+      ],
+      "misconception": "Museum address/legacy headings are not automatic current-boundary authority.",
+      "telugu": "Guntur అనే పాత labelను museum pageలో చూసి current answerని అదే అనకండి. Palnadu current accountతో verify చేయాలి. Krishna valley అనే archaeological locator కూడా గుర్తుంచుకోండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Would Palnadu’s current label prove uninterrupted occupation in one trench? Check:no; geography does not prove stratigraphic continuity."
+    },
+    "traceability": {
+      "factsTaught": "Section 10: Nagarjunakonda and Other Andhra Sites + Section 13: Archaeological Geography of Andhra Pradesh",
+      "wrongOptionElimination": "Museum address/legacy headings are not automatic current-boundary authority."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 13
+  },
+  {
+    "id": "apx.prehistory.q40",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 40,
+    "family": "Sites",
+    "stem": "Which set preserves all three source-qualified associations? Compare Hulikallu/Mallappakonda, Palavoy and Nagarjunakonda.",
+    "options": [
+      "Hulikallu: ashmounds reported in the cited Palavoy excavation; Palavoy: the dated MCG burnt-clay trench; Nagarjunakonda: multi-period evidence",
+      "Hulikallu: Neolithic–Chalcolithic finds; Palavoy: ashmounds and habitation; Nagarjunakonda: only the later Buddhist phase",
+      "Hulikallu: Neolithic–Chalcolithic finds/urns; Palavoy: ashmounds and habitation; Nagarjunakonda: multi-period regional evidence",
+      "Hulikallu: the MCG burnt-clay context; Palavoy: ashmounds and habitation; Nagarjunakonda: Neolithic and megalithic phases"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s07-h4",
+    "remediationBlockId": "apx-s10-h3",
+    "lessonAnchors": [
+      "apx-s07-h4",
+      "apx-s07-h5",
+      "apx-s10-h3"
+    ],
+    "misconceptionTag": "Carry the locality, source and assemblage together.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-HULI",
+      "A-PALAVOY",
+      "A-MCG",
+      "A-MUSEUM"
+    ],
+    "explanation": {
+      "correct": "Each locality remains attached to its cited evidence.",
+      "perOption": [
+        "This transfers evidence from Palavoy and MCG to different sites.",
+        "The first two associations work, but the Nagarjunakonda restriction omits its prehistoric evidence.",
+        "Each locality remains attached to its cited evidence.",
+        "The first association transfers the MCG context to Hulikallu."
+      ],
+      "approach": "Check each site separately rather than accepting a partly familiar set.",
+      "steps": [
+        "Check each site separately rather than accepting a partly familiar set.",
+        "Keep Hulikallu antiquities separate from Palavoy ashmounds.",
+        "Nagarjunakonda has prehistoric phases as well as Buddhist remains."
+      ],
+      "misconception": "In a matching set, two correct pairs cannot rescue a third incorrect pair.",
+      "telugu": "మూడు pairsలో ఒక్కోటి పరీక్షించాలి. Hulikallu finds, Palavoy ashmounds, Nagarjunakonda phases వేర్వేరు evidence sets. రెండు సరైన pairs కనిపించగానే option ఎంచుకోకండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a new Hulikallu report documented an ashmound too, would the old Palavoy report become invalid? No; a new association would not erase the earlier one."
+    },
+    "traceability": {
+      "factsTaught": "apx-s07 + apx-s09 + apx-s10",
+      "wrongOptionElimination": "In a matching set, two correct pairs cannot rescue a third incorrect pair."
+    },
+    "pool": "corrective",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q41",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 41,
+    "family": "Sites",
+    "stem": "A researcher compares the cited Palavoy report with a proposed statewide reconstruction. I. Its ashmounds and habitation support a local Neolithic association. II. The same report alone establishes an identical economy at every contemporary Andhra settlement. III. Interpreting an ashmound as cattle-related requires investigation of its composition and setting. Which are defensible?",
+    "options": [
+      "I only",
+      "II and III",
+      "I and II",
+      "I and III"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s07-h3",
+    "remediationBlockId": "apx-s07-h4",
+    "lessonAnchors": [
+      "apx-s07-h3",
+      "apx-s07-h4"
+    ],
+    "misconceptionTag": "A regional example is not a statewide rule.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-PALAVOY",
+      "A-NEOLITHIC"
+    ],
+    "explanation": {
+      "correct": "The local association and evidence-based interpretation are justified; the statewide extrapolation is not.",
+      "perOption": [
+        "This correctly accepts I but unnecessarily rejects the investigation needed in III.",
+        "II exceeds the local report and does not follow from III.",
+        "II incorrectly turns one report into a statewide economic census.",
+        "The local association and evidence-based interpretation are justified; the statewide extrapolation is not."
+      ],
+      "approach": "Identify the scale: a local excavation is not a statewide sample.",
+      "steps": [
+        "Identify the scale: a local excavation is not a statewide sample.",
+        "Retain the reported habitation/ashmound relationship in I.",
+        "Cattle-related interpretation requires the material/context tests in III."
+      ],
+      "misconception": "A local report can support an example without establishing regional uniformity.",
+      "telugu": "Palavoy ఒక ముఖ్యమైన local example. దాని ఆధారంతో ప్రతి గ్రామం ఒకే విధంగా జీవించిందని చెప్పలేం. Ash composition, setting పరిశీలించి cattle-related interpretation ఇవ్వాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If several independently investigated ashmounds show comparable evidence, regional comparison strengthens, but identical life at every settlement still does not follow."
+    },
+    "traceability": {
+      "factsTaught": "apx-s07",
+      "wrongOptionElimination": "A local report can support an example without establishing regional uniformity."
+    },
+    "pool": "corrective",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q42",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 42,
+    "family": "Sites",
+    "stem": "A study of Jwalapuram 9 rockshelter documents a long microlithic sequence. Another study concerns Toba-associated contexts at a different Jwalapuram locality. What must a comparison preserve?",
+    "options": [
+      "The microlith sequence must be the same event as the eruption",
+      "Locality numbers, deposits and methods; neither account automatically dates all finds across the valley",
+      "The same place-name makes every context identical",
+      "Every cave in Andhra is one Jwalapuram trench"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s05-h4",
+    "remediationBlockId": "apx-s06-h4",
+    "lessonAnchors": [
+      "apx-s05-h4",
+      "apx-s06-h4"
+    ],
+    "misconceptionTag": "Locality number is part of the source, not optional decoration.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-JWAL",
+      "A-JURRERU"
+    ],
+    "explanation": {
+      "correct": "The comparison keeps locality and context explicit.",
+      "perOption": [
+        "Separate processes/contexts cannot be equated without evidence.",
+        "The comparison keeps locality and context explicit.",
+        "A shared regional name does not make deposits identical.",
+        "The regional expansion is unsupported."
+      ],
+      "approach": "A named archaeological landscape can contain several independently investigated localities.",
+      "steps": [
+        "A named archaeological landscape can contain several independently investigated localities.",
+        "Locality9’s microlithic sequence is not interchangeable with every Toba-bearing context.",
+        "Match the sampled layer and evidence before transferring an age."
+      ],
+      "misconception": "Locality number is part of the source, not optional decoration.",
+      "telugu": "Jwalapuram అనే common పేరు ఉన్నా locality9, మరో locality ఒకే trench కాదు. Microlith sequenceని eruption layerతో కలిపేస్తే chronology తప్పుతుంది. Locality number, layer, method మూడు గుర్తుంచుకోండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Does a valley-wide sequence prove every trench contains all periods? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 5: Middle and Upper Palaeolithic + Section 6: Mesolithic Life + Section 10: Nagarjunakonda and Other Andhra Sites",
+      "wrongOptionElimination": "Locality number is part of the source, not optional decoration."
+    },
+    "pool": "corrective",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q43",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 43,
+    "family": "Sites",
+    "stem": "Evaluate these Andhra evidence statements: I. Rushikonda’s cited Middle Palaeolithic artefacts were recorded on an eroded surface. II. Coastal ring stones described as possible net sinkers provide a functional hypothesis. III. Those two observations together establish one sealed, precisely dated burial assemblage. Which are supported?",
+    "options": [
+      "I and III",
+      "I, II and III",
+      "II and III",
+      "I and II"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h3",
+    "remediationBlockId": "apx-s10-h5",
+    "lessonAnchors": [
+      "apx-s02-h3",
+      "apx-s06-h4",
+      "apx-s10-h5"
+    ],
+    "misconceptionTag": "Do not replace the source’s context with a stronger one.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MIDDLE",
+      "A-MESOLITHIC",
+      "A-METHOD"
+    ],
+    "explanation": {
+      "correct": "I preserves the reported context; II preserves the cautious functional interpretation.",
+      "perOption": [
+        "III combines separate observations into an unreported sealed burial.",
+        "III introduces an association and date not established by I or II.",
+        "III remains unsupported, and I is a valid reported observation.",
+        "I preserves the reported context; II preserves the cautious functional interpretation."
+      ],
+      "approach": "Classify I as a surface occurrence.",
+      "steps": [
+        "Classify I as a surface occurrence.",
+        "Classify II as a possible function rather than a directly demonstrated use.",
+        "Neither observation supplies the sealed association or numerical date asserted in III."
+      ],
+      "misconception": "Nearby regional evidence is not automatically one archaeological assemblage.",
+      "telugu": "ఒకటి surface occurrence; మరొకటి possible function. ఇవి రెండూ కలిపితే sealed burial, exact date వచ్చేయవు. Evidence రకాన్ని ముందుగా వేరు చేయాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a net sinker is found in a documented fishing context, its functional interpretation strengthens; it still does not date an unrelated lithic surface scatter."
+    },
+    "traceability": {
+      "factsTaught": "apx-s02 + apx-s06 + apx-s10 + apx-s13",
+      "wrongOptionElimination": "Nearby regional evidence is not automatically one archaeological assemblage."
+    },
+    "pool": "spaced",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q44",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 44,
+    "family": "Sites",
+    "stem": "Tirupati’s archaeology account describes a Venkatapuram burial marker lost to a modern installation. What archaeological risk does that example illustrate?",
+    "options": [
+      "A photograph of another stone circle can replace every record of the damaged one",
+      "A modern structure automatically supplies the burial’s prehistoric date",
+      "Destruction proves the site never had megalithic activity",
+      "Loss of the original spatial relationships and context, which a generic monument drawing cannot fully restore"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s10-h5",
+    "remediationBlockId": "apx-s10-h5",
+    "lessonAnchors": [
+      "apx-s10-h5"
+    ],
+    "misconceptionTag": "An attractive reconstruction cannot recover unrecorded context automatically.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TIRUPATI"
+    ],
+    "explanation": {
+      "correct": "The lost context is the archaeological issue.",
+      "perOption": [
+        "A parallel monument cannot substitute for all missing original observations.",
+        "Modern installation dates do not directly date the ancient burial.",
+        "Damage does not disprove the reported earlier evidence.",
+        "The lost context is the archaeological issue."
+      ],
+      "approach": "A monument’s position, components and relation to surrounding deposits are archaeological evidence.",
+      "steps": [
+        "A monument’s position, components and relation to surrounding deposits are archaeological evidence.",
+        "Removal or cutting can destroy those relationships.",
+        "Comparative photographs may aid identification but do not recreate a missing site record.",
+        "The source example illustrates conservation/documentation risk, not a new occupation date."
+      ],
+      "misconception": "An attractive reconstruction cannot recover unrecorded context automatically.",
+      "telugu": "Marker తొలగిపోతే stone ఒక్కటే కాదు, దాని position, surrounding depositsతో సంబంధం కూడా పోవచ్చు. మరో site photoతో ఆ original contextని పూర్తిగా తిరిగి తెచ్చుకోలేం. అందుకే documentation, conservation ముఖ్యమైనవి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Does a clear before-removal plan reduce information loss? Check:yes, though preserving/recording all context still matters."
+    },
+    "traceability": {
+      "factsTaught": "Section 12: Types of Megalithic Burials + Section 13: Archaeological Geography of Andhra Pradesh",
+      "wrongOptionElimination": "An attractive reconstruction cannot recover unrecorded context automatically."
+    },
+    "pool": "spaced",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q45",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 45,
+    "family": "Megaliths",
+    "stem": "A cist has an opening in one slab. Which statement best separates observation from interpretation?",
+    "options": [
+      "The opening is observed; proposed access/offering functions require contextual support",
+      "Every porthole everywhere had one proven identical purpose",
+      "A porthole makes a cist an iron tool",
+      "The opening establishes the deceased’s named religious sect"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h1",
+    "remediationBlockId": "apx-s12-h1",
+    "lessonAnchors": [
+      "apx-s12-h1"
+    ],
+    "misconceptionTag": "A plausible function is not a proven universal function.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "It keeps the material feature separate from the inferred activity.",
+      "perOption": [
+        "It keeps the material feature separate from the inferred activity.",
+        "Uniform proven function is too strong.",
+        "A chamber feature does not become a tool.",
+        "The architecture cannot name a sect by itself."
+      ],
+      "approach": "A porthole is a structural observation.",
+      "steps": [
+        "A porthole is a structural observation.",
+        "Suggested functions such as later deposition or offerings are interpretations, not universal proof.",
+        "Variation in form/orientation discourages absolute functional claims."
+      ],
+      "misconception": "A plausible function is not a proven universal function.",
+      "telugu": "Porthole కనిపించడం observation. దాని ద్వారా offerings పెట్టారా, మరిన్ని remains చేర్చారా అనేది interpretation. అన్ని sitesలో ఒకే purpose అని ఖచ్చితంగా చెప్పడానికి అదనపు evidence కావాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "A passage leads to the opening. Does that strengthen an access hypothesis? Check:yes, without proving every porthole’s purpose."
+    },
+    "traceability": {
+      "factsTaught": "Section 12: Types of Megalithic Burials",
+      "wrongOptionElimination": "A plausible function is not a proven universal function."
+    },
+    "pool": "spaced",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q46",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 46,
+    "family": "Megaliths",
+    "stem": "An original section drawing shows a slab-built chamber partly buried, with part of its superstructure above the ground line. Which distinction is most useful?",
+    "options": [
+      "Assume a ceramic vessel must be the capstone",
+      "Compare dolmenoid-cist form with fully underground cist and above-ground dolmen using the ground line",
+      "Call any stone chamber a microlith",
+      "Ignore the ground line and classify by the largest stone only"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h3",
+    "remediationBlockId": "apx-s12-h3",
+    "lessonAnchors": [
+      "apx-s12-h3"
+    ],
+    "misconceptionTag": "The ground line is evidence, not decoration.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "The visible ground relationship distinguishes the schematic forms.",
+      "perOption": [
+        "A vessel is not a stone roof slab.",
+        "The visible ground relationship distinguishes the schematic forms.",
+        "A microlith is a stone-tool component.",
+        "Largest-stone size alone omits the architectural relation."
+      ],
+      "approach": "Burial-form terms describe architecture and relation to the ground.",
+      "steps": [
+        "Burial-form terms describe architecture and relation to the ground.",
+        "A dolmenoid cist provides an intermediate/partly buried form in common typological usage.",
+        "Real monuments vary, so label the described component rather than force exclusive regional ownership."
+      ],
+      "misconception": "The ground line is evidence, not decoration.",
+      "telugu": "Diagramలో ground lineని తప్పక చూడండి. Chamber మొత్తం కింద ఉందా, పాక్షికంగా పూడిందా, పైకి నిలిచిందా అన్నది form comparisonకి ఉపయోగపడుతుంది. ఒక్క capstone చూసి పేరు పెట్టకండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If the entire chamber is underground and slab-lined, which broad component is indicated? Check:cist."
+    },
+    "traceability": {
+      "factsTaught": "Section 12: Types of Megalithic Burials",
+      "wrongOptionElimination": "The ground line is evidence, not decoration."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 12
+  },
+  {
+    "id": "apx.prehistory.q47",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 47,
+    "family": "Megaliths",
+    "stem": "Which description correctly separates cairn and cist?",
+    "options": [
+      "Both terms necessarily mean one clay coffin",
+      "A cist must be a free-standing single upright stone",
+      "A cairn is a heap/packing of stones; a cist is a slab-lined chamber, and they can occur together",
+      "A cairn proves the chamber below is absent"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h1",
+    "remediationBlockId": "apx-s12-h4",
+    "lessonAnchors": [
+      "apx-s12-h1",
+      "apx-s12-h4"
+    ],
+    "misconceptionTag": "Do not force a marker to replace the chamber label.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "The two classification axes are correctly separated.",
+      "perOption": [
+        "Neither definition is a clay coffin.",
+        "A single upright marker is a different form.",
+        "The two classification axes are correctly separated.",
+        "A stone heap does not rule out a chamber."
+      ],
+      "approach": "Cairn names a stone-heap/packing arrangement.",
+      "steps": [
+        "Cairn names a stone-heap/packing arrangement.",
+        "Cist names the chamber.",
+        "Surface/subsurface components can combine."
+      ],
+      "misconception": "Do not force a marker to replace the chamber label.",
+      "telugu": "Cairn అంటే heap/packing; cist అంటే chamber. ఒక monumentకి రెండూ ఉండవచ్చు. “ఇది cairn కాబట్టి cist కాదు” అనే elimination తప్పు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Can a stone circle also surround a cairn covering a cist? Check:components can combine; verify the particular monument."
+    },
+    "traceability": {
+      "factsTaught": "Section 12: Types of Megalithic Burials",
+      "wrongOptionElimination": "Do not force a marker to replace the chamber label."
+    },
+    "pool": "spaced",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q48",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 48,
+    "family": "Megaliths",
+    "stem": "A single standing stone is recorded, but no subsurface investigation has occurred. Which entry is cautious?",
+    "options": [
+      "A proven intact urn burial directly below it",
+      "Proof that every nearby standing stone has the same date",
+      "A complete biography of one named individual",
+      "Menhir-type marker; burial/memorial relationship needs context"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s11-h2",
+    "remediationBlockId": "apx-s12-h5",
+    "lessonAnchors": [
+      "apx-s11-h2",
+      "apx-s12-h5"
+    ],
+    "misconceptionTag": "Recognising a form is not reconstructing an entire social identity.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "The observation is retained while stronger claims remain open.",
+      "perOption": [
+        "An urn cannot be inferred without evidence.",
+        "Nearby forms need their own context/dating.",
+        "A biography does not follow from a marker.",
+        "The observation is retained while stronger claims remain open."
+      ],
+      "approach": "An upright stone can be classified morphologically.",
+      "steps": [
+        "An upright stone can be classified morphologically.",
+        "Its relation to an interment or commemorative context requires further investigation.",
+        "Form does not establish a named individual or a uniform regional date."
+      ],
+      "misconception": "Recognising a form is not reconstructing an entire social identity.",
+      "telugu": "Standing stone కనిపిస్తే menhir-type marker అని description ఇవ్వవచ్చు. కింద burial ఉందని, ఒక named personదని మాత్రం వెంటనే నిర్ధారించలేం. Morphology, context రెండూ వేరు steps.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Would finding associated human remains strengthen a funerary interpretation? Check:yes, subject to association."
+    },
+    "traceability": {
+      "factsTaught": "Section 11: Megalithic Cultures + Section 12: Types of Megalithic Burials",
+      "wrongOptionElimination": "Recognising a form is not reconstructing an entire social identity."
+    },
+    "pool": "spaced",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q49",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 49,
+    "family": "Megaliths",
+    "stem": "A section drawing marks the ancient ground line below the chamber floor. Upright supports carry a capstone, enclosing a chamber wholly above that line. Which identification best follows from the drawing?",
+    "options": [
+      "Cairn-covered cist: the visible capstone establishes an underground chamber beneath a heap",
+      "Cist: the chamber is below ground and slab-lined",
+      "Dolmen: an above-ground supported-capstone chamber",
+      "Dolmenoid cist: a chamber partly buried across the ground line"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h2",
+    "remediationBlockId": "apx-s12-h3",
+    "lessonAnchors": [
+      "apx-s12-h2",
+      "apx-s12-h3"
+    ],
+    "misconceptionTag": "Classify the architecture actually described.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "The supports, capstone and entirely above-ground chamber fit the defined dolmen form.",
+      "perOption": [
+        "The drawing supplies neither a stone heap nor an underground chamber.",
+        "The proposed underground position contradicts the drawing.",
+        "The supports, capstone and entirely above-ground chamber fit the defined dolmen form.",
+        "A partly buried relationship is not shown; the chamber is wholly above the line."
+      ],
+      "approach": "Use the marked ancient ground line, not the largest visible stone.",
+      "steps": [
+        "Use the marked ancient ground line, not the largest visible stone.",
+        "The chamber is entirely above it.",
+        "Choose the construction category matching that position: dolmen."
+      ],
+      "misconception": "Dolmen versus dolmenoid cist requires a ground relationship, not just a capstone.",
+      "telugu": "Capstone మాత్రమే చూడకండి. Ground lineతో chamber సంబంధం చూడాలి. మొత్తం పైకి ఉంటే ఈ drawingలో dolmen; కొంత buried అయితే dolmenoid cistని పరిశీలిస్తాం.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If the same chamber is drawn partly below the ancient ground line, reassess dolmenoid cist rather than keeping the first label."
+    },
+    "traceability": {
+      "factsTaught": "apx-s12",
+      "wrongOptionElimination": "Dolmen versus dolmenoid cist requires a ground relationship, not just a capstone."
+    },
+    "pool": "spaced",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q50",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 50,
+    "family": "Megaliths",
+    "stem": "Which reconstruction of the cited Sankavaram example preserves both material and provenance?",
+    "options": [
+      "A ram-shaped earthenware sarcophagus with six legs, reported from historical Cuddapah and displayed in Chennai Museum",
+      "A six-legged stone chamber excavated in Chennai, whose museum display establishes its findspot",
+      "An earthenware urn from historical Cuddapah, for which coffin-like form and six legs are not part of the museum description",
+      "A ram-shaped stone cist reported from Cuddapah, with earthenware describing only unrelated grave goods"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h6",
+    "remediationBlockId": "apx-s12-h6",
+    "lessonAnchors": [
+      "apx-s12-h6"
+    ],
+    "misconceptionTag": "An artefact representing an animal is not the same evidence as the animal’s remains.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-CHENNAI",
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "This keeps the coffin-like container, material, reported origin and present display distinct.",
+      "perOption": [
+        "This keeps the coffin-like container, material, reported origin and present display distinct.",
+        "Display location is not findspot, and the reported object is earthenware rather than a stone chamber.",
+        "The description includes the ram-shaped coffin form and six legs, not just an unspecified urn.",
+        "The museum describes an earthenware sarcophagus itself, not merely pottery beside a cist."
+      ],
+      "approach": "Separate the object’s material and form from its excavation provenance.",
+      "steps": [
+        "Separate the object’s material and form from its excavation provenance.",
+        "Sarcophagus describes the container, while Cuddapah is the historical regional attribution.",
+        "Chennai is the museum display location; it does not relocate the findspot."
+      ],
+      "misconception": "Material, container, chamber and museum address are four separate attributes.",
+      "telugu": "Earthenware అనేది container material. Sarcophagus దాని coffin-like form. Cuddapah reported origin; Chennai museum display. వీటిని ఒకదానితో మరొకటి మార్చకండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If this container is placed inside a stone cist, does it stop being an earthenware sarcophagus? No; record both components."
+    },
+    "traceability": {
+      "factsTaught": "apx-s12 + apx-s13",
+      "wrongOptionElimination": "Material, container, chamber and museum address are four separate attributes."
+    },
+    "pool": "spaced",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q51",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 51,
+    "family": "Megaliths",
+    "stem": "An institutional module lists Tottigutta under an older “Andhra Pradesh” regional heading, but its precise modern administrative identification is unresolved in the checked sources. What should the lesson map do?",
+    "options": [
+      "Assert that every older Andhra label means present Andhra Pradesh",
+      "Invent coordinates near Tirupati because both have anthropomorphic forms",
+      "Retain the sourced comparative example with a legacy-geography note and withhold an invented precise present-AP pin",
+      "Erase all evidence from the module because one modern locator is unresolved"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L2",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h7",
+    "remediationBlockId": "apx-s13-h4",
+    "lessonAnchors": [
+      "apx-s12-h7",
+      "apx-s13-h4"
+    ],
+    "misconceptionTag": "A blank map pin is more honest than false precision.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-VARIANTS"
+    ],
+    "explanation": {
+      "correct": "The evidence and the actual limitation are both preserved.",
+      "perOption": [
+        "State boundaries and historical wording require dates.",
+        "A shared form does not establish coordinates.",
+        "The evidence and the actual limitation are both preserved.",
+        "An unresolved locator does not invalidate every observation."
+      ],
+      "approach": "A source heading may use an older geographic frame.",
+      "steps": [
+        "A source heading may use an older geographic frame.",
+        "The named form can be discussed as reported while exact present location is qualified.",
+        "Map precision must not exceed the source evidence."
+      ],
+      "misconception": "A blank map pin is more honest than false precision.",
+      "telugu": "Old sourceలో Andhra heading ఉందని ప్రస్తుత రాష్ట్రంలో మనమే pin పెట్టకండి. Reported exampleని legacy-geography noteతో ఉంచవచ్చు. Exact location verify కాకపోతే mapలో ఖచ్చిత point ఇవ్వకూడదు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Would a similar-sounding village name alone settle identity? Check:no; archaeological identification is needed."
+    },
+    "traceability": {
+      "factsTaught": "Section 12: Types of Megalithic Burials + Section 13: Archaeological Geography of Andhra Pradesh",
+      "wrongOptionElimination": "A blank map pin is more honest than false precision."
+    },
+    "pool": "mixed_revision",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q52",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 52,
+    "family": "Megaliths",
+    "stem": "Two carefully documented burials differ in grave goods. What is a reasonable research question rather than an automatic conclusion?",
+    "options": [
+      "The poorer burial necessarily never contained objects",
+      "The richer burial proves a specific named caste beyond doubt",
+      "Whether the differences reflect social roles, chronology, ritual, preservation or other contextual factors",
+      "The two individuals must have spoken different named languages"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s11-h3",
+    "remediationBlockId": "apx-s11-h4",
+    "lessonAnchors": [
+      "apx-s11-h3",
+      "apx-s11-h4"
+    ],
+    "misconceptionTag": "Observed difference and its social cause are not the same claim.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES",
+      "A-METAL"
+    ],
+    "explanation": {
+      "correct": "It tests alternative explanations rather than assuming one.",
+      "perOption": [
+        "Loss, robbery or decay may affect what survives.",
+        "A named caste requires independent evidence.",
+        "It tests alternative explanations rather than assuming one.",
+        "Goods alone do not identify language."
+      ],
+      "approach": "Differences in goods are observations when contexts are secure.",
+      "steps": [
+        "Differences in goods are observations when contexts are secure.",
+        "Several social, chronological and preservation explanations may be investigated.",
+        "Named identities do not follow automatically from quantity."
+      ],
+      "misconception": "Observed difference and its social cause are not the same claim.",
+      "telugu": "Grave goods ఎక్కువ–తక్కువగా ఉన్నాయని చూసి వెంటనే caste పేరు పెట్టకండి. Date, ritual, preservation వంటి alternatives కూడా పరీక్షించాలి. Difference observation; దానికి కారణం interpretation.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Could later robbery affect an apparently poor burial? Check:yes."
+    },
+    "traceability": {
+      "factsTaught": "Section 11: Megalithic Cultures",
+      "wrongOptionElimination": "Observed difference and its social cause are not the same claim."
+    },
+    "pool": "mixed_revision",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q53",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 53,
+    "family": "Megaliths",
+    "stem": "An old megalithic monument contains no surviving human bones today. Which inference is too strong without further evidence?",
+    "options": [
+      "A commemorative interpretation could be investigated",
+      "It may have been disturbed",
+      "Preservation may affect surviving remains",
+      "It was certainly never funerary"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s11-h2",
+    "remediationBlockId": "apx-s11-h2",
+    "lessonAnchors": [
+      "apx-s11-h2"
+    ],
+    "misconceptionTag": "Absence today is not always absence originally.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "The certainty is unwarranted.",
+      "perOption": [
+        "A memorial hypothesis may be examined without assuming it is proven.",
+        "Disturbance is a testable possibility.",
+        "Preservation is a legitimate factor.",
+        "The certainty is unwarranted."
+      ],
+      "approach": "Absence of surviving remains can have several explanations.",
+      "steps": [
+        "Absence of surviving remains can have several explanations.",
+        "Disturbance, preservation and an originally commemorative role must be assessed.",
+        "The universal certainty of never-funerary exceeds the evidence."
+      ],
+      "misconception": "Absence today is not always absence originally.",
+      "telugu": "ఎముకలు ఇప్పుడు లేవని “ఇది ఎప్పుడూ burial కాదు” అనడం తొందరపాటు. Disturbance, decay, memorial possibility అన్నీ చూడాలి. Possibilityని certaintyగా మార్చకండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "Would an intact unexcavated marker reveal whether bones survive below? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 11: Megalithic Cultures",
+      "wrongOptionElimination": "Absence today is not always absence originally."
+    },
+    "pool": "mixed_revision",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q54",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 54,
+    "family": "Megaliths",
+    "stem": "The2025 official key rejects one Visakhapatnam–cist abundance claim in a question on regional burial associations. Which further statement is NOT established by that keyed rejection alone?",
+    "options": [
+      "An incorrect-statement stem reverses the final selection",
+      "No cist burial has ever existed anywhere in that region",
+      "The paper has a specific official answer",
+      "Regional associations need source checking"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s12-h8",
+    "remediationBlockId": "apx-s14-h3",
+    "lessonAnchors": [
+      "apx-s12-h8",
+      "apx-s14-h3"
+    ],
+    "misconceptionTag": "“Not abundant as claimed” does not mean “never present”.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-PYQ",
+      "A-TYPES"
+    ],
+    "explanation": {
+      "correct": "The universal negative does not follow from the rejected abundance claim.",
+      "perOption": [
+        "The stem wording determines which statement must be selected.",
+        "The universal negative does not follow from the rejected abundance claim.",
+        "The final key does record an answer.",
+        "Independent checking remains necessary."
+      ],
+      "approach": "The keyed answer is a fact about that examination.",
+      "steps": [
+        "The keyed answer is a fact about that examination.",
+        "Rejecting a claim of abundance is not proof of absolute absence.",
+        "A complete archaeological distribution claim requires independent evidence."
+      ],
+      "misconception": "“Not abundant as claimed” does not mean “never present”.",
+      "telugu": "“చాలా ఉన్నాయి” అనే claim తప్పు అయితే “ఒక్కటీ ఎప్పుడూ లేదు” అని తేలిపోదు. Exam key ఒక specific statementని reject చేసింది. Complete distributionకి వేరే archaeological evidence కావాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a later excavation finds one example, does that alone prove old claims of abundance? Check:no."
+    },
+    "traceability": {
+      "factsTaught": "Section 12: Types of Megalithic Burials + Section 13: Archaeological Geography of Andhra Pradesh",
+      "wrongOptionElimination": "“Not abundant as claimed” does not mean “never present”."
+    },
+    "pool": "mandatory",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q55",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 55,
+    "family": "Mixed",
+    "stem": "A cave-evidence table contains four entries. Which entry preserves the lesson’s material–method–context pairing?",
+    "options": [
+      "Belum cave interior photograph: numerical occupation date established by the photograph",
+      "MCG burnt clay: reported TL determination from a specified trench/depth context",
+      "MCG bone tools: the burnt-clay TL value directly dates each bone specimen",
+      "Billa Surgam cave-complex coordinate: exact trench coordinate for the MCG dated sample"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h6",
+    "remediationBlockId": "apx-s13-h4",
+    "lessonAnchors": [
+      "apx-s02-h6",
+      "apx-s09-h4",
+      "apx-s13-h4"
+    ],
+    "misconceptionTag": "An answer-key fact is not proof of a timeless superlative.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MCG",
+      "A-BILLA",
+      "A-KARST"
+    ],
+    "explanation": {
+      "correct": "The reported determination belongs to the sampled burnt clay and its recorded context.",
+      "perOption": [
+        "A modern interior photograph supplies neither a measured occupation age nor a dated sample.",
+        "The reported determination belongs to the sampled burnt clay and its recorded context.",
+        "A dated clay sample does not directly date every associated or reported bone specimen.",
+        "Billa Surgam and MCG are distinct, and a complex locator is not an MCG sample coordinate."
+      ],
+      "approach": "Check material first, then the method and recorded sample context.",
+      "steps": [
+        "Check material first, then the method and recorded sample context.",
+        "Only the MCG burnt-clay entry keeps all three attached.",
+        "Reject transfers between materials, caves or kinds of record."
+      ],
+      "misconception": "An authentic measurement can be misused by attaching it to the wrong material or cave.",
+      "telugu": "Date నిజమైనదైనా తప్పు objectకి జత చేస్తే conclusion తప్పుతుంది. Burnt clay, method, trench context మూడూ కలిపి చదవాలి. Cave photo లేదా map pin ఆ sampleకి date కాదు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a separate bone sample is directly dated with a suitable method, report that new result separately rather than relabelling the old clay result."
+    },
+    "traceability": {
+      "factsTaught": "apx-s02 + apx-s09 + apx-s13",
+      "wrongOptionElimination": "An authentic measurement can be misused by attaching it to the wrong material or cave."
+    },
+    "pool": "mixed_revision",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q56",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 56,
+    "family": "Mixed",
+    "stem": "Which legend correctly distinguishes the four types of location information used in AP05/AP08?",
+    "options": [
+      "Billa Surgam: cave-complex locator; Belum: published entrance; Nagarjunakonda: coarse regional locator; Hulikallu: village reference",
+      "Billa Surgam: cave-complex locator; Belum: burial findspot; Nagarjunakonda: exact prehistoric trench; Hulikallu: village reference",
+      "Billa Surgam: MCG sample trench; Belum: burial findspot; Nagarjunakonda: regional locator; Hulikallu: village reference",
+      "Billa Surgam: cave-complex locator; Belum: published entrance; Nagarjunakonda: exact prehistoric trench; Hulikallu: excavation coordinate"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s13-h4",
+    "remediationBlockId": "apx-s13-h4",
+    "lessonAnchors": [
+      "apx-s13-h4"
+    ],
+    "misconceptionTag": "Map coordinates need an object and accuracy label.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MAPS",
+      "A-KARST",
+      "A-HULI",
+      "A-MUSEUM"
+    ],
+    "explanation": {
+      "correct": "All four point types match their source qualifications.",
+      "perOption": [
+        "All four point types match their source qualifications.",
+        "Belum is an entrance coordinate and Nagarjunakonda is not an exact prehistoric trench pin.",
+        "The first two labels invent precision or archaeological meaning absent from the sources.",
+        "Both the Nagarjunakonda and Hulikallu labels overstate what the coordinates locate."
+      ],
+      "approach": "Treat a map point as a type of reference, not a promise of excavation precision.",
+      "steps": [
+        "Treat a map point as a type of reference, not a promise of excavation precision.",
+        "Match each point with its provenance legend.",
+        "The hill about a kilometre east of Hulikallu is not automatically the village reference point."
+      ],
+      "misconception": "A coordinate can be valid while a trench label attached to it is false.",
+      "telugu": "Mapలో dot ఉన్నంత మాత్రాన trench location కాదు. Cave entrance, complex, village, regional locator వేర్వేరు రకాల సమాచారం. Legend qualification కూడా చదవాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a verified excavation coordinate is later obtained, add it as a separate point with its source; do not silently move the village pin."
+    },
+    "traceability": {
+      "factsTaught": "apx-s13",
+      "wrongOptionElimination": "A coordinate can be valid while a trench label attached to it is false."
+    },
+    "pool": "supplementary",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q57",
+    "version": 1,
+    "status": "PUBLISHED",
+    "n": 57,
+    "family": "Mixed",
+    "stem": "Evaluate:I.A stone circle can mark a cist. II.An urn and cist are necessarily mutually exclusive. III.Every pointed cave bone is certainly a human-made tool. Which statements are incorrect?",
+    "options": [
+      "I only",
+      "I and II only",
+      "II and III only",
+      "All three"
+    ],
+    "correctOptionIndex": 2,
+    "difficulty": "L4",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s05-h3",
+    "remediationBlockId": "apx-s12-h5",
+    "lessonAnchors": [
+      "apx-s05-h3",
+      "apx-s12-h4",
+      "apx-s12-h5"
+    ],
+    "misconceptionTag": "Evaluate truth separately before applying the negative stem.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-TYPES",
+      "A-BILLA"
+    ],
+    "explanation": {
+      "correct": "Both false claims are selected while the compatible one is retained.",
+      "perOption": [
+        "I is not the false claim.",
+        "This selects trueI and misses falseIII.",
+        "Both false claims are selected while the compatible one is retained.",
+        "I remains defensible, so not all are incorrect."
+      ],
+      "approach": "I is compatible with combinations of surface marker and chamber.",
+      "steps": [
+        "I is compatible with combinations of surface marker and chamber.",
+        "II is false:an urn/container and chamber may coexist.",
+        "III is false:modification, formation process and context must be assessed.",
+        "For an incorrect-statements stem selectII andIII."
+      ],
+      "misconception": "Evaluate truth separately before applying the negative stem.",
+      "telugu": "ముందు మూడు statementsకి విడిగా true/false నిర్ణయించండి. Circle, cist కలిసి ఉండవచ్చు. Urn కూడా chamberలో ఉండవచ్చు. Pointed boneకి human working proof కావాలి. తర్వాతే “incorrect” combination ఎంచుకోవాలి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If the stem instead asks which is correct, what follows? Check:I only."
+    },
+    "traceability": {
+      "factsTaught": "Section 5: Middle and Upper Palaeolithic + Section 9: Kurnool Caves — Detailed Archaeological Study + Section 12: Types of Megalithic Burials",
+      "wrongOptionElimination": "Evaluate truth separately before applying the negative stem."
+    },
+    "pool": "supplementary",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q58",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 58,
+    "family": "Mixed",
+    "stem": "Consider the reported MCG determination: I. The sampled material was burnt clay. II. Its cited method was thermoluminescence. III. BP should automatically be copied as the same numerical BCE year. IV. The result directly dates every bone implement in all Kurnool caves. Which statements are supported?",
+    "options": [
+      "I and II",
+      "I, II and III",
+      "I, III and IV",
+      "II and IV"
+    ],
+    "correctOptionIndex": 0,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h6",
+    "remediationBlockId": "apx-s09-h4",
+    "lessonAnchors": [
+      "apx-s02-h6",
+      "apx-s03-h2",
+      "apx-s09-h4"
+    ],
+    "misconceptionTag": "Compound claims can contain several different errors.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-MCG",
+      "A-METHOD",
+      "A-C14"
+    ],
+    "explanation": {
+      "correct": "The material and method are preserved; both wider transfers are unsupported.",
+      "perOption": [
+        "The material and method are preserved; both wider transfers are unsupported.",
+        "III confuses the BP convention with a BCE date.",
+        "III confuses dating notation, IV overgeneralises, and II is wrongly omitted.",
+        "IV transfers one sample result to different objects and caves."
+      ],
+      "approach": "Recover material and method from the report: burnt clay and TL.",
+      "steps": [
+        "Recover material and method from the report: burnt clay and TL.",
+        "BP uses a 1950 reference and must not be copied unchanged into BCE.",
+        "A determination applies to the measured sample/event, not every regional artefact."
+      ],
+      "misconception": "Check notation and sample scope separately: either error can invalidate a date claim.",
+      "telugu": "ముందుగా material, method గుర్తించండి: burnt clay, TL. తర్వాత BPని BCEగా అలాగే రాయకూడదని చూడాలి. ఒక్క sample date అన్ని cavesలోని bonesకి వర్తించదు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If a table gives a calibrated calendar interval from a suitable separate determination, cite that interval and method rather than mechanically reusing the BP number."
+    },
+    "traceability": {
+      "factsTaught": "apx-s02 + apx-s03 + apx-s09",
+      "wrongOptionElimination": "Check notation and sample scope separately: either error can invalidate a date claim."
+    },
+    "pool": "supplementary",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q59",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 59,
+    "family": "Mixed",
+    "stem": "Two securely studied settlement contexts show different evidence. Context A has crop remains, cattle remains and foraging equipment. Context B contains stone and copper objects together. Which conclusions follow? I. A is compatible with mixed subsistence. II. B supports technological coexistence. III. Neither context by itself demonstrates one statewide transition year.",
+    "options": [
+      "I and II only",
+      "I and III only",
+      "II and III only",
+      "I, II and III"
+    ],
+    "correctOptionIndex": 3,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h2",
+    "remediationBlockId": "apx-s08-h1",
+    "lessonAnchors": [
+      "apx-s02-h2",
+      "apx-s07-h1",
+      "apx-s08-h1"
+    ],
+    "misconceptionTag": "Build an evidence chain without filling gaps with invented life details.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-METHOD",
+      "A-NEOLITHIC",
+      "A-METAL"
+    ],
+    "explanation": {
+      "correct": "All three preserve the stated associations and their geographical limits.",
+      "perOption": [
+        "I and II are valid, but excluding III wrongly treats local evidence as a statewide clock.",
+        "This omits the secure stone–copper association supporting II.",
+        "This omits the combination in A that supports mixed subsistence in I.",
+        "All three preserve the stated associations and their geographical limits."
+      ],
+      "approach": "Crop and foraging evidence can occur together; do not force one to exclude the other.",
+      "steps": [
+        "Crop and foraging evidence can occur together; do not force one to exclude the other.",
+        "Secure stone–copper association supports coexistence at that context.",
+        "These are local observations, so a statewide transition date does not follow."
+      ],
+      "misconception": "An all-statements option can be correct; test each statement rather than distrusting its length.",
+      "telugu": "Aలో crops, foraging రెండూ కనిపిస్తున్నాయి. Bలో stone, copper secure association ఉంది. ఇవి local conclusions; రాష్ట్రం మొత్తం మారిన ఒకే yearని ఇవ్వవు. మూడు statements విడిగా పరీక్షించండి.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If the copper instead comes from an intrusive pit, II loses its stated support while the conclusions about A and statewide dating remain."
+    },
+    "traceability": {
+      "factsTaught": "apx-s02 + apx-s07 + apx-s08",
+      "wrongOptionElimination": "An all-statements option can be correct; test each statement rather than distrusting its length."
+    },
+    "pool": "supplementary",
+    "assessmentPlacement": 14
+  },
+  {
+    "id": "apx.prehistory.q60",
+    "version": 2,
+    "status": "PUBLISHED",
+    "n": 60,
+    "family": "Mixed",
+    "stem": "In a hypothetical cave, set X contains bones with ambiguous gnaw-like marks. A separate secure context Y contains refitting stone flakes and a hearth. Which assessment best separates the two bodies of evidence?",
+    "options": [
+      "The refitting flakes in Y establish the date and tool function of every bone in X",
+      "Y supports human activity, while identification of X as deliberately worked bone still requires specimen-specific analysis",
+      "Uncertainty about X cancels the independent evidence for human activity in Y",
+      "Y establishes that the ambiguous marks on every bone in X were deliberately cut by humans"
+    ],
+    "correctOptionIndex": 1,
+    "difficulty": "L3",
+    "conceptIds": [
+      "concept.ap-history.prehistory"
+    ],
+    "provenance": {
+      "sourceType": "ORIGINAL_PRACTICE",
+      "note": "Original unfamiliar application; not an authentic PYQ."
+    },
+    "ownerReviewStatus": "APPROVED",
+    "lessonBlockId": "apx-s02-h2",
+    "remediationBlockId": "apx-s09-h3",
+    "lessonAnchors": [
+      "apx-s02-h2",
+      "apx-s05-h3",
+      "apx-s09-h3"
+    ],
+    "misconceptionTag": "Research revision is not the same as total denial or uncritical repetition.",
+    "applicability": [
+      {
+        "exam": "GROUP2",
+        "stage": "MAINS"
+      }
+    ],
+    "type": "APPLICATION",
+    "sourceIds": [
+      "A-METHOD",
+      "A-BILLA",
+      "A-UPPER"
+    ],
+    "explanation": {
+      "correct": "Independent human-activity evidence does not settle every bone modification or contextual association.",
+      "perOption": [
+        "Refits establish relationships among stone pieces; they do not directly date or explain every bone.",
+        "Independent human-activity evidence does not settle every bone modification or contextual association.",
+        "Disputed bone identification does not negate separate refitting/hearth evidence.",
+        "Occupation evidence does not identify the agent responsible for each mark in another set."
+      ],
+      "approach": "Evaluate each context and material independently.",
+      "steps": [
+        "Evaluate each context and material independently.",
+        "Refits and a hearth support human activity in Y.",
+        "Gnaw-like marks on X require taphonomic analysis; occupation elsewhere does not resolve them automatically."
+      ],
+      "misconception": "Evidence for occupation and evidence for a specific bone tool are different propositions.",
+      "telugu": "Yలో human activityకి ఆధారాలున్నాయి. అందువల్ల Xలో ప్రతి mark మనుషులే చేశారని చెప్పలేం. Occupation evidence, bone-tool identification రెండు వేర్వేరు ప్రశ్నలు.",
+      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "transferPractice": "If deliberate working traces are independently confirmed on one bone in X, upgrade that specimen’s identification; do not automatically upgrade all other bones."
+    },
+    "traceability": {
+      "factsTaught": "apx-s02 + apx-s05 + apx-s09",
+      "wrongOptionElimination": "Evidence for occupation and evidence for a specific bone tool are different propositions."
+    },
+    "pool": "supplementary",
+    "assessmentPlacement": 14
+  }
+]

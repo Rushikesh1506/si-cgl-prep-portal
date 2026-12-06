@@ -1,0 +1,120 @@
+[
+  {
+    "code": "M01",
+    "title": "Borrowed Sources (five country anchors)",
+    "phrase": "“UK Parl-iament, US Rights-Review, Ireland’s DPSP, Canada’s Center, Australia’s Concurrent”",
+    "breakdown": [
+      "UK → Parliamentary government, rule of law, single citizenship, Cabinet system, bicameral legislature in form",
+      "US → Fundamental Rights, judicial review, independent judiciary, impeachment procedure",
+      "Ireland → Directive Principles of State Policy, method of electing the President",
+      "Canada → strong Centre, residuary power with the Union, federal scheme with unitary bias",
+      "Australia → Concurrent List, freedom of trade and commerce (joint provisions; the Concurrent List is also sometimes attributed to the Government of India Act 1935 — scholars differ)"
+    ],
+    "telugu": "UK → పార్లమెంటరీ వ్యవసౚ; US → హక్కులు+న్యాయసమీక్ష; Ireland → ఆదేశిక సూత్రాలు; Canada → బలమైన కేంద్రం; Australia → ఉమ్మడి జాబితా. ఈ అయిదు దేశాలను వరసగా గుర్తుపెట్టుకోండి.",
+    "limitation": "This covers only the five most-tested source countries, not all borrowed features (Germany/Weimar, USSR, France, South Africa, Japan, and the 1935 Act also contributed specific features taught in Section 3). Do not assume a feature has only one possible source country when the honest position is contested scholarly attribution.",
+    "recall_q": "Which country is the source of India's Directive Principles of State Policy?",
+    "recall_a": "Ireland"
+  },
+  {
+    "code": "M02",
+    "title": "Federal vs Centralising Features",
+    "phrase": "“WDL-IJ are Federal; ARUS are Centralising” (Written-Division-List-Independent-Judiciary vs All-India services-Residuary-Unequal-Single-citizenship)",
+    "breakdown": [
+      "Federal markers (WDL-IJ): Written Constitution defining both levels' powers; Division of powers via the Seventh Schedule; List system (Union/State/Concurrent) with real State legislative domain; Independent Judiciary to adjudicate Centre-State disputes",
+      "Centralising markers (ARUS): All-India Services staffed under Union-set terms; Residuary power vested in the Union (not the States); Unequal representation of States in the Rajya Sabha (population-based, not US-style equal-per-State); Single citizenship and a unified judiciary"
+    ],
+    "telugu": "సాధారణంగా సమాఖ్యాలు (WDL-IJ) సమాఖ్య లక్షణాలు అయితే, కేంద్రీకరణ లక్షణాలు (ARUS) కేంద్రానికి బలం ఇస్తాయి. ఈ రెండింటినీ కలిపి ఉంటేనే భారతదేశం పోషిస్తుంది.",
+    "limitation": "A long list on either side doesn't by itself prove unitary or federal character — the actual classification test (Section 5) is whether both levels have independent constitutional authority in NORMAL (non-Emergency) times, which India's States genuinely do despite the centralising list.",
+    "recall_q": "Name two centralising features that coexist with India's federal structure.",
+    "recall_a": "All-India Services and residuary power vested in the Union (also acceptable: unequal Rajya Sabha representation, single citizenship)"
+  },
+  {
+    "code": "M03",
+    "title": "Parliamentary Government (confidence chain)",
+    "phrase": "“Elected Lower House → Majority Party → Council of Ministers → Collective Responsibility to the House”",
+    "breakdown": [
+      "Elected Lower House: the Lok Sabha (or State Legislative Assembly) is directly elected by the people",
+      "Majority Party/Coalition: the party or coalition commanding a majority in that House forms the government",
+      "Council of Ministers: headed by the Prime Minister (or Chief Minister), drawn from and answerable to the legislature",
+      "Collective Responsibility: the entire Council of Ministers stands or falls together on a confidence/no-confidence vote (Article 75(3) at the Union level)"
+    ],
+    "telugu": "ఎన్నికయిన లోక్సభ → మెజారిటీ పార్టీ → మంత్రిమండలి → సమిష్ట బాధ్యత. ఈ గొలుసులో ఏ లింకు తెగిపోయినా అర్థంగానిక అవ్వథుంది.",
+    "limitation": "Collective responsibility is to the House as a whole, not individual MPs personally, and does not mean every minister always agrees in private — it means a public, unified stand once Cabinet decides. Do not confuse this with individual ministerial responsibility, a separate, narrower concept.",
+    "recall_q": "Which Article states the Union Council of Ministers is collectively responsible to the Lok Sabha?",
+    "recall_a": "Article 75(3)"
+  },
+  {
+    "code": "M04",
+    "title": "Rights, DPSP and Duties (Parts and enforceability)",
+    "phrase": "“III is Enforceable, IV is Fundamental-but-not-enforceable, IVA is self-Addressed (to the citizen)”",
+    "breakdown": [
+      "Part III (Articles 12-35): Fundamental Rights — justiciable, directly enforceable via Article 32/226",
+      "Part IV (Articles 36-51): Directive Principles — Article 37 makes them non-justiciable but 'fundamental in governance,' binding the State's lawmaking duty",
+      "Part IVA (Article 51A): Fundamental Duties — addressed to citizens, also non-justiciable, added by the 42nd Amendment (1976), an 11th duty added later by the 86th Amendment"
+    ],
+    "telugu": "భాగం III న్యాయసమ్మతంగా అమలుచేయగలదు; భాగం IV కోర్టులో అమలుచేయలేరు కానీ పాలనకు మూలమైనది; భాగం IVA పౌరుల బాధ్యతలు. మూడింటినీ గలిపకుండా గుర్తు పెట్టుకోండి.",
+    "limitation": "'Non-justiciable' does not mean 'legally irrelevant' — DPSP are used by courts to interpret the scope of Rights (Minerva Mills), and Fundamental Duties have been referenced in judicial reasoning even though neither can be enforced by a direct court petition the way Part III rights can.",
+    "recall_q": "Which Part of the Constitution contains Fundamental Duties, and by which amendment was it added?",
+    "recall_a": "Part IVA, added by the 42nd Amendment (1976)"
+  },
+  {
+    "code": "M05",
+    "title": "Key Articles Introduced in This Chapter",
+    "phrase": "“1-Union, 3-Reorganise, 13-Void, 32-Remedy, 37-Fundamental-but-not-enforceable, 312-AIS, 368-Amend”",
+    "breakdown": [
+      "Article 1: India, that is Bharat, shall be a Union of States",
+      "Article 3: Parliament's ordinary-law power to form/alter States (no Article 368 procedure needed)",
+      "Article 13: laws inconsistent with Part III are void to that extent — textual anchor for judicial review",
+      "Article 32: the right to constitutional remedies — the mechanism to approach the Supreme Court directly",
+      "Article 37: DPSP are non-justiciable but fundamental in governance",
+      "Article 312: Parliament's power to create All-India Services common to Union and States",
+      "Article 368: the special-majority (plus State-ratification for specified provisions) amendment procedure"
+    ],
+    "telugu": "ఈ ఆర్టికస్ సంఖ్యలను వాటి కార్యాలతో సరిగ్గా జోడించి గుర్తుపెట్టుకోండి, వాటిని కలపకూడదు.",
+    "limitation": "This list covers only the Articles directly taught in this specific chapter — it is not a complete Article index; Articles 14, 19, 20, 21, 352, 356, 360 and others are equally important and are covered separately in their own dedicated teaching points.",
+    "recall_q": "Which Article lets Parliament reorganise States by ordinary law, without using the Article 368 amendment procedure?",
+    "recall_a": "Article 3"
+  },
+  {
+    "code": "M06",
+    "title": "Amendment Procedures (three routes)",
+    "phrase": "“Simple-Special-Special+States”",
+    "breakdown": [
+      "Route 1 — Simple majority: certain listed matters (e.g., formation of new States under Article 3, some administrative details) can be changed by ordinary law, not Article 368 at all",
+      "Route 2 — Special majority: most of the Constitution is amended under Article 368 by a majority of the total membership of each House AND a two-thirds majority of members present and voting",
+      "Route 3 — Special majority + State ratification: provisions touching the federal structure (e.g., distribution of legislative powers, representation of States, Article 368 itself) additionally need ratification by at least half the State legislatures"
+    ],
+    "telugu": "మూడు విధాల సవరణ విధానాలున్ని వేర్వేరుగా గుర్తుపెట్టుకోండి — సాధారణ, విశేష, విశేష+రాష్ట్రాల ఆమోదం.",
+    "limitation": "Even a procedurally correct amendment through any of these three routes is still subject to the basic structure doctrine (Kesavananda Bharati, Minerva Mills) — correct procedure is necessary but not sufficient for validity.",
+    "recall_q": "Which category of amendment additionally requires ratification by at least half the State legislatures?",
+    "recall_a": "Amendments affecting the federal structure (e.g., distribution of legislative powers, Article 368 itself, representation of States in Parliament)"
+  },
+  {
+    "code": "M07",
+    "title": "Emergency Articles (352/356/360)",
+    "phrase": "“3-5-2 National, 3-5-6 State, 3-6-0 Financial — ascending order, ascending scope of what's left untouched”",
+    "breakdown": [
+      "Article 352 — National Emergency: grounds are war, external aggression, or armed rebellion; Article 19 can be automatically suspended only for war/external-aggression grounds",
+      "Article 356 — State Emergency / President's Rule: ground is failure of constitutional machinery in a State; has been invoked many times",
+      "Article 360 — Financial Emergency: ground is a threat to India's financial stability or credit; has NEVER actually been invoked",
+      "Articles 20 and 21 can NEVER be suspended under any Emergency, by the 44th Amendment's design"
+    ],
+    "telugu": "మూడు అత్యవసర ఆర్టికల్స్ సంఖ్యల అవరోహణ క్రమంలోనే వాటి రకాలు వస్తాయి — ఈ క్రమం గుర్తుపెట్టుకుంటే తప్పకుండా గుర్తుంటుంది.",
+    "limitation": "Each Emergency type has its own specific procedural safeguards and durations (not covered in full depth in this overview chapter) — do not assume all three Emergencies share identical rules just because they share the word 'Emergency.'",
+    "recall_q": "Which type of Emergency has never actually been proclaimed in India?",
+    "recall_a": "Financial Emergency (Article 360)"
+  },
+  {
+    "code": "M08",
+    "title": "Basic Structure Case Law (two landmark cases)",
+    "phrase": "“1973-Kesavananda-Created-the-doctrine, 1980-Minerva-Confirmed-the-limits”",
+    "breakdown": [
+      "Kesavananda Bharati v. State of Kerala (1973): established the basic structure doctrine itself — Parliament's amending power under Article 368 is wide but not unlimited; it cannot alter the Constitution's basic structure",
+      "Minerva Mills v. Union of India (1980): applied and reinforced the doctrine — struck down the 42nd Amendment's attempt to make amendments immune from judicial review; held that limited amending power, judicial review, and harmony between Rights and DPSP are themselves part of the basic structure"
+    ],
+    "telugu": "1973లో కేశవానంద భారతి కేసులో 'basic structure' సిద్ధాంతం పుట్టింది; 1980లో మినర్వా మిల్స్ కేసు ఆ సిద్ధాంతాన్ని బలపరిచింది. ఎక్కడ ఎప్పుడు వచ్చిందో గలిపకూడదు.",
+    "limitation": "The most common exam trap is attributing Minerva Mills' specific holdings (judicial review and Rights-DPSP harmony as basic-structure elements) to Kesavananda Bharati simply because Kesavananda is more famous — always verify both the holding AND the year before answering.",
+    "recall_q": "Which case specifically held that judicial review is itself part of the basic structure?",
+    "recall_a": "Minerva Mills v. Union of India (1980)"
+  }
+]

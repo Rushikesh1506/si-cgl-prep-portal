@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "slug": "family",
+  "concept_id": "concept.society.family",
+  "title": "Structure of Indian Society — Family, Marriage & Kinship",
+  "subject": "society",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "fragment_path": "Context/drafts/indian-society-family.html",
+  "owner_review_path": "Context/content/indian-society-family/FAMILY_REVIEW.html",
+  "canonical_unit_ids": [
+    "unit.group2.screen.ps1"
+  ],
+  "canonical_clause_ids": [
+    "unit.group2.screen.ps1.clause01"
+  ],
+  "examApplicability": [
+    {
+      "exam": "GROUP2",
+      "stage": "SCREENING",
+      "depth": "APPLICATION"
+    }
+  ],
+  "prerequisites": [
+    "No prior specialist sociology assumed;statuses,roles,institutions and relationships introduced before classification.",
+    "Diagram legend,ego,generation and separate counting systems taught before multi-generation independent applications."
+  ],
+  "blocks": [
+    {
+      "title": "Understanding Indian Society",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-NCERT"
+      ],
+      "id": "family-b01",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Family as a Social Institution",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-NCERT"
+      ],
+      "id": "family-b02",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Types of Family",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-NCERT"
+      ],
+      "id": "family-b03",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Joint and Nuclear Families in India",
+      "sourceIds": [
+        "S-NCERT",
+        "S-IGNOU"
+      ],
+      "id": "family-b04",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Marriage as a Social Institution",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-NCERT",
+        "S-HMA"
+      ],
+      "id": "family-b05",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Forms of Marriage",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-MARRIAGE",
+        "S-HMA"
+      ],
+      "id": "family-b06",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Marriage Rules and Partner Selection",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-MARRIAGE",
+        "S-HMA",
+        "S-PATTERN"
+      ],
+      "id": "family-b07",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Understanding Kinship",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-KINSHIP",
+        "S-MARRIAGE",
+        "S-HMA",
+        "S-DEGREES"
+      ],
+      "id": "family-b08",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Descent and Lineage",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-KINSHIP",
+        "S-NCERT"
+      ],
+      "id": "family-b09",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Residence and Family Authority",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-KINSHIP",
+        "S-NCERT"
+      ],
+      "id": "family-b10",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Regional Diversity and Social Change",
+      "sourceIds": [
+        "S-NCERT",
+        "S-KINSHIP",
+        "S-MARRIAGE",
+        "S-HMA",
+        "S-HEENA",
+        "S-PATTERN"
+      ],
+      "id": "family-b11",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    },
+    {
+      "title": "Master Comparison, Exam Traps and Assessment",
+      "sourceIds": [
+        "S-IGNOU",
+        "S-NCERT",
+        "S-HMA",
+        "S-PATTERN"
+      ],
+      "id": "family-b12",
+      "scope": "All explicitly numbered subheadings",
+      "minutes": null
+    }
+  ],
+  "questionIds": [
+    "b1.family.q01",
+    "b1.family.q02",
+    "b1.family.q03",
+    "b1.family.q04",
+    "b1.family.q05",
+    "b1.family.q06",
+    "b1.family.q07",
+    "b1.family.q08",
+    "b1.family.q09",
+    "b1.family.q10",
+    "b1.family.q11",
+    "b1.family.q12",
+    "b1.family.q13",
+    "b1.family.q14",
+    "b1.family.q15",
+    "b1.family.q16",
+    "b1.family.q17",
+    "b1.family.q18",
+    "b1.family.q19",
+    "b1.family.q20",
+    "family.q21",
+    "family.q22",
+    "family.q23",
+    "family.q24",
+    "family.q25",
+    "family.q26",
+    "family.q27",
+    "family.q28",
+    "family.q29",
+    "family.q30",
+    "family.q31",
+    "family.q32",
+    "family.q33",
+    "family.q34",
+    "family.q35",
+    "family.q36",
+    "family.q37",
+    "family.q38",
+    "family.q39",
+    "family.q40",
+    "family.q41",
+    "family.q42",
+    "family.q43",
+    "family.q44",
+    "family.q45"
+  ],
+  "source_ids": [
+    "S-IGNOU",
+    "S-NCERT",
+    "S-FAMILY",
+    "S-KINSHIP",
+    "S-DEGREES",
+    "S-MARRIAGE",
+    "S-HMA",
+    "S-HEENA",
+    "S-PATTERN"
+  ],
+  "limitations": [
+    "EVIDENCE_LIMITED historical sample;no annual frequency claimed.",
+    "Social classification is not a current legal-validity opinion.",
+    "Owner approval pending;no learner trial or live integration claimed."
+  ]
+}

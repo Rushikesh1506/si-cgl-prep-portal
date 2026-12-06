@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "title": "Harappan Civilisation",
+  "subject": "History",
+  "concept_id": "concept.ind.history.harappa",
+  "learning_objectives": [
+    "Apply the taught method to unseen questions",
+    "Explain why distractors fail"
+  ],
+  "status": "APPROVED"
+}

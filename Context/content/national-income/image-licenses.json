@@ -1,0 +1,42 @@
+{
+  "IMG01": {
+    "file": "assets/agriculture-wheat-harvest.jpg",
+    "title": "Woman harvesting wheat, Raisen district, Madhya Pradesh, India (ggia version).jpg",
+    "description": "A woman harvesting wheat by hand in Raisen district, Madhya Pradesh, India, 20 March 2012 — a genuine agricultural production activity, the exact kind of primary-sector output this chapter's wheat-flour-bread chain (WE01) is modelled on.",
+    "author": "Yann Forget (Wikimedia Commons user \"Yann\"); retouched (crop/white balance) by user Ggia",
+    "date": "20 March 2012 (original); 30 January 2013 (retouched version)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Woman_harvesting_wheat,_Raisen_district,_Madhya_Pradesh,_India_ggia_version.jpg",
+    "license": "CC BY-SA 3.0 Unported. Attribution: © Yann Forget / Wikimedia Commons. Commons Featured Picture and Quality Image; Picture of the Day, 16 September 2012.",
+    "used_in_chapter_as": "IMG01 - agricultural production, placed in Section 3 (Value Added and Double Counting, the wheat-flour-bread chain)."
+  },
+  "IMG02": {
+    "file": "assets/manufacturing-tannery-worker.jpg",
+    "title": "Worker in tannery, Shrinagar, India.jpg",
+    "description": "A worker in a tannery in Srinagar, India, processing leather — a genuine manufacturing/processing activity, illustrating the transformation of an intermediate input (raw hide) into a more valuable processed good.",
+    "author": "Pavel Dobrovský (Wikimedia Commons user \"Pdobrovsky\")",
+    "date": "29 September 2007",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Worker_in_tannery,_Shrinagar,_India.jpg",
+    "license": "CC BY-SA 4.0 International. Third place, Commons Photo Challenge \"Traditional Professions,\" December 2017.",
+    "used_in_chapter_as": "IMG02 - manufacturing/processing production, placed in Section 3 (Value Added and Double Counting, the manufacturing/service example)."
+  },
+  "IMG03": {
+    "file": "assets/services-khan-market.jpg",
+    "title": "New Delhi India ~Khan Market.jpg",
+    "description": "Khan Market, a major retail and trade-services district in New Delhi — a genuine services-sector economic activity (retail trade), illustrating output in the tertiary sector alongside the chapter's agricultural and manufacturing examples.",
+    "author": "VasenkaPhotography (Flickr); uploaded to Commons by Fowler&fowler, license confirmed by FlickreviewR 2",
+    "date": "8 January 2009",
+    "source_url": "https://commons.wikimedia.org/wiki/File:New_Delhi_India_~Khan_Market.jpg",
+    "license": "CC BY 2.0 Generic.",
+    "used_in_chapter_as": "IMG03 - services-sector production, placed in Section 4 (Three Measurement Approaches, illustrating the third sector alongside agriculture and manufacturing)."
+  },
+  "IMG04": {
+    "file": "assets/mospi_press_note_page1.png",
+    "title": "Press Note on New Series of GDP Estimates with Base Year 2022-23 (title page)",
+    "description": "The official title page of MoSPI's National Statistics Office press note announcing the new GDP series with base year 2022-23, Second Advance Estimates of GDP for 2025-26, and Revised Estimates for 2022-23 to 2024-25 — rendered at 150 DPI directly from the official PDF (preserved locally in this folder as mospi_press_note.pdf) issued by the National Accounts Division, National Statistics Office, Ministry of Statistics & Programme Implementation, Government of India.",
+    "author": "National Accounts Division, National Statistics Office, Ministry of Statistics & Programme Implementation, Government of India",
+    "date": "27 February 2026 (press note); page rendered 5 November 2026 for this chapter",
+    "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026227806401.pdf",
+    "license": "Official Government of India publication; reproduced for educational, non-commercial exam-preparation purposes with full source attribution.",
+    "used_in_chapter_as": "IMG04 - genuine official MoSPI/NSO statistical publication, placed in Section 13 (National Accounts in India, the 2022-23 base-year revision)."
+  }
+}
