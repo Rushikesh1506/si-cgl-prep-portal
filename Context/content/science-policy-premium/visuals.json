@@ -1,0 +1,110 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "visuals/V01.svg",
+    "sectionIndex": 0,
+    "title": "From public need through research and prototype to measured outcome",
+    "desc": "From public need through research and prototype to measured outcome",
+    "caption": "From public need through research and prototype to measured outcome"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "visuals/V02.svg",
+    "sectionIndex": 1,
+    "title": "Chronological policy timeline from 1958 through 2013",
+    "desc": "Chronological policy timeline from 1958 through 2013",
+    "caption": "Chronological policy timeline from 1958 through 2013"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "visuals/V03.svg",
+    "sectionIndex": 2,
+    "title": "Draft consultation versus formal adoption status",
+    "desc": "Draft consultation versus formal adoption status",
+    "caption": "Draft consultation versus formal adoption status"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "visuals/V04-institutions.svg",
+    "sectionIndex": 3,
+    "title": "Institutions separated by mandate and implementation role",
+    "desc": "Institutions separated by mandate and implementation role",
+    "caption": "Institutions separated by mandate and implementation role"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "visuals/V05.svg",
+    "sectionIndex": 4,
+    "title": "Research translation from proposal to outcome evidence",
+    "desc": "Research translation from proposal to outcome evidence",
+    "caption": "Research translation from proposal to outcome evidence"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "visuals/V06-quantum.svg",
+    "sectionIndex": 5,
+    "title": "Quantum state, operation, measurement and noise",
+    "desc": "Quantum state, operation, measurement and noise",
+    "caption": "Quantum state, operation, measurement and noise"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "visuals/V08.svg",
+    "sectionIndex": 6,
+    "title": "Parallel computing, communication and load balance",
+    "desc": "Parallel computing, communication and load balance",
+    "caption": "Parallel computing, communication and load balance"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "visuals/V09.svg",
+    "sectionIndex": 7,
+    "title": "AI data, training, evaluation, inference and monitoring",
+    "desc": "AI data, training, evaluation, inference and monitoring",
+    "caption": "AI data, training, evaluation, inference and monitoring"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "visuals/V10.svg",
+    "sectionIndex": 8,
+    "title": "Biofoundry design-build-test loop with biosafety boundary",
+    "desc": "Biofoundry design-build-test loop with biosafety boundary",
+    "caption": "Biofoundry design-build-test loop with biosafety boundary"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "visuals/V10-deep-ocean.svg",
+    "sectionIndex": 9,
+    "title": "Deep-ocean pressure, hull, life support and recovery systems",
+    "desc": "Deep-ocean pressure, hull, life support and recovery systems",
+    "caption": "Deep-ocean pressure, hull, life support and recovery systems"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "visuals/V11.svg",
+    "sectionIndex": 10,
+    "title": "Renewable electricity, electrolysis and hydrogen boundary",
+    "desc": "Renewable electricity, electrolysis and hydrogen boundary",
+    "caption": "Renewable electricity, electrolysis and hydrogen boundary"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "visuals/V12-frontiers.svg",
+    "sectionIndex": 11,
+    "title": "Frontier technologies compared by mechanism and application",
+    "desc": "Frontier technologies compared by mechanism and application",
+    "caption": "Frontier technologies compared by mechanism and application"
+  }
+]

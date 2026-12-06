@@ -40,12 +40,14 @@
     if (val) p.understood[sectionId] = { at: Date.now(), hash: hash || null };
     else delete p.understood[sectionId];
     progressSet(p);
+    cloud([{ key: "orbit:u:" + sectionId, done: !!val }]);
   }
   function isUnderstood(sectionId) { return !!progressGet().understood[sectionId]; }
   function savePracticeAnswer(ref, chosen, correct) {
     const p = progressGet();
     p.practice[ref] = { chosen, correct: !!correct, at: Date.now() };
     progressSet(p);
+    cloud([{ key: "orbit:q:" + ref, done: !!correct }]);
   }
   function practiceRecord(ref) { return progressGet().practice[ref] || null; }
 
@@ -78,7 +80,7 @@
       }),
     };
     attempts.unshift(record);
-    jset(sk("attempts"), attempts.slice(0, 40));
+    jset(sk("attempts"), attempts.slice(0, 200));
     return record;
   }
 
@@ -97,12 +99,70 @@
   }
 
   function reviewLog() { return jget(sk("review"), []); }
+  /* Wrong answers waiting to be redone. Each entry keeps how many times the
+     question was missed and the last wrong option, so a repeat mistake stays
+     visible instead of being overwritten. */
   function logMistake(entry) {
-    const log = reviewLog().filter((e) => e.ref !== entry.ref);
-    log.unshift(entry);
-    jset(sk("review"), log.slice(0, 80));
+    const all = reviewLog();
+    const old = all.find((e) => e.ref === entry.ref);
+    const log = all.filter((e) => e.ref !== entry.ref);
+    log.unshift(Object.assign({}, entry, { times: ((old && old.times) || 0) + 1, firstAt: (old && old.firstAt) || entry.at }));
+    jset(sk("review"), log.slice(0, 1000));
+    cloud([{ key: "orbit:m:" + entry.ref, done: true }]);
   }
-  function clearMistake(ref) { jset(sk("review"), reviewLog().filter((e) => e.ref !== ref)); }
+  /* A correct answer clears the mistake; if it was on the list, count it as fixed. */
+  function clearMistake(ref) {
+    const all = reviewLog();
+    const hit = all.find((e) => e.ref === ref);
+    if (!hit) return;
+    jset(sk("review"), all.filter((e) => e.ref !== ref));
+    const fixed = jget(sk("fixed"), []);
+    fixed.unshift({ ref, chapterId: hit.chapterId, times: hit.times || 1, at: Date.now() });
+    jset(sk("fixed"), fixed.slice(0, 1000));
+    cloud([{ key: "orbit:m:" + ref, done: false }]);
+  }
+  function fixedLog() { return jget(sk("fixed"), []); }
+
+  /* ---- Family sharing: roles and cloud mirror of course progress ----
+     Progress still lives in localStorage first (works offline). Each change is
+     also mirrored to Supabase study_progress under "orbit:" keys so parents
+     and the monitor can see it on their own phones:
+       orbit:u:<unitId>  unit understood (done=false when undone)
+       orbit:q:<ref>     latest answer to an MCQ (done = answered correctly)
+       orbit:m:<ref>     mistake waiting (done=true) or fixed (done=false)   */
+  function role() { const s = session(); return String((s && s.role) || "student").toLowerCase(); }
+  function isParent() { return role() === "parent"; }
+  function canMonitor() { return /parent|developer|mentor|admin/.test(role()); }
+  const FAMILY_STUDENT = "KrishnaChetan";
+  function cloud(rows) {
+    if (isParent() || !window.Supa || !Supa.saveOrbitRows) return;
+    Supa.saveOrbitRows(rows);
+  }
+  /* One upload of everything already saved on this device; retried until it succeeds. */
+  function cloudBackfill() {
+    if (isParent() || !window.Supa || !Supa.saveOrbitRows || jget(sk("cloud_v1"), false)) return;
+    const p = progressGet();
+    const map = new Map();
+    Object.keys(p.understood || {}).forEach((id) => map.set("orbit:u:" + id, { key: "orbit:u:" + id, done: true, at: p.understood[id].at }));
+    Object.keys(p.practice || {}).forEach((ref) => map.set("orbit:q:" + ref, { key: "orbit:q:" + ref, done: !!p.practice[ref].correct, at: p.practice[ref].at }));
+    fixedLog().slice().reverse().forEach((f) => map.set("orbit:m:" + f.ref, { key: "orbit:m:" + f.ref, done: false, at: f.at }));
+    reviewLog().forEach((m) => map.set("orbit:m:" + m.ref, { key: "orbit:m:" + m.ref, done: true, at: m.at }));
+    const rows = [...map.values()];
+    if (!rows.length) { jset(sk("cloud_v1"), true); return; }
+    Supa.saveOrbitRows(rows).then((ok) => { if (ok) jset(sk("cloud_v1"), true); });
+  }
+  /* Redo: clear the stored answer for one question so it can be answered
+     again, then open it. The mistake stays listed until answered correctly. */
+  function clearPracticeAnswer(ref) {
+    const p = progressGet();
+    if (p.practice[ref]) { delete p.practice[ref]; progressSet(p); }
+  }
+  function redoQuestion(chapterId, ref) {
+    const r = decodeURIComponent(ref || "");
+    if (!chapterId || !r) { location.replace("#/revision-hub"); return; }
+    clearPracticeAnswer(r);
+    location.replace("#/practice/" + chapterId + "/" + encodeURIComponent(r));
+  }
 
   function flagsGet(chapterId) { return new Set(jget(sk("flags::" + chapterId), [])); }
   function flagsSet(chapterId, set) { jset(sk("flags::" + chapterId), [...set]); }
@@ -317,17 +377,23 @@
     return { title: "This week's learning", meta: "Explore the available courses" };
   }
   function syncShell() {
+    document.body.classList.toggle("role-parent", isParent());
+    document.body.classList.toggle("role-monitor", canMonitor());
+    try { document.body.classList.toggle("fam-te-only", localStorage.getItem("orbit_fam_te") === "1"); } catch (e) { /* private mode */ }
     const nameEl = document.getElementById("acName");
     const initEl = document.getElementById("acInitials");
     if (nameEl) nameEl.textContent = who();
     if (initEl) initEl.textContent = initials(who());
+    const roleEl = document.getElementById("acRole");
+    if (roleEl) roleEl.textContent = isParent() ? "Parent · family view" : (canMonitor() ? "Learner + family monitor" : "Student account");
     const raw = (location.hash || "#/home").replace(/^#\//, "").split("/")[0] || "home";
-    const map = { dashboard: "home", home: "home", week: "home", courses: "courses", subject: "courses", chapter: "courses", learn: "courses", studio: "courses", pyq: "practice", practice: "practice", "practice-hub": "practice", "practice-results": "practice", test: "practice", revise: "revision", "revision-hub": "revision", progress: "progress", prefs: "progress" };
+    const map = { dashboard: "home", home: "home", week: "home", plan: "plan", family: "family", courses: "courses", subject: "courses", chapter: "courses", learn: "courses", studio: "courses", pyq: "practice", practice: "practice", "practice-hub": "practice", "practice-results": "practice", test: "practice", revise: "revision", "revision-hub": "revision", progress: "progress", prefs: "progress" };
     const cur = map[raw] || "home";
     document.querySelectorAll("#acSide [data-nav]").forEach((a) => {
       if (a.getAttribute("data-nav") === cur) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
+    try { renderSidePlan(); } catch (e) { console.error("plan sidebar", e); }
   }
   function setNavOpen(open) {
     const btn = document.getElementById("acMenuBtn");
@@ -467,6 +533,144 @@
     </${tag}>`;
   }
 
+  /* ---- paired 12-week plan (sidebar + #/plan) ---- */
+  const PLAN_START = new Date(2026, 10, 6); /* P01 starts 6 Nov 2026 per the master plan */
+  function planWeeks() { return (window.OrbitPlan && OrbitPlan.weeks) || []; }
+  /* Which prelims week the calendar says we are in (mains dates depend on the screening date). */
+  function calendarWeekId() {
+    const d = Math.floor((Date.now() - PLAN_START.getTime()) / 864e5);
+    if (d < 0) return null;
+    const n = Math.floor(d / 7);
+    const w = planWeeks().filter((x) => x.phase === "PRELIMS")[n];
+    return w ? w.id : null;
+  }
+  /* Week 1 progress comes from the published packet; later weeks are not published yet. */
+  function planWeekState(w) {
+    const open = (OrbitPlan.openIds || []).indexOf(w.id) >= 0;
+    if (!open) return { key: "later", label: "Opens later" };
+    const topics = weekTopics();
+    const done = topics.filter((t) => topicState(t) === "COMPLETED").length;
+    if (topics.length && done === topics.length) return { key: "done", label: "Done", done, total: topics.length };
+    return { key: "now", label: done + " of " + topics.length + " topics", done, total: topics.length };
+  }
+  function renderSidePlan() {
+    const el = byId("acPlan");
+    if (!el || !window.OrbitPlan) return;
+    if (isParent()) { el.innerHTML = ""; return; }
+    const weeks = planWeeks();
+    const cal = calendarWeekId();
+    const curHash = (location.hash || "").replace(/^#\//, "").split("/");
+    const viewing = curHash[0] === "plan" ? curHash[1] : null;
+    const nowW = weeks.find((w) => planWeekState(w).key === "now") || weeks[0];
+    const nowIdx = weeks.indexOf(nowW);
+    const nowSt = planWeekState(nowW);
+    const pct = nowSt.total ? Math.round((nowSt.done / nowSt.total) * 100) : 0;
+    const pre = weeks.filter((w) => w.phase === "PRELIMS"), mains = pre;
+    const seg = (list) => list.map((w) => `<i class="${planWeekState(w).key}${w.kind === "MOCK" ? " mock" : ""}${viewing === w.id ? " viewing" : ""}"></i>`).join("");
+    const row = (w, stage) => {
+      const st = planWeekState(w);
+      const n = weeks.indexOf(w) + 1;
+      const tag = st.key === "now" ? `<em>Now</em>` : st.key === "done" ? `<em class="ok">Done</em>` : (cal === w.id ? `<em class="cal" title="The calendar says you'd be here today">Today</em>` : "");
+      const label = stage === "mains" ? (w.mainsId || "Pending pairing") : w.id;
+      return `<a class="ac-wk ${st.key}${viewing === w.id ? " viewing" : ""}${w.kind === "MOCK" ? " mock" : ""}" href="#/plan/${w.id}"${viewing === w.id ? ' aria-current="page"' : ""}>
+        <span class="ac-wk-dot" aria-hidden="true">${st.key === "done" ? "✓" : n}</span>
+        <span class="ac-wk-main">
+          <span class="ac-wk-top"><b>${label}</b><small>${esc(w.dates || (w.kind === "MOCK" ? "Mocks" : ""))}</small>${tag}</span>
+          <span class="ac-wk-focus">${esc(w.focus)}</span>
+        </span>
+      </a>`;
+    };
+    el.innerHTML = h`
+      <a class="ac-now" href="#/plan/${nowW.id}">
+        <span class="ac-now-k">Week ${nowIdx + 1} of ${weeks.length} · ${nowW.id}</span>
+        <b>${esc(nowW.focus)}</b>
+        <span class="ac-now-bar"><span style="width:${pct}%"></span></span>
+        <small>${nowSt.done || 0} of ${nowSt.total || 0} topics done${nowW.dates ? " · " + esc(nowW.dates) : ""}</small>
+      </a>
+      <div class="ac-strip" aria-hidden="true">
+        <div class="ac-strip-p"><div class="ac-strip-bars">${seg(pre)}</div><small>Prelims · 12</small></div>
+        <div class="ac-strip-m"><div class="ac-strip-bars">${seg(mains)}</div><small>Mains · M01–M12 paired</small></div>
+      </div>
+      <div class="ac-plan-list">
+        <p class="ac-plan-ph">Prelims <span>P01–P12</span></p>
+        ${pre.map((w) => row(w, "prelims")).join("")}
+        <p class="ac-plan-ph">Mains <span>M01–M12 paired with the screening weeks</span></p>
+        ${mains.map((w) => row(w, "mains")).join("")}
+      </div>
+      <a class="ac-plan-all" href="#/plan">Open full plan →</a>`;
+    const cur = el.querySelector(".ac-wk.viewing") || el.querySelector(".ac-wk.now");
+    const list = el.querySelector(".ac-plan-list");
+    const sKey = viewing || "now";
+    /* Bring the week being viewed into view, in whichever box scrolls (list on short layouts, sidebar otherwise). */
+    const box = (list && list.scrollHeight > list.clientHeight + 2) ? list : byId("acSide");
+    if (cur && box && window.__planScrollKey !== sKey) {
+      const r = cur.getBoundingClientRect(), b = box.getBoundingClientRect();
+      if (r.top < b.top + 40 || r.bottom > b.bottom - 70) box.scrollTop += r.top - b.top - b.height / 3;
+      window.__planScrollKey = sKey;
+    }
+  }
+  function streamList(items) {
+    return `<ul class="c-stream">${items.map((s) => `<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span></li>`).join("")}</ul>`;
+  }
+  function screenPlan(weekId) {
+    const weeks = planWeeks();
+    if (!weeks.length) return notFound();
+    const cal = calendarWeekId();
+    if (!weekId) {
+      const card = (w, i) => {
+        const st = planWeekState(w);
+        return `<a class="c-plan-wk ${st.key}${w.kind === "MOCK" ? " mock" : ""}" href="#/plan/${w.id}">
+          <span class="c-plan-wk-n">${i + 1}</span>
+          <span class="c-plan-wk-main"><b>${w.id}${w.mainsId ? " + " + w.mainsId : ""} · ${esc(w.focus)}</b><small>${esc([w.dates, w.ratio ? "Prelims:Mains " + w.ratio : "", w.kind === "MOCK" ? "Mocks only" : ""].filter(Boolean).join(" · ") || "Dates set after screening")}</small></span>
+          <span class="c-chip ${st.key === "done" ? "ok" : st.key === "now" ? "now" : "mute"}">${st.key === "now" ? "Now" : st.key === "done" ? "Done" : (cal === w.id ? "Calendar week" : "Later")}</span>
+        </a>`;
+      };
+      app.innerHTML = h`
+      ${topbar("", "#/home")}
+      <main id="stage" class="c-wrap" tabindex="-1">
+        <p class="c-eyebrow-plain">APPSC Group 2</p>
+        <h1 class="c-h1">Your Week 1–12 paired plan</h1>
+        <p class="c-lead">Each screening packet runs alongside its paired mains packet. Weeks 11–20 of the mains sequence are awaiting owner confirmation.</p>
+        <div class="c-plan-legend"><span><i class="now"></i>Now</span><span><i class="done"></i>Done</span><span><i class="later"></i>Opens later</span></div>
+        <h2 class="c-sec">Paired weeks · P01 + M01 through P12 + M12</h2>
+        <div class="c-plan-grid">${weeks.map(card).join("")}</div>
+      </main>`;
+      announce("12-week paired plan");
+      return focusStage();
+    }
+    const w = OrbitPlan.week(weekId);
+    if (!w) return notFound();
+    const idx = weeks.indexOf(w);
+    const st = planWeekState(w);
+    const prev = weeks[idx - 1], next = weeks[idx + 1];
+    const live = st.key !== "later" ? weekTopics() : [];
+    const liveP = live.filter((t) => t.examStage === "SCREENING"), liveM = live.filter((t) => t.examStage !== "SCREENING");
+    const col = (title, sub, planItems, liveItems) => (planItems.length || liveItems.length) ? h`
+      <section class="c-split-col">
+        <h2 class="c-split-h">${title} <span class="c-fine">${sub}</span></h2>
+        ${liveItems.length ? `<div class="c-wk-list">${liveItems.map(weekRow).join("")}</div>` : streamList(planItems)}
+      </section>` : "";
+    app.innerHTML = h`
+    ${topbar("", "#/plan")}
+    <main id="stage" class="c-wrap" tabindex="-1">
+      <p class="c-eyebrow-plain"><a class="c-crumb" href="#/plan">Paired plan</a> · Week ${idx + 1} of ${weeks.length}</p>
+      <h1 class="c-h1">Week ${idx + 1} · ${w.id}${w.mainsId ? " + " + w.mainsId : ""} · ${esc(w.focus)}</h1>
+      <p class="c-lead">${esc([w.dates, w.ratio ? "Time split prelims:mains " + w.ratio : "", w.kind === "MOCK" ? "No new lessons: mocks and error review" : ""].filter(Boolean).join(" · ") || "Mains week: dates are set after the screening test.")}</p>
+      ${st.key === "later" ? `<div class="c-progress-card"><b>Opens later.</b> <span class="c-fine">Lessons for this week will appear here when they are ready and the week before is finished.</span></div>`
+        : `<div class="c-progress-card"><div class="c-pc-top"><b>${st.key === "done" ? "Week finished" : st.done + " of " + st.total + " topics done"}</b><a class="c-see-all" href="#/home">Go to Today →</a></div><div class="c-bar"><span style="width:${st.total ? Math.round(st.done / st.total * 100) : 0}%"></span></div></div>`}
+      <div class="c-split">
+        ${col("Prelims", "screening test", w.prelims, liveP)}
+        ${col("Mains", w.phase === "PRELIMS" ? "foundation" : "four papers' streams", w.mains, liveM)}
+      </div>
+      <div class="c-pager">
+        ${prev ? `<a class="c-page-btn" href="#/plan/${prev.id}">← ${prev.id}</a>` : ""}
+        ${next ? `<a class="c-page-btn primary" href="#/plan/${next.id}">${next.id} →</a>` : ""}
+      </div>
+    </main>`;
+    announce(w.id + " plan");
+    focusStage();
+  }
+
   /* The chapter Home should send the student to right now. */
   function homeTarget() {
     const pos = getPos();
@@ -547,9 +751,15 @@
       </div>
 
       <section class="c-home-sec" aria-label="This week">
-        <div class="c-sec-head"><h2 class="c-sec">This week</h2><span class="c-fine">${doneN} of ${topics.length} topics done · ${readyN} ready to study</span></div>
+        <div class="c-sec-head"><h2 class="c-sec">This week · P01 + M01</h2><a class="c-see-all" href="#/plan">See the paired plan →</a></div>
+        <p class="c-fine">${doneN} of ${topics.length} topics done · ${readyN} ready to study</p>
         <div class="c-bar"><span style="width:${topics.length ? Math.round((doneN / topics.length) * 100) : 0}%"></span></div>
-        <div class="c-wk-list">${topics.map(weekRow).join("") || "<p class='c-fine'>This week's plan isn't available yet.</p>"}</div>
+        ${topics.length ? h`<div class="c-split">
+          ${[["Prelims", "screening test", topics.filter((t) => t.examStage === "SCREENING")], ["Mains", "foundation", topics.filter((t) => t.examStage !== "SCREENING")]].map((g) => {
+            const d = g[2].filter((t) => topicState(t) === "COMPLETED").length;
+            return `<section class="c-split-col"><h3 class="c-split-h">${g[0]} <span class="c-fine">${g[1]} · ${d}/${g[2].length} done</span></h3><div class="c-wk-list">${g[2].map(weekRow).join("")}</div></section>`;
+          }).join("")}
+        </div>` : "<p class='c-fine'>This week's plan isn't available yet.</p>"}
       </section>
 
       <section id="explore-courses" class="c-home-sec" aria-label="Subjects">
@@ -705,9 +915,11 @@
     const mistakeBlocks = Object.keys(byCh).map((cid) => h`
       <h3 class="c-rev-h">${esc(chapterTitle(cid))} <span class="c-fine">${byCh[cid].length} to redo</span></h3>
       <div class="c-review-list">${byCh[cid].slice(0, 10).map((m) => h`<div class="c-review-item">
-        <p>${esc((m.q || "").length > 170 ? m.q.slice(0, 170) + "…" : m.q)}</p>
-        <a class="c-chip-btn" href="#/${m.mode || "practice"}/${esc(m.chapterId)}/${encodeURIComponent(m.ref)}">Redo →</a>
-      </div>`).join("")}</div>`).join("");
+        <p>${esc((m.q || "").length > 170 ? m.q.slice(0, 170) + "…" : m.q)}${(m.times || 1) > 1 ? ` <span class="c-chip mute">missed ${m.times}×</span>` : ""}</p>
+        <a class="c-chip-btn" href="#/${m.mode === "pyq" ? "pyq" : "redo"}/${esc(m.chapterId)}/${encodeURIComponent(m.ref)}">Redo →</a>
+      </div>`).join("")}</div>
+      ${byCh[cid].length > 10 ? `<p><a class="c-see-all" href="#/practice-results/${esc(cid)}">See all ${byCh[cid].length} →</a></p>` : ""}`).join("");
+    const fixedN = fixedLog().length;
     const sheets = orderedPlayable().filter(({ ch }) => chapterProgress(ch).done > 0).map(({ ch, subject }) => h`
       <a class="ac-topic" href="#/revise/${ch.id}">
         <span class="n c-subj-ico sm">${subjectIcon(subject)}</span>
@@ -719,7 +931,7 @@
     <main id="stage" class="c-wrap" tabindex="-1">
       <h1 class="c-h1">Revise</h1>
       <p class="c-lead">Redo the questions you got wrong, then skim the one-page summary of each chapter you've studied.</p>
-      <h2 class="c-sec">Mistakes to redo</h2>
+      <h2 class="c-sec">Mistakes to redo <span class="c-fine">${log.length} waiting${fixedN ? " · " + fixedN + " fixed so far" : ""}</span></h2>
       ${mistakeBlocks || "<div class='c-empty'><div class='c-empty-ico'>✓</div><p>No mistakes waiting. Questions you get wrong in Practice appear here.</p></div>"}
       <h2 class="c-sec">Chapter summaries</h2>
       ${sheets || "<p class='c-fine'>Summaries appear here once you've studied a unit.</p>"}
@@ -728,12 +940,199 @@
     focusStage();
   }
 
+  /* ======================================================================
+     FAMILY VIEW — #/family. Parents and the monitor see the student's
+     progress from Supabase (orbit:* rows), in plain English + Telugu.
+     ====================================================================== */
+  function famT(en, te) { return `<span class="f-en">${en}</span><span class="f-te" lang="te">${te}</span>`; }
+  function famAgo(t) {
+    if (!t) return { en: "never", te: "ఇంకా లేదు" };
+    const m = Math.round((Date.now() - t) / 60000);
+    if (m < 60) return { en: Math.max(1, m) + " min ago", te: Math.max(1, m) + " నిమిషాల క్రితం" };
+    const hrs = Math.round(m / 60);
+    if (hrs < 24) return { en: hrs + " hour" + (hrs === 1 ? "" : "s") + " ago", te: hrs + " గంటల క్రితం" };
+    const d = Math.round(hrs / 24);
+    return { en: d + " day" + (d === 1 ? "" : "s") + " ago", te: d + " రోజుల క్రితం" };
+  }
+  function famLevel(right, answered) {
+    if (!answered) return { cls: "none", en: "Not started", te: "ఇంకా మొదలుపెట్టలేదు" };
+    if (answered < 5) return { cls: "few", en: "Just started", te: "ఇప్పుడే మొదలుపెట్టాడు" };
+    const p = right / answered;
+    if (p >= 0.75) return { cls: "good", en: "Good", te: "బాగుంది" };
+    if (p >= 0.5) return { cls: "ok", en: "Okay", te: "పర్వాలేదు" };
+    return { cls: "low", en: "Needs practice", te: "ఇంకా సాధన కావాలి" };
+  }
+
+  function screenFamily() {
+    if (!canMonitor()) { location.replace("#/home"); return; }
+    const studentLabel = FAMILY_STUDENT.replace(/([a-z])([A-Z])/g, "$1 $2");
+    app.innerHTML = h`
+    ${topbar("", isParent() ? null : "#/home")}
+    <main id="stage" class="c-wrap c-family" tabindex="-1" aria-busy="true">
+      <h1 class="c-h1">${famT(esc(studentLabel) + "'s progress", "కృష్ణ చేతన్ ప్రగతి")}</h1>
+      <div class="c-skel-card"></div><div class="c-skel-card short"></div>
+    </main>`;
+    focusStage();
+    const fail = (msg) => {
+      const m = byId("stage"); if (!m) return;
+      m.removeAttribute("aria-busy");
+      m.innerHTML = `<h1 class="c-h1">${famT(esc(studentLabel) + "'s progress", "కృష్ణ చేతన్ ప్రగతి")}</h1>
+        <div class="f-card f-empty"><p>${famT(msg.en, msg.te)}</p><button class="c-btn gold" id="famRetry">${famT("Try again", "మళ్ళీ ప్రయత్నించండి")}</button></div>`;
+      byId("famRetry").onclick = () => screenFamily();
+    };
+    if (!window.Supa || !Supa.studentByName) return fail({ en: "Can't reach the progress server. Check the internet connection.", te: "సర్వర్ అందుబాటులో లేదు. ఇంటర్నెట్ చూడండి." });
+    Supa.studentByName(FAMILY_STUDENT).then((prof) => {
+      if (!prof) return fail({ en: studentLabel + " hasn't signed in yet.", te: "కృష్ణ చేతన్ ఇంకా లాగిన్ అవ్వలేదు." });
+      return Supa.orbitProgress(prof.id).then((rows) => {
+        if (rows == null) return fail({ en: "Couldn't load progress. Check the internet connection.", te: "ప్రగతి లోడ్ కాలేదు. ఇంటర్నెట్ చూడండి." });
+        renderFamily(studentLabel, rows);
+      });
+    }).catch(() => fail({ en: "Couldn't load progress. Check the internet connection.", te: "ప్రగతి లోడ్ కాలేదు. ఇంటర్నెట్ చూడండి." }));
+  }
+
+  function renderFamily(studentLabel, rows) {
+    const U = new Map(), Q = new Map(), M = new Map();
+    let last = 0;
+    rows.forEach((r) => {
+      const t = Date.parse(r.updated_at) || 0;
+      if (t > last) last = t;
+      const k = r.topic_key;
+      if (k.indexOf("orbit:u:") === 0) U.set(k.slice(8), { done: r.done, t });
+      else if (k.indexOf("orbit:q:") === 0) Q.set(k.slice(8), { right: r.done, t });
+      else if (k.indexOf("orbit:m:") === 0) M.set(k.slice(8), { waiting: r.done, t });
+    });
+    const dayStart = (d) => { const x = new Date(d); x.setHours(0, 0, 0, 0); return x.getTime(); };
+    const today = dayStart(Date.now());
+    const todayUnits = [...U.values()].filter((u) => u.done && u.t >= today).length;
+    const todayQs = [...Q.values()].filter((q) => q.t >= today).length;
+
+    /* Per chapter, every playable chapter (including ones whose MCQs aren't published yet). */
+    const subjects = CA ? CA.coursesFromRegistry(CD.chapterList()) : [];
+    const chs = [];
+    subjects.forEach((s) => (s.chapters || []).forEach((c) => { const ch = CD.chapter(c.id) || c; if (ch.playable) chs.push({ ch, subject: s.label }); }));
+    const refInfo = new Map();
+    const perCh = chs.map(({ ch, subject }) => {
+      const secs = (ch.sections || []).filter((s) => s && s.id);
+      const unitsDone = secs.filter((s) => (U.get(s.id) || {}).done).length;
+      const pool = ch.getPractice ? ch.getPractice() : [];
+      pool.forEach((q) => refInfo.set(q.ref, { q, ch }));
+      const answered = pool.filter((q) => Q.has(q.ref));
+      const right = answered.filter((q) => Q.get(q.ref).right).length;
+      const topic = CA && CA.topicByChapter(ch.id);
+      return { ch, subject, stage: topic ? topic.examStage : "", units: secs.length, unitsDone, mcq: pool.length, answered: answered.length, right };
+    });
+    const totUnits = perCh.reduce((n, c) => n + c.units, 0), doneUnits = perCh.reduce((n, c) => n + c.unitsDone, 0);
+    const totAns = perCh.reduce((n, c) => n + c.answered, 0), totRight = perCh.reduce((n, c) => n + c.right, 0);
+    const waiting = [...M.entries()].filter((e) => e[1].waiting), fixedN = [...M.values()].filter((m) => !m.waiting).length;
+    const wkTopics = weekTopics();
+    const topicsDone = wkTopics.filter((t) => { const c = perCh.find((x) => x.ch.id === t.chapterId); return c && c.units && c.unitsDone === c.units; }).length;
+
+    /* Last 7 days: units understood + questions answered per day. */
+    const days = [];
+    for (let i = 6; i >= 0; i--) {
+      const s = today - i * 864e5, e = s + 864e5;
+      const u = [...U.values()].filter((x) => x.done && x.t >= s && x.t < e).length;
+      const q = [...Q.values()].filter((x) => x.t >= s && x.t < e).length;
+      days.push({ s, u, q, n: u + q });
+    }
+    const maxN = Math.max(1, ...days.map((d) => d.n));
+    const activeDays = days.filter((d) => d.n).length;
+    const ago = famAgo(last);
+    const studiedToday = todayUnits + todayQs > 0;
+    const lvl = famLevel(totRight, totAns);
+    const dayName = (t) => new Date(t).toLocaleDateString("en-IN", { weekday: "short" });
+
+    const chRow = (c) => {
+      const l = famLevel(c.right, c.answered);
+      const pct = c.units ? Math.round(c.unitsDone / c.units * 100) : 0;
+      return `<div class="f-ch">
+        <div class="f-ch-top"><b>${esc(c.ch.title)}</b><span class="f-pill ${c.unitsDone === c.units && c.units ? "good" : (c.unitsDone ? "ok" : "none")}">${c.unitsDone === c.units && c.units ? famT("Finished", "పూర్తైంది") : (c.unitsDone ? famT("Studying", "చదువుతున్నాడు") : famT("Not started", "మొదలుపెట్టలేదు"))}</span></div>
+        <div class="f-ch-bar"><span style="width:${pct}%"></span></div>
+        <div class="f-ch-meta">
+          <span>${famT("Lessons", "పాఠాలు")} <b>${c.unitsDone}/${c.units}</b></span>
+          <span>${famT("Questions", "ప్రశ్నలు")} <b>${c.mcq ? c.answered + "/" + c.mcq : "–"}</b></span>
+          <span class="f-lvl ${l.cls}">${c.mcq ? famT(l.en, l.te) : famT("Questions coming", "ప్రశ్నలు త్వరలో")}</span>
+        </div>
+      </div>`;
+    };
+    const group = (title, list) => list.length ? `<section class="f-group"><h3>${title}</h3>${list.map(chRow).join("")}</section>` : "";
+    const pre = perCh.filter((c) => c.stage === "SCREENING"), mains = perCh.filter((c) => c.stage && c.stage !== "SCREENING"), other = perCh.filter((c) => !c.stage);
+
+    const mistakeList = waiting.slice().sort((a, b) => b[1].t - a[1].t).slice(0, 8).map(([ref, m]) => {
+      const info = refInfo.get(ref);
+      return `<li><b>${info ? esc(info.ch.title) : "—"}</b><span>${info ? esc(info.q.q) : esc(ref)}</span><small>${esc(famAgo(m.t).en)}</small></li>`;
+    }).join("");
+
+    const m = byId("stage");
+    if (!m) return;
+    m.removeAttribute("aria-busy");
+    m.innerHTML = h`
+      <p class="c-eyebrow-plain">${famT("APPSC Group 2 · Week 1 (P01 + M01)", "APPSC గ్రూప్ 2 · 1వ వారం")}</p>
+      <h1 class="c-h1">${famT(esc(studentLabel) + "'s progress", "కృష్ణ చేతన్ ప్రగతి")}</h1>
+
+      <section class="f-today ${studiedToday ? "yes" : "no"}">
+        <span class="f-today-ico" aria-hidden="true">${studiedToday ? "✓" : "…"}</span>
+        <div>
+          <b>${studiedToday ? famT("Studied today", "ఈరోజు చదివాడు") : famT("Not studied yet today", "ఈరోజు ఇంకా చదవలేదు")}</b>
+          <p>${studiedToday ? famT(todayUnits + (todayUnits === 1 ? " lesson" : " lessons") + " and " + todayQs + (todayQs === 1 ? " question" : " questions") + " today", "ఈరోజు " + todayUnits + " పాఠాలు, " + todayQs + " ప్రశ్నలు") : ""}
+             ${famT("Last studied " + ago.en, "చివరిసారి చదివింది: " + ago.te)}</p>
+        </div>
+      </section>
+
+      <div class="f-stats">
+        <div class="f-stat"><small>${famT("This week's topics finished", "ఈ వారం పూర్తైన అంశాలు")}</small><b>${topicsDone}<i>/${wkTopics.length || perCh.length}</i></b></div>
+        <div class="f-stat"><small>${famT("Lessons understood", "అర్థమైన పాఠాలు")}</small><b>${doneUnits}<i>/${totUnits}</i></b></div>
+        <div class="f-stat"><small>${famT("Questions answered", "జవాబిచ్చిన ప్రశ్నలు")}</small><b>${totAns}</b><span class="f-lvl ${lvl.cls}">${totAns ? Math.round(totRight / totAns * 100) + "% · " : ""}${famT(lvl.en, lvl.te)}</span></div>
+        <div class="f-stat"><small>${famT("Mistakes to correct", "సరిదిద్దాల్సిన తప్పులు")}</small><b>${waiting.length}</b><span class="f-sub">${famT(fixedN + " corrected", fixedN + " సరిదిద్దాడు")}</span></div>
+      </div>
+
+      <section class="f-card">
+        <h2>${famT("Last 7 days", "గత 7 రోజులు")} <small>${famT(activeDays + " of 7 days studied", "7 రోజుల్లో " + activeDays + " రోజులు చదివాడు")}</small></h2>
+        <div class="f-week" role="img" aria-label="${days.map((d) => dayName(d.s) + ": " + d.u + " lessons, " + d.q + " questions").join("; ")}">
+          ${days.map((d) => `<div class="f-day${d.s === today ? " today" : ""}"><span class="f-day-n">${d.n || ""}</span><span class="f-day-bar"><i style="height:${Math.round(d.n / maxN * 100)}%"></i></span><span class="f-day-l">${dayName(d.s)}</span></div>`).join("")}
+        </div>
+        <p class="f-note">${famT("Each bar = lessons understood + questions answered that day.", "ప్రతి బార్ = ఆ రోజు అర్థమైన పాఠాలు + జవాబిచ్చిన ప్రశ్నలు.")}</p>
+      </section>
+
+      <section class="f-card">
+        <h2>${famT("Subject by subject", "సబ్జెక్టుల వారీగా")}</h2>
+        ${group(famT("Prelims (P01)", "ప్రిలిమ్స్ (P01)"), pre)}
+        ${group(famT("Mains (M01)", "మెయిన్స్ (M01)"), mains)}
+        ${group(famT("Other", "ఇతర"), other)}
+      </section>
+
+      ${waiting.length ? h`<details class="f-card f-mistakes">
+        <summary>${famT("See the questions he got wrong (" + waiting.length + ")", "తప్పుగా జవాబిచ్చిన ప్రశ్నలు చూడండి (" + waiting.length + ")")}</summary>
+        <ul>${mistakeList}</ul>
+      </details>` : ""}
+
+      <section class="f-card f-help">
+        <h2>${famT("How to read this", "ఇది ఎలా చూడాలి")}</h2>
+        <ul>
+          <li>${famT("<b>Lessons understood</b>: he read a lesson and pressed “Got it”.", "<b>అర్థమైన పాఠాలు</b>: పాఠం చదివి “Got it” నొక్కాడు.")}</li>
+          <li>${famT("<b>Good</b> = 75% or more answers right. <b>Okay</b> = 50–74%. <b>Needs practice</b> = below 50%.", "<b>బాగుంది</b> = 75% లేదా ఎక్కువ సరైనవి. <b>పర్వాలేదు</b> = 50–74%. <b>ఇంకా సాధన కావాలి</b> = 50% కంటే తక్కువ.")}</li>
+          <li>${famT("<b>Mistakes to correct</b>: questions he got wrong and hasn't redone correctly yet.", "<b>సరిదిద్దాల్సిన తప్పులు</b>: తప్పు చేసి, ఇంకా సరిగ్గా మళ్ళీ చేయని ప్రశ్నలు.")}</li>
+        </ul>
+      </section>
+
+      <div class="f-actions">
+        <button class="c-btn ghost" id="famRefresh">${famT("Refresh", "రిఫ్రెష్")}</button>
+        <button class="c-btn ghost" id="famLang" aria-pressed="${document.body.classList.contains("fam-te-only") ? "true" : "false"}">${famT("తెలుగు only", "English + తెలుగు")}</button>
+        ${isParent() ? `<button class="c-btn ghost" id="famOut">${famT("Log out", "లాగౌట్")}</button>` : ""}
+      </div>`;
+    byId("famRefresh").onclick = () => screenFamily();
+    byId("famLang").onclick = () => { document.body.classList.toggle("fam-te-only"); try { localStorage.setItem("orbit_fam_te", document.body.classList.contains("fam-te-only") ? "1" : "0"); } catch (e) { /* private mode */ } renderFamily(studentLabel, rows); };
+    const out = byId("famOut");
+    if (out) out.onclick = () => { if (window.Supa) Supa.logout(); location.href = "login.html"; };
+    announce(studentLabel + " progress");
+  }
+
   function screenProgress() {
     const attempts = jget(sk("attempts"), []);
     const rows = orderedPlayable().map(({ ch }) => {
       const pr = chapterProgress(ch);
       const s = practiceStats(ch);
-      return h`<tr><td><a href="#/chapter/${ch.id}">${esc(ch.title)}</a></td><td class="num">${pr.done}/${pr.total}</td><td class="num">${s.answered}/${s.total}</td><td class="num">${s.answered ? Math.round((s.right / s.answered) * 100) + "%" : "–"}</td></tr>`;
+      return h`<tr><td><a href="#/chapter/${ch.id}">${esc(ch.title)}</a></td><td class="num">${pr.done}/${pr.total}</td><td class="num">${s.answered}/${s.total}</td><td class="num">${s.answered ? Math.round((s.right / s.answered) * 100) + "%" : "–"}</td><td class="num">${reviewLog().filter((m) => m.chapterId === ch.id).length || "–"}</td></tr>`;
     }).join("");
     const topics = weekTopics();
     const doneN = topics.filter((t) => topicState(t) === "COMPLETED").length;
@@ -748,10 +1147,11 @@
         <div class="ac-stat"><small>This week's topics done</small><b>${doneN}/${topics.length}</b></div>
         <div class="ac-stat"><small>Units understood</small><b>${allUnits}</b></div>
         <div class="ac-stat"><small>MCQs answered</small><b>${allAns.n}${allAns.n ? ` <span class="c-dim">· ${Math.round((allAns.r / allAns.n) * 100)}% right</span>` : ""}</b></div>
+        <div class="ac-stat"><small>Mistakes to redo</small><b>${reviewLog().length}${fixedLog().length ? ` <span class="c-dim">· ${fixedLog().length} fixed</span>` : ""}</b></div>
       </div>
       <h2 class="c-sec">By chapter</h2>
       <div class="c-tw"><table class="c-ptable">
-        <thead><tr><th>Chapter</th><th class="num">Units</th><th class="num">MCQs</th><th class="num">Right</th></tr></thead>
+        <thead><tr><th>Chapter</th><th class="num">Units</th><th class="num">MCQs</th><th class="num">Right</th><th class="num">To redo</th></tr></thead>
         <tbody>${rows}</tbody>
       </table></div>
       <h2 class="c-sec">Finished practice rounds</h2>
@@ -1410,7 +1810,9 @@
     }
 
     const stateKey = sk("pyqans") + "::" + p.ref;
-    const chosen = sessionStorage.getItem(stateKey);
+    const progress = progressGet();
+    const chosen = progress.pyqAnswers && Object.prototype.hasOwnProperty.call(progress.pyqAnswers, p.ref)
+      ? String(progress.pyqAnswers[p.ref]) : sessionStorage.getItem(stateKey);
     const submitted = chosen != null;
     const chosenI = submitted ? parseInt(chosen, 10) : null;
     const opts = p.options.map((o, oi) => {
@@ -1452,7 +1854,11 @@
       });
       byId("submitPyq") && (byId("submitPyq").onclick = () => {
         if (pick == null) return;
-        sessionStorage.setItem(stateKey, String(pick));
+        const next = progressGet();
+        next.pyqAnswers = next.pyqAnswers || {};
+        next.pyqAnswers[p.ref] = pick;
+        progressSet(next);
+        sessionStorage.removeItem(stateKey);
         if (pick !== p.answer) logMistake({ ref: p.ref, chapterId: ch.id, kind: "PYQ", mode: "pyq", q: p.q, at: Date.now() });
         else clearMistake(p.ref);
         pyqDetail(ch, p);
@@ -1521,7 +1927,8 @@
       let cls = "";
       if (submitted) { if (oi === q.answer) cls = "correct"; else if (oi === chosenI) cls = "wrong"; }
       const sr = submitted ? (oi === q.answer ? " (correct answer)" : (oi === chosenI ? " (your answer, wrong)" : "")) : "";
-      return `<button class="c-opt ${cls}" data-oi="${oi}" ${submitted ? "disabled" : ""} aria-pressed="${submitted && oi === chosenI ? "true" : "false"}"><span class="c-opt-k">${optionLetter(oi)}</span><span>${esc(o)}</span>${sr ? `<span class="sr-only">${sr}</span>` : ""}</button>`;
+      const te = q.teluguOptions && q.teluguOptions[oi] ? `<small class="tb-te-inline" lang="te">${esc(q.teluguOptions[oi])}</small>` : "";
+      return `<button class="c-opt ${cls}" data-oi="${oi}" ${submitted ? "disabled" : ""} aria-pressed="${submitted && oi === chosenI ? "true" : "false"}"><span class="c-opt-k">${optionLetter(oi)}</span><span>${esc(o)}${te}</span>${sr ? `<span class="sr-only">${sr}</span>` : ""}</button>`;
     }).join("");
     const unitTitle = q.sec != null && ch.sections && ch.sections[q.sec] ? "Unit " + (q.sec + 1) + " · " + ch.sections[q.sec].title : "";
 
@@ -1538,14 +1945,17 @@
         </div>
         <div class="c-progress-line"><span style="width:${Math.round((answeredN / pool.length) * 100)}%"></span></div>
         <h1 class="c-q">${esc(q.q)}</h1>
+        ${q.teluguStem ? `<p class="tb-te-inline" lang="te">${esc(q.teluguStem)}</p>` : ""}
         <div class="c-opts" id="opts" role="group" aria-label="Options">${opts}</div>
         ${submitted ? h`
           <div class="c-explain ${chosenI === q.answer ? "ok" : "no"}" role="status">
             <b>${chosenI === q.answer ? "Correct." : "Not quite."}</b> Answer: <b>${optionLetter(q.answer)}. ${esc(q.options[q.answer] != null ? q.options[q.answer] : "—")}</b>
             ${explHtml(q, chosenI)}
             ${q.approach ? `<p class="c-approach"><b>How to approach it:</b> ${esc(q.approach)}</p>` : ""}
+            ${q.trap ? `<p class="c-approach"><b>Common trap:</b> ${esc(q.trap)}</p>` : ""}
             ${q.telugu ? `<p lang="te" class="tb-te-inline">${esc(q.telugu)}</p>` : ""}
             ${chosenI !== q.answer ? unitLinkHtml(ch, q) : ""}
+            ${chosenI !== q.answer ? `<p><button class="c-linkbtn" id="tryAgain" type="button">Try this question again</button></p>` : ""}
           </div>` : ""}
         <div class="c-learn-bar">
           <button class="c-page-btn" id="prevQ" ${prevN == null ? "disabled" : ""}>← Previous</button>
@@ -1578,6 +1988,7 @@
 
     const go = (n) => { if (n != null && pool[n]) location.hash = "#/practice/" + ch.id + "/" + encodeURIComponent(pool[n].ref); };
     byId("prevQ") && (byId("prevQ").onclick = () => go(prevN));
+    byId("tryAgain") && (byId("tryAgain").onclick = () => { clearPracticeAnswer(q.ref); screenPractice(id, q.ref); });
     byId("nextQ") && (byId("nextQ").onclick = () => go(nextN));
     byId("skipQ") && (byId("skipQ").onclick = () => go(nextN));
     Array.from(document.querySelectorAll(".c-nav-dot")).forEach((d) => d.onclick = () => go(parseInt(d.dataset.n, 10)));
@@ -1666,7 +2077,7 @@
       const mode = m.mode || (m.kind === "PYQ" ? "pyq" : "practice");
       return h`<div class="c-review-item">
         <p>${esc((m.q || "").length > 170 ? m.q.slice(0, 170) + "…" : m.q)}</p>
-        <a class="c-chip-btn" href="#/${mode}/${ch.id}/${encodeURIComponent(m.ref)}">Redo →</a>
+        <a class="c-chip-btn" href="#/${mode === "pyq" ? "pyq" : "redo"}/${ch.id}/${encodeURIComponent(m.ref)}">Redo →</a>
       </div>`;
     }).join("");
 
@@ -1763,7 +2174,7 @@
         <div class="c-pc-top"><b>${mistakes.length} question${mistakes.length === 1 ? "" : "s"} to redo</b><span class="c-fine">from your practice</span></div>
         <div class="c-review-list">${mistakes.slice(0, 5).map((m) => h`<div class="c-review-item">
           <p>${esc((m.q || "").length > 170 ? m.q.slice(0, 170) + "…" : m.q)}</p>
-          <a class="c-chip-btn" href="#/${m.mode || "practice"}/${ch.id}/${encodeURIComponent(m.ref)}">Redo →</a>
+          <a class="c-chip-btn" href="#/${m.mode === "pyq" ? "pyq" : "redo"}/${ch.id}/${encodeURIComponent(m.ref)}">Redo →</a>
         </div>`).join("")}</div>
       </section>` : ""}
       <div class="c-rs">${units}</div>
@@ -1853,6 +2264,9 @@
   function renderRoute(r, parts, rest) {
     if (r === "home" || r === "dashboard" || r === "") screenHome();
     else if (r === "week") screenWeek();
+    else if (r === "family") screenFamily();
+    else if (r === "plan") screenPlan(parts[1] || "");
+    else if (r === "redo") redoQuestion(parts[1], rest);
     else if (r === "courses") screenCourses();
     else if (r === "subject") screenSubject(parts[1]);
     else if (r === "practice-hub") screenPracticeHub();
@@ -1878,7 +2292,10 @@
     const rest = parts.slice(2).join("/");
     const needsChapter = ["chapter", "learn", "studio", "pyq", "practice", "practice-results", "test", "revise"].indexOf(r) >= 0;
     const go = () => {
-      try { bindShellOnce(); syncShell(); renderRoute(r, parts, rest); }
+      try { bindShellOnce(); syncShell();
+        /* Parents only see the family view and reading settings. */
+        if (isParent() && r !== "family" && r !== "prefs") { location.replace("#/family"); return; }
+        renderRoute(r, parts, rest); }
       catch (err) {
         console.error("course route error", err);
         app.innerHTML = `<main class="c-wrap"><h1 class="c-h1">This page couldn't open.</h1><p class="c-lead">Try again, or go back to Today.</p>${dev(`<p class="c-fine">${esc(err && err.message)}</p>`)}<p><a class="c-btn gold" href="#/home">Back to Today</a></p></main>`;
@@ -1907,7 +2324,7 @@
     window.addEventListener("hashchange", route);
     window.addEventListener("online", route);
     window.addEventListener("offline", route);
-    if (!location.hash) location.hash = "#/home";
+    if (!location.hash) location.hash = (isParent() ? "#/family" : "#/home");
     const P = window.CoursePremium;
     const start = () => route();
     /* A chapter link opens as soon as its own chapter is loaded; the list
@@ -1928,6 +2345,7 @@
         return all.catch(() => {});
       }, start);
     };
+    setTimeout(cloudBackfill, 4000);
     if (P && P.loadRegistry) P.loadRegistry().then(afterReg, start);
     else start();
   }

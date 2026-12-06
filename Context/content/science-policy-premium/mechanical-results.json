@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-09",
+  "status": "PASS",
+  "checks": {
+    "sections": 15,
+    "all_html_sections": 19,
+    "questions": 40,
+    "type_counts": {
+      "recognition": 6,
+      "conceptual": 8,
+      "application": 8,
+      "comparison": 4,
+      "tricky": 4,
+      "fresh_transfer": 6,
+      "revision": 4
+    },
+    "pool_counts": {
+      "mandatory": 16,
+      "optional": 10,
+      "corrective": 6,
+      "spaced": 6,
+      "mixed": 2
+    },
+    "images": 6,
+    "svg_files": 12,
+    "svg_refs": [
+      "V01.svg",
+      "V02.svg",
+      "V03.svg",
+      "V04-institutions.svg",
+      "V05.svg",
+      "V06-quantum.svg",
+      "V08.svg",
+      "V09.svg",
+      "V10-deep-ocean.svg",
+      "V10.svg",
+      "V11.svg",
+      "V12-frontiers.svg"
+    ],
+    "source_ids": 35,
+    "fragment_wrapped": false,
+    "question_validator_issues": 0,
+    "question_validator_warnings": 0
+  },
+  "issues": [],
+  "warnings": [],
+  "not_proven": [
+    "Scientific truth, answer-key correctness and pedagogical adequacy require independent academic review.",
+    "Browser interaction, image render and responsive/keyboard behavior require separate browser QA.",
+    "No live production or Supabase integration was tested."
+  ]
+}

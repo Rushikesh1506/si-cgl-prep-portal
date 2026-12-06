@@ -1,0 +1,68 @@
+[
+  {
+    "id": "IMG01",
+    "file": "assets/policy-document.png",
+    "localFile": "assets/policy-document.png",
+    "title": "Official NSTMIS-hosted 2003 S&T Policy document webpage screenshot",
+    "caption": "Screenshot of official 2003 policy text, not a separate archival document scan.",
+    "author": "Government of India source text screenshot; included for educational quotation/reference with source link; wider republication terms should be confirmed.",
+    "license": "Government of India source text screenshot; included for educational quotation/reference with source link; wider republication terms should be confirmed.",
+    "sourcePage": "https://www.nstmis-dst.org/StPPolicy2003.aspx",
+    "sectionIndex": 1
+  },
+  {
+    "id": "IMG02",
+    "file": "assets/csir-lab.jpg",
+    "localFile": "assets/csir-lab.jpg",
+    "title": "CSIR laboratory visit in Chennai, 23 March 2015",
+    "caption": "CSIR laboratory visit, Chennai, 23 March 2015; PIB / Ministry of Science & Technology.",
+    "author": "Government Open Data License – India (GODL), as stated on the Commons source page.",
+    "license": "Government Open Data License – India (GODL), as stated on the Commons source page.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Harsh_Vardhan_inspecting_the_CSIR_Lab,_in_Chennai_on_March_23,_2015._The_Director_General,_CSIR,_Dr._M.O._Garg_and_the_Director,_CSIR-SERC,_Dr._A.B._Mandal_are_also_seen.jpg",
+    "sectionIndex": 3
+  },
+  {
+    "id": "IMG03",
+    "file": "assets/quantum-cryostat.jpg",
+    "localFile": "assets/quantum-cryostat.jpg",
+    "title": "Quantum-computer cryostat photograph at Alice & Bob HQ laboratory",
+    "caption": "Quantum-computer cryostat at Alice & Bob HQ, France; not an Indian NQM facility.",
+    "author": "CC BY-SA 4.0; Nilhope, 2024.",
+    "license": "CC BY-SA 4.0; Nilhope, 2024.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Alice_and_Bob_Cryostat.jpg",
+    "sectionIndex": 5
+  },
+  {
+    "id": "IMG04",
+    "file": "assets/param-brahma.jpg",
+    "localFile": "assets/param-brahma.jpg",
+    "title": "Indian PARAM supercomputer series / PARAM Brahma caption",
+    "caption": "Indian supercomputer PARAM Brahma, source image dated 2020; not a current NSM deployment claim.",
+    "author": "CC BY-SA 4.0; Devdiscourse source image, as stated on Commons.",
+    "license": "CC BY-SA 4.0; Devdiscourse source image, as stated on Commons.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Supercomputing2.jpg",
+    "sectionIndex": 6
+  },
+  {
+    "id": "IMG05",
+    "file": "assets/deep-ocean-vehicle.jpg",
+    "localFile": "assets/deep-ocean-vehicle.jpg",
+    "title": "MARUM-SQUID research submersible returning from a deep-sea deployment",
+    "caption": "MARUM-SQUID, Atlantic research context; this is not MATSYA-6000.",
+    "author": "CC BY 4.0; MARUM – Center for Marine Environmental Sciences, University of Bremen; V. Diekamp.",
+    "license": "CC BY 4.0; MARUM – Center for Marine Environmental Sciences, University of Bremen; V. Diekamp.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:MARUM-ROV-en-07-HiRes.jpg",
+    "sectionIndex": 9
+  },
+  {
+    "id": "IMG06",
+    "file": "assets/electrolysis-demo.jpg",
+    "localFile": "assets/electrolysis-demo.jpg",
+    "title": "Water-electrolysis and hydrogen fuel-cell educational demonstration apparatus",
+    "caption": "Educational demonstration unit, not a commercial green-hydrogen project.",
+    "author": "CC BY 4.0; D.S. Soriano.",
+    "license": "CC BY 4.0; D.S. Soriano.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Water_Electrolysis_Unit_Hydrogen_Fuel_Cell.jpg",
+    "sectionIndex": 10
+  }
+]

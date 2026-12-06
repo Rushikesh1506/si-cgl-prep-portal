@@ -139,5 +139,29 @@ window.Supa = (function () {
     };
   }
 
-  return { session, login, logout, saveProgress, saveAttempt, saveQuestionAttempts, saveFocus, studentByName, mentorData };
+  /* ORBIT course progress, mirrored to study_progress so family can see it on
+     their own phones. rows: [{ key, done }]. Keys are namespaced "orbit:…". */
+  async function saveOrbitRows(rows) {
+    const s = session(), c = getClient();
+    if (!s || !c || !rows || !rows.length) return false;
+    try {
+      const now = new Date().toISOString();
+      const payload = rows.map((r) => ({ profile_id: s.id, topic_key: r.key, done: !!r.done, updated_at: r.at ? new Date(r.at).toISOString() : now }));
+      for (let i = 0; i < payload.length; i += 400) {
+        const { error } = await c.from("study_progress").upsert(payload.slice(i, i + 400), { onConflict: "profile_id,topic_key" });
+        if (error) throw error;
+      }
+      return true;
+    } catch (e) { console.warn("Supa.saveOrbitRows failed", e); return false; }
+  }
+  async function orbitProgress(profileId) {
+    const c = getClient();
+    if (!c || !profileId) return null;
+    const { data, error } = await c.from("study_progress").select("topic_key,done,updated_at")
+      .eq("profile_id", profileId).like("topic_key", "orbit:%").limit(5000);
+    if (error) { console.warn("Supa.orbitProgress failed", error); return null; }
+    return data || [];
+  }
+
+  return { session, login, logout, saveProgress, saveOrbitRows, orbitProgress, saveAttempt, saveQuestionAttempts, saveFocus, studentByName, mentorData };
 })();

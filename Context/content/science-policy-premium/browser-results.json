@@ -1,0 +1,64 @@
+{
+  "preview": "C:\\development\\codebase\\si-cgl-portal\\Context\\content\\science-policy-premium\\review.html",
+  "checks": [
+    {
+      "name": "page-load/title",
+      "pass": true,
+      "title": "Science Policy — Owner Review"
+    },
+    {
+      "name": "15 lesson sections render",
+      "pass": true,
+      "count": 15
+    },
+    {
+      "name": "all local diagrams/photos load",
+      "pass": true,
+      "count": 18,
+      "unloaded": []
+    },
+    {
+      "name": "all images have alt text",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "name": "40 practice questions render",
+      "pass": true,
+      "count": 40
+    },
+    {
+      "name": "native disclosure keyboard opens",
+      "pass": true
+    },
+    {
+      "name": "option explanations render after open",
+      "pass": true,
+      "count": 4
+    },
+    {
+      "name": "source references render",
+      "pass": true,
+      "count": 57
+    },
+    {
+      "name": "standalone PYQ evidence link resolves locally",
+      "pass": true,
+      "href": "../task-008a/TASK_008A_PYQ_EVIDENCE_BANK.json"
+    },
+    {
+      "name": "no page JavaScript errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "name": "390px layout no horizontal page overflow",
+      "pass": true,
+      "scrollWidth": 390,
+      "viewport": 390
+    }
+  ],
+  "issues": [],
+  "scope": "local standalone review artifact only; no production, login or Supabase",
+  "status": "PASS"
+}

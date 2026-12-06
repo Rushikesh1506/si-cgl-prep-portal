@@ -1144,8 +1144,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b06",
+    "lessonBlockId": "harappa-s07",
+    "remediationBlockId": "harappa-s07",
     "misconceptionTag": "production-versus-ritual-inference",
     "applicability": [
       {
@@ -1442,8 +1442,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "units-and-dimension-order",
     "applicability": [
       {
@@ -1501,8 +1501,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "mortar-versus-waterproofing",
     "applicability": [
       {
@@ -1560,8 +1560,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "supply-evidence-versus-inlet",
     "applicability": [
       {
@@ -1619,8 +1619,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "plan-direction-and-flow",
     "applicability": [
       {
@@ -1678,8 +1678,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "corbel-versus-true-arch",
     "applicability": [
       {
@@ -1737,8 +1737,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "geometric-versus-operating-volume",
     "applicability": [
       {
@@ -1796,8 +1796,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "physical-function-versus-named-ritual",
     "applicability": [
       {
@@ -1855,8 +1855,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b13",
-    "remediationBlockId": "harappa-b13",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "contact-versus-material-provenance",
     "applicability": [
       {

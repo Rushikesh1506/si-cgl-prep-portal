@@ -280,30 +280,28 @@
       "title": "National Science & Technology Policy, Missions and Emerging Frontiers",
       "subject": "Science & Technology",
       "conceptId": "concept.science.policy",
-      "schema": "lesson-blocks-meta",
-      "academicStatus": "OWNER_REVIEW_REQUIRED",
-      "availability": "INCOMPLETE",
-      "playable": false,
-      "notReadyReason": "lesson.json blocks are metadata/scope snippets; full teaching HTML is not in this folder (often referenced via fragment_path outside Context/content). Question bank is present in this folder and is not used as a substitute lesson.",
+      "schema": "orbit-section-v1",
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "playable": true,
+      "notReadyReason": null,
       "missing": [],
-      "incompatibleFields": [
-        "lesson.json blocks are metadata/scope snippets; full teaching HTML is not in this folder (often referenced via fragment_path outside Context/content)."
-      ],
-      "sectionCount": 0,
+      "incompatibleFields": [],
+      "sectionCount": 15,
       "questionCount": 40,
-      "contentHash": "451b8e95609354e350d1a626c65d44bfc9befe6e6a4890be9ee793e42ba4338d",
+      "contentHash": "9fbd0f54f693c17f5f115d9976fbd4235771df9b549301f2953d35da0f9961af",
       "files": {
         "teaching": "Context/content/science-policy-premium/teaching-content.json",
         "questions": "Context/content/science-policy-premium/questions.json",
         "lesson": "Context/content/science-policy-premium/lesson.json",
         "mnemonics": "Context/content/science-policy-premium/mnemonics.json",
-        "visuals": null,
-        "imageLicenses": null,
+        "visuals": "Context/content/science-policy-premium/visuals.json",
+        "imageLicenses": "Context/content/science-policy-premium/image-licenses.json",
         "pyqAnalysis": null,
         "pyqWorked": null,
         "workedExamples": null,
         "diagramManifest": null,
-        "publication": null
+        "publication": "Context/content/science-policy-premium/publication.json"
       }
     },
     {
@@ -411,8 +409,8 @@
   ],
   "counts": {
     "chapters": 12,
-    "playable": 11,
-    "incomplete": 1,
+    "playable": 12,
+    "incomplete": 0,
     "excludedWorkspaces": 8
   }
 }

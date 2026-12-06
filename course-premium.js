@@ -83,8 +83,8 @@ window.CoursePremium = (function () {
     if (!explanation) return { text: "", list: [] };
     if (typeof explanation === "string") return { text: explanation, list: [] };
     if (Array.isArray(explanation)) return { text: explanation.filter(Boolean).join(" "), list: explanation.slice() };
-    const text = explanation.correct || explanation.approach || "";
-    const list = Array.isArray(explanation.perOption) ? explanation.perOption.slice() : [];
+    const text = explanation.correct || explanation.approach || (Array.isArray(explanation.generalSteps) ? explanation.generalSteps.join(" ") : "") || "";
+    const list = Array.isArray(explanation.perOption) ? explanation.perOption.slice() : (Array.isArray(explanation.optionReasons) ? explanation.optionReasons.slice() : []);
     return { text, list };
   }
 
@@ -304,17 +304,26 @@ window.CoursePremium = (function () {
       const hint = parseSectionHint(q.lessonBlockId);
       if (hint != null && sections[hint]) secIndex = hint;
     }
+    /* Other banks tag the unit as a 1-based "section" number or a "lessonAnchors" id ("ns-s01"). */
+    if (secIndex == null && typeof q.section === "number" && sections[q.section - 1]) secIndex = q.section - 1;
+    if (secIndex == null && Array.isArray(q.lessonAnchors) && q.lessonAnchors.length) {
+      const hint = parseSectionHint(q.lessonAnchors[0]);
+      if (hint != null && sections[hint]) secIndex = hint;
+    }
     const ex = (q.explanation && typeof q.explanation === "object" && !Array.isArray(q.explanation)) ? q.explanation : {};
     return {
       ref,
       sourceIndex: i,
       sourcePath: meta.files.questions + "#" + (q.id || i),
       q: q.stem,
+      teluguStem: q.stemTelugu || "",
       options: q.options || [],
+      teluguOptions: Array.isArray(q.optionsTelugu) ? q.optionsTelugu : [],
       answer,
       expl: expl.list.length ? expl.list : (Array.isArray(q.expl) ? q.expl : []),
       explanation: expl.text,
-      approach: q.approach || (q.explanation && q.explanation.approach) || "",
+      approach: q.approach || ex.approach || ex.fastestValidMethod || "",
+      trap: ex.commonTrap || "",
       telugu: q.telugu || ex.teluguReasoning || "",
       sec: secIndex,
       tier: q.tier || q.difficulty || "",
@@ -527,7 +536,9 @@ window.CoursePremium = (function () {
     const questions = Array.isArray(raw.questions) ? raw.questions : [];
     const practice = [];
     questions.forEach((q, i) => {
-      const publicationStatus = String(q.status || "").toUpperCase();
+      /* Older banks carry no per-question status; they follow the chapter's own
+         owner approval. An explicit DRAFT/other status is still excluded. */
+      const publicationStatus = String(q.status || (String(meta.academicStatus || "").toUpperCase() === "APPROVED" ? "APPROVED" : "")).toUpperCase();
       if (publicationStatus !== "APPROVED" && publicationStatus !== "PUBLISHED") return;
       const rec = normalizeQuestion(meta, q, i, sections);
       if (!rec.q) {

@@ -62,5 +62,60 @@
     "telugu": "“లక్ష్యం–ఖర్చు–పని–కొలత; ఫలితం వేరుగా నిరూపించాలి.”",
     "limits": "Exact public-sector reporting stages can vary by scheme.",
     "closedBookRecall": "Given an award notice, what evidence would prove production?"
+  },
+  {
+    "phrase": "AI: Train?Test?Use",
+    "factualMeaning": "IndiaAI pillars connect compute, datasets, skills, safe/trusted practice and applications; the cue separates capability from deployment.",
+    "whyMemorable": "A compact cue that blocks the common exam confusion in this topic.",
+    "telugu": "మొదట మూలకారణాన్ని గుర్తించండి; తరువాత వాడకం, మిషన్, మాపనిని వేరు చేయండి.",
+    "limits": "A memory aid is not a substitute for the full lesson or source qualification.",
+    "closedBookRecall": "Training fits parameters; evaluation tests performance; inference uses a trained model on new input.",
+    "mapping": [
+      "Compute Capacity ? model training/inference",
+      "Datasets Platform ? data access and curation",
+      "FutureSkills ? AI capability building",
+      "Innovation Centre ? research and prototypes",
+      "Startup Financing ? ecosystem support",
+      "Application Development ? deploy useful services",
+      "Safe & Trusted AI ? safety, fairness and trust checks"
+    ],
+    "sectionIndex": 7,
+    "sectionId": "science-policy-premium-b08"
+  },
+  {
+    "phrase": "Mandate before mission",
+    "factualMeaning": "Identify the ministry or department mandate before assigning a mission; an agency name alone is not the mission.",
+    "whyMemorable": "A compact cue that blocks the common exam confusion in this topic.",
+    "telugu": "మొదట మూలకారణాన్ని గుర్తించండి; తరువాత వాడకం, మిషన్, మాపనిని వేరు చేయండి.",
+    "limits": "A memory aid is not a substitute for the full lesson or source qualification.",
+    "closedBookRecall": "Match the institution to its mandate before matching it to a mission.",
+    "mapping": [
+      "DST ? National Quantum Mission",
+      "MeitY ? IndiaAI and digital compute",
+      "DBT ? BioE3 biomanufacturing",
+      "MoES ? Deep Ocean Mission",
+      "MNRE ? Green Hydrogen Mission"
+    ],
+    "sectionIndex": 3,
+    "sectionId": "science-policy-premium-b04"
+  },
+  {
+    "phrase": "Mechanism ? application",
+    "factualMeaning": "Name the mechanism first, then match it to a concrete application and the evidence needed to validate the result.",
+    "whyMemorable": "A compact cue that blocks the common exam confusion in this topic.",
+    "telugu": "మొదట మూలకారణాన్ని గుర్తించండి; తరువాత వాడకం, మిషన్, మాపనిని వేరు చేయండి.",
+    "limits": "A memory aid is not a substitute for the full lesson or source qualification.",
+    "closedBookRecall": "Name the mechanism first, then infer the application and demand outcome evidence.",
+    "mapping": [
+      "Quantum mechanism ? secure communication/sensing",
+      "HPC parallelism ? climate or flood simulation",
+      "AI inference ? decisions from new data",
+      "Biofoundry design-build-test ? biomanufacturing",
+      "Deep-ocean pressure systems ? crewed exploration",
+      "Electrolysis ? hydrogen production",
+      "Nano surface effects ? material and sensor applications"
+    ],
+    "sectionIndex": 11,
+    "sectionId": "science-policy-premium-b12"
   }
 ]

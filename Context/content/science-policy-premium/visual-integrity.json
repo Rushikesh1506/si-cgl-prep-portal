@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "svgCount": 12,
+  "svgFiles": [
+    "V01.svg",
+    "V02.svg",
+    "V03.svg",
+    "V04-institutions.svg",
+    "V05.svg",
+    "V06-quantum.svg",
+    "V08.svg",
+    "V09.svg",
+    "V10-deep-ocean.svg",
+    "V10.svg",
+    "V11.svg",
+    "V12-frontiers.svg"
+  ],
+  "svgXmlParse": "PASS",
+  "imageCount": 6,
+  "images": [
+    {
+      "id": "IMG01",
+      "file": "assets/policy-document.png",
+      "exists": true,
+      "bytes": 1129610,
+      "anchor": "science-policy-premium-b02",
+      "alt": "Official NSTMIS policy page showing the 2003 policy preamble and objectives",
+      "caption": "Screenshot of official 2003 policy text, not a separate archival document scan.",
+      "purpose": "Teach students to inspect the source document and its policy objective structure.",
+      "license": "Government of India source text screenshot; included for educational quotation/reference with source link; wider republication terms should be confirmed.",
+      "source": "https://www.nstmis-dst.org/StPPolicy2003.aspx"
+    },
+    {
+      "id": "IMG02",
+      "file": "assets/csir-lab.jpg",
+      "exists": true,
+      "bytes": 428373,
+      "anchor": "science-policy-premium-b04",
+      "alt": "Minister and CSIR officials inside a Chennai CSIR laboratory",
+      "caption": "CSIR laboratory visit, Chennai, 23 March 2015; PIB / Ministry of Science & Technology.",
+      "purpose": "Distinguish a working research laboratory from a department and council.",
+      "license": "Government Open Data License – India (GODL), as stated on the Commons source page.",
+      "source": "https://commons.wikimedia.org/wiki/File:Harsh_Vardhan_inspecting_the_CSIR_Lab,_in_Chennai_on_March_23,_2015._The_Director_General,_CSIR,_Dr._M.O._Garg_and_the_Director,_CSIR-SERC,_Dr._A.B._Mandal_are_also_seen.jpg"
+    },
+    {
+      "id": "IMG03",
+      "file": "assets/quantum-cryostat.jpg",
+      "exists": true,
+      "bytes": 722424,
+      "anchor": "science-policy-premium-b06",
+      "alt": "Cryogenic refrigerator hardware for a quantum computer installed in the Alice & Bob laboratory",
+      "caption": "Quantum-computer cryostat at Alice & Bob HQ, France; not an Indian NQM facility.",
+      "purpose": "Show real cryogenic quantum-computing hardware in a working laboratory.",
+      "license": "CC BY-SA 4.0; Nilhope, 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alice_and_Bob_Cryostat.jpg"
+    },
+    {
+      "id": "IMG04",
+      "file": "assets/param-brahma.jpg",
+      "exists": true,
+      "bytes": 69062,
+      "anchor": "science-policy-premium-b07",
+      "alt": "Indian PARAM supercomputer installation shown as a row of computing cabinets",
+      "caption": "Indian supercomputer PARAM Brahma, source image dated 2020; not a current NSM deployment claim.",
+      "purpose": "Connect HPC infrastructure to parallel processing and mission implementation.",
+      "license": "CC BY-SA 4.0; Devdiscourse source image, as stated on Commons.",
+      "source": "https://commons.wikimedia.org/wiki/File:Supercomputing2.jpg"
+    },
+    {
+      "id": "IMG05",
+      "file": "assets/deep-ocean-vehicle.jpg",
+      "exists": true,
+      "bytes": 2580882,
+      "anchor": "science-policy-premium-b10",
+      "alt": "MARUM-SQUID research submersible returning to the ocean surface beside a research vessel",
+      "caption": "MARUM-SQUID, Atlantic research context; this is not MATSYA-6000.",
+      "purpose": "Compare real submersible systems while avoiding false attribution to India’s mission.",
+      "license": "CC BY 4.0; MARUM – Center for Marine Environmental Sciences, University of Bremen; V. Diekamp.",
+      "source": "https://commons.wikimedia.org/wiki/File:MARUM-ROV-en-07-HiRes.jpg"
+    },
+    {
+      "id": "IMG06",
+      "file": "assets/electrolysis-demo.jpg",
+      "exists": true,
+      "bytes": 2816879,
+      "anchor": "science-policy-premium-b11",
+      "alt": "Small demonstration device for water electrolysis and a hydrogen fuel cell",
+      "caption": "Educational demonstration unit, not a commercial green-hydrogen project.",
+      "purpose": "Connect the electrolysis diagram to a physical conversion apparatus.",
+      "license": "CC BY 4.0; D.S. Soriano.",
+      "source": "https://commons.wikimedia.org/wiki/File:Water_Electrolysis_Unit_Hydrogen_Fuel_Cell.jpg"
+    }
+  ]
+}

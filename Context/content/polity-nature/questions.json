@@ -20,7 +20,7 @@
     ],
     "approach": "Match the definition to the correct doctrine name — don't let 'supremacy' and 'sovereignty' blur together; they describe opposite relationships between a legislature and its constitution.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q01",
     "version": 1,
@@ -49,31 +49,31 @@
     "qtype": "CONCEPTUAL",
     "stem": "Parliament passes an ordinary law, following every correct procedural step, but the law conflicts with a Fundamental Right. What happens?",
     "options": [
+      "The law automatically becomes a constitutional amendment",
       "The law stands because it was passed correctly",
       "The law can be declared void by courts under Article 13, despite correct procedure",
-      "The law automatically becomes a constitutional amendment",
       "Only the President can decide whether the law is valid"
     ],
-    "correct": 1,
+    "correct": 2,
     "expl": [
+      "An ordinary law never automatically becomes an amendment; amendment requires the Article 368 process.",
       "Correct procedure makes a law procedurally valid, not constitutionally valid — these are different tests.",
       "Correct: Article 13 allows courts to strike down a law inconsistent with Fundamental Rights, regardless of how correctly it was passed.",
-      "An ordinary law never automatically becomes an amendment; amendment requires the Article 368 process.",
       "Courts, through judicial review, decide this — not the President."
     ],
     "approach": "Separate 'was the correct procedure followed?' from 'does it conflict with the Constitution?' — passing the first test never answers the second.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q02",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 2,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "An ordinary law never automatically becomes an amendment; amendment requires the Article 368 process.",
         "Correct procedure makes a law procedurally valid, not constitutionally valid — these are different tests.",
         "Correct: Article 13 allows courts to strike down a law inconsistent with Fundamental Rights, regardless of how correctly it was passed.",
-        "An ordinary law never automatically becomes an amendment; amendment requires the Article 368 process.",
         "Courts, through judicial review, decide this — not the President."
       ]
     },
@@ -92,31 +92,31 @@
     "qtype": "RECOGNITION",
     "stem": "Rule of law, as taught in this chapter, means:",
     "options": [
+      "Government action must be backed by law, applied equally to the government and the governed",
       "The government can act without any legal basis if it serves the public interest",
       "Only elected officials are subject to the law",
-      "Government action must be backed by law, applied equally to the government and the governed",
       "Laws apply differently to different regions based on local custom"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
+      "Correct: this is the exact definition taught in Section 1.",
       "This directly contradicts rule of law — 'serves the public interest' is not a substitute for a legal basis.",
       "Rule of law applies equally to officials and citizens alike, not selectively to elected officials.",
-      "Correct: this is the exact definition taught in Section 1.",
       "This describes a possible policy choice about legal variation, not the rule-of-law principle itself."
     ],
     "approach": "Watch for an option that sounds reasonable (public interest) but actually removes the 'backed by law' requirement — that's the trap.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q03",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "Correct: this is the exact definition taught in Section 1.",
         "This directly contradicts rule of law — 'serves the public interest' is not a substitute for a legal basis.",
         "Rule of law applies equally to officials and citizens alike, not selectively to elected officials.",
-        "Correct: this is the exact definition taught in Section 1.",
         "This describes a possible policy choice about legal variation, not the rule-of-law principle itself."
       ]
     },
@@ -137,30 +137,30 @@
     "options": [
       "12",
       "22",
-      "395",
-      "8"
+      "8",
+      "395"
     ],
-    "correct": 3,
+    "correct": 2,
     "expl": [
       "12 is today's approximate current total, not the original.",
       "22 is the original number of Parts, not Schedules.",
-      "395 is the original number of Articles, not Schedules.",
-      "Correct: the original Constitution (1949) had 8 Schedules."
+      "Correct: the original Constitution (1949) had 8 Schedules.",
+      "395 is the original number of Articles, not Schedules."
     ],
     "approach": "This is the confirmed 2025 Group 2 Mains Q83 trap — always check whether 'original' or 'current' is being asked, and don't confuse Articles/Parts/Schedules with each other.",
     "telugu": "ప్రశ్నలో ‘తొలి’ (original) అన్న పదం చూడండి — తొలి రాజ్యాంగంలో 8 షెడ్యూల్స్ ఉండేవి, ఇప్పుడు సుమారు 12 ఉన్నాయి. ఆర్టికల్స్ (395), భాగాలు (22), షెడ్యూల్స్ (8) — మూడింటినీ వేర్వేరుగా గుర్తుపెట్టుకోండి, ఇది 2025 గ్రూప్-2 మెయిన్స్‌లో నిజంగా వచ్చిన ప్రశ్న.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q04",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 2,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
         "12 is today's approximate current total, not the original.",
         "22 is the original number of Parts, not Schedules.",
-        "395 is the original number of Articles, not Schedules.",
-        "Correct: the original Constitution (1949) had 8 Schedules."
+        "Correct: the original Constitution (1949) had 8 Schedules.",
+        "395 is the original number of Articles, not Schedules."
       ]
     },
     "conceptIds": [
@@ -178,32 +178,32 @@
     "qtype": "RECOGNITION",
     "stem": "Which is a constitutional body, not a statutory body?",
     "options": [
-      "The Election Commission (Article 324)",
       "A body created by a State government Act",
       "A body created by an ordinary Act of Parliament that can be abolished by a similar Act",
-      "An administrative committee set up by executive order"
+      "An administrative committee set up by executive order",
+      "The Election Commission (Article 324)"
     ],
-    "correct": 0,
+    "correct": 3,
     "expl": [
-      "Correct: the Election Commission is created directly by the Constitution's own text (Article 324).",
       "This is, by definition, a statutory (or executive) body, not a constitutional one.",
       "A body that can be abolished by ordinary legislation is statutory, not constitutional.",
-      "An executive order creates an executive/administrative body, not a constitutional one."
+      "An executive order creates an executive/administrative body, not a constitutional one.",
+      "Correct: the Election Commission is created directly by the Constitution's own text (Article 324)."
     ],
     "approach": "A constitutional body's name is in the Constitution's own Articles; everything else is statutory or executive — check the source of creation, not the body's importance.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q05",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 3,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "Correct: the Election Commission is created directly by the Constitution's own text (Article 324).",
         "This is, by definition, a statutory (or executive) body, not a constitutional one.",
         "A body that can be abolished by ordinary legislation is statutory, not constitutional.",
-        "An executive order creates an executive/administrative body, not a constitutional one."
+        "An executive order creates an executive/administrative body, not a constitutional one.",
+        "Correct: the Election Commission is created directly by the Constitution's own text (Article 324)."
       ]
     },
     "conceptIds": [
@@ -222,31 +222,31 @@
     "stem": "Which correctly distinguishes a written constitution from an uncodified one?",
     "options": [
       "A written constitution cannot be amended at all",
-      "A written constitution exists as a single formal document; an uncodified system draws on multiple sources with no single master document",
       "Only democracies have written constitutions",
-      "An uncodified constitution has no legal force"
+      "An uncodified constitution has no legal force",
+      "A written constitution exists as a single formal document; an uncodified system draws on multiple sources with no single master document"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
       "Written constitutions can be amended — India's is written and has been amended many times.",
-      "Correct: this is the exact distinction taught in Section 2, using India and the UK as the contrasting examples.",
       "Constitutional form (written/uncodified) is independent of whether a country is democratic.",
-      "The UK's uncodified constitutional arrangement has full legal force — 'uncodified' does not mean 'without force'."
+      "The UK's uncodified constitutional arrangement has full legal force — 'uncodified' does not mean 'without force'.",
+      "Correct: this is the exact distinction taught in Section 2, using India and the UK as the contrasting examples."
     ],
     "approach": "Test the claim against the UK (uncodified, legally binding, amendable) to see why the wrong options fail.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q06",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
         "Written constitutions can be amended — India's is written and has been amended many times.",
-        "Correct: this is the exact distinction taught in Section 2, using India and the UK as the contrasting examples.",
         "Constitutional form (written/uncodified) is independent of whether a country is democratic.",
-        "The UK's uncodified constitutional arrangement has full legal force — 'uncodified' does not mean 'without force'."
+        "The UK's uncodified constitutional arrangement has full legal force — 'uncodified' does not mean 'without force'.",
+        "Correct: this is the exact distinction taught in Section 2, using India and the UK as the contrasting examples."
       ]
     },
     "conceptIds": [
@@ -265,30 +265,30 @@
     "stem": "A student says: ‘India's Constitution is very detailed, so it must be very rigid and hard to change.’ Evaluate.",
     "options": [
       "Correct — detailed constitutions are always rigid",
-      "Correct, but only for Fundamental Rights provisions",
       "Incorrect — detail (form) and amendability (rigidity/flexibility) are independent; India's Constitution mixes flexible and rigid provisions",
+      "Correct, but only for Fundamental Rights provisions",
       "Incorrect — India's Constitution cannot be amended at all"
     ],
-    "correct": 2,
+    "correct": 1,
     "expl": [
       "This conflates two independent properties — detail is about length/specificity, not amendment difficulty.",
-      "The claim is wrong generally, not just for one Part.",
       "Correct: Section 2 and Section 13 both establish that 'written and detailed' describes form, while rigidity varies provision by provision.",
+      "The claim is wrong generally, not just for one Part.",
       "India's Constitution has been amended over 100 times — this option is factually false."
     ],
     "approach": "Catch the hidden assumption: 'detailed' (how much it says) and 'rigid' (how hard it is to change) are being treated as the same thing when they are not.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q07",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 1,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
         "This conflates two independent properties — detail is about length/specificity, not amendment difficulty.",
-        "The claim is wrong generally, not just for one Part.",
         "Correct: Section 2 and Section 13 both establish that 'written and detailed' describes form, while rigidity varies provision by provision.",
+        "The claim is wrong generally, not just for one Part.",
         "India's Constitution has been amended over 100 times — this option is factually false."
       ]
     },
@@ -307,21 +307,21 @@
     "qtype": "RECOGNITION",
     "stem": "Fundamental Duties are, in origin, most closely associated with which country's constitutional influence?",
     "options": [
-      "United States",
       "Ireland",
       "Canada",
+      "United States",
       "USSR"
     ],
     "correct": 3,
     "expl": [
-      "The USA is the source for justiciable Fundamental Rights and judicial review, not Duties.",
       "Ireland is the source for the Directive Principles of State Policy, not Duties.",
       "Canada is the source for a strong-Centre federation and residuary powers with the Union, not Duties.",
+      "The USA is the source for justiciable Fundamental Rights and judicial review, not Duties.",
       "Correct: Fundamental Duties are attributed to the USSR, added later by the 42nd Amendment."
     ],
     "approach": "Match the feature to its own country — don't let 'both are Part IV-adjacent' blur Duties into DPSP's source country.",
     "telugu": "ప్రాథమిక విధులు (Fundamental Duties) సోవియట్ యూనియన్ (USSR) నుంచి తీసుకున్నారు. ఆదేశిక సూత్రాలు (DPSP) ఐర్లాండ్ నుంచి — వీటిని కలపొద్దు, రెండూ Part IVకి సంబంధించినవే అయినా మూలాలు వేర్వేరు.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q08",
     "version": 1,
@@ -329,9 +329,9 @@
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "The USA is the source for justiciable Fundamental Rights and judicial review, not Duties.",
         "Ireland is the source for the Directive Principles of State Policy, not Duties.",
         "Canada is the source for a strong-Centre federation and residuary powers with the Union, not Duties.",
+        "The USA is the source for justiciable Fundamental Rights and judicial review, not Duties.",
         "Correct: Fundamental Duties are attributed to the USSR, added later by the 42nd Amendment."
       ]
     },
@@ -350,32 +350,32 @@
     "qtype": "COMPARISON",
     "stem": "Match: Concurrent List → ?, Residuary powers → ?",
     "options": [
+      "Ireland → Concurrent List; Germany → Residuary powers",
       "Australia → Concurrent List; Canada → Residuary powers",
-      "Canada → Concurrent List; Australia → Residuary powers",
       "USA → Concurrent List; UK → Residuary powers",
-      "Ireland → Concurrent List; Germany → Residuary powers"
+      "Canada → Concurrent List; Australia → Residuary powers"
     ],
-    "correct": 0,
+    "correct": 1,
     "expl": [
+      "Neither Ireland nor Germany is the source for either of these two features.",
       "Correct: the Concurrent List is from Australia; residuary powers with the Union is the Canadian model.",
-      "Reversed — this is the exact swap-trap Section 3 warns about explicitly.",
       "Neither the USA nor the UK is the source for either of these two features.",
-      "Neither Ireland nor Germany is the source for either of these two features."
+      "Reversed — this is the exact swap-trap Section 3 warns about explicitly."
     ],
     "approach": "This is the named example trap from Section 3 itself: swapping Canada and Australia's features is the single most common wrong option in this topic.",
     "telugu": "ఉమ్మడి జాబితా (Concurrent List) ఆస్ట్రేలియా నుంచి, అవశిష్ట అధికారం (residuary powers) కెనడా నుంచి — ఈ రెండింటినీ తారుమారు చేయడం సాధారణ ట్రాప్, జాగ్రత్తగా చూడండి.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q09",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 1,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Neither Ireland nor Germany is the source for either of these two features.",
         "Correct: the Concurrent List is from Australia; residuary powers with the Union is the Canadian model.",
-        "Reversed — this is the exact swap-trap Section 3 warns about explicitly.",
         "Neither the USA nor the UK is the source for either of these two features.",
-        "Neither Ireland nor Germany is the source for either of these two features."
+        "Reversed — this is the exact swap-trap Section 3 warns about explicitly."
       ]
     },
     "conceptIds": [
@@ -393,32 +393,32 @@
     "qtype": "COMPARISON",
     "stem": "The phrase ‘procedure established by law’ (Article 21) was adopted from:",
     "options": [
-      "United States (‘due process of law’)",
-      "Japan",
       "France",
-      "South Africa"
+      "United States (‘due process of law’)",
+      "South Africa",
+      "Japan"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
-      "The US phrase is 'due process of law' — India deliberately chose a narrower, different standard instead.",
-      "Correct: 'procedure established by law' is from Japan's Constitution, a deliberately narrower standard than the US 'due process' test.",
       "France is the source for the Republic and the Preamble's liberty/equality/fraternity ideals, not this phrase.",
-      "South Africa is the source for the amendment procedure and Rajya Sabha election method, not this phrase."
+      "The US phrase is 'due process of law' — India deliberately chose a narrower, different standard instead.",
+      "South Africa is the source for the amendment procedure and Rajya Sabha election method, not this phrase.",
+      "Correct: 'procedure established by law' is from Japan's Constitution, a deliberately narrower standard than the US 'due process' test."
     ],
     "approach": "This is a precise, well-known contrast — note that India chose Japan's standard specifically instead of the US one; don't default to 'rights-related, so it must be from the USA.'",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q10",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "The US phrase is 'due process of law' — India deliberately chose a narrower, different standard instead.",
-        "Correct: 'procedure established by law' is from Japan's Constitution, a deliberately narrower standard than the US 'due process' test.",
         "France is the source for the Republic and the Preamble's liberty/equality/fraternity ideals, not this phrase.",
-        "South Africa is the source for the amendment procedure and Rajya Sabha election method, not this phrase."
+        "The US phrase is 'due process of law' — India deliberately chose a narrower, different standard instead.",
+        "South Africa is the source for the amendment procedure and Rajya Sabha election method, not this phrase.",
+        "Correct: 'procedure established by law' is from Japan's Constitution, a deliberately narrower standard than the US 'due process' test."
       ]
     },
     "conceptIds": [
@@ -436,32 +436,32 @@
     "qtype": "APPLICATION",
     "stem": "A textbook says the Directive Principles were borrowed from Ireland, which itself had adapted the idea from Spain. Which statement is most defensible?",
     "options": [
-      "This is impossible; a feature can only have one source",
-      "This proves India borrowed directly from Spain",
       "This is plausible — a borrowed feature's immediate source (Ireland) and that source's own earlier influence (Spain) can both be true without contradiction",
-      "This means DPSP cannot be a genuine Indian constitutional feature"
+      "This means DPSP cannot be a genuine Indian constitutional feature",
+      "This proves India borrowed directly from Spain",
+      "This is impossible; a feature can only have one source"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
-      "Constitutional borrowing can have layered history — this is not a logical impossibility.",
-      "India's direct, taught borrowing is from Ireland, not Spain — the chain of influence doesn't collapse into a direct India-Spain link.",
       "Correct: India's immediate, taught source is Ireland; that Ireland itself drew on Spain is a separate historical fact about Ireland's own constitution, not India's borrowing chain.",
-      "A feature's foreign origin and its genuine operation as an Indian constitutional provision (once adapted) are not in tension — Section 3's own caveat covers this."
+      "A feature's foreign origin and its genuine operation as an Indian constitutional provision (once adapted) are not in tension — Section 3's own caveat covers this.",
+      "India's direct, taught borrowing is from Ireland, not Spain — the chain of influence doesn't collapse into a direct India-Spain link.",
+      "Constitutional borrowing can have layered history — this is not a logical impossibility."
     ],
     "approach": "Distinguish 'immediate taught source' from 'that source's own deeper history' — both can be true without contradicting each other.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q11",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Constitutional borrowing can have layered history — this is not a logical impossibility.",
-        "India's direct, taught borrowing is from Ireland, not Spain — the chain of influence doesn't collapse into a direct India-Spain link.",
         "Correct: India's immediate, taught source is Ireland; that Ireland itself drew on Spain is a separate historical fact about Ireland's own constitution, not India's borrowing chain.",
-        "A feature's foreign origin and its genuine operation as an Indian constitutional provision (once adapted) are not in tension — Section 3's own caveat covers this."
+        "A feature's foreign origin and its genuine operation as an Indian constitutional provision (once adapted) are not in tension — Section 3's own caveat covers this.",
+        "India's direct, taught borrowing is from Ireland, not Spain — the chain of influence doesn't collapse into a direct India-Spain link.",
+        "Constitutional borrowing can have layered history — this is not a logical impossibility."
       ]
     },
     "conceptIds": [
@@ -479,32 +479,32 @@
     "qtype": "RECOGNITION",
     "stem": "Article 1 of the Constitution states that India, that is Bharat, shall be a:",
     "options": [
+      "Union of States",
       "Federation of States",
-      "Confederation of States",
       "Unitary Republic",
-      "Union of States"
+      "Confederation of States"
     ],
-    "correct": 3,
+    "correct": 0,
     "expl": [
+      "Correct: Article 1's exact phrase is 'Union of States.'",
       "'Federation' is not the word Article 1 actually uses, even though India is classified as federal.",
-      "A confederation is a looser association where member units retain more sovereignty than Indian States do — not the term used or the actual arrangement.",
       "This is not Article 1's wording, and 'unitary' misdescribes India's federal structure.",
-      "Correct: Article 1's exact phrase is 'Union of States.'"
+      "A confederation is a looser association where member units retain more sovereignty than Indian States do — not the term used or the actual arrangement."
     ],
     "approach": "Memorise the EXACT phrase — 'Union of States,' not 'Federation of States' — since the exact wording itself (and what it does/doesn't imply) is directly tested.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q12",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 0,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "Correct: Article 1's exact phrase is 'Union of States.'",
         "'Federation' is not the word Article 1 actually uses, even though India is classified as federal.",
-        "A confederation is a looser association where member units retain more sovereignty than Indian States do — not the term used or the actual arrangement.",
         "This is not Article 1's wording, and 'unitary' misdescribes India's federal structure.",
-        "Correct: Article 1's exact phrase is 'Union of States.'"
+        "A confederation is a looser association where member units retain more sovereignty than Indian States do — not the term used or the actual arrangement."
       ]
     },
     "conceptIds": [
@@ -536,7 +536,7 @@
     ],
     "approach": "This question tests whether you understand WHY, not just WHAT — reproduce Ambedkar's actual reasoning, not just the conclusion 'India is still federal.'",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q13",
     "version": 1,
@@ -565,31 +565,31 @@
     "qtype": "CONCEPTUAL",
     "stem": "Which Article allows Parliament to form a new State or alter an existing State's boundaries by simple-majority ordinary legislation?",
     "options": [
+      "Article 2",
       "Article 1",
       "Article 3",
-      "Article 2",
       "Article 368"
     ],
-    "correct": 1,
+    "correct": 2,
     "expl": [
+      "Article 2 concerns admission/establishment of new States into the Union from outside, a related but distinct power.",
       "Article 1 declares India a Union of States; it doesn't itself grant the reorganisation power.",
       "Correct: Article 3 lets Parliament form, alter the boundary/area/name of, or extinguish a State, by ordinary simple-majority law.",
-      "Article 2 concerns admission/establishment of new States into the Union from outside, a related but distinct power.",
       "Article 368 is the constitutional amendment procedure — Article 3 changes deliberately do NOT need this procedure."
     ],
     "approach": "The key point tested here is that Article 3 changes bypass Article 368 entirely — don't assume every change to a State's existence needs the harder amendment procedure.",
     "telugu": "ఆర్టికల్ 3 ప్రకారం పార్లమెంటు సాధారణ మెజారిటీతోనే కొత్త రాష్ట్రాలను ఏర్పరచగలదు, సరిహద్దులు మార్చగలదు — ఆర్టికల్ 368 ప్రత్యేక ప్రక్రియ అవసరం లేదు. ఆర్టికల్ 2 వేరే విషయం — యూనియన్ వెలుపలి నుంచి కొత్త రాష్ట్రాలను చేర్చుకోవడం.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q14",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 2,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Article 2 concerns admission/establishment of new States into the Union from outside, a related but distinct power.",
         "Article 1 declares India a Union of States; it doesn't itself grant the reorganisation power.",
         "Correct: Article 3 lets Parliament form, alter the boundary/area/name of, or extinguish a State, by ordinary simple-majority law.",
-        "Article 2 concerns admission/establishment of new States into the Union from outside, a related but distinct power.",
         "Article 368 is the constitutional amendment procedure — Article 3 changes deliberately do NOT need this procedure."
       ]
     },
@@ -608,31 +608,31 @@
     "qtype": "APPLICATION",
     "stem": "In which of the three Seventh Schedule lists does 'Education' fall, allowing both Parliament and State legislatures to make laws on it?",
     "options": [
+      "Concurrent List",
       "Union List",
       "State List",
-      "Concurrent List",
       "None of the three lists — it is a residuary subject"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
+      "Correct: Education is a Concurrent List subject (moved there in part by the 42nd Amendment), so both Parliament and State legislatures can legislate on it.",
       "The Union List is Parliament's exclusive domain — 'Education' is not an exclusive Union subject.",
       "The State List would make it exclusively a State subject — but both levels can legislate on Education.",
-      "Correct: Education is a Concurrent List subject (moved there in part by the 42nd Amendment), so both Parliament and State legislatures can legislate on it.",
       "Education is explicitly listed, so it is not a residuary (unlisted) subject."
     ],
     "approach": "A subject allowing both levels to legislate is the defining signal of the Concurrent List — that's the test, not which level 'usually' deals with it in practice.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q15",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Correct: Education is a Concurrent List subject (moved there in part by the 42nd Amendment), so both Parliament and State legislatures can legislate on it.",
         "The Union List is Parliament's exclusive domain — 'Education' is not an exclusive Union subject.",
         "The State List would make it exclusively a State subject — but both levels can legislate on Education.",
-        "Correct: Education is a Concurrent List subject (moved there in part by the 42nd Amendment), so both Parliament and State legislatures can legislate on it.",
         "Education is explicitly listed, so it is not a residuary (unlisted) subject."
       ]
     },
@@ -653,30 +653,30 @@
     "options": [
       "The States, as in the USA",
       "Shared equally between Union and States",
-      "No one — unlisted subjects cannot be legislated on",
-      "The Union, as in Canada"
+      "The Union, as in Canada",
+      "No one — unlisted subjects cannot be legislated on"
     ],
-    "correct": 3,
+    "correct": 2,
     "expl": [
       "This is the US model; India deliberately chose the opposite.",
       "Residuary power is not shared — it is vested specifically in Parliament.",
-      "Residuary power exists specifically so that unforeseen/unlisted subjects CAN be legislated on, by Parliament.",
-      "Correct: India follows the Canadian model — residuary power (Article 248, Entry 97 Union List) rests with the Union."
+      "Correct: India follows the Canadian model — residuary power (Article 248, Entry 97 Union List) rests with the Union.",
+      "Residuary power exists specifically so that unforeseen/unlisted subjects CAN be legislated on, by Parliament."
     ],
     "approach": "This is a confirmed real exam point (2025 Group 2 Mains Q86) — don't assume every federation gives residuary power to its regional units.",
     "telugu": "అవశిష్ట అధికారం (residuary power) భారత్లో కేంద్రానికే (పార్లమెంటుకు) ఉంటుంది — ఇది కెనడా మోడల్. అమెరికాలో ఇది రాష్ట్రాలకు ఉంటుంది — ఈ తేడా గుర్తుపెట్టుకోండి, ఇది 2025 గ్రూప్-2 మైన్స్‌లో వచ్చిన ప్రశ్న.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q16",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 2,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
         "This is the US model; India deliberately chose the opposite.",
         "Residuary power is not shared — it is vested specifically in Parliament.",
-        "Residuary power exists specifically so that unforeseen/unlisted subjects CAN be legislated on, by Parliament.",
-        "Correct: India follows the Canadian model — residuary power (Article 248, Entry 97 Union List) rests with the Union."
+        "Correct: India follows the Canadian model — residuary power (Article 248, Entry 97 Union List) rests with the Union.",
+        "Residuary power exists specifically so that unforeseen/unlisted subjects CAN be legislated on, by Parliament."
       ]
     },
     "conceptIds": [
@@ -694,32 +694,32 @@
     "qtype": "TRICKY",
     "stem": "I. India's residuary power rests with the Union, unlike the USA. II. This alone makes India's federal system weaker than the USA's. Which is correct?",
     "options": [
-      "I only",
       "II only",
       "Both I and II",
-      "Neither I nor II"
+      "Neither I nor II",
+      "I only"
     ],
-    "correct": 0,
+    "correct": 3,
     "expl": [
-      "Correct: I is an accurate, taught fact; II is an unsupported value judgment that doesn't follow from I.",
       "II alone cannot be correct if I (which II depends on) is being evaluated as a separate claim, and II itself is unsupported reasoning.",
       "II does not follow from I — where residuary power sits is one design choice among many; it doesn't by itself establish which system is 'weaker.'",
-      "I is directly taught and accurate — rejecting it along with II is too broad."
+      "I is directly taught and accurate — rejecting it along with II is too broad.",
+      "Correct: I is an accurate, taught fact; II is an unsupported value judgment that doesn't follow from I."
     ],
     "approach": "Statement II smuggles in an unsupported value judgment ('weaker') from a true fact (I) — test whether the conclusion actually follows, not just whether the premise is true.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q17",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 3,
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Correct: I is an accurate, taught fact; II is an unsupported value judgment that doesn't follow from I.",
         "II alone cannot be correct if I (which II depends on) is being evaluated as a separate claim, and II itself is unsupported reasoning.",
         "II does not follow from I — where residuary power sits is one design choice among many; it doesn't by itself establish which system is 'weaker.'",
-        "I is directly taught and accurate — rejecting it along with II is too broad."
+        "I is directly taught and accurate — rejecting it along with II is too broad.",
+        "Correct: I is an accurate, taught fact; II is an unsupported value judgment that doesn't follow from I."
       ]
     },
     "conceptIds": [
@@ -738,31 +738,31 @@
     "stem": "Which is a centralising feature, not a federal one, per Section 5's matrix?",
     "options": [
       "Division of legislative powers via the Seventh Schedule",
-      "All-India Services",
       "Independent judiciary",
-      "Written and supreme Constitution"
+      "Written and supreme Constitution",
+      "All-India Services"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
       "This is a federal marker — it proves real, independent State legislative authority.",
-      "Correct: All-India Services (Article 312) are a centralising feature — officers serve both levels under Union-set terms, giving the Union administrative influence across every State.",
       "This is a federal marker — it ensures impartial adjudication of Centre-State disputes.",
-      "This is a federal marker — neither level can unilaterally rewrite the power-split."
+      "This is a federal marker — neither level can unilaterally rewrite the power-split.",
+      "Correct: All-India Services (Article 312) are a centralising feature — officers serve both levels under Union-set terms, giving the Union administrative influence across every State."
     ],
     "approach": "Three of the four options are federal markers taught explicitly in Section 5's matrix; only one (All-India Services) is centralising — match each to its correct column.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q18",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
         "This is a federal marker — it proves real, independent State legislative authority.",
-        "Correct: All-India Services (Article 312) are a centralising feature — officers serve both levels under Union-set terms, giving the Union administrative influence across every State.",
         "This is a federal marker — it ensures impartial adjudication of Centre-State disputes.",
-        "This is a federal marker — neither level can unilaterally rewrite the power-split."
+        "This is a federal marker — neither level can unilaterally rewrite the power-split.",
+        "Correct: All-India Services (Article 312) are a centralising feature — officers serve both levels under Union-set terms, giving the Union administrative influence across every State."
       ]
     },
     "conceptIds": [
@@ -781,30 +781,30 @@
     "stem": "A note claims: ‘India cannot be federal because the Centre appoints State Governors.’ What is the correction?",
     "options": [
       "Agree — this single fact proves India is unitary",
-      "Disagree, because Governors are actually elected by the State legislature",
       "Disagree — Governor appointment is a real centralising feature, but classification depends on whether both levels have independent power in normal times, which they do",
+      "Disagree, because Governors are actually elected by the State legislature",
       "Agree, but only because Governors also serve as heads of Union Territories"
     ],
-    "correct": 2,
+    "correct": 1,
     "expl": [
       "This treats one centralising feature as decisive, which Section 5 specifically warns against.",
-      "Governors are appointed by the President (in practice, the Union executive), not elected by the State legislature — this option is factually wrong.",
       "Correct: Governor appointment is accurately centralising, but the correct classification test is independent power at both levels in normal times — which India's federal structure genuinely has.",
+      "Governors are appointed by the President (in practice, the Union executive), not elected by the State legislature — this option is factually wrong.",
       "This is an unrelated, incorrect justification; Union Territory administration doesn't change the reasoning here."
     ],
     "approach": "Catch both the correct fact (Governor appointment is centralising) and the invalid leap (therefore unitary) — fix the reasoning, not just flag the fact as wrong.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q19",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 1,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
         "This treats one centralising feature as decisive, which Section 5 specifically warns against.",
-        "Governors are appointed by the President (in practice, the Union executive), not elected by the State legislature — this option is factually wrong.",
         "Correct: Governor appointment is accurately centralising, but the correct classification test is independent power at both levels in normal times — which India's federal structure genuinely has.",
+        "Governors are appointed by the President (in practice, the Union executive), not elected by the State legislature — this option is factually wrong.",
         "This is an unrelated, incorrect justification; Union Territory administration doesn't change the reasoning here."
       ]
     },
@@ -823,21 +823,21 @@
     "qtype": "RECOGNITION",
     "stem": "In India's parliamentary system, who is the 'nominal' (constitutional/titular) executive?",
     "options": [
-      "The Prime Minister",
       "The Speaker of the Lok Sabha",
       "The Chief Justice of India",
+      "The Prime Minister",
       "The President"
     ],
     "correct": 3,
     "expl": [
-      "The Prime Minister heads the REAL executive — actual day-to-day policy-making.",
       "The Speaker presides over the Lok Sabha's proceedings — a legislative, not executive, role.",
       "The Chief Justice heads the judiciary, a separate branch entirely.",
+      "The Prime Minister heads the REAL executive — actual day-to-day policy-making.",
       "Correct: the President (Article 53) is the nominal/constitutional Head of State, acting on ministerial advice."
     ],
     "approach": "Nominal = formally holds executive power on paper and performs ceremonial/reserve functions; real = actually makes policy. Keep the two layers of 'executive' separate.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q20",
     "version": 1,
@@ -845,9 +845,9 @@
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "The Prime Minister heads the REAL executive — actual day-to-day policy-making.",
         "The Speaker presides over the Lok Sabha's proceedings — a legislative, not executive, role.",
         "The Chief Justice heads the judiciary, a separate branch entirely.",
+        "The Prime Minister heads the REAL executive — actual day-to-day policy-making.",
         "Correct: the President (Article 53) is the nominal/constitutional Head of State, acting on ministerial advice."
       ]
     },
@@ -866,32 +866,32 @@
     "qtype": "CONCEPTUAL",
     "stem": "Which Article establishes that the Council of Ministers is collectively responsible to the Lok Sabha?",
     "options": [
+      "Article 76",
       "Article 75",
-      "Article 53",
       "Article 74",
-      "Article 76"
+      "Article 53"
     ],
-    "correct": 0,
+    "correct": 1,
     "expl": [
+      "Article 76 concerns the office of the Attorney General, unrelated to collective responsibility.",
       "Correct: Article 75 is the direct constitutional anchor for collective responsibility to the Lok Sabha.",
-      "Article 53 vests executive power of the Union in the President — the nominal executive provision, not collective responsibility.",
       "Article 74 provides for the Council of Ministers to aid and advise the President — related, but collective responsibility is Article 75's specific point.",
-      "Article 76 concerns the office of the Attorney General, unrelated to collective responsibility."
+      "Article 53 vests executive power of the Union in the President — the nominal executive provision, not collective responsibility."
     ],
     "approach": "Articles 74 and 75 are both about the Council of Ministers but cover different specific points — 74 is advice-binds-President; 75 is collective responsibility. Don't merge them.",
     "telugu": "ఆర్టికల్ 74 ప్రకారం మంత్రిమండలి సలహా రాష్ట్రపతికి కట్టుబాటు; ఆర్టికల్ 75 ప్రకారం మంత్రిమండలి లోక్సభకు సామూహికంగా జవాబుదారీ — వేరే అంశాలు, కలపకండి.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q21",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 1,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Article 76 concerns the office of the Attorney General, unrelated to collective responsibility.",
         "Correct: Article 75 is the direct constitutional anchor for collective responsibility to the Lok Sabha.",
-        "Article 53 vests executive power of the Union in the President — the nominal executive provision, not collective responsibility.",
         "Article 74 provides for the Council of Ministers to aid and advise the President — related, but collective responsibility is Article 75's specific point.",
-        "Article 76 concerns the office of the Attorney General, unrelated to collective responsibility."
+        "Article 53 vests executive power of the Union in the President — the nominal executive provision, not collective responsibility."
       ]
     },
     "conceptIds": [
@@ -909,32 +909,32 @@
     "qtype": "APPLICATION",
     "stem": "A government loses a confidence vote in the Lok Sabha. The Home Minister, whose policy caused the loss, offers to resign alone, with other ministers continuing in office. Is this consistent with collective responsibility?",
     "options": [
-      "Yes, because only the responsible minister should resign",
-      "No — the entire Council of Ministers must resign together, regardless of which minister's conduct triggered the loss of confidence",
       "Yes, if the Prime Minister approves it",
-      "No, because only the President can decide who resigns"
+      "Yes, because only the responsible minister should resign",
+      "No, because only the President can decide who resigns",
+      "No — the entire Council of Ministers must resign together, regardless of which minister's conduct triggered the loss of confidence"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
-      "This describes individual ministerial responsibility, not collective responsibility — the wrong concept for this scenario.",
-      "Correct: Article 75's collective responsibility means the whole Council falls together on a Lok Sabha confidence loss, not just the minister whose issue caused it.",
       "The Prime Minister's approval doesn't change the constitutional requirement — collective responsibility isn't optional.",
-      "The President's role is to accept the resignation that collective responsibility constitutionally requires, not to personally choose who resigns."
+      "This describes individual ministerial responsibility, not collective responsibility — the wrong concept for this scenario.",
+      "The President's role is to accept the resignation that collective responsibility constitutionally requires, not to personally choose who resigns.",
+      "Correct: Article 75's collective responsibility means the whole Council falls together on a Lok Sabha confidence loss, not just the minister whose issue caused it."
     ],
     "approach": "This is a direct, fresh application of Section 6's worked example — confirm the 'whole Council falls together' rule, not a 'resign the one minister' instinct.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q22",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "This describes individual ministerial responsibility, not collective responsibility — the wrong concept for this scenario.",
-        "Correct: Article 75's collective responsibility means the whole Council falls together on a Lok Sabha confidence loss, not just the minister whose issue caused it.",
         "The Prime Minister's approval doesn't change the constitutional requirement — collective responsibility isn't optional.",
-        "The President's role is to accept the resignation that collective responsibility constitutionally requires, not to personally choose who resigns."
+        "This describes individual ministerial responsibility, not collective responsibility — the wrong concept for this scenario.",
+        "The President's role is to accept the resignation that collective responsibility constitutionally requires, not to personally choose who resigns.",
+        "Correct: Article 75's collective responsibility means the whole Council falls together on a Lok Sabha confidence loss, not just the minister whose issue caused it."
       ]
     },
     "conceptIds": [
@@ -952,32 +952,32 @@
     "qtype": "RECOGNITION",
     "stem": "In a presidential system like the USA's, the Head of State and the Head of Government are:",
     "options": [
-      "Always two different people",
-      "Elected separately from each other",
       "The same person",
-      "Not defined by the constitution"
+      "Not defined by the constitution",
+      "Elected separately from each other",
+      "Always two different people"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
-      "This describes the Indian parliamentary model, not the US presidential model.",
-      "Since it's one office held by one person, there's no separate election for these as different roles.",
       "Correct: the US President is simultaneously Head of State and Head of Government — one person, one office.",
-      "The US Constitution explicitly vests executive power in the President, who holds both roles."
+      "The US Constitution explicitly vests executive power in the President, who holds both roles.",
+      "Since it's one office held by one person, there's no separate election for these as different roles.",
+      "This describes the Indian parliamentary model, not the US presidential model."
     ],
     "approach": "This is the opposite of India's arrangement (President = Head of State, PM = Head of Government) — use the contrast to lock in both systems at once.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q23",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "This describes the Indian parliamentary model, not the US presidential model.",
-        "Since it's one office held by one person, there's no separate election for these as different roles.",
         "Correct: the US President is simultaneously Head of State and Head of Government — one person, one office.",
-        "The US Constitution explicitly vests executive power in the President, who holds both roles."
+        "The US Constitution explicitly vests executive power in the President, who holds both roles.",
+        "Since it's one office held by one person, there's no separate election for these as different roles.",
+        "This describes the Indian parliamentary model, not the US presidential model."
       ]
     },
     "conceptIds": [
@@ -995,32 +995,32 @@
     "qtype": "COMPARISON",
     "stem": "Which correctly distinguishes personnel arrangement between India's parliamentary system and the USA's presidential system?",
     "options": [
+      "India fuses legislative and executive personnel (Ministers must be MPs); the USA separates them (a sitting Congress member cannot be a Cabinet Secretary)",
       "Both systems require ministers/secretaries to be members of the legislature",
-      "The USA fuses personnel; India separates them",
       "Neither system places any restriction on legislative-executive personnel overlap",
-      "India fuses legislative and executive personnel (Ministers must be MPs); the USA separates them (a sitting Congress member cannot be a Cabinet Secretary)"
+      "The USA fuses personnel; India separates them"
     ],
-    "correct": 3,
+    "correct": 0,
     "expl": [
+      "Correct: this is the exact fusion-vs-separation contrast taught in Section 7.",
       "This is false for the USA, where Congress members cannot simultaneously hold Cabinet posts.",
-      "This reverses the actual arrangement — India fuses, the USA separates.",
       "India specifically requires Ministers to be (or become) MPs under Article 75(5) — this is a real restriction, not an absence of one.",
-      "Correct: this is the exact fusion-vs-separation contrast taught in Section 7."
+      "This reverses the actual arrangement — India fuses, the USA separates."
     ],
     "approach": "Fusion (India) vs separation (USA) of legislative-executive personnel is a precise, frequently tested contrast — don't reverse which country does which.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q24",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 0,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Correct: this is the exact fusion-vs-separation contrast taught in Section 7.",
         "This is false for the USA, where Congress members cannot simultaneously hold Cabinet posts.",
-        "This reverses the actual arrangement — India fuses, the USA separates.",
         "India specifically requires Ministers to be (or become) MPs under Article 75(5) — this is a real restriction, not an absence of one.",
-        "Correct: this is the exact fusion-vs-separation contrast taught in Section 7."
+        "This reverses the actual arrangement — India fuses, the USA separates."
       ]
     },
     "conceptIds": [
@@ -1052,7 +1052,7 @@
     ],
     "approach": "This is the chapter's signature 'apparent puzzle, resolved' question — reproduce the actual resolution (judicial independence, not personnel separation), not a vague 'it's fine somehow.'",
     "telugu": "భారత్లో మంత్రులు కూడా ఎంపీలు అయినా, అధికారాల విభజన (separation of powers) ఉల్లంఘించబడదు — ఎందుకంటే భారతీయ విభజన సిద్ధాంతం న్యాయవ్యవస్థ స్వతంత్రంగా ఉండడం గురించినది, శాసన-కార్యనిర్వాహక వ్యక్తులను వేరు చేయడం కాదు.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q25",
     "version": 1,
@@ -1081,31 +1081,31 @@
     "qtype": "APPLICATION",
     "stem": "A US President's party loses control of both houses of Congress mid-term. What happens to the President's tenure?",
     "options": [
+      "New presidential elections are called",
       "The President must resign immediately",
       "Nothing automatic — the President's fixed term continues regardless of Congress's party composition",
-      "New presidential elections are called",
       "The Vice-President automatically takes over"
     ],
-    "correct": 1,
+    "correct": 2,
     "expl": [
+      "No such mechanism exists for a mid-term change in legislative composition.",
       "No such resignation requirement exists in the presidential system — this is a confusion with parliamentary-style confidence loss.",
       "Correct: a presidential system's fixed-term feature means the President's tenure doesn't depend on which party controls the legislature.",
-      "No such mechanism exists for a mid-term change in legislative composition.",
       "The Vice-President only succeeds on death, resignation, removal, or incapacity of the President — not on a legislative composition change."
     ],
     "approach": "This is the direct contrast to India's confidence-dependent tenure (Section 6) — use it to lock in why 'fixed term' really means fixed.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q26",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 2,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "No such mechanism exists for a mid-term change in legislative composition.",
         "No such resignation requirement exists in the presidential system — this is a confusion with parliamentary-style confidence loss.",
         "Correct: a presidential system's fixed-term feature means the President's tenure doesn't depend on which party controls the legislature.",
-        "No such mechanism exists for a mid-term change in legislative composition.",
         "The Vice-President only succeeds on death, resignation, removal, or incapacity of the President — not on a legislative composition change."
       ]
     },
@@ -1124,31 +1124,31 @@
     "qtype": "RECOGNITION",
     "stem": "India is a representative democracy because:",
     "options": [
+      "Citizens elect representatives who then make decisions on their behalf",
       "Citizens vote directly on every law",
       "Only a small elite can vote",
-      "Citizens elect representatives who then make decisions on their behalf",
       "Laws are made by unelected experts"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
+      "Correct: this is the definition of representative democracy taught in Section 8, which is India's model.",
       "This describes direct democracy, not India's actual representative model.",
       "India has universal adult franchise, not a restricted elite franchise.",
-      "Correct: this is the definition of representative democracy taught in Section 8, which is India's model.",
       "Elected representatives, not unelected experts, make India's laws."
     ],
     "approach": "Direct vs representative democracy is a basic distinction — India has no general mechanism for citizens to vote directly on ordinary legislation.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q27",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "Correct: this is the definition of representative democracy taught in Section 8, which is India's model.",
         "This describes direct democracy, not India's actual representative model.",
         "India has universal adult franchise, not a restricted elite franchise.",
-        "Correct: this is the definition of representative democracy taught in Section 8, which is India's model.",
         "Elected representatives, not unelected experts, make India's laws."
       ]
     },
@@ -1169,30 +1169,30 @@
     "options": [
       "42nd Amendment",
       "44th Amendment",
-      "73rd Amendment",
-      "61st Amendment"
+      "61st Amendment",
+      "73rd Amendment"
     ],
-    "correct": 3,
+    "correct": 2,
     "expl": [
       "The 42nd Amendment made sweeping changes elsewhere (covered in the Constitution Making & Preamble chapter) but not this specific change.",
       "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14) — not the voting-age change.",
-      "The 73rd Amendment introduced Panchayati Raj institutions — unrelated to voting age.",
-      "Correct: the 61st Amendment (1988) lowered the voting age to 18 under Article 326."
+      "Correct: the 61st Amendment (1988) lowered the voting age to 18 under Article 326.",
+      "The 73rd Amendment introduced Panchayati Raj institutions — unrelated to voting age."
     ],
     "approach": "Match the specific amendment number to the specific change — four real, taught amendments are offered here, and only one made this particular change.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q28",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 2,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
         "The 42nd Amendment made sweeping changes elsewhere (covered in the Constitution Making & Preamble chapter) but not this specific change.",
         "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14) — not the voting-age change.",
-        "The 73rd Amendment introduced Panchayati Raj institutions — unrelated to voting age.",
-        "Correct: the 61st Amendment (1988) lowered the voting age to 18 under Article 326."
+        "Correct: the 61st Amendment (1988) lowered the voting age to 18 under Article 326.",
+        "The 73rd Amendment introduced Panchayati Raj institutions — unrelated to voting age."
       ]
     },
     "conceptIds": [
@@ -1210,32 +1210,32 @@
     "qtype": "TRICKY",
     "stem": "A country holds regular, genuinely free elections for its legislature but retains a hereditary monarch as Head of State. Which classification applies?",
     "options": [
-      "Democratic but NOT a Republic",
       "Democratic and a Republic",
       "Not democratic, but a Republic",
-      "Neither democratic nor a Republic"
+      "Neither democratic nor a Republic",
+      "Democratic but NOT a Republic"
     ],
-    "correct": 0,
+    "correct": 3,
     "expl": [
-      "Correct: free elections satisfy the democratic test; a hereditary (non-elected) Head of State fails the Republic test — these are independent tests, as Section 8 establishes.",
       "A hereditary monarch means the Republic test fails, even though the democracy test passes.",
       "Regular, free elections satisfy the democratic test — this option gets the democracy answer backwards.",
-      "The democracy test is satisfied by the free elections described — only the Republic test fails."
+      "The democracy test is satisfied by the free elections described — only the Republic test fails.",
+      "Correct: free elections satisfy the democratic test; a hereditary (non-elected) Head of State fails the Republic test — these are independent tests, as Section 8 establishes."
     ],
     "approach": "This is the UK-style example from Section 8 — apply the two separate tests independently rather than assuming one answer covers both.",
     "telugu": "కొన్ని దేశాల్లో స్వేచ్ఛా ఎన్నికలు జరిగినా వంశపారంపర్య రాజు ఉంటే అది ప్రజాస్వామ్యం అవుతుంది గానీ గణతంత్రం కాదు — బ్రిటన్ ఇదే ఉదాహరణ.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q29",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: free elections satisfy the democratic test; a hereditary (non-elected) Head of State fails the Republic test — these are independent tests, as Section 8 establishes.",
         "A hereditary monarch means the Republic test fails, even though the democracy test passes.",
         "Regular, free elections satisfy the democratic test — this option gets the democracy answer backwards.",
-        "The democracy test is satisfied by the free elections described — only the Republic test fails."
+        "The democracy test is satisfied by the free elections described — only the Republic test fails.",
+        "Correct: free elections satisfy the democratic test; a hereditary (non-elected) Head of State fails the Republic test — these are independent tests, as Section 8 establishes."
       ]
     },
     "conceptIds": [
@@ -1254,31 +1254,31 @@
     "stem": "Which constitutional body has superintendence, direction and control of elections in India?",
     "options": [
       "Supreme Court",
-      "Election Commission (Article 324)",
       "Parliament",
-      "Ministry of Home Affairs"
+      "Ministry of Home Affairs",
+      "Election Commission (Article 324)"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
       "The Supreme Court adjudicates election-related disputes under its jurisdiction but doesn't superintend elections itself.",
-      "Correct: Article 324 vests this function in the independent Election Commission.",
       "Parliament makes electoral laws but does not itself conduct/superintend elections.",
-      "This is an executive ministry, not the constitutionally designated election authority."
+      "This is an executive ministry, not the constitutionally designated election authority.",
+      "Correct: Article 324 vests this function in the independent Election Commission."
     ],
     "approach": "The Election Commission's independence from ordinary executive control over its core electoral functions is itself part of why India's elections are credible — don't substitute a different, non-constitutional body.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q30",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
         "The Supreme Court adjudicates election-related disputes under its jurisdiction but doesn't superintend elections itself.",
-        "Correct: Article 324 vests this function in the independent Election Commission.",
         "Parliament makes electoral laws but does not itself conduct/superintend elections.",
-        "This is an executive ministry, not the constitutionally designated election authority."
+        "This is an executive ministry, not the constitutionally designated election authority.",
+        "Correct: Article 324 vests this function in the independent Election Commission."
       ]
     },
     "conceptIds": [
@@ -1297,30 +1297,30 @@
     "stem": "India follows which model of citizenship?",
     "options": [
       "Dual citizenship, like the USA",
-      "Triple citizenship (national, state, local)",
       "Single citizenship only",
+      "Triple citizenship (national, state, local)",
       "No formal citizenship concept"
     ],
-    "correct": 2,
+    "correct": 1,
     "expl": [
       "The USA has dual (national + State) citizenship; India deliberately chose a different model.",
-      "No such triple-citizenship model exists in India's constitutional scheme.",
       "Correct: India has single (national) citizenship only, despite being a federal political structure.",
+      "No such triple-citizenship model exists in India's constitutional scheme.",
       "India has a well-defined citizenship concept, covered under Articles 5-11 and the Citizenship Act."
     ],
     "approach": "Single citizenship is a deliberate centralising design choice, independent of India's federal political structure — don't assume federalism requires dual citizenship.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q31",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 1,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
         "The USA has dual (national + State) citizenship; India deliberately chose a different model.",
-        "No such triple-citizenship model exists in India's constitutional scheme.",
         "Correct: India has single (national) citizenship only, despite being a federal political structure.",
+        "No such triple-citizenship model exists in India's constitutional scheme.",
         "India has a well-defined citizenship concept, covered under Articles 5-11 and the Citizenship Act."
       ]
     },
@@ -1339,21 +1339,21 @@
     "qtype": "CONCEPTUAL",
     "stem": "India has ONE integrated judiciary rather than separate Union and State court systems. This is most similar to:",
     "options": [
-      "The USA's dual court system",
       "An accident of colonial administrative convenience with no constitutional basis",
       "A temporary arrangement until States get their own supreme courts",
+      "The USA's dual court system",
       "A deliberate Indian design choice distinct from the USA's federal-state court split"
     ],
     "correct": 3,
     "expl": [
-      "The USA actually has separate federal and State court systems — India's single hierarchy is different from, not similar to, this.",
       "The integrated judiciary has clear constitutional basis (Articles establishing the Supreme Court and High Courts), not just colonial convenience.",
       "There is no constitutional plan for States to get separate supreme courts — the integrated structure is the permanent design.",
+      "The USA actually has separate federal and State court systems — India's single hierarchy is different from, not similar to, this.",
       "Correct: India deliberately chose one integrated hierarchy (Supreme Court → High Courts → subordinate courts) applying both Union and State law, unlike the USA's dual system."
     ],
     "approach": "Contrast directly with the USA (Section 9) to lock in why 'federal' does not require separate court systems for each level.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q32",
     "version": 1,
@@ -1361,9 +1361,9 @@
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "The USA actually has separate federal and State court systems — India's single hierarchy is different from, not similar to, this.",
         "The integrated judiciary has clear constitutional basis (Articles establishing the Supreme Court and High Courts), not just colonial convenience.",
         "There is no constitutional plan for States to get separate supreme courts — the integrated structure is the permanent design.",
+        "The USA actually has separate federal and State court systems — India's single hierarchy is different from, not similar to, this.",
         "Correct: India deliberately chose one integrated hierarchy (Supreme Court → High Courts → subordinate courts) applying both Union and State law, unlike the USA's dual system."
       ]
     },
@@ -1382,32 +1382,32 @@
     "qtype": "RECOGNITION",
     "stem": "Article 312 empowers Parliament to create:",
     "options": [
+      "New High Courts",
       "All-India Services common to the Union and the States",
-      "New States",
       "New Fundamental Rights",
-      "New High Courts"
+      "New States"
     ],
-    "correct": 0,
+    "correct": 1,
     "expl": [
+      "High Courts are established under separate specific provisions, not Article 312.",
       "Correct: Article 312 is specifically about All-India Services (like the IAS, IPS) common to Union and States.",
-      "New States are created under Article 3, not 312.",
       "New Fundamental Rights cannot be created by ordinary Parliamentary power under this Article; rights require Part III/constitutional amendment.",
-      "High Courts are established under separate specific provisions, not Article 312."
+      "New States are created under Article 3, not 312."
     ],
     "approach": "Match each Article to its own specific, narrow function — these four options are all real constitutional topics, but only one is Article 312's actual subject.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q33",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 1,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "High Courts are established under separate specific provisions, not Article 312.",
         "Correct: Article 312 is specifically about All-India Services (like the IAS, IPS) common to Union and States.",
-        "New States are created under Article 3, not 312.",
         "New Fundamental Rights cannot be created by ordinary Parliamentary power under this Article; rights require Part III/constitutional amendment.",
-        "High Courts are established under separate specific provisions, not Article 312."
+        "New States are created under Article 3, not 312."
       ]
     },
     "conceptIds": [
@@ -1425,32 +1425,32 @@
     "qtype": "RECOGNITION",
     "stem": "Which Part of the Constitution contains the Directive Principles of State Policy?",
     "options": [
-      "Part III",
-      "Part IV",
       "Part IVA",
-      "Part V"
+      "Part III",
+      "Part V",
+      "Part IV"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
-      "Part III contains Fundamental Rights, not DPSP.",
-      "Correct: DPSP are in Part IV (Articles 36-51).",
       "Part IVA contains Fundamental Duties, not DPSP.",
-      "Part V concerns the Union government's structure, unrelated to DPSP."
+      "Part III contains Fundamental Rights, not DPSP.",
+      "Part V concerns the Union government's structure, unrelated to DPSP.",
+      "Correct: DPSP are in Part IV (Articles 36-51)."
     ],
     "approach": "Rights=III, DPSP=IV, Duties=IVA — memorise this exact sequence; the Parts are numbered consecutively and are easy to swap under exam pressure.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q34",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "Part III contains Fundamental Rights, not DPSP.",
-        "Correct: DPSP are in Part IV (Articles 36-51).",
         "Part IVA contains Fundamental Duties, not DPSP.",
-        "Part V concerns the Union government's structure, unrelated to DPSP."
+        "Part III contains Fundamental Rights, not DPSP.",
+        "Part V concerns the Union government's structure, unrelated to DPSP.",
+        "Correct: DPSP are in Part IV (Articles 36-51)."
       ]
     },
     "conceptIds": [
@@ -1468,32 +1468,32 @@
     "qtype": "CONCEPTUAL",
     "stem": "Article 37 states that the Directive Principles:",
     "options": [
-      "Are directly enforceable by courts like Fundamental Rights",
-      "Have been repealed by a later amendment",
       "Shall not be enforceable by any court, but are fundamental in the governance of the country",
-      "Apply only to Union Territories"
+      "Apply only to Union Territories",
+      "Have been repealed by a later amendment",
+      "Are directly enforceable by courts like Fundamental Rights"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
-      "This is factually wrong — Article 37 explicitly says the opposite: DPSP are NOT court-enforceable.",
-      "No such repeal has occurred; Part IV remains in force.",
       "Correct: this is Article 37's exact textual position — not enforceable, but still fundamental to governance and binding on the State's lawmaking duty.",
-      "DPSP apply across India, not only to Union Territories."
+      "DPSP apply across India, not only to Union Territories.",
+      "No such repeal has occurred; Part IV remains in force.",
+      "This is factually wrong — Article 37 explicitly says the opposite: DPSP are NOT court-enforceable."
     ],
     "approach": "Article 37 itself is the single textual anchor for 'non-justiciable but still fundamental' — know this Article number and its two-part claim precisely.",
     "telugu": "\\u0c06\\u0c30\\u0c4d\\u0c1f\\u0c3f\\u0c15\\u0c32\\u0c4d 37 \\u0c2a\\u0c4d\\u0c30\\u0c15\\u0c3e\\u0c30\\u0c02 \\u0c06\\u0c26\\u0c47\\u0c36\\u0c3f\\u0c15 \\u0c38\\u0c42\\u0c24\\u0c4d\\u0c30\\u0c3e\\u0c32\\u0c41 \\u0c15\\u0c4b\\u0c30\\u0c4d\\u0c1f\\u0c41\\u0c32\\u0c4b \\u0c05\\u0c2e\\u0c32\\u0c41 \\u0c1a\\u0c47\\u0c2f\\u0c32\\u0c47\\u0c35\\u0c41 \\u0c15\\u0c3e\\u0c28\\u0c40, \\u0c2a\\u0c3e\\u0c32\\u0c28\\u0c32\\u0c4b \\u0c35\\u0c3e\\u0c1f\\u0c3f \\u0c2a\\u0c3e\\u0c24\\u0c4d\\u0c30 \\u0c2e\\u0c4c\\u0c32\\u0c3f\\u0c15\\u0c2e\\u0c48\\u0c28\\u0c26\\u0c3f \\u0c05\\u0c28\\u0c3f \\u0c38\\u0c4d\\u0c2a\\u0c37\\u0c4d\\u0c1f\\u0c02 \\u0c1a\\u0c47\\u0c38\\u0c4d\\u0c24\\u0c41\\u0c02\\u0c26\\u0c3f \\u2014 \\u0c08 \\u0c30\\u0c46\\u0c02\\u0c21\\u0c41 \\u0c05\\u0c02\\u0c36\\u0c3e\\u0c32\\u0c28\\u0c42 \\u0c17\\u0c41\\u0c30\\u0c4d\\u0c24\\u0c41\\u0c2a\\u0c46\\u0c1f\\u0c4d\\u0c1f\\u0c41\\u0c15\\u0c4b\\u0c02\\u0c21\\u0c3f.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q35",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "This is factually wrong — Article 37 explicitly says the opposite: DPSP are NOT court-enforceable.",
-        "No such repeal has occurred; Part IV remains in force.",
         "Correct: this is Article 37's exact textual position — not enforceable, but still fundamental to governance and binding on the State's lawmaking duty.",
-        "DPSP apply across India, not only to Union Territories."
+        "DPSP apply across India, not only to Union Territories.",
+        "No such repeal has occurred; Part IV remains in force.",
+        "This is factually wrong — Article 37 explicitly says the opposite: DPSP are NOT court-enforceable."
       ]
     },
     "conceptIds": [
@@ -1511,32 +1511,32 @@
     "qtype": "RECOGNITION",
     "stem": "Fundamental Duties were added to the Constitution by which amendment?",
     "options": [
+      "42nd Amendment",
       "44th Amendment",
-      "61st Amendment",
       "86th Amendment",
-      "42nd Amendment"
+      "61st Amendment"
     ],
-    "correct": 3,
+    "correct": 0,
     "expl": [
+      "Correct: the 42nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation.",
       "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14), not this addition.",
-      "The 61st Amendment lowered the voting age (Section 8), not this.",
       "The 86th Amendment added the 11th Fundamental Duty (about education for children aged 6-14) to an ALREADY-existing Part IVA — it didn't create the Part itself.",
-      "Correct: the 42nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation."
+      "The 61st Amendment lowered the voting age (Section 8), not this."
     ],
     "approach": "Two amendments are relevant to Fundamental Duties: the 42nd created Part IVA; the 86th later added one more duty to it. Don't confuse 'created' with 'added one more to an existing Part.'",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q36",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 0,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Correct: the 42nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation.",
         "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14), not this addition.",
-        "The 61st Amendment lowered the voting age (Section 8), not this.",
         "The 86th Amendment added the 11th Fundamental Duty (about education for children aged 6-14) to an ALREADY-existing Part IVA — it didn't create the Part itself.",
-        "Correct: the 42nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation."
+        "The 61st Amendment lowered the voting age (Section 8), not this."
       ]
     },
     "conceptIds": [
@@ -1568,7 +1568,7 @@
     ],
     "approach": "'Harmony, not absolute primacy for either' (true) is different from 'DPSP can never touch Rights at all' (false, too absolute) \\u2014 test the exact scope of each statement.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q37",
     "version": 1,
@@ -1597,31 +1597,31 @@
     "qtype": "RECOGNITION",
     "stem": "Which Article is the direct textual basis for judicial review of laws violating Fundamental Rights?",
     "options": [
+      "Article 14",
       "Article 32",
       "Article 13",
-      "Article 14",
       "Article 368"
     ],
-    "correct": 1,
+    "correct": 2,
     "expl": [
+      "Article 14 is the equality guarantee itself, one of the rights that can be the SUBJECT of review, not the review mechanism.",
       "Article 32 is the right to constitutional remedies \\u2014 the mechanism to approach the Supreme Court, related but distinct from Article 13's void-ing power.",
       "Correct: Article 13 declares laws inconsistent with Part III void to that extent \\u2014 the direct textual anchor for rights-based judicial review.",
-      "Article 14 is the equality guarantee itself, one of the rights that can be the SUBJECT of review, not the review mechanism.",
       "Article 368 is the amendment procedure, a different topic entirely."
     ],
     "approach": "Four real, related Articles are offered \\u2014 Article 13 is specifically the 'void if inconsistent' provision; don't substitute a related but different Article.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q38",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 2,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "Article 14 is the equality guarantee itself, one of the rights that can be the SUBJECT of review, not the review mechanism.",
         "Article 32 is the right to constitutional remedies \\u2014 the mechanism to approach the Supreme Court, related but distinct from Article 13's void-ing power.",
         "Correct: Article 13 declares laws inconsistent with Part III void to that extent \\u2014 the direct textual anchor for rights-based judicial review.",
-        "Article 14 is the equality guarantee itself, one of the rights that can be the SUBJECT of review, not the review mechanism.",
         "Article 368 is the amendment procedure, a different topic entirely."
       ]
     },
@@ -1640,31 +1640,31 @@
     "qtype": "CONCEPTUAL",
     "stem": "Which best distinguishes judicial review from judicial independence?",
     "options": [
+      "Independence protects HOW judges decide (free from pressure); review is WHAT courts can do (strike down unconstitutional acts)",
       "They are the same concept under two names",
       "Independence applies only to the Supreme Court; review applies only to High Courts",
-      "Independence protects HOW judges decide (free from pressure); review is WHAT courts can do (strike down unconstitutional acts)",
       "Review is a type of judicial independence"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
+      "Correct: this is the exact distinction taught \\u2014 a court could in principle be independent without review power (as UK courts traditionally were).",
       "Section 11 explicitly distinguishes these as two separate, though related, constitutional safeguards.",
       "Both independence and review apply to the Supreme Court and High Courts alike \\u2014 this option misstates the scope.",
-      "Correct: this is the exact distinction taught \\u2014 a court could in principle be independent without review power (as UK courts traditionally were).",
       "They are related but are not a subtype relationship \\u2014 independence is a precondition, not a category that review belongs to."
     ],
     "approach": "A court can be independent but lack review power (UK, historically) \\u2014 this example alone proves the two concepts are not identical.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q39",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Correct: this is the exact distinction taught \\u2014 a court could in principle be independent without review power (as UK courts traditionally were).",
         "Section 11 explicitly distinguishes these as two separate, though related, constitutional safeguards.",
         "Both independence and review apply to the Supreme Court and High Courts alike \\u2014 this option misstates the scope.",
-        "Correct: this is the exact distinction taught \\u2014 a court could in principle be independent without review power (as UK courts traditionally were).",
         "They are related but are not a subtype relationship \\u2014 independence is a precondition, not a category that review belongs to."
       ]
     },
@@ -1685,30 +1685,30 @@
     "options": [
       "Yes, if passed by the correct special majority",
       "Yes, but only with State ratification",
-      "No, because Article 368 cannot be used to amend any part of the judiciary",
-      "No \\u2014 judicial review is itself part of the basic structure (Minerva Mills), unamendable regardless of correct procedure"
+      "No \\u2014 judicial review is itself part of the basic structure (Minerva Mills), unamendable regardless of correct procedure",
+      "No, because Article 368 cannot be used to amend any part of the judiciary"
     ],
-    "correct": 3,
+    "correct": 2,
     "expl": [
       "Correct procedure alone is not sufficient \\u2014 the amendment would still fail the basic-structure test.",
       "Adding State ratification doesn't cure a basic-structure violation \\u2014 the limit applies regardless of which amendment route is used.",
-      "Article 368 CAN be used to amend judiciary-related provisions generally (with State ratification where required) \\u2014 the specific, narrower bar is on removing judicial review itself, a basic-structure element.",
-      "Correct: Minerva Mills confirmed judicial review as a basic-structure element; even a procedurally perfect amendment cannot remove it."
+      "Correct: Minerva Mills confirmed judicial review as a basic-structure element; even a procedurally perfect amendment cannot remove it.",
+      "Article 368 CAN be used to amend judiciary-related provisions generally (with State ratification where required) \\u2014 the specific, narrower bar is on removing judicial review itself, a basic-structure element."
     ],
     "approach": "This question tests whether 'correct procedure' is being confused with 'constitutionally valid' \\u2014 basic structure review applies on top of, not instead of, procedural correctness.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q40",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 2,
     "difficulty": "L3",
     "explanation": {
       "perOption": [
         "Correct procedure alone is not sufficient \\u2014 the amendment would still fail the basic-structure test.",
         "Adding State ratification doesn't cure a basic-structure violation \\u2014 the limit applies regardless of which amendment route is used.",
-        "Article 368 CAN be used to amend judiciary-related provisions generally (with State ratification where required) \\u2014 the specific, narrower bar is on removing judicial review itself, a basic-structure element.",
-        "Correct: Minerva Mills confirmed judicial review as a basic-structure element; even a procedurally perfect amendment cannot remove it."
+        "Correct: Minerva Mills confirmed judicial review as a basic-structure element; even a procedurally perfect amendment cannot remove it.",
+        "Article 368 CAN be used to amend judiciary-related provisions generally (with State ratification where required) \\u2014 the specific, narrower bar is on removing judicial review itself, a basic-structure element."
       ]
     },
     "conceptIds": [
@@ -1726,32 +1726,32 @@
     "qtype": "APPLICATION",
     "stem": "A court, beyond deciding the specific case before it, issues an ongoing order directing an executive department how to implement a welfare scheme over several years. Commentators debate whether this is legitimate judicial review or overreach. What is this debate about?",
     "options": [
-      "Whether this specific exercise of power should be called judicial review or judicial activism",
       "Whether the court has judicial independence",
       "Whether the Constitution has a basic structure",
-      "Whether the Election Commission is independent"
+      "Whether the Election Commission is independent",
+      "Whether this specific exercise of power should be called judicial review or judicial activism"
     ],
-    "correct": 0,
+    "correct": 3,
     "expl": [
-      "Correct: this is exactly the judicial-review-vs-activism debate Section 11 describes \\u2014 a contested characterisation of expansive judicial action.",
       "Judicial independence (freedom from pressure) is not what's in question here \\u2014 the debate is about the SCOPE of the court's role.",
       "Basic structure is a separate, settled doctrine, not what's being debated in this scenario.",
-      "The Election Commission is unrelated to this scenario entirely."
+      "The Election Commission is unrelated to this scenario entirely.",
+      "Correct: this is exactly the judicial-review-vs-activism debate Section 11 describes \\u2014 a contested characterisation of expansive judicial action."
     ],
     "approach": "Recognise the review-vs-activism debate when you see it described functionally (an expansive, ongoing judicial role) rather than by the word 'activism' itself appearing in the question.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q41",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: this is exactly the judicial-review-vs-activism debate Section 11 describes \\u2014 a contested characterisation of expansive judicial action.",
         "Judicial independence (freedom from pressure) is not what's in question here \\u2014 the debate is about the SCOPE of the court's role.",
         "Basic structure is a separate, settled doctrine, not what's being debated in this scenario.",
-        "The Election Commission is unrelated to this scenario entirely."
+        "The Election Commission is unrelated to this scenario entirely.",
+        "Correct: this is exactly the judicial-review-vs-activism debate Section 11 describes \\u2014 a contested characterisation of expansive judicial action."
       ]
     },
     "conceptIds": [
@@ -1770,31 +1770,31 @@
     "stem": "A Supreme Court or High Court judge can be removed only through:",
     "options": [
       "A simple Cabinet decision",
-      "A special-majority motion in each House of Parliament, on grounds of proved misbehaviour or incapacity",
       "An ordinary Lok Sabha vote",
-      "An executive order from the President alone"
+      "An executive order from the President alone",
+      "A special-majority motion in each House of Parliament, on grounds of proved misbehaviour or incapacity"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
       "No judge can be removed by a mere Cabinet decision \\u2014 this is precisely the kind of pressure judicial independence is designed to prevent.",
-      "Correct: this deliberately high bar (special majority, proved grounds) is the taught security-of-tenure safeguard.",
       "An ordinary vote is not the same as the special-majority, proved-misbehaviour-or-incapacity standard actually required.",
-      "The President acts on Parliament's address in this process, not through an independent executive order."
+      "The President acts on Parliament's address in this process, not through an independent executive order.",
+      "Correct: this deliberately high bar (special majority, proved grounds) is the taught security-of-tenure safeguard."
     ],
     "approach": "The deliberately high bar for judicial removal IS the content being tested \\u2014 don't accept an easier removal mechanism as a plausible-sounding option.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q42",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
         "No judge can be removed by a mere Cabinet decision \\u2014 this is precisely the kind of pressure judicial independence is designed to prevent.",
-        "Correct: this deliberately high bar (special majority, proved grounds) is the taught security-of-tenure safeguard.",
         "An ordinary vote is not the same as the special-majority, proved-misbehaviour-or-incapacity standard actually required.",
-        "The President acts on Parliament's address in this process, not through an independent executive order."
+        "The President acts on Parliament's address in this process, not through an independent executive order.",
+        "Correct: this deliberately high bar (special majority, proved grounds) is the taught security-of-tenure safeguard."
       ]
     },
     "conceptIds": [
@@ -1813,30 +1813,30 @@
     "stem": "Which Article guarantees freedom of conscience and the right to profess, practice and propagate religion?",
     "options": [
       "Article 14",
-      "Article 21",
       "Article 25",
+      "Article 21",
       "Article 32"
     ],
-    "correct": 2,
+    "correct": 1,
     "expl": [
       "Article 14 is the general equality guarantee, not specifically religious freedom.",
-      "Article 21 is the right to life and personal liberty, a different right entirely.",
       "Correct: Article 25 is the specific religious-freedom provision.",
+      "Article 21 is the right to life and personal liberty, a different right entirely.",
       "Article 32 is the right to constitutional remedies, a different mechanism entirely."
     ],
     "approach": "Four genuinely important Articles are offered \\u2014 match the SPECIFIC right (religious freedom) to its SPECIFIC Article, not a generally 'rights-related' one.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q43",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 1,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
         "Article 14 is the general equality guarantee, not specifically religious freedom.",
-        "Article 21 is the right to life and personal liberty, a different right entirely.",
         "Correct: Article 25 is the specific religious-freedom provision.",
+        "Article 21 is the right to life and personal liberty, a different right entirely.",
         "Article 32 is the right to constitutional remedies, a different mechanism entirely."
       ]
     },
@@ -1855,21 +1855,21 @@
     "qtype": "CONCEPTUAL",
     "stem": "Indian secularism, as taught in this chapter and confirmed in Dr Balram Singh (2024), means:",
     "options": [
-      "The State can never interact with any religious institution",
       "Only one official religion may receive State recognition",
       "Citizens are legally required to have no religious belief",
+      "The State can never interact with any religious institution",
       "The State treats all religions with equal constitutional standing, neither establishing one nor penalising any"
     ],
     "correct": 3,
     "expl": [
-      "This describes a strict-separation model, not India's actual equal-respect model \\u2014 India permits regulating SECULAR aspects of religious institutions.",
       "India has no official State religion at all \\u2014 this option directly contradicts secularism.",
       "Article 25 protects individual freedom of conscience, including the freedom to hold religious belief \\u2014 this option misstates the right.",
+      "This describes a strict-separation model, not India's actual equal-respect model \\u2014 India permits regulating SECULAR aspects of religious institutions.",
       "Correct: this is the equal-respect model confirmed across the previous chapter's Preamble teaching and the 2024 Supreme Court ruling."
     ],
     "approach": "This directly reuses the previous chapter's Dr Balram Singh teaching \\u2014 apply it here to the new context of 'secularism as a chapter feature' rather than treating it as unconnected new content.",
     "telugu": "\\u0c2d\\u0c3e\\u0c30\\u0c24 \\u0c32\\u0c4c\\u0c15\\u0c3f\\u0c15\\u0c35\\u0c3e\\u0c26\\u0c02 \\u0c05\\u0c02\\u0c1f\\u0c47 \\u0c05\\u0c28\\u0c4d\\u0c28\\u0c3f \\u0c2e\\u0c24\\u0c3e\\u0c32\\u0c15\\u0c42 \\u0c38\\u0c2e\\u0c3e\\u0c28 \\u0c17\\u0c4c\\u0c30\\u0c35\\u0c02 \\u2014 \\u0c2a\\u0c42\\u0c30\\u0c4d\\u0c24\\u0c3f \\u0c35\\u0c3f\\u0c2d\\u0c1c\\u0c28 \\u0c17\\u0c4b\\u0c21 \\u0c15\\u0c3e\\u0c26\\u0c41, \\u0c38\\u0c4d\\u0c15\\u0c42\\u0c32\\u0c30\\u0c4d \\u0c05\\u0c02\\u0c36\\u0c3e\\u0c32\\u0c28\\u0c41 \\u0c28\\u0c3f\\u0c2f\\u0c02\\u0c24\\u0c4d\\u0c30\\u0c3f\\u0c02\\u0c1a\\u0c35\\u0c1a\\u0c4d\\u0c1a\\u0c41.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q44",
     "version": 1,
@@ -1877,9 +1877,9 @@
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "This describes a strict-separation model, not India's actual equal-respect model \\u2014 India permits regulating SECULAR aspects of religious institutions.",
         "India has no official State religion at all \\u2014 this option directly contradicts secularism.",
         "Article 25 protects individual freedom of conscience, including the freedom to hold religious belief \\u2014 this option misstates the right.",
+        "This describes a strict-separation model, not India's actual equal-respect model \\u2014 India permits regulating SECULAR aspects of religious institutions.",
         "Correct: this is the equal-respect model confirmed across the previous chapter's Preamble teaching and the 2024 Supreme Court ruling."
       ]
     },
@@ -1898,32 +1898,32 @@
     "qtype": "APPLICATION",
     "stem": "A State regulates the financial administration of a temple trust's funds, without interfering in the religious rituals performed. Is this consistent with Indian secularism?",
     "options": [
+      "Yes, but only during a declared National Emergency",
       "Yes \\u2014 regulating the SECULAR (financial/administrative) aspects of a religious institution is permitted under India's model",
-      "No, any State action touching a religious institution violates secularism",
       "No, this is only permitted for minority religious institutions",
-      "Yes, but only during a declared National Emergency"
+      "No, any State action touching a religious institution violates secularism"
     ],
-    "correct": 0,
+    "correct": 1,
     "expl": [
+      "No Emergency condition is required for this kind of ordinary secular regulation.",
       "Correct: this is exactly the distinction Section 12 draws \\u2014 secular/administrative regulation is permitted; interfering in actual religious ritual would be a different matter.",
-      "This describes a strict-separation model India does not follow; India permits secular-aspect regulation specifically.",
       "This regulatory power is not limited to minority institutions specifically.",
-      "No Emergency condition is required for this kind of ordinary secular regulation."
+      "This describes a strict-separation model India does not follow; India permits secular-aspect regulation specifically."
     ],
     "approach": "Separate the SECULAR aspect (money, administration) from the RELIGIOUS aspect (ritual, belief) \\u2014 India's model regulates the former while protecting the latter.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q45",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 1,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "No Emergency condition is required for this kind of ordinary secular regulation.",
         "Correct: this is exactly the distinction Section 12 draws \\u2014 secular/administrative regulation is permitted; interfering in actual religious ritual would be a different matter.",
-        "This describes a strict-separation model India does not follow; India permits secular-aspect regulation specifically.",
         "This regulatory power is not limited to minority institutions specifically.",
-        "No Emergency condition is required for this kind of ordinary secular regulation."
+        "This describes a strict-separation model India does not follow; India permits secular-aspect regulation specifically."
       ]
     },
     "conceptIds": [
@@ -1941,32 +1941,32 @@
     "qtype": "TRICKY",
     "stem": "I. India's secular model follows the same 'strict wall of separation' approach as the USA. II. India's State can regulate secular aspects of religious institutions. Which is correct?",
     "options": [
-      "I only",
-      "II only",
       "Both I and II",
-      "Neither I nor II"
+      "I only",
+      "Neither I nor II",
+      "II only"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
-      "I is false \\u2014 India's model is 'equal respect + principled distance,' meaningfully different from the US strict-separation model.",
-      "Correct: II accurately describes the Indian model; I incorrectly imports the US model wholesale.",
       "I's inclusion makes 'both' incorrect, since I misdescribes India's actual model.",
-      "II is correct and directly taught \\u2014 rejecting it along with I is too broad."
+      "I is false \\u2014 India's model is 'equal respect + principled distance,' meaningfully different from the US strict-separation model.",
+      "II is correct and directly taught \\u2014 rejecting it along with I is too broad.",
+      "Correct: II accurately describes the Indian model; I incorrectly imports the US model wholesale."
     ],
     "approach": "This tests whether the India/US secularism contrast (Section 12) has actually been understood, not just that 'secularism' as a word is recognised.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q46",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "I is false \\u2014 India's model is 'equal respect + principled distance,' meaningfully different from the US strict-separation model.",
-        "Correct: II accurately describes the Indian model; I incorrectly imports the US model wholesale.",
         "I's inclusion makes 'both' incorrect, since I misdescribes India's actual model.",
-        "II is correct and directly taught \\u2014 rejecting it along with I is too broad."
+        "I is false \\u2014 India's model is 'equal respect + principled distance,' meaningfully different from the US strict-separation model.",
+        "II is correct and directly taught \\u2014 rejecting it along with I is too broad.",
+        "Correct: II accurately describes the Indian model; I incorrectly imports the US model wholesale."
       ]
     },
     "conceptIds": [
@@ -1984,32 +1984,32 @@
     "qtype": "RECOGNITION",
     "stem": "A 'welfare State,' as this chapter uses the term, means a State that:",
     "options": [
-      "Only maintains law and order and nothing else",
-      "Provides free services only during elections",
       "Actively works toward citizens' social and economic wellbeing",
-      "Has no role in economic policy at all"
+      "Has no role in economic policy at all",
+      "Provides free services only during elections",
+      "Only maintains law and order and nothing else"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
-      "This describes a minimal 'night-watchman' state, the opposite of welfare orientation.",
-      "This describes election-cycle opportunism, not the constitutional welfare-State orientation.",
       "Correct: this is the definition taught in Section 12, reflected most clearly in the DPSP.",
-      "DPSP explicitly direct the State toward active economic and social policy roles."
+      "DPSP explicitly direct the State toward active economic and social policy roles.",
+      "This describes election-cycle opportunism, not the constitutional welfare-State orientation.",
+      "This describes a minimal 'night-watchman' state, the opposite of welfare orientation."
     ],
     "approach": "Welfare orientation is an ACTIVE pursuit of wellbeing (DPSP-driven), not a passive 'law and order only' role \\u2014 that contrast is the actual teaching point.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q47",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "This describes a minimal 'night-watchman' state, the opposite of welfare orientation.",
-        "This describes election-cycle opportunism, not the constitutional welfare-State orientation.",
         "Correct: this is the definition taught in Section 12, reflected most clearly in the DPSP.",
-        "DPSP explicitly direct the State toward active economic and social policy roles."
+        "DPSP explicitly direct the State toward active economic and social policy roles.",
+        "This describes election-cycle opportunism, not the constitutional welfare-State orientation.",
+        "This describes a minimal 'night-watchman' state, the opposite of welfare orientation."
       ]
     },
     "conceptIds": [
@@ -2027,32 +2027,32 @@
     "qtype": "RECOGNITION",
     "stem": "Which route allows Parliament to change certain constitutional provisions WITHOUT invoking Article 368 at all?",
     "options": [
+      "Simple-majority ordinary legislation (e.g. Article 3 State reorganisation)",
       "Special majority amendment",
-      "Special majority plus State ratification",
       "A Presidential ordinance",
-      "Simple-majority ordinary legislation (e.g. Article 3 State reorganisation)"
+      "Special majority plus State ratification"
     ],
-    "correct": 3,
+    "correct": 0,
     "expl": [
+      "Correct: simple-majority ordinary legislation (e.g. under Article 3) changes certain constitutional arrangements entirely outside Article 368.",
       "This route IS part of Article 368's procedure, the opposite of what's being asked.",
-      "This route is also part of Article 368's procedure (the more demanding version).",
       "A Presidential ordinance is a temporary law-making power for urgent situations, unrelated to this specific amendment-route question.",
-      "Correct: simple-majority ordinary legislation (e.g. under Article 3) changes certain constitutional arrangements entirely outside Article 368."
+      "This route is also part of Article 368's procedure (the more demanding version)."
     ],
     "approach": "This is the confirmed correction from this project's own earlier review \\u2014 simple-majority change is a separate route, not a 'level' of Article 368's own procedure.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q48",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 0,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "Correct: simple-majority ordinary legislation (e.g. under Article 3) changes certain constitutional arrangements entirely outside Article 368.",
         "This route IS part of Article 368's procedure, the opposite of what's being asked.",
-        "This route is also part of Article 368's procedure (the more demanding version).",
         "A Presidential ordinance is a temporary law-making power for urgent situations, unrelated to this specific amendment-route question.",
-        "Correct: simple-majority ordinary legislation (e.g. under Article 3) changes certain constitutional arrangements entirely outside Article 368."
+        "This route is also part of Article 368's procedure (the more demanding version)."
       ]
     },
     "conceptIds": [
@@ -2084,7 +2084,7 @@
     ],
     "approach": "Memorise the NAMED category (federal-structure-affecting provisions) rather than a vague 'important provisions' rule \\u2014 the specific list is what's tested.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q49",
     "version": 1,
@@ -2113,31 +2113,31 @@
     "qtype": "RECOGNITION",
     "stem": "Which case first established the basic structure doctrine?",
     "options": [
+      "Dr Balram Singh (2024)",
       "Minerva Mills (1980)",
       "Kesavananda Bharati (1973)",
-      "Dr Balram Singh (2024)",
       "In re Berubari (1960)"
     ],
-    "correct": 1,
+    "correct": 2,
     "expl": [
+      "Dr Balram Singh (2024) applied the doctrine to a specific 1976 Preamble challenge; it did not create the doctrine.",
       "Minerva Mills (1980) applied and extended the doctrine; it did not first create it.",
       "Correct: Kesavananda Bharati (1973), by a 7-6 majority, first established the basic structure limit on Parliament's amending power.",
-      "Dr Balram Singh (2024) applied the doctrine to a specific 1976 Preamble challenge; it did not create the doctrine.",
       "Berubari (1960) concerned the Preamble's status as part of the Constitution \\u2014 a different, earlier question, before the basic-structure doctrine existed."
     ],
     "approach": "Four real cases from across this chapter and the previous one are offered \\u2014 match 'first established' to the one case that actually did that, Kesavananda Bharati specifically.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q50",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 2,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "Dr Balram Singh (2024) applied the doctrine to a specific 1976 Preamble challenge; it did not create the doctrine.",
         "Minerva Mills (1980) applied and extended the doctrine; it did not first create it.",
         "Correct: Kesavananda Bharati (1973), by a 7-6 majority, first established the basic structure limit on Parliament's amending power.",
-        "Dr Balram Singh (2024) applied the doctrine to a specific 1976 Preamble challenge; it did not create the doctrine.",
         "Berubari (1960) concerned the Preamble's status as part of the Constitution \\u2014 a different, earlier question, before the basic-structure doctrine existed."
       ]
     },
@@ -2156,31 +2156,31 @@
     "qtype": "TRICKY",
     "stem": "Which holding belongs specifically to Minerva Mills (1980), NOT to Kesavananda Bharati (1973)?",
     "options": [
+      "A limited amending power, judicial review, and harmony between Fundamental Rights and DPSP are themselves part of the basic structure",
       "The basic structure doctrine exists at all",
       "The Preamble is part of the Constitution",
-      "A limited amending power, judicial review, and harmony between Fundamental Rights and DPSP are themselves part of the basic structure",
       "Parliament's amending power under Article 368 is wide"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
+      "Correct: Minerva Mills (1980) specifically added these three elements \\u2014 limited amending power, judicial review, and Rights-DPSP harmony \\u2014 to the basic structure.",
       "This is Kesavananda Bharati's foundational holding (1973), not Minerva Mills'.",
       "This is also Kesavananda Bharati's holding (reversing Berubari), not Minerva Mills'.",
-      "Correct: Minerva Mills (1980) specifically added these three elements \\u2014 limited amending power, judicial review, and Rights-DPSP harmony \\u2014 to the basic structure.",
       "This general point is from Kesavananda Bharati; Minerva Mills' specific contribution is narrower and different (the three elements above)."
     ],
     "approach": "This is the confirmed real exam trap: attributing a Minerva Mills-specific holding to the more famous Kesavananda Bharati \\u2014 know which case added which specific element.",
     "telugu": "\\u0c15\\u0c47\\u0c36\\u0c35\\u0c3e\\u0c28\\u0c02\\u0c26 \\u0c2d\\u0c3e\\u0c30\\u0c24\\u0c3f (1973) \\u0c2c\\u0c47\\u0c38\\u0c3f\\u0c15\\u0c4d \\u0c38\\u0c4d\\u0c1f\\u0c4d\\u0c30\\u0c15\\u0c4d\\u0c1a\\u0c30\\u0c4d \\u0c38\\u0c3f\\u0c26\\u0c4d\\u0c27\\u0c3e\\u0c02\\u0c24\\u0c3e\\u0c28\\u0c4d\\u0c28\\u0c3f \\u0c2e\\u0c4a\\u0c26\\u0c1f\\u0c3f\\u0c38\\u0c3e\\u0c30\\u0c3f \\u0c38\\u0c4d\\u0c25\\u0c3f\\u0c30\\u0c2a\\u0c30\\u0c1a\\u0c3f\\u0c02\\u0c26\\u0c3f. \\u0c2e\\u0c3f\\u0c28\\u0c30\\u0c4d\\u0c35\\u0c3e \\u0c2e\\u0c3f\\u0c32\\u0c4d\\u0c38\\u0c4d (1980) \\u0c2a\\u0c30\\u0c3f\\u0c2e\\u0c3f\\u0c24 \\u0c38\\u0c35\\u0c30\\u0c23 \\u0c05\\u0c27\\u0c3f\\u0c15\\u0c3e\\u0c30\\u0c02, \\u0c28\\u0c4d\\u0c2f\\u0c3e\\u0c2f \\u0c38\\u0c2e\\u0c40\\u0c15\\u0c4d\\u0c37, \\u0c39\\u0c15\\u0c4d\\u0c15\\u0c41\\u0c32\\u0c41-\\u0c06\\u0c26\\u0c47\\u0c36\\u0c3f\\u0c15 \\u0c38\\u0c42\\u0c24\\u0c4d\\u0c30\\u0c3e\\u0c32 \\u0c38\\u0c3e\\u0c2e\\u0c30\\u0c38\\u0c4d\\u0c2f\\u0c02 \\u2014 \\u0c08 \\u0c2e\\u0c42\\u0c21\\u0c3f\\u0c02\\u0c1f\\u0c3f\\u0c28\\u0c3f \\u0c2c\\u0c47\\u0c38\\u0c3f\\u0c15\\u0c4d \\u0c38\\u0c4d\\u0c1f\\u0c4d\\u0c30\\u0c15\\u0c4d\\u0c1a\\u0c30\\u0c4d\\u0c32\\u0c4b \\u0c1a\\u0c47\\u0c30\\u0c4d\\u0c1a\\u0c3f\\u0c02\\u0c26\\u0c3f \\u2014 \\u0c08 \\u0c30\\u0c46\\u0c02\\u0c21\\u0c41 \\u0c15\\u0c47\\u0c38\\u0c4d\\u200c\\u0c32\\u0c28\\u0c41 \\u0c15\\u0c32\\u0c2a\\u0c15\\u0c02\\u0c21\\u0c3f.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q51",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L3",
     "explanation": {
       "perOption": [
+        "Correct: Minerva Mills (1980) specifically added these three elements \\u2014 limited amending power, judicial review, and Rights-DPSP harmony \\u2014 to the basic structure.",
         "This is Kesavananda Bharati's foundational holding (1973), not Minerva Mills'.",
         "This is also Kesavananda Bharati's holding (reversing Berubari), not Minerva Mills'.",
-        "Correct: Minerva Mills (1980) specifically added these three elements \\u2014 limited amending power, judicial review, and Rights-DPSP harmony \\u2014 to the basic structure.",
         "This general point is from Kesavananda Bharati; Minerva Mills' specific contribution is narrower and different (the three elements above)."
       ]
     },
@@ -2201,30 +2201,30 @@
     "options": [
       "The clause is valid because Parliament followed the correct amendment procedure",
       "The clause is valid only for amendments passed after it",
-      "The clause requires a public referendum to take effect",
-      "The clause would likely be struck down, since a limited amending power and judicial review are themselves part of the basic structure"
+      "The clause would likely be struck down, since a limited amending power and judicial review are themselves part of the basic structure",
+      "The clause requires a public referendum to take effect"
     ],
-    "correct": 3,
+    "correct": 2,
     "expl": [
       "Procedural correctness alone does not save an amendment that violates the basic structure \\u2014 this is precisely what Minerva Mills held.",
       "No such prospective-only exception exists in this doctrine \\u2014 the basic-structure bar applies regardless of timing.",
-      "No referendum mechanism is part of India's constitutional amendment process at all.",
-      "Correct: this is a near-identical fact pattern to Minerva Mills itself, which struck down exactly this kind of clause."
+      "Correct: this is a near-identical fact pattern to Minerva Mills itself, which struck down exactly this kind of clause.",
+      "No referendum mechanism is part of India's constitutional amendment process at all."
     ],
     "approach": "This question deliberately restates Minerva Mills' actual facts in new words \\u2014 recognise the pattern and apply the holding, don't treat it as an unfamiliar scenario.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q52",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 2,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
         "Procedural correctness alone does not save an amendment that violates the basic structure \\u2014 this is precisely what Minerva Mills held.",
         "No such prospective-only exception exists in this doctrine \\u2014 the basic-structure bar applies regardless of timing.",
-        "No referendum mechanism is part of India's constitutional amendment process at all.",
-        "Correct: this is a near-identical fact pattern to Minerva Mills itself, which struck down exactly this kind of clause."
+        "Correct: this is a near-identical fact pattern to Minerva Mills itself, which struck down exactly this kind of clause.",
+        "No referendum mechanism is part of India's constitutional amendment process at all."
       ]
     },
     "conceptIds": [
@@ -2242,32 +2242,32 @@
     "qtype": "COMPARISON",
     "stem": "Which correctly matches the case with its decade?",
     "options": [
-      "Kesavananda Bharati \\u2014 1970s; Minerva Mills \\u2014 1980s",
       "Kesavananda Bharati \\u2014 1980s; Minerva Mills \\u2014 1970s",
       "Both decided in the 1970s",
-      "Both decided in the 1980s"
+      "Both decided in the 1980s",
+      "Kesavananda Bharati \\u2014 1970s; Minerva Mills \\u2014 1980s"
     ],
-    "correct": 0,
+    "correct": 3,
     "expl": [
-      "Correct: Kesavananda Bharati was decided in 1973; Minerva Mills in 1980 \\u2014 roughly seven years apart.",
       "This reverses the actual chronology.",
       "Minerva Mills was decided in 1980, not the 1970s.",
-      "Kesavananda Bharati was decided in 1973, not the 1980s."
+      "Kesavananda Bharati was decided in 1973, not the 1980s.",
+      "Correct: Kesavananda Bharati was decided in 1973; Minerva Mills in 1980 \\u2014 roughly seven years apart."
     ],
     "approach": "Keep the actual years (1973 and 1980) precise \\u2014 these cases are close enough in subject matter that their specific years get swapped under exam pressure.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q53",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: Kesavananda Bharati was decided in 1973; Minerva Mills in 1980 \\u2014 roughly seven years apart.",
         "This reverses the actual chronology.",
         "Minerva Mills was decided in 1980, not the 1970s.",
-        "Kesavananda Bharati was decided in 1973, not the 1980s."
+        "Kesavananda Bharati was decided in 1973, not the 1980s.",
+        "Correct: Kesavananda Bharati was decided in 1973; Minerva Mills in 1980 \\u2014 roughly seven years apart."
       ]
     },
     "conceptIds": [
@@ -2286,31 +2286,31 @@
     "stem": "A State legislature amends its own State Constitution-equivalent rules (where it has such power) and declares those changes immune from any judicial review. Applying the basic-structure reasoning from Minerva Mills (about Parliament and the Union Constitution), would this immunity claim likely succeed?",
     "options": [
       "Yes, because States have full autonomy over their own internal rules",
-      "No \\u2014 the same underlying principle (that no legislative body can insulate its own exercise of power from constitutional judicial review) would apply by the same reasoning, even though the specific case concerned Parliament and the Union Constitution",
       "Yes, because Minerva Mills applies only to Parliament, not any other legislative body",
-      "The question cannot be answered without a new Supreme Court decision on this exact fact pattern"
+      "The question cannot be answered without a new Supreme Court decision on this exact fact pattern",
+      "No \\u2014 the same underlying principle (that no legislative body can insulate its own exercise of power from constitutional judicial review) would apply by the same reasoning, even though the specific case concerned Parliament and the Union Constitution"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
       "Full autonomy from judicial review is exactly the claim Minerva Mills' reasoning rejects for ANY legislative body acting under the Constitution.",
-      "Correct: this is a genuine transfer of Minerva Mills' underlying reasoning (no body can exempt its own law-making power from constitutional judicial review) to a new, structurally similar scenario.",
       "The REASONING in Minerva Mills is about the relationship between legislative power and constitutional judicial review generally, not narrowly limited to the Union Parliament by its own terms.",
-      "You can reason from the PRINCIPLE Minerva Mills establishes to a structurally similar new scenario \\u2014 that is exactly what solving an unfamiliar APPSC question requires."
+      "You can reason from the PRINCIPLE Minerva Mills establishes to a structurally similar new scenario \\u2014 that is exactly what solving an unfamiliar APPSC question requires.",
+      "Correct: this is a genuine transfer of Minerva Mills' underlying reasoning (no body can exempt its own law-making power from constitutional judicial review) to a new, structurally similar scenario."
     ],
     "approach": "This is a genuinely new scenario testing whether you can TRANSFER Minerva Mills' reasoning, not just recall its facts \\u2014 solve it using the principle, not a memorised answer to the original case.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q54",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L4",
     "explanation": {
       "perOption": [
         "Full autonomy from judicial review is exactly the claim Minerva Mills' reasoning rejects for ANY legislative body acting under the Constitution.",
-        "Correct: this is a genuine transfer of Minerva Mills' underlying reasoning (no body can exempt its own law-making power from constitutional judicial review) to a new, structurally similar scenario.",
         "The REASONING in Minerva Mills is about the relationship between legislative power and constitutional judicial review generally, not narrowly limited to the Union Parliament by its own terms.",
-        "You can reason from the PRINCIPLE Minerva Mills establishes to a structurally similar new scenario \\u2014 that is exactly what solving an unfamiliar APPSC question requires."
+        "You can reason from the PRINCIPLE Minerva Mills establishes to a structurally similar new scenario \\u2014 that is exactly what solving an unfamiliar APPSC question requires.",
+        "Correct: this is a genuine transfer of Minerva Mills' underlying reasoning (no body can exempt its own law-making power from constitutional judicial review) to a new, structurally similar scenario."
       ]
     },
     "conceptIds": [
@@ -2329,30 +2329,30 @@
     "stem": "Which Article deals with a National Emergency?",
     "options": [
       "Article 356",
-      "Article 360",
       "Article 352",
+      "Article 360",
       "Article 368"
     ],
-    "correct": 2,
+    "correct": 1,
     "expl": [
       "Article 356 is President's Rule (State Emergency), a different type.",
-      "Article 360 is the Financial Emergency, a different type.",
       "Correct: Article 352 is the National Emergency provision (war, external aggression, armed rebellion).",
+      "Article 360 is the Financial Emergency, a different type.",
       "Article 368 is the amendment procedure, unrelated to Emergency provisions."
     ],
     "approach": "Three Emergency Articles (352/356/360) plus one unrelated Article (368) are offered \\u2014 match the exact number to the exact type; these are frequently swapped.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q55",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 1,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
         "Article 356 is President's Rule (State Emergency), a different type.",
-        "Article 360 is the Financial Emergency, a different type.",
         "Correct: Article 352 is the National Emergency provision (war, external aggression, armed rebellion).",
+        "Article 360 is the Financial Emergency, a different type.",
         "Article 368 is the amendment procedure, unrelated to Emergency provisions."
       ]
     },
@@ -2371,21 +2371,21 @@
     "qtype": "RECOGNITION",
     "stem": "President's Rule, imposed when a State's constitutional machinery breaks down, is provided for under:",
     "options": [
-      "Article 352",
       "Article 360",
       "Article 19",
+      "Article 352",
       "Article 356"
     ],
     "correct": 3,
     "expl": [
-      "Article 352 is the National Emergency, a different trigger and type.",
       "Article 360 is the Financial Emergency, a different type.",
       "Article 19 concerns Fundamental Freedoms, unrelated to this Emergency type.",
+      "Article 352 is the National Emergency, a different trigger and type.",
       "Correct: Article 356 is specifically the State Emergency / President's Rule provision."
     ],
     "approach": "'Constitutional machinery has broken down' is the signature trigger phrase for Article 356 specifically \\u2014 learn this phrase-to-Article pairing precisely.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q56",
     "version": 1,
@@ -2393,9 +2393,9 @@
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "Article 352 is the National Emergency, a different trigger and type.",
         "Article 360 is the Financial Emergency, a different type.",
         "Article 19 concerns Fundamental Freedoms, unrelated to this Emergency type.",
+        "Article 352 is the National Emergency, a different trigger and type.",
         "Correct: Article 356 is specifically the State Emergency / President's Rule provision."
       ]
     },
@@ -2414,32 +2414,32 @@
     "qtype": "CONCEPTUAL",
     "stem": "Which Emergency type has never actually been invoked, as of this chapter's teaching record?",
     "options": [
+      "All three have been invoked multiple times",
       "Financial Emergency (Article 360)",
-      "National Emergency (Article 352)",
       "State Emergency / President's Rule (Article 356)",
-      "All three have been invoked multiple times"
+      "National Emergency (Article 352)"
     ],
-    "correct": 0,
+    "correct": 1,
     "expl": [
+      "This is false \\u2014 Article 360 specifically has never been invoked, unlike the other two.",
       "Correct: a Financial Emergency under Article 360 has never actually been proclaimed.",
-      "National Emergency has been invoked multiple times (1962, 1971, 1975).",
       "President's Rule has been invoked numerous times across various States.",
-      "This is false \\u2014 Article 360 specifically has never been invoked, unlike the other two."
+      "National Emergency has been invoked multiple times (1962, 1971, 1975)."
     ],
     "approach": "This is a specific, factual, frequently-tested point \\u2014 don't assume all three Emergency types have equal real-world usage history.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q57",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 1,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "This is false \\u2014 Article 360 specifically has never been invoked, unlike the other two.",
         "Correct: a Financial Emergency under Article 360 has never actually been proclaimed.",
-        "National Emergency has been invoked multiple times (1962, 1971, 1975).",
         "President's Rule has been invoked numerous times across various States.",
-        "This is false \\u2014 Article 360 specifically has never been invoked, unlike the other two."
+        "National Emergency has been invoked multiple times (1962, 1971, 1975)."
       ]
     },
     "conceptIds": [
@@ -2457,32 +2457,32 @@
     "qtype": "TRICKY",
     "stem": "During a declared National Emergency on the ground of armed rebellion, can Articles 20 and 21 be suspended?",
     "options": [
-      "Yes, automatically, like Article 19",
-      "No \\u2014 Articles 20 and 21 can NEVER be suspended, even during a National Emergency, after the 44th Amendment",
       "Yes, but only with State ratification",
-      "Yes, if the Financial Emergency is declared simultaneously"
+      "Yes, automatically, like Article 19",
+      "Yes, if the Financial Emergency is declared simultaneously",
+      "No \\u2014 Articles 20 and 21 can NEVER be suspended, even during a National Emergency, after the 44th Amendment"
     ],
-    "correct": 1,
+    "correct": 3,
     "expl": [
-      "Article 19's automatic suspension (and only for war/external-aggression grounds, not armed rebellion) is a DIFFERENT rule from Articles 20/21's absolute protection \\u2014 don't apply Article 19's rule to Articles 20/21.",
-      "Correct: the 44th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency.",
       "State ratification is irrelevant to Emergency rights-suspension mechanics; it applies to a different kind of amendment process entirely.",
-      "A simultaneous Financial Emergency has no bearing on Articles 20/21's protection during a National Emergency."
+      "Article 19's automatic suspension (and only for war/external-aggression grounds, not armed rebellion) is a DIFFERENT rule from Articles 20/21's absolute protection \\u2014 don't apply Article 19's rule to Articles 20/21.",
+      "A simultaneous Financial Emergency has no bearing on Articles 20/21's protection during a National Emergency.",
+      "Correct: the 44th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency."
     ],
     "approach": "This is a precise, conditional rule \\u2014 Article 19 behaves differently (automatic suspension, limited grounds) from Articles 20/21 (never suspendable) \\u2014 don't collapse them into one blanket 'rights suspended during Emergency' claim.",
     "telugu": "\\u0c06\\u0c30\\u0c4d\\u0c1f\\u0c3f\\u0c15\\u0c32\\u0c4d 20, 21 \\u0c0e\\u0c2a\\u0c4d\\u0c2a\\u0c41\\u0c21\\u0c42 \\u0c30\\u0c26\\u0c4d\\u0c26\\u0c41 \\u0c1a\\u0c47\\u0c2f\\u0c32\\u0c47\\u0c30\\u0c41, \\u0c1c\\u0c3e\\u0c24\\u0c40\\u0c2f \\u0c05\\u0c24\\u0c4d\\u0c2f\\u0c35\\u0c38\\u0c30 \\u0c2a\\u0c30\\u0c3f\\u0c38\\u0c4d\\u0c25\\u0c3f\\u0c24\\u0c3f\\u0c32\\u0c4b\\u0c28\\u0c42 \\u2014 44\\u0c35 \\u0c38\\u0c35\\u0c30\\u0c23 \\u0c24\\u0c30\\u0c41\\u0c35\\u0c3e\\u0c24 \\u0c08 \\u0c30\\u0c15\\u0c4d\\u0c37\\u0c23 \\u0c2c\\u0c32\\u0c2a\\u0c21\\u0c3f\\u0c02\\u0c26\\u0c3f. \\u0c06\\u0c30\\u0c4d\\u0c1f\\u0c3f\\u0c15\\u0c32\\u0c4d 19 \\u0c35\\u0c47\\u0c30\\u0c47 \\u0c28\\u0c3f\\u0c2f\\u0c2e\\u0c02 \\u2014 \\u0c2f\\u0c41\\u0c26\\u0c4d\\u0c27\\u0c02/\\u0c2c\\u0c3e\\u0c39\\u0c4d\\u0c2f \\u0c26\\u0c41\\u0c30\\u0c3e\\u0c15\\u0c4d\\u0c30\\u0c2e\\u0c23 \\u0c35\\u0c47\\u0c30\\u0c47 \\u0c05\\u0c2f\\u0c3f\\u0c24\\u0c47 \\u0c38\\u0c4d\\u0c35\\u0c2f\\u0c02\\u0c17\\u0c3e \\u0c38\\u0c38\\u0c4d\\u0c2a\\u0c46\\u0c02\\u0c21\\u0c4d \\u0c05\\u0c35\\u0c41\\u0c24\\u0c41\\u0c02\\u0c26\\u0c3f, \\u0c38\\u0c3e\\u0c2f\\u0c41\\u0c27 \\u0c24\\u0c3f\\u0c30\\u0c41\\u0c17\\u0c41\\u0c2c\\u0c3e\\u0c1f\\u0c41 \\u0c35\\u0c47\\u0c30\\u0c47 \\u0c05\\u0c2f\\u0c3f\\u0c24\\u0c47 \\u0c15\\u0c3e\\u0c26\\u0c41.",
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q58",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 3,
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Article 19's automatic suspension (and only for war/external-aggression grounds, not armed rebellion) is a DIFFERENT rule from Articles 20/21's absolute protection \\u2014 don't apply Article 19's rule to Articles 20/21.",
-        "Correct: the 44th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency.",
         "State ratification is irrelevant to Emergency rights-suspension mechanics; it applies to a different kind of amendment process entirely.",
-        "A simultaneous Financial Emergency has no bearing on Articles 20/21's protection during a National Emergency."
+        "Article 19's automatic suspension (and only for war/external-aggression grounds, not armed rebellion) is a DIFFERENT rule from Articles 20/21's absolute protection \\u2014 don't apply Article 19's rule to Articles 20/21.",
+        "A simultaneous Financial Emergency has no bearing on Articles 20/21's protection during a National Emergency.",
+        "Correct: the 44th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency."
       ]
     },
     "conceptIds": [
@@ -2500,32 +2500,32 @@
     "qtype": "APPLICATION",
     "stem": "The Union wants more day-to-day administrative control over a State's functioning simply to improve coordination, with no breakdown of that State's constitutional machinery. Can Article 356 be validly used?",
     "options": [
-      "Yes, improving coordination is a valid ground",
-      "Yes, if the Union government has a parliamentary majority",
       "No \\u2014 Article 356 requires the specific ground of constitutional-machinery breakdown; wanting more control is not sufficient, and courts can review a Proclamation's validity on limited grounds",
-      "No, because Article 356 has been repealed"
+      "No, because Article 356 has been repealed",
+      "Yes, if the Union government has a parliamentary majority",
+      "Yes, improving coordination is a valid ground"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
-      "Wanting better coordination is not the constitutional trigger \\u2014 Article 356's actual ground is machinery breakdown.",
-      "A parliamentary majority doesn't substitute for the specific constitutional ground required.",
       "Correct: this is the precise, correctly conditional answer \\u2014 the specific ground matters, and judicial review of the Proclamation's validity exists.",
-      "Article 356 remains part of the Constitution; it has not been repealed."
+      "Article 356 remains part of the Constitution; it has not been repealed.",
+      "A parliamentary majority doesn't substitute for the specific constitutional ground required.",
+      "Wanting better coordination is not the constitutional trigger \\u2014 Article 356's actual ground is machinery breakdown."
     ],
     "approach": "This is a fresh scenario testing precise understanding of Article 356's actual trigger, not just that the Article exists.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q59",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Wanting better coordination is not the constitutional trigger \\u2014 Article 356's actual ground is machinery breakdown.",
-        "A parliamentary majority doesn't substitute for the specific constitutional ground required.",
         "Correct: this is the precise, correctly conditional answer \\u2014 the specific ground matters, and judicial review of the Proclamation's validity exists.",
-        "Article 356 remains part of the Constitution; it has not been repealed."
+        "Article 356 remains part of the Constitution; it has not been repealed.",
+        "A parliamentary majority doesn't substitute for the specific constitutional ground required.",
+        "Wanting better coordination is not the constitutional trigger \\u2014 Article 356's actual ground is machinery breakdown."
       ]
     },
     "conceptIds": [
@@ -2543,32 +2543,32 @@
     "qtype": "SPEED_ELIMINATION",
     "stem": "Match: Article 352 \\u2192 ___; Article 356 \\u2192 ___; Article 360 \\u2192 ___ (National / State / Financial)",
     "options": [
+      "352\\u2192National, 356\\u2192State, 360\\u2192Financial",
       "352\\u2192State, 356\\u2192National, 360\\u2192Financial",
-      "352\\u2192Financial, 356\\u2192National, 360\\u2192State",
       "352\\u2192National, 356\\u2192Financial, 360\\u2192State",
-      "352\\u2192National, 356\\u2192State, 360\\u2192Financial"
+      "352\\u2192Financial, 356\\u2192National, 360\\u2192State"
     ],
-    "correct": 3,
+    "correct": 0,
     "expl": [
+      "Correct: 352=National, 356=State, 360=Financial, in ascending Article-number order matching this chapter's teaching order.",
       "This swaps National and State.",
-      "This scrambles all three pairings.",
       "This swaps State and Financial.",
-      "Correct: 352=National, 356=State, 360=Financial, in ascending Article-number order matching this chapter's teaching order."
+      "This scrambles all three pairings."
     ],
     "approach": "Speed check: the three Emergency Articles are taught in ascending numerical order matching National\\u2192State\\u2192Financial \\u2014 use that sequence to eliminate scrambled options quickly.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q60",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 0,
     "difficulty": "L1",
     "explanation": {
       "perOption": [
+        "Correct: 352=National, 356=State, 360=Financial, in ascending Article-number order matching this chapter's teaching order.",
         "This swaps National and State.",
-        "This scrambles all three pairings.",
         "This swaps State and Financial.",
-        "Correct: 352=National, 356=State, 360=Financial, in ascending Article-number order matching this chapter's teaching order."
+        "This scrambles all three pairings."
       ]
     },
     "conceptIds": [
@@ -2600,7 +2600,7 @@
     ],
     "approach": "This question restates Section 15's own guided worked example almost exactly \\u2014 apply the same three-step reasoning (Feature\\u2192Mechanism\\u2192Scope) rather than reacting to the surface claim.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q61",
     "version": 1,
@@ -2629,31 +2629,31 @@
     "qtype": "COMPARISON",
     "stem": "Which pairing of feature and its source country is correctly matched?",
     "options": [
+      "Fundamental Duties \\u2014 Ireland",
       "Directive Principles \\u2014 USSR",
       "Concurrent List \\u2014 Australia",
-      "Fundamental Duties \\u2014 Ireland",
       "Judicial Review \\u2014 Germany"
     ],
-    "correct": 1,
+    "correct": 2,
     "expl": [
+      "Fundamental Duties are from the USSR, not Ireland \\u2014 this is the reverse swap of the same pair.",
       "DPSP are from Ireland, not the USSR \\u2014 this swaps the two Part IV/IVA sources.",
       "Correct: the Concurrent List is from Australia, as taught in Section 3.",
-      "Fundamental Duties are from the USSR, not Ireland \\u2014 this is the reverse swap of the same pair.",
       "Judicial review is from the USA; Germany is the source for Emergency rights-suspension provisions."
     ],
     "approach": "This question specifically tests the DPSP/Duties source swap and a separate judicial-review/emergency swap \\u2014 both are named traps from Section 3's own teaching.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q62",
     "version": 1,
-    "correctOptionIndex": 1,
+    "correctOptionIndex": 2,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
+        "Fundamental Duties are from the USSR, not Ireland \\u2014 this is the reverse swap of the same pair.",
         "DPSP are from Ireland, not the USSR \\u2014 this swaps the two Part IV/IVA sources.",
         "Correct: the Concurrent List is from Australia, as taught in Section 3.",
-        "Fundamental Duties are from the USSR, not Ireland \\u2014 this is the reverse swap of the same pair.",
         "Judicial review is from the USA; Germany is the source for Emergency rights-suspension provisions."
       ]
     },
@@ -2672,31 +2672,31 @@
     "qtype": "TRICKY",
     "stem": "I. Minerva Mills held that a limited amending power is part of the basic structure. II. This judgment was delivered in 1973. Which is correct?",
     "options": [
+      "I only",
       "II only",
       "Both I and II",
-      "I only",
       "Neither I nor II"
     ],
-    "correct": 2,
+    "correct": 0,
     "expl": [
+      "Correct: I is accurate; II is wrong \\u2014 Minerva Mills was decided in 1980, not 1973 (1973 is Kesavananda Bharati's year).",
       "II alone cannot be correct given I is independently true.",
       "II is false, so 'both' is incorrect even though I is true.",
-      "Correct: I is accurate; II is wrong \\u2014 Minerva Mills was decided in 1980, not 1973 (1973 is Kesavananda Bharati's year).",
       "I is true and directly taught \\u2014 rejecting it is incorrect."
     ],
     "approach": "Test each statement's specific facts (holding AND year) independently \\u2014 a correct holding attributed to a wrong year is a very common exam trap.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q63",
     "version": 1,
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "difficulty": "L3",
     "explanation": {
       "perOption": [
+        "Correct: I is accurate; II is wrong \\u2014 Minerva Mills was decided in 1980, not 1973 (1973 is Kesavananda Bharati's year).",
         "II alone cannot be correct given I is independently true.",
         "II is false, so 'both' is incorrect even though I is true.",
-        "Correct: I is accurate; II is wrong \\u2014 Minerva Mills was decided in 1980, not 1973 (1973 is Kesavananda Bharati's year).",
         "I is true and directly taught \\u2014 rejecting it is incorrect."
       ]
     },
@@ -2717,30 +2717,30 @@
     "options": [
       "The commentator is correct \\u2014 this combination cannot exist",
       "The claim is correct only for India, not for any other country",
-      "The claim cannot be evaluated without knowing the country's population",
-      "The commentator is incorrect \\u2014 India itself is the proof that federal politics, a strong Centre, single citizenship and an integrated judiciary can all coexist by design"
+      "The commentator is incorrect \\u2014 India itself is the proof that federal politics, a strong Centre, single citizenship and an integrated judiciary can all coexist by design",
+      "The claim cannot be evaluated without knowing the country's population"
     ],
-    "correct": 3,
+    "correct": 2,
     "expl": [
       "India's own constitutional design directly refutes this 'logically impossible' claim.",
       "The reasoning that makes this combination possible (independent authority at both levels in normal times, as a design choice separate from citizenship/judiciary structure) is general, not uniquely tied to India alone.",
-      "Population size is irrelevant to whether this specific combination of features is logically consistent.",
-      "Correct: this is a direct transfer of this entire chapter's reasoning (Sections 5 and 9) to a fresh, hypothetical country \\u2014 India demonstrates the combination is not just possible but a real, working design."
+      "Correct: this is a direct transfer of this entire chapter's reasoning (Sections 5 and 9) to a fresh, hypothetical country \\u2014 India demonstrates the combination is not just possible but a real, working design.",
+      "Population size is irrelevant to whether this specific combination of features is logically consistent."
     ],
     "approach": "This is a genuinely new scenario (a hypothetical different country) that requires transferring the chapter's reasoning about India to a new case \\u2014 not simply recalling a fact about India itself.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q64",
     "version": 1,
-    "correctOptionIndex": 3,
+    "correctOptionIndex": 2,
     "difficulty": "L4",
     "explanation": {
       "perOption": [
         "India's own constitutional design directly refutes this 'logically impossible' claim.",
         "The reasoning that makes this combination possible (independent authority at both levels in normal times, as a design choice separate from citizenship/judiciary structure) is general, not uniquely tied to India alone.",
-        "Population size is irrelevant to whether this specific combination of features is logically consistent.",
-        "Correct: this is a direct transfer of this entire chapter's reasoning (Sections 5 and 9) to a fresh, hypothetical country \\u2014 India demonstrates the combination is not just possible but a real, working design."
+        "Correct: this is a direct transfer of this entire chapter's reasoning (Sections 5 and 9) to a fresh, hypothetical country \\u2014 India demonstrates the combination is not just possible but a real, working design.",
+        "Population size is irrelevant to whether this specific combination of features is logically consistent."
       ]
     },
     "conceptIds": [
@@ -2758,32 +2758,32 @@
     "qtype": "APPLICATION",
     "stem": "A fresh statement combines four chapter topics: 'India has a written, supreme Constitution (I); is a parliamentary democracy (II); has single citizenship despite federalism (III); and Parliament's amending power is completely unlimited (IV).' Which part is INCORRECT?",
     "options": [
-      "IV",
       "I",
       "II",
-      "III"
+      "III",
+      "IV"
     ],
-    "correct": 0,
+    "correct": 3,
     "expl": [
-      "Correct: IV is false \\u2014 Parliament's amending power is wide but limited by the basic structure doctrine (Section 13), confirmed in Kesavananda Bharati and Minerva Mills.",
       "I is correct and directly taught (Sections 1-2).",
       "II is correct and directly taught (Sections 6, 8).",
-      "III is correct and directly taught (Section 9)."
+      "III is correct and directly taught (Section 9).",
+      "Correct: IV is false \\u2014 Parliament's amending power is wide but limited by the basic structure doctrine (Section 13), confirmed in Kesavananda Bharati and Minerva Mills."
     ],
     "approach": "Three true statements plus one false one, spanning four different sections \\u2014 verify each clause against its own section rather than accepting the whole combined statement because most of it sounds right.",
     "telugu": null,
-    "status": "DRAFT",
+    "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q65",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 3,
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Correct: IV is false \\u2014 Parliament's amending power is wide but limited by the basic structure doctrine (Section 13), confirmed in Kesavananda Bharati and Minerva Mills.",
         "I is correct and directly taught (Sections 1-2).",
         "II is correct and directly taught (Sections 6, 8).",
-        "III is correct and directly taught (Section 9)."
+        "III is correct and directly taught (Section 9).",
+        "Correct: IV is false \\u2014 Parliament's amending power is wide but limited by the basic structure doctrine (Section 13), confirmed in Kesavananda Bharati and Minerva Mills."
       ]
     },
     "conceptIds": [

@@ -65,7 +65,17 @@
           </button>
           <button type="button" class="profile-btn" data-name="Rushikesh" data-role="developer">
             <span class="avatar" aria-hidden="true">R</span>
-            <span><b>Rushikesh</b><small>Mentor</small></span>
+            <span><b>Rushikesh</b><small>Learner + family monitor</small></span>
+            <span class="chev" aria-hidden="true">›</span>
+          </button>
+          <button type="button" class="profile-btn" data-name="Rajeswari Devi" data-role="parent">
+            <span class="avatar" aria-hidden="true">R</span>
+            <span><b>Rajeswari Devi</b><small>Parent</small></span>
+            <span class="chev" aria-hidden="true">›</span>
+          </button>
+          <button type="button" class="profile-btn" data-name="Kondala Rao" data-role="parent">
+            <span class="avatar" aria-hidden="true">K</span>
+            <span><b>Kondala Rao</b><small>Parent</small></span>
             <span class="chev" aria-hidden="true">›</span>
           </button>
         </div>
@@ -191,8 +201,8 @@ async function doLogin() {
     return;
   }
   let dest = "course.html#/home";
-  const isMentorRole = sess.role === "developer" || sess.role === "parent_mentor";
-  if (isMentorRole) dest = "mentor.html";
+  if (sess.role === "parent") dest = "course.html#/family";
+  else if (sess.role === "parent_mentor") dest = "mentor.html";
   setMsg("Signed in as " + sess.name + " — redirecting…", "ok");
   OrbitCinematic.launch(dest);
 }

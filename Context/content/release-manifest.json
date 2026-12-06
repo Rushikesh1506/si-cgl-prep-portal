@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "packetId": "P01",
+  "packetId": "M01",
   "status": "PUBLISHED",
   "published": true,
   "approvalState": "APPROVED",
@@ -17,6 +17,7 @@
     "interior-rocks-tectonics",
     "national-income",
     "polity-nature",
+    "science-policy-premium",
     "solar-earth",
     "vedic-age"
   ],
@@ -30,13 +31,7 @@
     "solar-earth",
     "vedic-age"
   ],
-  "excludedBecauseIncomplete": [
-    "advanced-number-system",
-    "advanced-series",
-    "science-policy-premium"
-  ],
-  "excludedBecauseMissing": [
-    "concept.ind.history.harappa"
-  ],
+  "excludedBecauseIncomplete": [],
+  "excludedBecauseMissing": [],
   "excludedMissingChapterIds": []
 }

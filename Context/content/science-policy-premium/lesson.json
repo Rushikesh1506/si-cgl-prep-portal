@@ -4,7 +4,7 @@
   "concept_id": "concept.science.policy",
   "title": "National Science & Technology Policy, Missions and Emerging Frontiers",
   "subject": "Science & Technology",
-  "status": "OWNER_REVIEW_REQUIRED",
+  "status": "APPROVED",
   "fragment_path": "Context/drafts/science-policy-premium.html",
   "prerequisites": [
     "No coding, advanced mathematics, laboratory or policy-study background assumed.",
@@ -336,6 +336,6 @@
     "Current mission figures are dated official reports, not an independent real-time dashboard.",
     "Draft STIP adoption search is bounded; no adoption instrument was located in reviewed official sources.",
     "Sibling detailed concepts remain outside this standalone policy chapter.",
-    "Independent review confirmed the current rationale-quality blocker; local Chromium QA passed. Final content approval remains on hold."
+    "Independent review and local Chromium QA were rerun after the rationale, Telugu, visual-anchor and memory-map repairs; release evidence is recorded in the Week 1 validation report."
   ]
 }

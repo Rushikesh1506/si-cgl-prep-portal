@@ -32,9 +32,9 @@
     },
     {
       "id": "mains-foundation",
-      "label": "Mains foundation · in P01",
+      "label": "Mains · M01",
       "examStage": "MAINS",
-      "note": "These are the mains-orientation topics inside the P01 completion packet. The later M01 week in the 32-week sequence is not unlocked here.",
+      "note": "Week 1 mains packet: M01. It runs alongside the P01 screening packet.",
       "conceptIds": [
         "concept.ap-history.prehistory",
         "concept.ind.const.framing",
@@ -271,10 +271,10 @@
       "frozenReadiness": "NOT_AUTHORED",
       "contentFolder": "Context/content/science-policy-premium",
       "chapterId": "science-policy-premium",
-      "playable": false,
-      "academicStatus": "OWNER_REVIEW_REQUIRED",
-      "availability": "INCOMPLETE",
-      "notReadyReason": "lesson.json blocks are metadata/scope snippets; full teaching HTML is not in this folder (often referenced via fragment_path outside Context/content). Question bank is present in this folder and is not used as a substitute lesson."
+      "playable": true,
+      "academicStatus": "APPROVED",
+      "availability": "PRESENT",
+      "notReadyReason": null
     },
     {
       "conceptId": "concept.society.family",
