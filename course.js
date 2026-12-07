@@ -275,12 +275,16 @@
   function answerablePyqs(ch) {
     return (ch && ch.getPYQs ? ch.getPYQs() : []).filter((p) => !p.walkthroughOnly && p.options && p.options.length);
   }
+  /* Study order inside a chapter: Learn → Worked examples → MCQ practice. */
+  function studioCount(ch) { return ch && ch.getWorked ? ch.getWorked().length : 0; }
   function chapterTabs(ch, active) {
     if (!ch || !ch.playable) return "";
     const mcqN = ch.getPractice ? ch.getPractice().length : 0;
-    const tab = { study: "learn", learn: "learn", mcq: "practice", results: "practice", pyq: "practice", practice: "practice", revise: "revise" }[active] || active;
+    const weN = studioCount(ch);
+    const tab = { study: "examples", studio: "examples", learn: "learn", mcq: "practice", results: "practice", pyq: "practice", practice: "practice", revise: "revise" }[active] || active;
     const tabs = [
       ["learn", "Learn", "#/chapter/" + ch.id, null],
+      ...(weN ? [["examples", "Worked examples", "#/studio/" + ch.id, weN]] : []),
       ["practice", "Practice", "#/practice/" + ch.id, mcqN || null],
       ["revise", "Revise", "#/revise/" + ch.id, null],
     ];
@@ -517,6 +521,12 @@
     const p = (t.prerequisites || []).map((pid) => CA.topic(pid)).find((x) => x && topicState(x) !== "COMPLETED");
     return p ? "Finish " + CA.shortTitle(p) + " first" : "Locked";
   }
+  /* Suggested order only: shown on a topic not yet started whose prerequisite isn't finished. */
+  function orderHint(t) {
+    if (!t || topicState(t) !== "NOT_STARTED") return "";
+    const p = (t.prerequisites || []).map((pid) => CA.topic(pid)).find((x) => x && topicState(x) !== "COMPLETED");
+    return p ? "Best after " + CA.shortTitle(p) : "";
+  }
   function weekRow(t) {
     const st = topicState(t);
     const href = t.chapterId && st !== "NOT_READY" && st !== "LOCKED" ? "#/chapter/" + t.chapterId : "";
@@ -525,7 +535,7 @@
     const pr = ch && ch.playable ? chapterProgress(ch) : null;
     const sub = st === "LOCKED" ? lockedReason(t)
       : st === "NOT_READY" ? COPY.notReady
-      : (pr && pr.total ? pr.done + " of " + pr.total + " units understood" : t.subjectLabel);
+      : (orderHint(t) || (pr && pr.total ? pr.done + " of " + pr.total + " units understood" : t.subjectLabel));
     return h`<${tag} class="c-wk-row ${st}"${href ? ` href="${href}"` : ""}>
       <span class="c-dot ${st === "COMPLETED" ? "done" : (st === "IN_PROGRESS" ? "now" : "")}" aria-hidden="true">${st === "COMPLETED" ? "✓" : ""}</span>
       <span class="c-wk-main"><b>${esc(CA.shortTitle(t))}</b><small>${esc(t.subjectLabel)} · ${esc(sub)}</small></span>
@@ -805,6 +815,7 @@
         metaParts.push(COPY.notReady);
       }
       if (st === "LOCKED" && t) metaParts.push(lockedReason(t));
+      else if (ready && orderHint(t)) metaParts.push(orderHint(t));
       return h`
       <${tag} class="ac-topic ${st === "COMPLETED" ? "done" : ""} ${hrefable ? "" : "is-locked"}"${hrefAttr}>
         <span class="n">${st === "COMPLETED" ? "✓" : (i + 1)}</span>
@@ -1245,7 +1256,9 @@
         <div class="c-bar"><span style="width:${pr.pct}%"></span></div>
         <div class="c-hero-a">
           ${done
-            ? `<a class="c-btn gold" href="#/practice/${ch.id}">Practise MCQs</a><a class="c-btn ghost" href="#/revise/${ch.id}">One-page revision</a>`
+            ? (studioCount(ch)
+              ? `<a class="c-btn gold" href="#/studio/${ch.id}">Worked examples</a><a class="c-btn ghost" href="#/practice/${ch.id}">Practise MCQs</a><a class="c-btn ghost" href="#/revise/${ch.id}">One-page revision</a>`
+              : `<a class="c-btn gold" href="#/practice/${ch.id}">Practise MCQs</a><a class="c-btn ghost" href="#/revise/${ch.id}">One-page revision</a>`)
             : `<a class="c-btn gold" href="#/learn/${ch.id}/${ni}">${pr.done ? "Continue unit " + (ni + 1) : "Start unit 1"}</a>`}
         </div>
       </section>
@@ -1258,7 +1271,7 @@
         <summary>What you'll be able to do</summary>
         <ul class="c-outcomes">${ch.outcomes.map((o) => `<li>${esc(o)}</li>`).join("")}</ul>
       </details>` : ""}
-      ${ch.hasWorkedStudio ? `<p class="c-fine"><a href="#/studio/${ch.id}">Worked examples, step by step →</a></p>` : ""}
+      ${studioCount(ch) ? `<p class="c-fine">After the units: <a href="#/studio/${ch.id}">${studioCount(ch)} worked examples, step by step →</a> then MCQ practice.</p>` : ""}
 
       ${cov ? dev(h`
       <section class="c-note-panel">
@@ -1298,7 +1311,7 @@
     const last = i === steps.length - 1;
     const prefs = prefsGet();
     const nextLabel = last
-      ? (ch.hasOriginalPractice ? "Got it · practise MCQs →" : "Got it · back to chapter →")
+      ? (studioCount(ch) ? "Got it · worked examples →" : (ch.hasOriginalPractice ? "Got it · practise MCQs →" : "Got it · back to chapter →"))
       : (understood ? "Next unit →" : "Got it · next unit →");
 
     app.innerHTML = h`
@@ -1352,7 +1365,7 @@
     byId("nextStep").onclick = () => {
       if (sec && !isUnderstood(sec.id)) markUnderstood(sec.id, sec.hash, true);
       if (!last) return go(i + 1);
-      location.hash = ch.hasOriginalPractice ? "#/practice/" + ch.id : "#/chapter/" + ch.id;
+      location.hash = studioCount(ch) ? "#/studio/" + ch.id : (ch.hasOriginalPractice ? "#/practice/" + ch.id : "#/chapter/" + ch.id);
     };
     const undo = byId("undoCp");
     if (undo) undo.onclick = () => { markUnderstood(sec.id, sec.hash, false); screenLearn(id, i); };
@@ -1428,6 +1441,13 @@
     const oneLine = sec.revision ? h`<div class="c-oneline"><b>In one line</b><p>${esc(sec.revision)}</p></div>` : "";
     const trap = sec.trap ? h`<section class="tb tb-trap"><div class="tb-tag">Exam trap</div><p>${esc(sec.trap)}</p></section>` : "";
     const worked = sec.worked ? h`<section class="tb tb-worked"><div class="tb-tag">Worked example</div><p>${esc(sec.worked)}</p></section>` : "";
+    /* "Check yourself": the unit's own question, answer hidden until the student has thought. */
+    const tryq = sec.tryq ? h`
+      <section class="tb tb-tryq">
+        <div class="tb-tag">Check yourself</div>
+        <p class="tb-tryq-q">${esc(sec.tryq)}</p>
+        ${sec.answer ? `<details class="tb-tryq-a"><summary>Think first, then show the answer</summary><p>${esc(sec.answer)}</p></details>` : ""}
+      </section>` : "";
     const mem = renderMnemonic(sec.mnemonic) + (sec.extraMnemonic ? renderMnemonic(sec.extraMnemonic) : "");
     const repair = sec.repair ? h`<section class="tb tb-recall"><div class="tb-tag">Fix a common mistake</div><p>${esc(sec.repair)}</p></section>` : "";
     const audioEntry = (window.AudioTeacher && AudioTeacher.forSection(ch.id, sec.id)) ? renderAudioTeacherEntry(ch, sec) : "";
@@ -1446,6 +1466,7 @@
       ${mem}
       ${trap}
       ${worked}
+      ${tryq}
       ${repair}
       ${dev(`<p class="c-fine prov">Stable id ${esc(sec.conceptId)} · ${esc(sec.sourcePath || "")} · hash ${esc(sec.hash)}</p>`)}
     </article>`;
@@ -1687,48 +1708,115 @@
     if (!pool.length) return notFound();
     let i = Math.max(0, Math.min((idx | 0), pool.length - 1));
     const w = pool[i];
-    const revealKey = sk("studio") + "::" + id + "::" + i;
-    const revealed = sessionStorage.getItem(revealKey) === "1";
+    /* Stage 0: problem only · 1: method shown · 2: full working shown. */
+    const stageKey = sk("studio") + "::" + id + "::" + i;
+    const stage = Math.max(0, Math.min(2, parseInt(sessionStorage.getItem(stageKey) || "0", 10) || 0));
+    const doneKey = sk("studio_done") + "::" + id;
+    let done = [];
+    try { done = JSON.parse(localStorage.getItem(doneKey) || "[]"); } catch (e) { done = []; }
+    const finalStage = w.structured ? 2 : (w.fromUnit ? 1 : 0);
+    if (stage >= finalStage && done.indexOf(i) < 0) { done.push(i); localStorage.setItem(doneKey, JSON.stringify(done)); }
 
+    /* Break a long calculation into readable lines at sentence ends (not inside decimals). */
+    const lines = (t) => String(t || "").split(/(?<=[.;])\s+(?=[A-Z₹(ఀ-౿])/).map((s) => s.trim()).filter(Boolean);
+    const block = (title, body, cls) => body ? `<section class="c-studio-card ${cls || ""}"><h3>${title}</h3>${body}</section>` : "";
+    const para = (t) => t ? `<p>${esc(t)}</p>` : "";
+
+    const strip = pool.map((x, n) => {
+      const isDone = done.indexOf(n) >= 0;
+      return `<a class="c-we-chip${n === i ? " on" : ""}${isDone ? " done" : ""}" href="#/studio/${ch.id}/${n}"
+        aria-label="Example ${n + 1}${x.title ? ": " + esc(x.title) : ""}${isDone ? " (worked through)" : ""}"${n === i ? ' aria-current="step"' : ""}>${isDone ? "✓" : n + 1}</a>`;
+    }).join("");
+
+    let body;
+    if (w.structured) {
+      const problem = `
+        <section class="c-studio-card given">
+          <h3>The problem</h3>
+          <p class="c-we-row"><span class="c-we-k">Given</span><span>${esc(w.given)}</span></p>
+          ${w.required ? `<p class="c-we-row"><span class="c-we-k">Find</span><span><b>${esc(w.required)}</b></span></p>` : ""}
+        </section>`;
+      const method = stage >= 1
+        ? block("Step 1 · Spot the type and the formula",
+            para(w.classify && "Type: " + w.classify) +
+            (w.formula ? `<p class="c-formula">${esc(w.formula)}</p>` : "") +
+            (w.why ? `<p class="c-we-why"><b>Why this formula:</b> ${esc(w.why)}</p>` : ""))
+        : `<section class="c-studio-card c-we-try">
+             <h3>Step 1 · Think before you look</h3>
+             <p>What type of problem is this, and which formula fits? Decide in your head, or on paper.</p>
+             <button class="c-btn gold" id="weNext">Show the method</button>
+           </section>`;
+      const working = stage >= 2
+        ? block("Step 2 · Full working",
+            `<ol class="c-worksteps">${lines(w.calculation).map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` +
+            (w.check ? `<p class="c-answer"><b>Check:</b> ${esc(w.check)}</p>` : ""))
+        : stage === 1
+          ? `<section class="c-studio-card c-we-try">
+               <h3>Step 2 · Now calculate it yourself</h3>
+               <p>Use the formula above and work out the answer before you check.</p>
+               <button class="c-btn gold" id="weNext">Show the full working</button>
+             </section>`
+          : "";
+      const after = stage >= 2 ? [
+        block("Fast exam method", para(w.fast), "fast"),
+        block("Exam trap", para(w.trap), "warnish"),
+        ...w.extras.map((x) => block(esc(x.label), para(x.text))),
+        w.telugu ? `<section class="c-studio-card te"><h3>తెలుగులో</h3><p lang="te">${esc(w.telugu)}</p></section>` : "",
+      ].join("") : "";
+      body = problem + method + working + after;
+    } else if (w.fromUnit) {
+      /* Built from a lesson unit: its own question, its answer, then the unit's worked example. */
+      const unitLink = `<p class="c-fine"><a href="#/learn/${ch.id}/${w.sectionIndex}">Read the unit: ${esc(w.title)} →</a></p>`;
+      const ask = w.question
+        ? `<section class="c-studio-card given"><h3>The question</h3><p class="c-given">${esc(w.question)}</p></section>`
+        : "";
+      const reveal = stage >= 1
+        ? (w.answerText ? block("Answer", para(w.answerText), "fast") : "") +
+          block("Worked example from this unit", para(w.worked)) +
+          block("Exam trap", para(w.commonError), "warnish") +
+          unitLink
+        : `<section class="c-studio-card c-we-try">
+             <h3>Think before you look</h3>
+             <p>${w.question ? "Answer it in your head, or on paper, first." : "Recall what this unit says before you read the worked example."}</p>
+             <button class="c-btn gold" id="weNext">${w.question ? "Show the answer and working" : "Show the worked example"}</button>
+           </section>`;
+      body = ask + reveal;
+    } else {
+      /* Older examples without labelled parts: show them whole rather than hide the question. */
+      body = `<section class="c-studio-card"><div class="tb-body authored-html">${w.html || ""}</div></section>`;
+    }
+
+    const isLast = i === pool.length - 1;
     app.innerHTML = h`
     ${topbar(ch.title, "#/chapter/" + ch.id)}
     ${chapterTabs(ch, "study")}
     <main id="stage" class="c-wrap narrow" tabindex="-1">
-      <p class="c-eyebrow">WORKED EXAMPLE STUDIO</p>
-      <div class="c-studio-head">
-        <h1 class="c-h2">Example ${i + 1} <span class="c-dim">of ${pool.length}</span></h1>
-      </div>
-      <section class="c-studio-card given">
-        <h3>Given / Required</h3>
-        <p class="c-given">${esc(w.given)}</p>
-      </section>
-      ${w.formula ? `<section class="c-studio-card"><h3>Formula / Rule</h3><p class="c-formula">${esc(w.formula)}</p></section>` : ""}
-      <section class="c-studio-card">
-        <h3>Worked steps</h3>
-        ${revealed
-          ? (w.html
-            ? `<div class="tb-body authored-html">${w.html}</div>`
-            : `<ol class="c-worksteps">${(w.steps || []).map((s) => `<li>${esc(s)}</li>`).join("")}</ol>
-               <p class="c-answer">Answer: <b>${w.answerText != null ? esc(w.answerText) : "—"}</b></p>`)
-          : `<button class="c-btn gold" id="revealWork">Reveal the reasoning</button>
-             <p class="c-fine">Try it yourself first.</p>`}
-      </section>
-      ${revealed && w.commonError ? `<section class="c-studio-card warnish"><h3>Watch out</h3><p>${esc(w.commonError)}</p></section>` : ""}
-      <p class="c-fine prov">Source: ${esc(w.provenance ? w.provenance.source : "")}</p>
+      <p class="c-eyebrow">WORKED EXAMPLES · ${done.length} of ${pool.length} worked through</p>
+      <h1 class="c-h2 c-we-title"><span class="c-dim">Example ${i + 1}.</span> ${esc(w.title || "Worked example")}</h1>
+      <nav class="c-we-strip" aria-label="All worked examples">${strip}</nav>
+      ${body}
+      ${dev(`<p class="c-fine prov">Source: ${esc(w.provenance ? w.provenance.source : "")}</p>`)}
       <div class="c-pager">
         <button class="c-page-btn" id="prevEx" ${i === 0 ? "disabled" : ""}>← Previous</button>
-        <a class="c-page-btn" href="#/practice/${ch.id}">MCQ Practice →</a>
-        <button class="c-page-btn primary" id="nextEx" ${i === pool.length - 1 ? "disabled" : ""}>Next example →</button>
+        ${isLast
+          ? `<a class="c-page-btn primary" href="#/practice/${ch.id}">Practise MCQs →</a>`
+          : `<button class="c-page-btn primary" id="nextEx">Next example →</button>`}
       </div>
     </main>`;
     const go = (n) => { if (pool[n]) location.hash = "#/studio/" + ch.id + "/" + n; };
     byId("prevEx") && (byId("prevEx").onclick = () => go(i - 1));
     byId("nextEx") && (byId("nextEx").onclick = () => go(i + 1));
-    const rv = byId("revealWork");
-    if (rv) rv.onclick = () => { sessionStorage.setItem(revealKey, "1"); screenStudio(id, i); };
+    const nx = byId("weNext");
+    if (nx) nx.onclick = () => {
+      sessionStorage.setItem(stageKey, String(stage + 1));
+      screenStudio(id, i);
+      const cards = document.querySelectorAll("#stage .c-studio-card");
+      const target = cards[stage + 1];
+      if (target) { target.setAttribute("tabindex", "-1"); target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start", behavior: "smooth" }); }
+    };
     keyNav(go, i);
-    announce("Worked example " + (i + 1));
-    focusStage();
+    announce("Worked example " + (i + 1) + (stage ? ", step " + stage + " shown" : ""));
+    if (!nx || stage === 0) focusStage();
   }
 
   /* ======================================================================

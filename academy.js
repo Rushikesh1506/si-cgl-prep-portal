@@ -60,11 +60,8 @@ window.CourseAcademy = (function () {
     /* helpers: { chapter(id), progressGet, isUnderstood } */
     if (!t.playable || !t.chapterId) return "NOT_READY";
     const ch = helpers.chapter(t.chapterId);
-    const prereqFail = (t.prerequisites || []).some((pid) => {
-      const p = topic(pid);
-      return p && learnerStatus(p, helpers) !== "COMPLETED";
-    });
-    if (prereqFail) return "LOCKED";
+    /* Owner decision (2026-12-07): every Week 1 topic is open. A prerequisite is a
+       suggested order shown as "Best after …", never a lock. */
     const sections = (ch && Array.isArray(ch.sections)) ? ch.sections.filter((s) => s && s.id) : [];
     if (!sections.length) return "NOT_STARTED";
     const done = sections.filter((s) => helpers.isUnderstood(s.id)).length;

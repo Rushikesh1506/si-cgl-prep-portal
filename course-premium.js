@@ -411,18 +411,76 @@ window.CoursePremium = (function () {
     return out;
   }
 
+  /* Worked examples are authored as HTML with labelled paragraphs
+     (<span class="we-label">Given:</span> …). Split them into named parts so
+     the studio can show the problem first and reveal the method in stages. */
+  const WE_LABELS = [
+    ["given", /^given$/i], ["required", /^required$/i], ["classify", /^classify$/i],
+    ["formula", /^formula|^rule/i], ["why", /^why/i], ["calculation", /^calculation|^working|^solution|^steps?$/i],
+    ["check", /^check/i], ["fast", /^fast/i], ["trap", /trap|watch out|common error/i], ["telugu", /తెలుగు|telugu/i],
+  ];
+  function weKey(label) {
+    for (const [k, re] of WE_LABELS) if (re.test(label)) return k;
+    return null;
+  }
+  function parseWorkedHtml(html) {
+    const out = { title: "", parts: {}, extras: [] };
+    if (!html || typeof DOMParser === "undefined") return out;
+    const doc = new DOMParser().parseFromString("<div id='we-root'>" + html + "</div>", "text/html");
+    const root = doc.getElementById("we-root");
+    const box = root.querySelector(".worked-example") || root;
+    const h = box.querySelector("h4, h3, h2");
+    if (h) out.title = h.textContent.replace(/^\s*WE\d+\s*[—–-]\s*/i, "").trim();
+    let current = null;
+    const put = (key, label, text) => {
+      text = (text || "").replace(/\s+/g, " ").trim();
+      if (!text) return;
+      if (key) out.parts[key] = out.parts[key] ? out.parts[key] + " " + text : text;
+      else out.extras.push({ label, text });
+    };
+    Array.from(box.children).forEach((el) => {
+      if (el === h) return;
+      const lab = el.querySelector && el.querySelector(".we-label");
+      if (lab) {
+        const label = lab.textContent.replace(/[:：]\s*$/, "").trim();
+        current = { key: weKey(label), label };
+        const clone = el.cloneNode(true);
+        clone.querySelector(".we-label").remove();
+        put(current.key, current.label, clone.textContent);
+      } else if (current) {
+        /* The parser moves <div class="formula-block"> out of its <p>; attach it to the label before it. */
+        put(current.key, current.label, el.textContent);
+      }
+    });
+    return out;
+  }
+
   function workedFromJson(meta, worked) {
     if (!worked || typeof worked !== "object") return [];
     return Object.keys(worked).map((k) => {
       const html = typeof worked[k] === "string" ? worked[k] : (worked[k] && worked[k].html) || "";
+      const parsed = parseWorkedHtml(html);
+      const p = parsed.parts;
       return {
         ref: meta.id + "-" + k,
-        given: k,
-        formula: "",
+        code: k,
+        title: parsed.title,
+        given: p.given || "",
+        required: p.required || "",
+        classify: p.classify || "",
+        formula: p.formula || "",
+        why: p.why || "",
+        calculation: p.calculation || "",
+        check: p.check || "",
+        fast: p.fast || "",
+        trap: p.trap || "",
+        telugu: p.telugu || "",
+        extras: parsed.extras,
+        structured: !!(p.given && (p.calculation || p.formula)),
         steps: [],
         answerText: "",
         html,
-        commonError: "",
+        commonError: p.trap || "",
         provenance: { source: meta.files.workedExamples + "#" + k },
       };
     });
@@ -563,6 +621,12 @@ window.CoursePremium = (function () {
     const sectionWorked = sections.filter((s) => s.worked).map((s) => ({
       ref: s.id + "-worked",
       sectionId: s.id,
+      sectionIndex: sections.indexOf(s),
+      fromUnit: true,
+      title: s.title,
+      question: s.tryq || "",
+      worked: s.worked,
+      telugu: s.te || "",
       given: s.tryq || s.title,
       formula: "",
       steps: [s.worked],
