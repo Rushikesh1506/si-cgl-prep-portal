@@ -19,7 +19,7 @@
       "incompatibleFields": [],
       "sectionCount": 14,
       "questionCount": 60,
-      "contentHash": "100951251d3d575735fb42114f08a4fc689667096e6cbd944286152586ae9308",
+      "contentHash": "4b9224df511d66bac4955fb49f82eaa1175cd84ec624153d2582e7082c67c003",
       "files": {
         "teaching": "Context/content/advanced-number-system/teaching-content.json",
         "questions": "Context/content/advanced-number-system/questions.json",
@@ -49,7 +49,7 @@
       "incompatibleFields": [],
       "sectionCount": 16,
       "questionCount": 160,
-      "contentHash": "9f5e8b323f3937f874a92ed95b9838029642c42b4a23cedede6db51fca9729e9",
+      "contentHash": "04830da61db7391b62c782f6caca7a00bb6ec9bf656059abf16259a0ff30f193",
       "files": {
         "teaching": "Context/content/advanced-series/teaching-content.json",
         "questions": "Context/content/advanced-series/questions.json",
@@ -139,7 +139,7 @@
       "incompatibleFields": [],
       "sectionCount": 12,
       "questionCount": 44,
-      "contentHash": "0fe9e2871fa19760f7b8ebab8beee0053edda13dc4dc8616621eaed49c906a7c",
+      "contentHash": "8550333f3613724c27ec2638cd1e5881cadc3e2347424831684fc0a2284a93ad",
       "files": {
         "teaching": "Context/content/harappa/teaching-content.json",
         "questions": "Context/content/harappa/questions.json",
@@ -280,7 +280,7 @@
       "title": "National Science & Technology Policy, Missions and Emerging Frontiers",
       "subject": "Science & Technology",
       "conceptId": "concept.science.policy",
-      "schema": "orbit-section-v1",
+      "schema": "block-v2",
       "academicStatus": "APPROVED",
       "availability": "PRESENT",
       "playable": true,
@@ -289,7 +289,7 @@
       "incompatibleFields": [],
       "sectionCount": 15,
       "questionCount": 40,
-      "contentHash": "9fbd0f54f693c17f5f115d9976fbd4235771df9b549301f2953d35da0f9961af",
+      "contentHash": "17ddc1591d6098171b24a7a5d5df6845c807340992851b938338f60c973116b3",
       "files": {
         "teaching": "Context/content/science-policy-premium/teaching-content.json",
         "questions": "Context/content/science-policy-premium/questions.json",

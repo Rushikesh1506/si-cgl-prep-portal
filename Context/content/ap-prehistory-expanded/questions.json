@@ -45,7 +45,7 @@
       ],
       "approach": "Classify by source conditions rather than judging the people.",
       "misconception": "prehistory versus lack of intelligence or language",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q01: revisit apx-s01-h1.",
       "telugu": "రాతపూర్వక ఆధారాలు లేవంటే మాట్లాడే భాష లేదని అర్థం కాదు. ఆధారాల స్వభావం ఆధారంగా కాలాన్ని వర్గీకరిస్తాం.",
       "transferPractice": "Another region has readable contemporary inscriptions. Must its period label equal this site’s label? No: classify each context by its own sources.",
       "steps": [
@@ -110,7 +110,7 @@
       ],
       "approach": "Identify cut and fill before comparing depth.",
       "misconception": "depth versus context",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q02: revisit apx-s02-h2.",
       "telugu": "ఒకే లోతులో ఉన్నా pitలోని వస్తువు, బయట layerలోని వస్తువు ఒకే కాలం కావాల్సిన అవసరం లేదు. ముందుగా context చూడాలి.",
       "transferPractice": "A wall foundation cuts both deposits. Is that cutting event earlier? No: the cutting event is later than the cut deposits.",
       "steps": [
@@ -175,7 +175,7 @@
       ],
       "approach": "Ask whether the sampled material was once living, then test association.",
       "misconception": "sample suitability versus object proximity",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q03: revisit apx-s02-h5.",
       "telugu": "Charcoal సేంద్రీయ పదార్థం. దాని carbon dateని దగ్గరలోని ప్రతి రాయికి నేరుగా వర్తింపజేయకూడదు.",
       "transferPractice": "A short-lived seed replaces loose charcoal. Does its date directly date a neighbouring stone? No; association still needs argument.",
       "steps": [
@@ -239,7 +239,7 @@
       ],
       "approach": "Use the broad manufacturing relation before inferring a more specific tool type.",
       "misconception": "core versus detached piece",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q04: revisit apx-s04-h2.",
       "telugu": "Core నుంచి వేరుచేసిన భాగమే flake. తయారీ సమయంలో మిగిలిన coreతో దానిని కలపకండి.",
       "transferPractice": "A detached flake is retouched into a scraper. Does retouch make it the original parent core? No.",
       "steps": [
@@ -303,7 +303,7 @@
       ],
       "approach": "Separate position relative to ground from container and tool categories.",
       "misconception": "burial chamber versus container",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q05: revisit apx-s12-h1.",
       "telugu": "Cistలో రాతి పలకలతో చేసిన chamber ముఖ్యం. పైకి కనిపించే circle దాని లోపలి నిర్మాణాన్ని ఒక్కటే నిర్ధారించదు.",
       "transferPractice": "An above-ground capstone chamber appears instead. Reassess dolmen rather than copying the cist identification.",
       "steps": [
@@ -367,8 +367,8 @@
       ],
       "approach": "Use two classification axes rather than forcing one label to replace the other.",
       "misconception": "container versus enclosing structure",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Sarcophagus ఒక container; cist ఒక chamber. Containerని chamberలో ఉంచవచ్చు కాబట్టి రెండూ కలిసి ఉండవచ్చు.",
+      "remediation": "b1. ap-prehistory. q06: revisit apx-s12-h6.",
+      "telugu": "సాధారణంగా కనిపించే పొరపాటు అవసరమైన షరతును వదిలేయడం; ప్రశ్నలోని పరిమితిని ముందుగా గుర్తించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "An urn lies inside a stone chamber. Identify both vessel and chamber; they are not mutually exclusive.",
       "steps": [
         "Use two classification axes rather than forcing one label to replace the other.",
@@ -431,8 +431,8 @@
       ],
       "approach": "Combine independent contextual indicators and consider alternatives.",
       "misconception": "natural cave evidence versus human activity",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "ఒక్క bone కంటే hearth, మానవ మార్పులున్న tools, సరైన association కలిస్తే inference బలపడుతుంది.",
+      "remediation": "b1. ap-prehistory. q07: revisit apx-s02-h2.",
+      "telugu": "తెలిసిన సూత్రాన్ని యాంత్రికంగా పెట్టకుండా, ఈ ప్రశ్నలో దాని అర్థం ఏమిటో ముందుగా చెప్పండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If bones show only carnivore damage with no secure human modification, the inference of tool-making is weaker.",
       "steps": [
         "Combine independent contextual indicators and consider alternatives.",
@@ -497,8 +497,8 @@
       ],
       "approach": "Distinguish a site’s popular association from the full regional evidence sequence.",
       "misconception": "famous later period versus complete site biography",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Nagarjunakondaలో ప్రసిద్ధ బౌద్ధ అవశేషాలతో పాటు పాత prehistoric evidence కూడా ఉంది.",
+      "remediation": "b1. ap-prehistory. q08: revisit apx-s10-h2.",
+      "telugu": "చిన్న తనిఖీతో ఎంపికలు తగ్గించిన తర్వాత మాత్రమే పూర్తి లెక్క చేయడం సమయాన్ని ఆదా చేస్తుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If one trench contains only historic material, does it erase earlier evidence elsewhere in the valley? No.",
       "steps": [
         "Distinguish a site’s popular association from the full regional evidence sequence.",
@@ -562,8 +562,8 @@
       ],
       "approach": "Reject an automatic replacement model; examine actual association.",
       "misconception": "metal use versus immediate technological replacement",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "ఒకే secure contextలో stone, copper ఉంటే coexistence గురించి చెప్పవచ్చు. అన్ని stone tools మాయమయ్యాయని కాదు.",
+      "remediation": "b1. ap-prehistory. q09: revisit apx-s08-h1.",
+      "telugu": "ముందుగా ప్రశ్న ఏమి అడుగుతోందో గుర్తించాలి; తర్వాత నియమాన్ని ఉపయోగించి ప్రతి ఎంపికను పరీక్షించాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If copper comes from a later intrusive pit, same-depth stone does not prove secure coexistence.",
       "steps": [
         "Reject an automatic replacement model; examine actual association.",
@@ -586,7 +586,7 @@
     "id": "b1.ap-prehistory.q10",
     "version": 2,
     "status": "PUBLISHED",
-    "stem": "For a question explicitly asking Belum’s current district, which answer follows the issuer source checked25October2026 in this pilot?",
+    "stem": "For a question explicitly asking Belum’s current district, which answer follows the issuer source checked25 October2026 in this pilot?",
     "options": [
       "Chittoor, transferring a southern Andhra research-region label to Belum",
       "Kurnool, treating every older district label as permanently current",
@@ -623,12 +623,12 @@
         "A regional label associated with other southern sites does not identify Belum’s current district.",
         "Older Kurnool wording can be historically correct but is not automatically the current administrative answer.",
         "The current Nandyal district page locates Belum in its district; the claim is dated.",
-        "The1959Nagarjunakonda heading concerns another site and another historical district context."
+        "The1959 Nagarjunakonda heading concerns another site and another historical district context."
       ],
       "approach": "Identify the site, requested date and authority separately.",
       "misconception": "dated administrative label versus timeless location",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Belumకి current district Nandyal. పాత Kurnool ప్రాంతపు పేరు కనిపిస్తే దాన్ని source dateతో చదవాలి.",
+      "remediation": "b1. ap-prehistory. q10: revisit apx-s09-h5.",
+      "telugu": "ఈ భాగంలో కారణం నుంచి ఫలితం వరకు క్రమాన్ని గమనిస్తే తప్పు ఎంపిక ఎందుకు సరిపోదో స్పష్టమవుతుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If an older book calls Belum Kurnool, preserve its dated regional label and add the current Nandyal identification.",
       "steps": [
         "Identify the site, requested date and authority separately.",
@@ -693,8 +693,8 @@
       ],
       "approach": "Mark NOT; choose the overclaim rather than rejecting legitimate observations.",
       "misconception": "one artefact versus entire livelihood",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "ఒక్క polished axeతో అన్ని పంటలు, పూర్తి గ్రామ ఆర్థిక వ్యవస్థ నిరూపితం కావు. Plant, animal, settlement evidence కావాలి.",
+      "remediation": "b1. ap-prehistory. q11: revisit apx-s07-h1.",
+      "telugu": "పరీక్షలో త్వరగా చేయాలంటే ఒకే సంకేతాన్ని పట్టుకుని, మిగిలిన ఎంపికలను అదే ఆధారంతో తొలగించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If crop seeds, storage and field evidence are added, cultivation becomes better supported; one axe alone was insufficient.",
       "steps": [
         "Mark NOT; choose the overclaim rather than rejecting legitimate observations.",
@@ -759,8 +759,8 @@
       ],
       "approach": "Identify what event the method can address and what assumptions remain.",
       "misconception": "method versus dated event",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Fired ceramicకి suitable conditionsలో TL ఉపయోగపడుతుంది. Heating eventని పరీక్షిస్తాం.",
+      "remediation": "b1. ap-prehistory. q12: revisit apx-s02-h6.",
+      "telugu": "ఇక్కడ గుర్తుంచుకోవాల్సింది సమాధానం మాత్రమే కాదు; ఆ సమాధానానికి దారితీసిన ఆలోచనా విధానం. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If grains were last exposed to light instead of fired, consider OSL with suitability checks.",
       "steps": [
         "Identify what event the method can address and what assumptions remain.",
@@ -823,8 +823,8 @@
       ],
       "approach": "Separate visible surface form from unobserved underground architecture.",
       "misconception": "marker versus subterranean structure",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Stone circle surface marker మాత్రమే కావచ్చు. దాని కింద ఏముందో excavation లేకుండా ఖచ్చితంగా చెప్పలేం.",
+      "remediation": "b1. ap-prehistory. q13: revisit apx-s12-h4.",
+      "telugu": "ఒక ఉదాహరణ సరిపోదు. నియమం అన్ని ఇచ్చిన పదాలకు సరిపోతుందో చివర్లో తప్పక తనిఖీ చేయాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If a cairn covers a cist, record both surface heap and underlying chamber.",
       "steps": [
         "Separate visible surface form from unobserved underground architecture.",
@@ -888,8 +888,8 @@
       ],
       "approach": "Choose recorded context rather than visual similarity or apparent age.",
       "misconception": "surface discovery versus excavated association",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Date నమ్మదగినదైనా ఏ eventని date చేసిందో చూడాలి. Association లేకుంటే neighbouring objectకి age బదిలీ చేయకండి.",
+      "remediation": "b1. ap-prehistory. q14: revisit apx-s02-h5.",
+      "telugu": "సాధారణంగా కనిపించే పొరపాటు అవసరమైన షరతును వదిలేయడం; ప్రశ్నలోని పరిమితిని ముందుగా గుర్తించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If charcoal lies in an intrusive pit, it dates that sample/event, not automatically the older occupation.",
       "steps": [
         "Choose recorded context rather than visual similarity or apparent age.",
@@ -954,8 +954,8 @@
       ],
       "approach": "Check both the positive example and the limit on generalisation.",
       "misconception": "regional example versus exclusivity",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Sankavaram ఒక documented example. దాన్ని మొత్తం Kadapa జిల్లాలోని ప్రతి burialకి ruleగా మార్చకండి.",
+      "remediation": "b1. ap-prehistory. q15: revisit apx-s12-h6.",
+      "telugu": "తెలిసిన సూత్రాన్ని యాంత్రికంగా పెట్టకుండా, ఈ ప్రశ్నలో దాని అర్థం ఏమిటో ముందుగా చెప్పండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If an example occurs in another district, the first example remains valid but never established exclusivity.",
       "steps": [
         "Check both the positive example and the limit on generalisation.",
@@ -1018,7 +1018,7 @@
       ],
       "approach": "Avoid treating a period label as a rule that forbids all older activities.",
       "misconception": "mixed livelihoods versus rigid stage models",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q16: revisit apx-s07-h1.",
       "telugu": "వ్యవసాయం వచ్చిన తర్వాత కూడా వేట, సేకరణ కొనసాగవచ్చు. జీవన పద్ధతులన్నీ ఒకేసారి మారవు.",
       "transferPractice": "If foraging tools occur with crops, investigate mixed subsistence rather than declaring either impossible.",
       "steps": [
@@ -1083,7 +1083,7 @@
       ],
       "approach": "Distinguish the scale of a valley synthesis from one trench’s deposits.",
       "misconception": "regional cultural sequence versus one continuous trench",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q17: revisit apx-s10-h1.",
       "telugu": "Valleyలో అనేక periods ఉన్నాయంటే ప్రతి trenchలో అవన్నీ వరుసగా ఉన్నాయని కాదు.",
       "transferPractice": "If a sealed section does show continuous layers, argue continuity for that section, not every regional trench.",
       "steps": [
@@ -1150,8 +1150,8 @@
       ],
       "approach": "Separate the condition of the written evidence from chronology or modern administration.",
       "misconception": "undeciphered text versus absent material evidence",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Script ఉన్నా చదవలేకపోతే usable written evidence పరిమితమే. Protohistory ఒక source-related category.",
+      "remediation": "b1. ap-prehistory. q18: revisit apx-s01-h1.",
+      "telugu": "ఈ భాగంలో కారణం నుంచి ఫలితం వరకు క్రమాన్ని గమనిస్తే తప్పు ఎంపిక ఎందుకు సరిపోదో స్పష్టమవుతుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If a script becomes securely readable, classification may change; the people do not become more intelligent.",
       "steps": [
         "Separate the condition of the written evidence from chronology or modern administration.",
@@ -1174,7 +1174,7 @@
     "id": "b1.ap-prehistory.q19",
     "version": 2,
     "status": "PUBLISHED",
-    "stem": "Consider:I.A later literary story may be useful evidence for its own historical context. II.It automatically gives a contemporary eyewitness account of every prehistoric practice it mentions. Which is correct?",
+    "stem": "Consider: I. A later literary story may be useful evidence for its own historical context. II. It automatically gives a contemporary eyewitness account of every prehistoric practice it mentions. Which is correct?",
     "options": [
       "I may be valid; II is not automatically justified",
       "Both are automatically justified",
@@ -1216,7 +1216,7 @@
       ],
       "approach": "Test source date, genre and relationship to the event, not merely its subject matter.",
       "misconception": "later narrative versus contemporary evidence",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
+      "remediation": "b1. ap-prehistory. q19: revisit apx-s01-h3.",
       "telugu": "తర్వాత రాసిన గ్రంథం పూర్వకాలానికి ప్రత్యక్ష సాక్షి కాదు. తేదీ, provenance, independent evidence చూడాలి.",
       "transferPractice": "If independent excavation confirms a literary claim, confidence increases through corroboration rather than fame.",
       "steps": [
@@ -1282,8 +1282,8 @@
       ],
       "approach": "Combine component classification with stratigraphic and sample-association checks, keeping each inference bounded.",
       "misconception": "combined structure/context/dating overclaim",
-      "remediation": "Revisit the linked teaching; then solve the changed-condition check.",
-      "telugu": "Urn, chamber, later pit వేర్వేరు components. Later pit charcoal dateని burial మొత్తానికి బదిలీ చేయకండి.",
+      "remediation": "b1. ap-prehistory. q20: revisit apx-s02-h2.",
+      "telugu": "ఇక్కడ గుర్తుంచుకోవాల్సింది సమాధానం మాత్రమే కాదు; ఆ సమాధానానికి దారితీసిన ఆలోచనా విధానం. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
       "transferPractice": "If charcoal comes from original sealed burial fill, association is stronger, though sample/event limits remain.",
       "steps": [
         "Combine component classification with stratigraphic and sample-association checks, keeping each inference bounded.",
@@ -1361,7 +1361,7 @@
       ],
       "misconception": "Numerical order and archaeological scope are separate checks.",
       "telugu": "BCEలో పెద్ద సంఖ్య ముందు కాలాన్ని సూచిస్తుంది. కానీ రెండు స్థానాల datesతో రాష్ట్రం అంతా ఒకే సంవత్సరంలో మారిపోయిందని చెప్పలేం. Order సరిగా చదివిన తర్వాత scope కూడా చూడాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "remediation": "apx. prehistory. q21: revisit apx-s03-h2.",
       "transferPractice": "If one phase is around 1000 BCE and another around 500 BCE, which is earlier? Check:1000 BCE."
     },
     "traceability": {
@@ -1426,9 +1426,9 @@
         "The source gives approximate dates; its1500 BCE anchor is not a universal clock."
       ],
       "misconception": "An institutional summary is not an exact date for every trench.",
-      "telugu": "Museum ఇచ్చిన datesను ఆ ప్రాంతపు summaryగా గుర్తుంచుకోండి. “Around1500 BCE”ని అన్ని megaliths మొదలైన ఖచ్చిత సంవత్సరంగా మార్చకండి. Nagarjunakondaలో prehistory, later Buddhism వేరు phases.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "A museum lists several periods across a valley. Must every trench contain all of them? Check:no."
+      "telugu": "సాధారణంగా కనిపించే పొరపాటు అవసరమైన షరతును వదిలేయడం; ప్రశ్నలోని పరిమితిని ముందుగా గుర్తించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q22: revisit apx-s03-h3.",
+      "transferPractice": "A museum lists several periods across a valley. Must every trench contain all of them? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 3: Chronology of Prehistoric Andhra + Section 10: Nagarjunakonda and Other Andhra Sites",
@@ -1493,8 +1493,8 @@
       ],
       "misconception": "Small size is a technological clue, not a calendar stamp.",
       "telugu": "Microlith అంటే చిన్న పనిముట్టు. అది కనిపించగానే ఒకే Mesolithic date పెట్టకూడదు. Jwalapuram9లో ఇంకా పాత సందర్భాలూ ఉన్నాయి కాబట్టి layer, dating evidenceతో కలిపి నిర్ణయించాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Can an isolated small blade prove an exact year? Check:no; context and dating are needed."
+      "remediation": "apx. prehistory. q23: revisit apx-s03-h1.",
+      "transferPractice": "Can an isolated small blade prove an exact year? Check: no; context and dating are needed."
     },
     "traceability": {
       "factsTaught": "Section 3: Chronology of Prehistoric Andhra + Section 6: Mesolithic Life",
@@ -1558,9 +1558,9 @@
         "A BP determination still requires its method, uncertainty and calibration context; it is not automatically a precise BCE date."
       ],
       "misconception": "Do not confuse reference year, report year and calibrated date.",
-      "telugu": "BPలో present అంటే మనం చదివే సంవత్సరం కాదు; convention ప్రకారం1950. Report కొత్తగా ప్రచురించారని పాత ageకి baseline మారదు. Method, calibration వివరాలు మరోసారి చూడాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Does a2026 reprint automatically recalibrate a laboratory BP age? Check:no."
+      "telugu": "చిన్న తనిఖీతో ఎంపికలు తగ్గించిన తర్వాత మాత్రమే పూర్తి లెక్క చేయడం సమయాన్ని ఆదా చేస్తుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q24: revisit apx-s03-h2.",
+      "transferPractice": "Does a2026 reprint automatically recalibrate a laboratory BP age? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 1: What Is Prehistory? + Section 3: Chronology of Prehistoric Andhra",
@@ -1626,7 +1626,7 @@
       ],
       "misconception": "A material pairing needs a depositional relationship, not just matching depths.",
       "telugu": "Stone, copper కలిసున్నాయా అనేటప్పుడు ఒకే contextలో ఉన్నాయా చూడాలి. Later pitలోని copperని బయట stoneతో depth ఆధారంగా కలపకండి. Stone వాడకం కొనసాగవచ్చు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "remediation": "apx. prehistory. q25: revisit apx-s02-h2.",
       "transferPractice": "If the copper is securely sealed with the stone instead of lying in the later pit, does coexistence become better supported? Yes; the contextual objection changes."
     },
     "traceability": {
@@ -1690,9 +1690,9 @@
         "Size alone does not establish polishing, and a container is not a lithic tool."
       ],
       "misconception": "A tool name must match its diagnostic feature, not only its size.",
-      "telugu": "పెద్ద stone tool అని అన్నింటినీ handaxe అనకండి. ఇక్కడ broad transverse edge ముఖ్యమైన clue. Polished surface ఉందని చెప్పలేదు కాబట్టి polished axe అని కూడా ఊహించకూడదు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "A broad pointed biface lacks a transverse cleaver edge. What should you inspect next? Check:overall form, flaking and context before calling it a handaxe."
+      "telugu": "ఈ భాగంలో కారణం నుంచి ఫలితం వరకు క్రమాన్ని గమనిస్తే తప్పు ఎంపిక ఎందుకు సరిపోదో స్పష్టమవుతుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q26: revisit apx-s04-h3.",
+      "transferPractice": "A broad pointed biface lacks a transverse cleaver edge. What should you inspect next? Check: overall form, flaking and context before calling it a handaxe."
     },
     "traceability": {
       "factsTaught": "Section 4: Lower Palaeolithic Cultures",
@@ -1756,9 +1756,9 @@
         "The word blade does not by itself specify metal."
       ],
       "misconception": "General and specific categories can both apply to one object.",
-      "telugu": "Blade, flake రెండూ ఒకదానికొకటి విరుద్ధ labels కావు. Blade అనేది elongated flake. పేరు విని metal knifeలా ఊహించకుండా manufacture, shape చూడాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "If elongation is not specified, which broader term is safest? Check:flake."
+      "telugu": "పరీక్షలో త్వరగా చేయాలంటే ఒకే సంకేతాన్ని పట్టుకుని, మిగిలిన ఎంపికలను అదే ఆధారంతో తొలగించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q27: revisit apx-s04-h2.",
+      "transferPractice": "If elongation is not specified, which broader term is safest? Check: flake."
     },
     "traceability": {
       "factsTaught": "Section 4: Lower Palaeolithic Cultures + Section 5: Middle and Upper Palaeolithic",
@@ -1822,8 +1822,8 @@
       ],
       "misconception": "Sophistication is not measured by the size of a single stone insert.",
       "telugu": "చిన్న ముక్క ఒక్కటిని చూస్తే use చెప్పడం కష్టం. కానీ handle groovesలో వరుసగా ఉంటే composite equipmentకి బలమైన evidence. దానితో ఏ crop కోశారో మాత్రం వెంటనే చెప్పలేం.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Only one tiny flake is found on a disturbed surface. Can a hafting arrangement be reconstructed confidently? Check:no."
+      "remediation": "apx. prehistory. q28: revisit apx-s06-h2.",
+      "transferPractice": "Only one tiny flake is found on a disturbed surface. Can a hafting arrangement be reconstructed confidently? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 6: Mesolithic Life",
@@ -1888,9 +1888,9 @@
         "A village and farming require independent contextual evidence."
       ],
       "misconception": "Similar English names can conceal different manufacturing technologies.",
-      "telugu": "Handaxeలో axe అన్న పదం ఉందని Neolithic polished axeతో కలపకండి. Flaking, grinding వేరు techniques. Village, farming వంటి conclusionsకు ఇంకో evidence కావాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "A ground edge is observed but the surface is disturbed. Does it prove a permanent village? Check:no."
+      "telugu": "ఒక ఉదాహరణ సరిపోదు. నియమం అన్ని ఇచ్చిన పదాలకు సరిపోతుందో చివర్లో తప్పక తనిఖీ చేయాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q29: revisit apx-s04-h3.",
+      "transferPractice": "A ground edge is observed but the surface is disturbed. Does it prove a permanent village? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 4: Lower Palaeolithic Cultures + Section 7: Neolithic Cultures of Andhra",
@@ -1955,8 +1955,8 @@
       ],
       "misconception": "Positive identification and blanket rejection both need evidence.",
       "telugu": "ముల్లులా కనిపించే ఎముకను వెంటనే arrowhead అనకండి. Gnawing వల్ల కూడా ఆకారం రావచ్చు. ప్రతి specimen మీద modification, context చూసి నిర్ణయించాలి; అన్ని bone toolsని ఒకేసారి నిజం లేదా అబద్ధం అనడం సరైంది కాదు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "What would strengthen human-tool identification? Check:consistent deliberate working/use traces in a documented context."
+      "remediation": "apx. prehistory. q30: revisit apx-s05-h3.",
+      "transferPractice": "What would strengthen human-tool identification? Check: consistent deliberate working/use traces in a documented context."
     },
     "traceability": {
       "factsTaught": "Section 5: Middle and Upper Palaeolithic + Section 9: Kurnool Caves — Detailed Archaeological Study",
@@ -2020,9 +2020,9 @@
         "The activity inference is stronger than identity or exact-year claims."
       ],
       "misconception": "An activity can be strongly supported while identity remains unknown.",
-      "telugu": "Finished tool బయట నుంచి తెచ్చి ఉండవచ్చు. కానీ cores, flakes, failed pieces కలిసి refit అయితే అక్కడే manufacture జరిగిందనే interpretation బలపడుతుంది. Makers పేరు, భాష మాత్రం తెలియదు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "One polished axe arrives through exchange. Does its presence alone locate the workshop? Check:no."
+      "telugu": "తెలిసిన సూత్రాన్ని యాంత్రికంగా పెట్టకుండా, ఈ ప్రశ్నలో దాని అర్థం ఏమిటో ముందుగా చెప్పండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q31: revisit apx-s04-h2.",
+      "transferPractice": "One polished axe arrives through exchange. Does its presence alone locate the workshop? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 4: Lower Palaeolithic Cultures",
@@ -2088,8 +2088,8 @@
       ],
       "misconception": "Name the event being estimated, not just the dating technique.",
       "telugu": "Method పేరు కంఠస్థం చేయడం మాత్రమే కాదు; ఏ event date అవుతుందో తెలుసుకోవాలి. Heating, light exposure వేరు. Sampleకి వచ్చిన dateని పక్కనున్న అన్ని వస్తువుల తయారీ dateగా పెట్టకండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Sediment was redeposited without full light exposure. What needs checking for OSL? Check:signal resetting and depositional context."
+      "remediation": "apx. prehistory. q32: revisit apx-s02-h5.",
+      "transferPractice": "Sediment was redeposited without full light exposure. What needs checking for OSL? Check: signal resetting and depositional context."
     },
     "traceability": {
       "factsTaught": "Section 2: Archaeological Investigation and Dating",
@@ -2155,8 +2155,8 @@
       ],
       "misconception": "Material age and archaeological event age can differ.",
       "telugu": "ఒకే fireలో కాలినా wood పెరిగిన సమయం, seed ఏర్పడిన సమయం వేరు కావచ్చు. Old wood వల్ల result పాతగా రావచ్చు. అందుకే lab result తప్పు అని వెంటనే అనకుండా sample history చూడాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Would a short-lived annual seed remove every contamination/context problem? Check:no; it reduces one issue, not all."
+      "remediation": "apx. prehistory. q33: revisit apx-s02-h5.",
+      "transferPractice": "Would a short-lived annual seed remove every contamination/context problem? Check: no; it reduces one issue, not all."
     },
     "traceability": {
       "factsTaught": "Section 2: Archaeological Investigation and Dating",
@@ -2217,13 +2217,13 @@
       "steps": [
         "A cut is later than the deposit it cuts: G is later than L.",
         "A sealing floor is later than the filled feature below it: F is later than G.",
-        "P cuts F, so P is later than F. Combine the relations:L → G → F → P.",
+        "P cuts F, so P is later than F. Combine the relations: L → G → F → P.",
         "This establishes order, not exact calendar dates or equal durations."
       ],
       "misconception": "Combine all feature relationships; depth alone does not reconstruct the sequence.",
       "telugu": "ఒక్క depth చూసి order పెట్టకండి. G అనేది Lను cuts చేస్తోంది కాబట్టి తర్వాతది. దాన్ని F seal చేసింది; Fను P మళ్లీ cuts చేసింది. ఈ మూడు relationships కలిపితే L→G→F→P వస్తుంది. Exact years మాత్రం ఇంకా తెలియవు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "If a new surface S seals P, where does S enter? Check:after P; L→G→F→P→S."
+      "remediation": "apx. prehistory. q34: revisit apx-s02-h2.",
+      "transferPractice": "If a new surface S seals P, where does S enter? Check: after P; L→G→F→P→S."
     },
     "traceability": {
       "factsTaught": "Section 2: Archaeological Investigation and Dating + Section 12: Types of Megalithic Burials",
@@ -2288,8 +2288,8 @@
       ],
       "misconception": "Keep material, method, unit and locality attached to an age.",
       "telugu": "17390 అనే సంఖ్య ఒక్కటే గుర్తుంచుకుంటే trapలో పడతాం. Burnt clay, TL, BP అనే మూడు qualifiers కూడా కావాలి. ఇది అన్ని bone tools తయారైన ఖచ్చిత సంవత్సరం కాదు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Does the report date every Kurnool cave floor? Check:no; it concerns its specified sample/context."
+      "remediation": "apx. prehistory. q35: revisit apx-s02-h6.",
+      "transferPractice": "Does the report date every Kurnool cave floor? Check: no; it concerns its specified sample/context."
     },
     "traceability": {
       "factsTaught": "Section 2: Archaeological Investigation and Dating + Section 3: Chronology of Prehistoric Andhra + Section 9: Kurnool Caves — Detailed Archaeological Study",
@@ -2353,9 +2353,9 @@
         "Finds and investigations must remain attached to their documented sites."
       ],
       "misconception": "An alias list must not erase a distinct site.",
-      "telugu": "Billa Surgam, Billasurgam spelling variants కావచ్చు. కానీ Muchchatla Chintamanu Gavi అదే పేరుకి మరో spelling కాదు. Site evidenceని కలిపేస్తే discoveries, dates రెండూ తప్పిపోతాయి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Does changing “Billasurgam” to “Billa Surgam” necessarily create a new site? Check:no."
+      "telugu": "ఇక్కడ గుర్తుంచుకోవాల్సింది సమాధానం మాత్రమే కాదు; ఆ సమాధానానికి దారితీసిన ఆలోచనా విధానం. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q36: revisit apx-s09-h1.",
+      "transferPractice": "Does changing “Billasurgam” to “Billa Surgam” necessarily create a new site? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 9: Kurnool Caves — Detailed Archaeological Study",
@@ -2421,9 +2421,9 @@
         "Neither text replacement nor physical relocation follows."
       ],
       "misconception": "A district name needs an administrative date.",
-      "telugu": "Old reportలో Kurnool ఉండటం, current listలో Nandyal ఉండటం తప్పనిసరి contradiction కాదు. Report yearతో పాత labelను ఉంచి, current administrationని వేరుగా రాయాలి. Siteని మార్చకండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "If a question explicitly asks the 2010 paper’s district wording, which label is relevant? Check:Kurnool."
+      "telugu": "ఒక ఉదాహరణ సరిపోదు. నియమం అన్ని ఇచ్చిన పదాలకు సరిపోతుందో చివర్లో తప్పక తనిఖీ చేయాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q37: revisit apx-s09-h6.",
+      "transferPractice": "If a question explicitly asks the 2010 paper’s district wording, which label is relevant? Check: Kurnool."
     },
     "traceability": {
       "factsTaught": "Section 9: Kurnool Caves — Detailed Archaeological Study + Section 13: Archaeological Geography of Andhra Pradesh",
@@ -2438,12 +2438,12 @@
     "status": "PUBLISHED",
     "n": 38,
     "family": "Sites",
-    "stem": "Match localities with the cited evidence: I.Renigunta; II.Nagarjunakonda; III.Belum. P.Quartz/black-lydianite lithic discussion; Q.Krishna-valley multi-period excavations; R.Kolimigundla cave locality on the current Nandyal page. Choose the correct matching.",
+    "stem": "Match localities with the cited evidence: I. Renigunta; II. Nagarjunakonda; III. Belum. P. Quartz/black-lydianite lithic discussion; Q. Krishna-valley multi-period excavations; R. Kolimigundla cave locality on the current Nandyal page. Choose the correct matching.",
     "options": [
-      "I–P,II–R,III–Q",
-      "I–P,II–Q,III–R",
-      "I–R,II–Q,III–P",
-      "I–Q,II–P,III–R"
+      "I–P, II–R, III–Q",
+      "I–P, II–Q, III–R",
+      "I–R, II–Q, III–P",
+      "I–Q, II–P, III–R"
     ],
     "correctOptionIndex": 1,
     "difficulty": "L3",
@@ -2483,17 +2483,17 @@
         "Belum’s locality and Renigunta’s lithic association have been exchanged.",
         "Renigunta and Nagarjunakonda evidence have been exchanged."
       ],
-      "approach": "The Upper Palaeolithic module links Renigunta with quartz and black lydianite:P.",
+      "approach": "The Upper Palaeolithic module links Renigunta with quartz and black lydianite: P.",
       "steps": [
-        "The Upper Palaeolithic module links Renigunta with quartz and black lydianite:P.",
-        "ASI excavation/museum sources describe Nagarjunakonda’s Krishna-valley sequence:Q.",
-        "The current district source places Belum near Belum village, Kolimigundla:R.",
+        "The Upper Palaeolithic module links Renigunta with quartz and black lydianite: P.",
+        "ASI excavation/museum sources describe Nagarjunakonda’s Krishna-valley sequence: Q.",
+        "The current district source places Belum near Belum village, Kolimigundla: R.",
         "Verify every pairing; recognising only one site cannot validate an entire matching option."
       ],
       "misconception": "One correct pair inside an option does not make all three correct.",
-      "telugu": "మూడు pairingsని విడిగా పరీక్షించాలి. Reniguntaకి lithic raw-material discussion, Nagarjunakondaకి Krishna-valley sequence, Belumకి Kolimigundla locator సరిపోతాయి. Familiar name ఒక్కటి గుర్తొచ్చిందని మొత్తం optionని ఎంచుకోకండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "What extra detail is needed before converting a historical Renigunta district label into a current one? Check:a dated current administrative source; the checked table lists Tirupati."
+      "telugu": "సాధారణంగా కనిపించే పొరపాటు అవసరమైన షరతును వదిలేయడం; ప్రశ్నలోని పరిమితిని ముందుగా గుర్తించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q38: revisit apx-s10-h2.",
+      "transferPractice": "What extra detail is needed before converting a historical Renigunta district label into a current one? Check: a dated current administrative source; the checked table lists Tirupati."
     },
     "traceability": {
       "factsTaught": "Section 10: Nagarjunakonda and Other Andhra Sites + Section 13: Archaeological Geography of Andhra Pradesh",
@@ -2558,9 +2558,9 @@
         "A changed district label does not erase the earlier record or merge distinct sites."
       ],
       "misconception": "Museum address/legacy headings are not automatic current-boundary authority.",
-      "telugu": "Guntur అనే పాత labelను museum pageలో చూసి current answerని అదే అనకండి. Palnadu current accountతో verify చేయాలి. Krishna valley అనే archaeological locator కూడా గుర్తుంచుకోండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Would Palnadu’s current label prove uninterrupted occupation in one trench? Check:no; geography does not prove stratigraphic continuity."
+      "telugu": "తెలిసిన సూత్రాన్ని యాంత్రికంగా పెట్టకుండా, ఈ ప్రశ్నలో దాని అర్థం ఏమిటో ముందుగా చెప్పండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q39: revisit apx-s10-h1.",
+      "transferPractice": "Would Palnadu’s current label prove uninterrupted occupation in one trench? Check: no; geography does not prove stratigraphic continuity."
     },
     "traceability": {
       "factsTaught": "Section 10: Nagarjunakonda and Other Andhra Sites + Section 13: Archaeological Geography of Andhra Pradesh",
@@ -2628,8 +2628,8 @@
         "Nagarjunakonda has prehistoric phases as well as Buddhist remains."
       ],
       "misconception": "In a matching set, two correct pairs cannot rescue a third incorrect pair.",
-      "telugu": "మూడు pairsలో ఒక్కోటి పరీక్షించాలి. Hulikallu finds, Palavoy ashmounds, Nagarjunakonda phases వేర్వేరు evidence sets. రెండు సరైన pairs కనిపించగానే option ఎంచుకోకండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "చిన్న తనిఖీతో ఎంపికలు తగ్గించిన తర్వాత మాత్రమే పూర్తి లెక్క చేయడం సమయాన్ని ఆదా చేస్తుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q40: revisit apx-s07-h4.",
       "transferPractice": "If a new Hulikallu report documented an ashmound too, would the old Palavoy report become invalid? No; a new association would not erase the earlier one."
     },
     "traceability": {
@@ -2695,8 +2695,8 @@
         "Cattle-related interpretation requires the material/context tests in III."
       ],
       "misconception": "A local report can support an example without establishing regional uniformity.",
-      "telugu": "Palavoy ఒక ముఖ్యమైన local example. దాని ఆధారంతో ప్రతి గ్రామం ఒకే విధంగా జీవించిందని చెప్పలేం. Ash composition, setting పరిశీలించి cattle-related interpretation ఇవ్వాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "ముందుగా ప్రశ్న ఏమి అడుగుతోందో గుర్తించాలి; తర్వాత నియమాన్ని ఉపయోగించి ప్రతి ఎంపికను పరీక్షించాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q41: revisit apx-s07-h3.",
       "transferPractice": "If several independently investigated ashmounds show comparable evidence, regional comparison strengthens, but identical life at every settlement still does not follow."
     },
     "traceability": {
@@ -2762,9 +2762,9 @@
         "Match the sampled layer and evidence before transferring an age."
       ],
       "misconception": "Locality number is part of the source, not optional decoration.",
-      "telugu": "Jwalapuram అనే common పేరు ఉన్నా locality9, మరో locality ఒకే trench కాదు. Microlith sequenceని eruption layerతో కలిపేస్తే chronology తప్పుతుంది. Locality number, layer, method మూడు గుర్తుంచుకోండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Does a valley-wide sequence prove every trench contains all periods? Check:no."
+      "telugu": "ఈ భాగంలో కారణం నుంచి ఫలితం వరకు క్రమాన్ని గమనిస్తే తప్పు ఎంపిక ఎందుకు సరిపోదో స్పష్టమవుతుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q42: revisit apx-s05-h4.",
+      "transferPractice": "Does a valley-wide sequence prove every trench contains all periods? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 5: Middle and Upper Palaeolithic + Section 6: Mesolithic Life + Section 10: Nagarjunakonda and Other Andhra Sites",
@@ -2831,8 +2831,8 @@
         "Neither observation supplies the sealed association or numerical date asserted in III."
       ],
       "misconception": "Nearby regional evidence is not automatically one archaeological assemblage.",
-      "telugu": "ఒకటి surface occurrence; మరొకటి possible function. ఇవి రెండూ కలిపితే sealed burial, exact date వచ్చేయవు. Evidence రకాన్ని ముందుగా వేరు చేయాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "పరీక్షలో త్వరగా చేయాలంటే ఒకే సంకేతాన్ని పట్టుకుని, మిగిలిన ఎంపికలను అదే ఆధారంతో తొలగించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q43: revisit apx-s02-h3.",
       "transferPractice": "If a net sinker is found in a documented fishing context, its functional interpretation strengthens; it still does not date an unrelated lithic surface scatter."
     },
     "traceability": {
@@ -2897,9 +2897,9 @@
         "The source example illustrates conservation/documentation risk, not a new occupation date."
       ],
       "misconception": "An attractive reconstruction cannot recover unrecorded context automatically.",
-      "telugu": "Marker తొలగిపోతే stone ఒక్కటే కాదు, దాని position, surrounding depositsతో సంబంధం కూడా పోవచ్చు. మరో site photoతో ఆ original contextని పూర్తిగా తిరిగి తెచ్చుకోలేం. అందుకే documentation, conservation ముఖ్యమైనవి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Does a clear before-removal plan reduce information loss? Check:yes, though preserving/recording all context still matters."
+      "telugu": "ఇక్కడ గుర్తుంచుకోవాల్సింది సమాధానం మాత్రమే కాదు; ఆ సమాధానానికి దారితీసిన ఆలోచనా విధానం. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q44: revisit apx-s10-h5.",
+      "transferPractice": "Does a clear before-removal plan reduce information loss? Check: yes, though preserving/recording all context still matters."
     },
     "traceability": {
       "factsTaught": "Section 12: Types of Megalithic Burials + Section 13: Archaeological Geography of Andhra Pradesh",
@@ -2962,9 +2962,9 @@
         "Variation in form/orientation discourages absolute functional claims."
       ],
       "misconception": "A plausible function is not a proven universal function.",
-      "telugu": "Porthole కనిపించడం observation. దాని ద్వారా offerings పెట్టారా, మరిన్ని remains చేర్చారా అనేది interpretation. అన్ని sitesలో ఒకే purpose అని ఖచ్చితంగా చెప్పడానికి అదనపు evidence కావాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "A passage leads to the opening. Does that strengthen an access hypothesis? Check:yes, without proving every porthole’s purpose."
+      "telugu": "ఒక ఉదాహరణ సరిపోదు. నియమం అన్ని ఇచ్చిన పదాలకు సరిపోతుందో చివర్లో తప్పక తనిఖీ చేయాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q45: revisit apx-s12-h1.",
+      "transferPractice": "A passage leads to the opening. Does that strengthen an access hypothesis? Check: yes, without proving every porthole’s purpose."
     },
     "traceability": {
       "factsTaught": "Section 12: Types of Megalithic Burials",
@@ -3028,8 +3028,8 @@
       ],
       "misconception": "The ground line is evidence, not decoration.",
       "telugu": "Diagramలో ground lineని తప్పక చూడండి. Chamber మొత్తం కింద ఉందా, పాక్షికంగా పూడిందా, పైకి నిలిచిందా అన్నది form comparisonకి ఉపయోగపడుతుంది. ఒక్క capstone చూసి పేరు పెట్టకండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "If the entire chamber is underground and slab-lined, which broad component is indicated? Check:cist."
+      "remediation": "apx. prehistory. q46: revisit apx-s12-h3.",
+      "transferPractice": "If the entire chamber is underground and slab-lined, which broad component is indicated? Check: cist."
     },
     "traceability": {
       "factsTaught": "Section 12: Types of Megalithic Burials",
@@ -3093,9 +3093,9 @@
         "Surface/subsurface components can combine."
       ],
       "misconception": "Do not force a marker to replace the chamber label.",
-      "telugu": "Cairn అంటే heap/packing; cist అంటే chamber. ఒక monumentకి రెండూ ఉండవచ్చు. “ఇది cairn కాబట్టి cist కాదు” అనే elimination తప్పు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Can a stone circle also surround a cairn covering a cist? Check:components can combine; verify the particular monument."
+      "telugu": "తెలిసిన సూత్రాన్ని యాంత్రికంగా పెట్టకుండా, ఈ ప్రశ్నలో దాని అర్థం ఏమిటో ముందుగా చెప్పండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q47: revisit apx-s12-h1.",
+      "transferPractice": "Can a stone circle also surround a cairn covering a cist? Check: components can combine; verify the particular monument."
     },
     "traceability": {
       "factsTaught": "Section 12: Types of Megalithic Burials",
@@ -3159,9 +3159,9 @@
         "Form does not establish a named individual or a uniform regional date."
       ],
       "misconception": "Recognising a form is not reconstructing an entire social identity.",
-      "telugu": "Standing stone కనిపిస్తే menhir-type marker అని description ఇవ్వవచ్చు. కింద burial ఉందని, ఒక named personదని మాత్రం వెంటనే నిర్ధారించలేం. Morphology, context రెండూ వేరు steps.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Would finding associated human remains strengthen a funerary interpretation? Check:yes, subject to association."
+      "telugu": "చిన్న తనిఖీతో ఎంపికలు తగ్గించిన తర్వాత మాత్రమే పూర్తి లెక్క చేయడం సమయాన్ని ఆదా చేస్తుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q48: revisit apx-s11-h2.",
+      "transferPractice": "Would finding associated human remains strengthen a funerary interpretation? Check: yes, subject to association."
     },
     "traceability": {
       "factsTaught": "Section 11: Megalithic Cultures + Section 12: Types of Megalithic Burials",
@@ -3225,8 +3225,8 @@
         "Choose the construction category matching that position: dolmen."
       ],
       "misconception": "Dolmen versus dolmenoid cist requires a ground relationship, not just a capstone.",
-      "telugu": "Capstone మాత్రమే చూడకండి. Ground lineతో chamber సంబంధం చూడాలి. మొత్తం పైకి ఉంటే ఈ drawingలో dolmen; కొంత buried అయితే dolmenoid cistని పరిశీలిస్తాం.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "ముందుగా ప్రశ్న ఏమి అడుగుతోందో గుర్తించాలి; తర్వాత నియమాన్ని ఉపయోగించి ప్రతి ఎంపికను పరీక్షించాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q49: revisit apx-s12-h2.",
       "transferPractice": "If the same chamber is drawn partly below the ancient ground line, reassess dolmenoid cist rather than keeping the first label."
     },
     "traceability": {
@@ -3291,8 +3291,8 @@
         "Chennai is the museum display location; it does not relocate the findspot."
       ],
       "misconception": "Material, container, chamber and museum address are four separate attributes.",
-      "telugu": "Earthenware అనేది container material. Sarcophagus దాని coffin-like form. Cuddapah reported origin; Chennai museum display. వీటిని ఒకదానితో మరొకటి మార్చకండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "ఈ భాగంలో కారణం నుంచి ఫలితం వరకు క్రమాన్ని గమనిస్తే తప్పు ఎంపిక ఎందుకు సరిపోదో స్పష్టమవుతుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q50: revisit apx-s12-h6.",
       "transferPractice": "If this container is placed inside a stone cist, does it stop being an earthenware sarcophagus? No; record both components."
     },
     "traceability": {
@@ -3357,9 +3357,9 @@
         "Map precision must not exceed the source evidence."
       ],
       "misconception": "A blank map pin is more honest than false precision.",
-      "telugu": "Old sourceలో Andhra heading ఉందని ప్రస్తుత రాష్ట్రంలో మనమే pin పెట్టకండి. Reported exampleని legacy-geography noteతో ఉంచవచ్చు. Exact location verify కాకపోతే mapలో ఖచ్చిత point ఇవ్వకూడదు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Would a similar-sounding village name alone settle identity? Check:no; archaeological identification is needed."
+      "telugu": "పరీక్షలో త్వరగా చేయాలంటే ఒకే సంకేతాన్ని పట్టుకుని, మిగిలిన ఎంపికలను అదే ఆధారంతో తొలగించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q51: revisit apx-s12-h7.",
+      "transferPractice": "Would a similar-sounding village name alone settle identity? Check: no; archaeological identification is needed."
     },
     "traceability": {
       "factsTaught": "Section 12: Types of Megalithic Burials + Section 13: Archaeological Geography of Andhra Pradesh",
@@ -3424,9 +3424,9 @@
         "Named identities do not follow automatically from quantity."
       ],
       "misconception": "Observed difference and its social cause are not the same claim.",
-      "telugu": "Grave goods ఎక్కువ–తక్కువగా ఉన్నాయని చూసి వెంటనే caste పేరు పెట్టకండి. Date, ritual, preservation వంటి alternatives కూడా పరీక్షించాలి. Difference observation; దానికి కారణం interpretation.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Could later robbery affect an apparently poor burial? Check:yes."
+      "telugu": "ఇక్కడ గుర్తుంచుకోవాల్సింది సమాధానం మాత్రమే కాదు; ఆ సమాధానానికి దారితీసిన ఆలోచనా విధానం. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q52: revisit apx-s11-h3.",
+      "transferPractice": "Could later robbery affect an apparently poor burial? Check: yes."
     },
     "traceability": {
       "factsTaught": "Section 11: Megalithic Cultures",
@@ -3489,9 +3489,9 @@
         "The universal certainty of never-funerary exceeds the evidence."
       ],
       "misconception": "Absence today is not always absence originally.",
-      "telugu": "ఎముకలు ఇప్పుడు లేవని “ఇది ఎప్పుడూ burial కాదు” అనడం తొందరపాటు. Disturbance, decay, memorial possibility అన్నీ చూడాలి. Possibilityని certaintyగా మార్చకండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "Would an intact unexcavated marker reveal whether bones survive below? Check:no."
+      "telugu": "ఒక ఉదాహరణ సరిపోదు. నియమం అన్ని ఇచ్చిన పదాలకు సరిపోతుందో చివర్లో తప్పక తనిఖీ చేయాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q53: revisit apx-s11-h2.",
+      "transferPractice": "Would an intact unexcavated marker reveal whether bones survive below? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 11: Megalithic Cultures",
@@ -3556,9 +3556,9 @@
         "A complete archaeological distribution claim requires independent evidence."
       ],
       "misconception": "“Not abundant as claimed” does not mean “never present”.",
-      "telugu": "“చాలా ఉన్నాయి” అనే claim తప్పు అయితే “ఒక్కటీ ఎప్పుడూ లేదు” అని తేలిపోదు. Exam key ఒక specific statementని reject చేసింది. Complete distributionకి వేరే archaeological evidence కావాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "If a later excavation finds one example, does that alone prove old claims of abundance? Check:no."
+      "telugu": "సాధారణంగా కనిపించే పొరపాటు అవసరమైన షరతును వదిలేయడం; ప్రశ్నలోని పరిమితిని ముందుగా గుర్తించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q54: revisit apx-s12-h8.",
+      "transferPractice": "If a later excavation finds one example, does that alone prove old claims of abundance? Check: no."
     },
     "traceability": {
       "factsTaught": "Section 12: Types of Megalithic Burials + Section 13: Archaeological Geography of Andhra Pradesh",
@@ -3625,8 +3625,8 @@
         "Reject transfers between materials, caves or kinds of record."
       ],
       "misconception": "An authentic measurement can be misused by attaching it to the wrong material or cave.",
-      "telugu": "Date నిజమైనదైనా తప్పు objectకి జత చేస్తే conclusion తప్పుతుంది. Burnt clay, method, trench context మూడూ కలిపి చదవాలి. Cave photo లేదా map pin ఆ sampleకి date కాదు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "తెలిసిన సూత్రాన్ని యాంత్రికంగా పెట్టకుండా, ఈ ప్రశ్నలో దాని అర్థం ఏమిటో ముందుగా చెప్పండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q55: revisit apx-s02-h6.",
       "transferPractice": "If a separate bone sample is directly dated with a suitable method, report that new result separately rather than relabelling the old clay result."
     },
     "traceability": {
@@ -3693,8 +3693,8 @@
         "The hill about a kilometre east of Hulikallu is not automatically the village reference point."
       ],
       "misconception": "A coordinate can be valid while a trench label attached to it is false.",
-      "telugu": "Mapలో dot ఉన్నంత మాత్రాన trench location కాదు. Cave entrance, complex, village, regional locator వేర్వేరు రకాల సమాచారం. Legend qualification కూడా చదవాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "చిన్న తనిఖీతో ఎంపికలు తగ్గించిన తర్వాత మాత్రమే పూర్తి లెక్క చేయడం సమయాన్ని ఆదా చేస్తుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q56: revisit apx-s13-h4.",
       "transferPractice": "If a verified excavation coordinate is later obtained, add it as a separate point with its source; do not silently move the village pin."
     },
     "traceability": {
@@ -3710,7 +3710,7 @@
     "status": "PUBLISHED",
     "n": 57,
     "family": "Mixed",
-    "stem": "Evaluate:I.A stone circle can mark a cist. II.An urn and cist are necessarily mutually exclusive. III.Every pointed cave bone is certainly a human-made tool. Which statements are incorrect?",
+    "stem": "Evaluate: I. A stone circle can mark a cist. II. An urn and cist are necessarily mutually exclusive. III. Every pointed cave bone is certainly a human-made tool. Which statements are incorrect?",
     "options": [
       "I only",
       "I and II only",
@@ -3757,14 +3757,14 @@
       "approach": "I is compatible with combinations of surface marker and chamber.",
       "steps": [
         "I is compatible with combinations of surface marker and chamber.",
-        "II is false:an urn/container and chamber may coexist.",
-        "III is false:modification, formation process and context must be assessed.",
+        "II is false: an urn/container and chamber may coexist.",
+        "III is false: modification, formation process and context must be assessed.",
         "For an incorrect-statements stem selectII andIII."
       ],
       "misconception": "Evaluate truth separately before applying the negative stem.",
-      "telugu": "ముందు మూడు statementsకి విడిగా true/false నిర్ణయించండి. Circle, cist కలిసి ఉండవచ్చు. Urn కూడా chamberలో ఉండవచ్చు. Pointed boneకి human working proof కావాలి. తర్వాతే “incorrect” combination ఎంచుకోవాలి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
-      "transferPractice": "If the stem instead asks which is correct, what follows? Check:I only."
+      "telugu": "ముందుగా ప్రశ్న ఏమి అడుగుతోందో గుర్తించాలి; తర్వాత నియమాన్ని ఉపయోగించి ప్రతి ఎంపికను పరీక్షించాలి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q57: revisit apx-s05-h3.",
+      "transferPractice": "If the stem instead asks which is correct, what follows? Check: I only."
     },
     "traceability": {
       "factsTaught": "Section 5: Middle and Upper Palaeolithic + Section 9: Kurnool Caves — Detailed Archaeological Study + Section 12: Types of Megalithic Burials",
@@ -3831,8 +3831,8 @@
         "A determination applies to the measured sample/event, not every regional artefact."
       ],
       "misconception": "Check notation and sample scope separately: either error can invalidate a date claim.",
-      "telugu": "ముందుగా material, method గుర్తించండి: burnt clay, TL. తర్వాత BPని BCEగా అలాగే రాయకూడదని చూడాలి. ఒక్క sample date అన్ని cavesలోని bonesకి వర్తించదు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "ఈ భాగంలో కారణం నుంచి ఫలితం వరకు క్రమాన్ని గమనిస్తే తప్పు ఎంపిక ఎందుకు సరిపోదో స్పష్టమవుతుంది. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q58: revisit apx-s02-h6.",
       "transferPractice": "If a table gives a calibrated calendar interval from a suitable separate determination, cite that interval and method rather than mechanically reusing the BP number."
     },
     "traceability": {
@@ -3900,8 +3900,8 @@
         "These are local observations, so a statewide transition date does not follow."
       ],
       "misconception": "An all-statements option can be correct; test each statement rather than distrusting its length.",
-      "telugu": "Aలో crops, foraging రెండూ కనిపిస్తున్నాయి. Bలో stone, copper secure association ఉంది. ఇవి local conclusions; రాష్ట్రం మొత్తం మారిన ఒకే yearని ఇవ్వవు. మూడు statements విడిగా పరీక్షించండి.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "పరీక్షలో త్వరగా చేయాలంటే ఒకే సంకేతాన్ని పట్టుకుని, మిగిలిన ఎంపికలను అదే ఆధారంతో తొలగించండి. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q59: revisit apx-s02-h2.",
       "transferPractice": "If the copper instead comes from an intrusive pit, II loses its stated support while the conclusions about A and statewide dating remain."
     },
     "traceability": {
@@ -3969,8 +3969,8 @@
         "Gnaw-like marks on X require taphonomic analysis; occupation elsewhere does not resolve them automatically."
       ],
       "misconception": "Evidence for occupation and evidence for a specific bone tool are different propositions.",
-      "telugu": "Yలో human activityకి ఆధారాలున్నాయి. అందువల్ల Xలో ప్రతి mark మనుషులే చేశారని చెప్పలేం. Occupation evidence, bone-tool identification రెండు వేర్వేరు ప్రశ్నలు.",
-      "remediation": "Revisit the linked teaching and apply the changed condition.",
+      "telugu": "ఇక్కడ గుర్తుంచుకోవాల్సింది సమాధానం మాత్రమే కాదు; ఆ సమాధానానికి దారితీసిన ఆలోచనా విధానం. సరైన ఎంపికను యూనిట్‌లోని ఆధారంతో అనుసంధానించండి.",
+      "remediation": "apx. prehistory. q60: revisit apx-s02-h2.",
       "transferPractice": "If deliberate working traces are independently confirmed on one bone in X, upgrade that specimen’s identification; do not automatically upgrade all other bones."
     },
     "traceability": {

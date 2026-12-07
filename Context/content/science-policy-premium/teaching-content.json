@@ -1,239 +1,482 @@
 [
   {
     "id": "science-policy-premium-b01",
-    "title": "Understanding science, technology and public purpose",
-    "body": "Start with a familiar problem: a village clinic needs a reliable way to keep vaccines cold during power cuts. Science asks how heat moves; technology applies that knowledge in a device; innovation makes a solution dependable, affordable and useful in a real setting. Discovery is new knowledge about something; invention creates a device or process; innovation is successful use or adoption that creates value. These labels can overlap, but they answer different questions. Basic research seeks understanding; applied research addresses a defined need; experimental development turns knowledge into a product or process. R&D covers systematic creative work to increase knowledge and devise new applications. A prototype is evidence that a design can work under specified conditions—not proof of scale, safety, affordability or public benefit. India invests to build knowledge, skilled people, strategic capability and solutions to public problems. Scientific temper means evidence-seeking, testing and willingness to revise claims; it is not blind faith in technology.",
-    "te": "Ask: what was learned, what was built, who uses it, and what evidence shows benefit? A laboratory finding can be science; a working cold-chain device is technology; its sustained adoption with lower spoilage is an innovation outcome. Telugu: “శాస్త్రం ఎందుకు పనిచేస్తుందో తెలుసుకుంటుంది; సాంకేతికత ఆ జ్ఞానంతో సాధనం/విధానం తయారు చేస్తుంది; ఆవిష్కరణ అనేది ప్రజలకు ఉపయోగపడేలా దాన్ని అమలు చేసి నిలబెట్టడం.”",
-    "tryq": "Which example is the clearest innovation outcome?",
-    "answer": 2,
-    "revision": "Ask: what was learned, what was built, who uses it, and what evidence shows benefit? A laboratory finding can be science; a working cold-chain device is technology; its sustained adoption with lower spoilage is an innovation outcome.",
-    "sources": [
-      "sci-sti2013",
-      "sci-csir"
+    "title": "Science, technology and innovation",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "coreMeaning": "Science explains; technology applies; innovation is useful adoption with evidence.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Ask: what was learned, what was built, who uses it, and what evidence shows benefit? A laboratory finding can be science; a working cold-chain device is technology; its sustained adoption with lower spoilage is an innovation outcome. Telugu: “శాస్త్రం ఎందుకు పనిచేస్తుందో తెలుసుకుంటుంది; సాంకేతికత ఆ జ్ఞానంతో సాధనం/విధానం తయారు చేస్తుంది; ఆవిష్కరణ అనేది ప్రజలకు ఉపయోగపడేలా దాన్ని అమలు చేసి నిలబెట్టడం.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Science explains; technology applies; innovation is useful adoption with evidence.",
+    "telugu": "శాస్త్రం జ్ఞానాన్ని వివరిస్తుంది; సాంకేతికత దాన్ని సాధనంగా ఉపయోగిస్తుంది; innovation ప్రజల వినియోగంలో ఫలితాన్ని చూపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Core meaning:</strong> Science explains; technology applies; innovation is useful adoption with evidence.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Science explains; technology applies; innovation is useful adoption with evidence.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">శాస్త్రం జ్ఞానాన్ని వివరిస్తుంది; సాంకేతికత దాన్ని సాధనంగా ఉపయోగిస్తుంది; innovation ప్రజల వినియోగంలో ఫలితాన్ని చూపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "శాస్త్రం జ్ఞానాన్ని వివరిస్తుంది; సాంకేతికత దాన్ని సాధనంగా ఉపయోగిస్తుంది; innovation ప్రజల వినియోగంలో ఫలితాన్ని చూపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Science explains; technology applies; innovation is useful adoption with evidence.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science."
   },
   {
     "id": "science-policy-premium-b02",
-    "title": "Four adopted policy milestones: 1958 → 1983 → 2003 → 2013",
-    "body": "Read the timeline as a sequence of emphases that build on one another. **1958 — Scientific Policy Resolution:** the Government of India resolution was adopted in Parliament on 4 March 1958. In a newly independent country, it called for cultivating science and scientific research, spreading scientific knowledge, building research institutions and skilled people, and applying science to national development. It strengthened the science base; technology transfer to production was expected, not guaranteed. **1983 — Technology Policy Statement:** Government of India statement, January 1983, announced by Prime Minister Indira Gandhi at the Indian Science Congress in Tirupati. It responded to technological dependence and uneven capability. Its measures included indigenous technology, selective import with absorption/adaptation/upgrading, technology assessment/foresight, links among research, production and finance, and priorities in food, health, housing, energy, industry, employment and environment. It did not mean “never import”; it required relevance and national-interest tests. **2003 — Science and Technology Policy:** Government of India policy issued in 2003 (laid before Rajya Sabha 7 March 2003). It responded to globalisation, multidisciplinary science, costly facilities, research-industry gaps and societal needs. It brought science and technology together; called for stronger university research/infrastructure, human resources, basic-research funding, technology development/transfer/diffusion, innovation, industry-R&D links, public awareness, IPR, hazard mitigation and international cooperation. It set an aspiration to raise science-and-technology investment to at least 2% of GDP by the end of the Tenth Plan; an aspiration in a policy is not evidence the target was met. **2013 — Science, Technology and Innovation Policy:** unveiled 3 January 2013 at the Indian Science Congress and approved by the Union Cabinet. It framed “STI for people and people for STI”, faster/sustainable/inclusive development, private-sector R&D participation, gender parity, PPPs, discovery-to-diffusion/delivery and a national innovation system. It expressed numerical aspirations (including GERD 2% of GDP and other 2020 goals); do not convert them to achieved facts without outcome data. Across all four, stated goals need budget, competent institutions, accountability and evaluation; a policy document alone cannot ensure adoption or equal benefit.",
-    "te": "The comparison is about emphasis, not replacement: 1958 science capacity; 1983 technology capability and choice; 2003 linked S&T system and translation; 2013 innovation, inclusion and delivery. Telugu: “58లో శాస్త్ర పునాది; 83లో స్వదేశీ సాంకేతిక సామర్థ్యం—అవసరమైతే దిగుమతి సాంకేతికతను నేర్చుకొని మెరుగుపరచడం; 03లో పరిశోధన-పరిశ్రమ-సమాజ అనుసంధానం; 13లో innovation ప్రజలకు చేరడం.” Exam trap: “2% target” in 2003/2013 is a target/aspiration, not self-proving expenditure. “Government of India” is the issuing authority; the 1958 resolution’s parliamentary adoption and the 2013 Union Cabinet approval are separate status details.",
-    "tryq": "Which sequence gives the four adopted policy milestones in chronological order?",
-    "answer": 0,
-    "revision": "The comparison is about emphasis, not replacement: 1958 science capacity; 1983 technology capability and choice; 2003 linked S&T system and translation; 2013 innovation, inclusion and delivery.",
-    "sources": [
-      "sci-spr",
-      "sci-tps",
-      "sci-sti2013",
-      "sci-2003"
+    "title": "SPR 1958: scientific temper",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "coreMeaning": "The 1958 resolution made scientific temper and national development a public commitment.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "The comparison is about emphasis, not replacement: 1958 science capacity; 1983 technology capability and choice; 2003 linked S&T system and translation; 2013 innovation, inclusion and delivery. Telugu: “58లో శాస్త్ర పునాది; 83లో స్వదేశీ సాంకేతిక సామర్థ్యం—అవసరమైతే దిగుమతి సాంకేతికతను నేర్చుకొని మెరుగుపరచడం; 03లో పరిశోధన-పరిశ్రమ-సమాజ అనుసంధానం; 13లో innovation ప్రజలకు చేరడం.” Exam trap: “2% target” in 2003/2013 is a target/aspiration, not self-proving expenditure. “Government of India” is the issuing authority; the 1958 resolution’s parliamentary adoption and the 2013 Union Cabinet approval are separate status details."
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "The 1958 resolution made scientific temper and national development a public commitment.",
+    "telugu": "1958 తీర్మానం శాస్త్రీయ దృక్పథాన్ని జాతీయ అభివృద్ధితో కలిపింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Core meaning:</strong> The 1958 resolution made scientific temper and national development a public commitment.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> The 1958 resolution made scientific temper and national development a public commitment.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">1958 తీర్మానం శాస్త్రీయ దృక్పథాన్ని జాతీయ అభివృద్ధితో కలిపింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "1958 తీర్మానం శాస్త్రీయ దృక్పథాన్ని జాతీయ అభివృద్ధితో కలిపింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "The 1958 resolution made scientific temper and national development a public commitment.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A 2020 consultation document cannot be treated as an adopted policy milestone."
   },
   {
     "id": "science-policy-premium-b03",
-    "title": "Draft Fifth STI Policy (2020): proposal, consultation, status",
-    "body": "DST and the Office of the Principal Scientific Adviser initiated a fifth-policy process in 2020. DST placed version 1.4 for public consultation after a four-track process and described it expressly as a draft. Proposed directions included decentralised, evidence-informed and inclusive governance, open science, access/sharing of research infrastructure, Centre–State engagement, broader participation and periodic evaluation/adaptation. These are proposals contained in that draft, not automatically implemented commitments. Status check, 9 November 2026: the DST document and the Government of India consultation notice identify the 2020 text as a draft for consultation. A targeted search of current official policy pages did not identify a formal adoption instrument for this text. This is a bounded search result, not proof that no later instrument exists anywhere. Correct exam wording: “Draft STIP 2020 proposed …”; do not call it the adopted fifth policy absent an adoption record. Separate later initiatives (e.g. ANRF Act, IndiaAI Mission, BioE3) have their own approval bases; do not attribute them to Draft STIP. Telugu: “Draft అంటే ప్రజాభిప్రాయం కోసం ప్రతిపాదన. అధికారిక విడుదల ఉన్నంత మాత్రాన అమలు/ఆమోదం జరిగిందని కాదు.”",
-    "te": "If a student sees an official consultation notice, they can identify the document as a draft and separate its proposed directions from later independently approved policies.",
-    "tryq": "A DST page hosts a document labelled “Draft STIP 2020.” What can that fact establish by itself?",
-    "answer": 2,
-    "revision": "If a student sees an official consultation notice, they can identify the document as a draft and separate its proposed directions from later independently approved policies.",
-    "sources": [
-      "sci-draft2020",
-      "sci-draft-pib",
-      "sci-policy-current"
+    "title": "TPS 1983: technology capability",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.",
+    "coreMeaning": "The 1983 policy linked technology self-reliance with development and capability building.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "If a question names a mandate, match the institution before matching the acronym.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "If a student sees an official consultation notice, they can identify the document as a draft and separate its proposed directions from later independently approved policies."
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "The 1983 policy linked technology self-reliance with development and capability building.",
+    "telugu": "1983 విధానం సాంకేతిక స్వయం సామర్థ్యం మరియు దేశీయ పరిష్కారాలను ముందుకు తెచ్చింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Core meaning:</strong> The 1983 policy linked technology self-reliance with development and capability building.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> The 1983 policy linked technology self-reliance with development and capability building.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">1983 విధానం సాంకేతిక స్వయం సామర్థ్యం మరియు దేశీయ పరిష్కారాలను ముందుకు తెచ్చింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "1983 విధానం సాంకేతిక స్వయం సామర్థ్యం మరియు దేశీయ పరిష్కారాలను ముందుకు తెచ్చింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "The 1983 policy linked technology self-reliance with development and capability building.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "If a question names a mandate, match the institution before matching the acronym."
   },
   {
     "id": "science-policy-premium-b04",
-    "title": "Institutions: mandate before acronym",
-    "body": "A ministry is a political-administrative portfolio; a department is an executive organisation under a ministry; a council may be a research organisation with labs; a laboratory conducts research/testing; a statutory body has powers and duties created by law; a funding body allocates support; an implementing agency delivers a defined mission component. One organisation can have multiple functions, but the label alone does not prove a function. DST (Department of Science and Technology) is under the Ministry of Science & Technology and handles broad S&T promotion, coordination and policy functions. DBT (Department of Biotechnology) promotes biotechnology research and applications. DSIR (Department of Scientific and Industrial Research) is a department; CSIR (Council of Scientific and Industrial Research) is an autonomous R&D organisation under DSIR, operating a network of laboratories—not a regulator of all industry. ANRF is a statutory research-funding and strategic-direction institution under the ANRF Act, 2023; it does not replace every department’s mission responsibility. MeitY leads the IndiaAI Mission framework; IndiaAI Independent Business Division (IBD) under Digital India Corporation implements it. Boundary cases: Department of Space/ISRO, Ministry of Defence/DRDO and Department of Atomic Energy have specialised sector responsibilities; they are not subordinate to DST.",
-    "te": "Before matching, identify the verb in the question: policy/coordination (DST), biotechnology promotion (DBT), industrial/scientific research through labs (CSIR), research funding direction (ANRF), digital/AI mission (MeitY/IndiaAI IBD). Telugu: “మంత్రిత్వ శాఖ/విభాగం/పరిశోధనా సంస్థ/నిధుల సంస్థ అన్నవి వేర్వేరు పాత్రలు. పేరు చూసి hierarchy ఊహించవద్దు.”",
-    "tryq": "Which distinction is most accurate?",
-    "answer": 0,
-    "revision": "Before matching, identify the verb in the question: policy/coordination (DST), biotechnology promotion (DBT), industrial/scientific research through labs (CSIR), research funding direction (ANRF), digital/AI mission (MeitY/IndiaAI IBD).",
-    "sources": [
-      "sci-dst",
-      "sci-dbt",
-      "sci-dsir",
-      "sci-csir",
-      "sci-anrf",
-      "sci-ai"
+    "title": "STP 2003: knowledge and competitiveness",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? For AI, move from data and model to deployment, then ask who bears the risk.",
+    "coreMeaning": "The 2003 policy emphasised knowledge creation, competitiveness and stronger R&D links.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "For AI, move from data and model to deployment, then ask who bears the risk.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Before matching, identify the verb in the question: policy/coordination (DST), biotechnology promotion (DBT), industrial/scientific research through labs (CSIR), research funding direction (ANRF), digital/AI mission (MeitY/IndiaAI IBD). Telugu: “మంత్రిత్వ శాఖ/విభాగం/పరిశోధనా సంస్థ/నిధుల సంస్థ అన్నవి వేర్వేరు పాత్రలు. పేరు చూసి hierarchy ఊహించవద్దు.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "The 2003 policy emphasised knowledge creation, competitiveness and stronger R&D links.",
+    "telugu": "2003 విధానం జ్ఞానం, పోటీ సామర్థ్యం మరియు పరిశోధన సంబంధాలను బలపరిచింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? For AI, move from data and model to deployment, then ask who bears the risk.</p><p><strong>Core meaning:</strong> The 2003 policy emphasised knowledge creation, competitiveness and stronger R&D links.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> For AI, move from data and model to deployment, then ask who bears the risk.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> The 2003 policy emphasised knowledge creation, competitiveness and stronger R&D links.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">2003 విధానం జ్ఞానం, పోటీ సామర్థ్యం మరియు పరిశోధన సంబంధాలను బలపరిచింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "2003 విధానం జ్ఞానం, పోటీ సామర్థ్యం మరియు పరిశోధన సంబంధాలను బలపరిచింది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "The 2003 policy emphasised knowledge creation, competitiveness and stronger R&D links.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "For AI, move from data and model to deployment, then ask who bears the risk."
   },
   {
     "id": "science-policy-premium-b05",
-    "title": "Funding, intellectual property and translation",
-    "body": "Research passes through a chain: a need or question → proposal and peer/expert assessment → grant/appropriation → research and data → reproducible result → prototype or validated process → regulatory/safety review where required → technology transfer/licensing/partnership → manufacturing, procurement or service → access and outcome measurement. The links can loop; a negative result can redirect research. Universities, public labs, firms, funders and users contribute different capabilities. ANRF was established under the Anusandhan National Research Foundation Act, 2023. It provides strategic direction and enables research support across institutions; specific funding calls have their own eligibility, review and grant rules. Keep it distinct from the Research, Development and Innovation (RDI) Scheme: Cabinet approved RDI on 1 July 2025, with a ₹1 lakh crore corpus over six years to encourage private-sector R&D in strategic/sunrise domains. DST is its nodal department; an ANRF special-purpose fund is the corpus custodian and second-level fund managers route financing. RDI principally offers long-tenor low/no-interest finance and can support equity/fund-of-funds; it is not simply another ANRF research grant. Intellectual property (IP) is a legal category, not a synonym for an idea: patents protect qualifying inventions under law; copyright protects expression/software code; trade secrets protect confidential know-how while secrecy is maintained. Ownership, disclosure, licensing and public-interest terms depend on law, funding conditions and agreements. A patent count is an output, not proof a product is manufactured or benefits people. Approval/announced allocation ≠ cash released ≠ expenditure ≠ usable result.",
-    "te": "Worked example: a university develops a water sensor. A grant supports the test; a patent may protect its claimed invention; a manufacturer licenses it; field trials test accuracy and maintenance; procurement and access data test impact. A patent alone cannot support the final impact claim. Telugu: “పరిశోధన నుంచి పేటెంట్, ఉత్పత్తి, వినియోగం, ఫలితం వరకు ప్రతి దశకు వేరు సాక్ష్యం కావాలి.”",
-    "tryq": "A state department wishes to use a public research result but needs a field partner and maintenance plan. Which stage is missing?",
-    "answer": 3,
-    "revision": "Worked example: a university develops a water sensor. A grant supports the test; a patent may protect its claimed invention; a manufacturer licenses it; field trials test accuracy and maintenance; procurement and access data test impact. A patent alone cannot support the final impact claim.",
-    "sources": [
-      "sci-anrf",
-      "sci-rdi",
-      "sci-csir"
+    "title": "STI 2013: inclusive innovation",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "coreMeaning": "The 2013 policy connected science, technology and innovation with inclusive growth.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Worked example: a university develops a water sensor. A grant supports the test; a patent may protect its claimed invention; a manufacturer licenses it; field trials test accuracy and maintenance; procurement and access data test impact. A patent alone cannot support the final impact claim. Telugu: “పరిశోధన నుంచి పేటెంట్, ఉత్పత్తి, వినియోగం, ఫలితం వరకు ప్రతి దశకు వేరు సాక్ష్యం కావాలి.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "The 2013 policy connected science, technology and innovation with inclusive growth.",
+    "telugu": "2013 విధానంలో science, technology, innovation కలిసి సమగ్ర అభివృద్ధిని లక్ష్యంగా పెట్టుకున్నాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Core meaning:</strong> The 2013 policy connected science, technology and innovation with inclusive growth.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> The 2013 policy connected science, technology and innovation with inclusive growth.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">2013 విధానంలో science, technology, innovation కలిసి సమగ్ర అభివృద్ధిని లక్ష్యంగా పెట్టుకున్నాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "2013 విధానంలో science, technology, innovation కలిసి సమగ్ర అభివృద్ధిని లక్ష్యంగా పెట్టుకున్నాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "The 2013 policy connected science, technology and innovation with inclusive growth.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science."
   },
   {
     "id": "science-policy-premium-b06",
-    "title": "National Quantum Mission: quantum principles and four domains",
-    "body": "A classical bit is read as 0 or 1. A qubit is a physical quantum system whose state can be a superposition of basis states; measurement yields a classical outcome with probabilities. Superposition is not a tiny object secretly holding a readable list of all answers. Entanglement is a joint quantum correlation that cannot be represented as independent local states. Quantum algorithms use interference and entanglement in carefully designed ways; they do not make every task faster. Noise, control, error correction, scaling, cost and useful algorithms remain hard problems. Cabinet approved NQM in April 2023, with ₹6,003.65 crore for 2023–24 to 2030–31. Its four domains are parallel areas, not sequential stages: (1) computing uses controlled qubits and gates to process a task-specific problem; (2) communication uses quantum states to distribute information or detect interference/tampering—quantum key distribution (QKD) is one protocol family, not a quantum computer; (3) sensing and metrology use state changes/interference to measure quantities such as magnetic fields or time with high sensitivity; (4) materials/devices develop physical platforms and components that enable these systems. Match magnetometry to sensing; QKD to communication. Mission objectives include intermediate-scale computers with 50–1,000 physical qubits and secure links. A physical qubit is not an error-corrected logical qubit. PIB reported four hubs, 14 technical groups and 17 project teams (12 Aug 2026); a 1,000-km secure-communication demonstration against a 2,000-km target (30 Sep 2026). These dated reports do not establish universal commercial deployment.",
-    "te": "Worked elimination: a magnetic-field instrument belongs to sensing; QKD belongs to communication. Reject “every quantum system computes” and “1,000 physical qubits means 1,000 fault-tolerant logical qubits.” Telugu: “QKD అంటే quantum key distribution—కీని పంచుకునే communication పద్ధతి; కంప్యూటర్ కాదు. Magnetometer కొలత చేస్తుంది కాబట్టి sensing. నాలుగు NQM రంగాలు సమాంతరమైనవి.”",
-    "tryq": "Which domain is one of the four National Quantum Mission areas?",
-    "answer": 1,
-    "revision": "Worked elimination: a magnetic-field instrument belongs to sensing; QKD belongs to communication. Reject “every quantum system computes” and “1,000 physical qubits means 1,000 fault-tolerant logical qubits.”",
-    "sources": [
-      "sci-nqm",
-      "sci-nqm-progress",
-      "sci-nqm-comm",
-      "sci-quantum"
+    "title": "STIP 2020: draft status",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "coreMeaning": "STIP 2020 is a draft consultation process, not an adopted fifth policy in the timeline.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Worked elimination: a magnetic-field instrument belongs to sensing; QKD belongs to communication. Reject “every quantum system computes” and “1,000 physical qubits means 1,000 fault-tolerant logical qubits.” Telugu: “QKD అంటే quantum key distribution—కీని పంచుకునే communication పద్ధతి; కంప్యూటర్ కాదు. Magnetometer కొలత చేస్తుంది కాబట్టి sensing. నాలుగు NQM రంగాలు సమాంతరమైనవి.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "STIP 2020 is a draft consultation process, not an adopted fifth policy in the timeline.",
+    "telugu": "2020 STIP పత్రం consultation draft; దాన్ని అమలైన విధానంగా చెప్పకూడదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Core meaning:</strong> STIP 2020 is a draft consultation process, not an adopted fifth policy in the timeline.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> STIP 2020 is a draft consultation process, not an adopted fifth policy in the timeline.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">2020 STIP పత్రం consultation draft; దాన్ని అమలైన విధానంగా చెప్పకూడదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "2020 STIP పత్రం consultation draft; దాన్ని అమలైన విధానంగా చెప్పకూడదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "STIP 2020 is a draft consultation process, not an adopted fifth policy in the timeline.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A 2020 consultation document cannot be treated as an adopted policy milestone."
   },
   {
     "id": "science-policy-premium-b07",
-    "title": "National Supercomputing Mission: parallel work",
-    "body": "A supercomputer links processors so a large problem can be split into parts, computed simultaneously where dependencies allow, and recombined. Parallelism can shorten some workloads; communication, memory, software and serial steps limit speed-up. **Load imbalance** means some processors receive more or slower work and hold up the rest at a synchronisation point. High performance computing supports weather/climate modelling, materials, genomics and engineering simulation; it does not guarantee a model’s assumptions are correct. The National Supercomputing Mission is jointly led by DST and MeitY, with C-DAC and IISc as key implementing/technical partners. It develops computing infrastructure, software, applications and skilled users. PIB reported that 40 supercomputers with combined capacity of 68 petaflops had been deployed as of September 2026. This is a dated mission-reported deployment total, not proof that every researcher has unrestricted access. A petaflop is 10^15 floating-point operations per second under stated benchmark conditions; real application performance varies.",
-    "te": "Example: a climate model divides a 3-D grid among processors. Neighbouring cells exchange data; if communication dominates, adding processors yields less benefit. If one processor receives a much larger region, others wait: that is load imbalance. Telugu: “ఒక processorకు ఎక్కువ పని, మరొకదానికి తక్కువ పని వస్తే మిగిలినవి వేచి ఉండొచ్చు—దానినే load imbalance అంటారు. processors సంఖ్య పెరగడం ఒక్కటే వేగానికి హామీ కాదు.”",
-    "tryq": "Why does adding processors not always make an HPC task proportionally faster?",
-    "answer": 1,
-    "revision": "Example: a climate model divides a 3-D grid among processors. Neighbouring cells exchange data; if communication dominates, adding processors yields less benefit. If one processor receives a much larger region, others wait: that is load imbalance.",
-    "sources": [
-      "sci-nsm",
-      "sci-nsm-status"
+    "title": "DST, DSIR and CSIR: who does what",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.",
+    "coreMeaning": "DST coordinates policy and funding; DSIR supports industrial research; CSIR runs laboratories and applications.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "If a question names a mandate, match the institution before matching the acronym.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Example: a climate model divides a 3-D grid among processors. Neighbouring cells exchange data; if communication dominates, adding processors yields less benefit. If one processor receives a much larger region, others wait: that is load imbalance. Telugu: “ఒక processorకు ఎక్కువ పని, మరొకదానికి తక్కువ పని వస్తే మిగిలినవి వేచి ఉండొచ్చు—దానినే load imbalance అంటారు. processors సంఖ్య పెరగడం ఒక్కటే వేగానికి హామీ కాదు.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "DST coordinates policy and funding; DSIR supports industrial research; CSIR runs laboratories and applications.",
+    "telugu": "DST విధానం మరియు సహాయాన్ని సమన్వయం చేస్తుంది; DSIR పరిశ్రమ పరిశోధనను, CSIR ప్రయోగశాలలను నడుపుతాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Core meaning:</strong> DST coordinates policy and funding; DSIR supports industrial research; CSIR runs laboratories and applications.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> DST coordinates policy and funding; DSIR supports industrial research; CSIR runs laboratories and applications.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">DST విధానం మరియు సహాయాన్ని సమన్వయం చేస్తుంది; DSIR పరిశ్రమ పరిశోధనను, CSIR ప్రయోగశాలలను నడుపుతాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "DST విధానం మరియు సహాయాన్ని సమన్వయం చేస్తుంది; DSIR పరిశ్రమ పరిశోధనను, CSIR ప్రయోగశాలలను నడుపుతాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "DST coordinates policy and funding; DSIR supports industrial research; CSIR runs laboratories and applications.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "If a question names a mandate, match the institution before matching the acronym."
   },
   {
     "id": "science-policy-premium-b08",
-    "title": "IndiaAI Mission: model lifecycle and responsible use",
-    "body": "Artificial intelligence (AI) is a broad set of methods that perform tasks associated with perception, prediction, language or decision support. Machine learning (ML) fits patterns from data. Training adjusts model parameters using examples; inference applies the trained model to new input. Generative models produce new content based on learned statistical structure. They can be wrong, biased, privacy-invasive or insecure. Training-set success does not guarantee performance on different communities or changed conditions. Cabinet approved IndiaAI Mission on 7 March 2024 with an outlay of ₹10,371.92 crore for five years. Seven pillars: compute capacity makes processing available; the innovation centre supports foundation-model development; datasets platform enables access to curated data; application development applies AI to public/service problems; future-skills pillar develops people; startup-financing pillar supports firms; safe/trusted AI works on responsible-use tools and safeguards. These are different programme components, not seven sequential lifecycle stages. IndiaAI IBD under Digital India Corporation implements the mission. PIB (6 Aug 2026) reported 15 empanelled compute providers and 237 projects **approved for subsidised compute support**; approval is not evidence each project actually accessed or used compute. Selected proposals, prototypes, deployment and measured impact are distinct statuses.",
-    "te": "Test on representative held-out data; inspect subgroup error, privacy and security; provide human oversight; monitor after deployment. Telugu: “ఏడు pillars వేర్వేరు మద్దతులు: compute, model, data, applications, skills, startups, safety. 237 projectsకు subsidy మద్దతు ఆమోదం అంటే అందరూ compute వాడేశారని కాదు.”",
-    "tryq": "Which statement correctly distinguishes AI training from inference?",
-    "answer": 0,
-    "revision": "Test on representative held-out data; inspect subgroup error, privacy and security; provide human oversight; monitor after deployment.",
-    "sources": [
-      "sci-ai",
-      "sci-ai-progress",
-      "sci-nist-ai"
+    "title": "DBT and mission-mode biology",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? For AI, move from data and model to deployment, then ask who bears the risk.",
+    "coreMeaning": "DBT supports biotechnology research and translation; missions convert capability into defined outcomes.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "For AI, move from data and model to deployment, then ask who bears the risk.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Test on representative held-out data; inspect subgroup error, privacy and security; provide human oversight; monitor after deployment. Telugu: “ఏడు pillars వేర్వేరు మద్దతులు: compute, model, data, applications, skills, startups, safety. 237 projectsకు subsidy మద్దతు ఆమోదం అంటే అందరూ compute వాడేశారని కాదు.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "DBT supports biotechnology research and translation; missions convert capability into defined outcomes.",
+    "telugu": "DBT జీవసాంకేతిక పరిశోధనను ప్రయోగశాల నుంచి ఉపయోగానికి తీసుకెళ్లే సహాయాన్ని అందిస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? For AI, move from data and model to deployment, then ask who bears the risk.</p><p><strong>Core meaning:</strong> DBT supports biotechnology research and translation; missions convert capability into defined outcomes.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> For AI, move from data and model to deployment, then ask who bears the risk.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> DBT supports biotechnology research and translation; missions convert capability into defined outcomes.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">DBT జీవసాంకేతిక పరిశోధనను ప్రయోగశాల నుంచి ఉపయోగానికి తీసుకెళ్లే సహాయాన్ని అందిస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "DBT జీవసాంకేతిక పరిశోధనను ప్రయోగశాల నుంచి ఉపయోగానికి తీసుకెళ్లే సహాయాన్ని అందిస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "DBT supports biotechnology research and translation; missions convert capability into defined outcomes.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "For AI, move from data and model to deployment, then ask who bears the risk."
   },
   {
     "id": "science-policy-premium-b09",
-    "title": "Biotechnology, BioE3 and bio-manufacturing",
-    "body": "DNA stores biological information; a gene is a DNA sequence with a functional role, often specifying a product or regulating activity. Biotechnology uses cells, enzymes or biological systems to make measurements, products or processes. Biomanufacturing uses biological systems and controlled production processes at scale. Synthetic biology applies engineering principles to design/build/test biological components or systems; living systems vary, mutate and interact with their environment, so reproducibility, containment, biosafety and ethical review matter. BioE3 means Biotechnology for Economy, Environment and Employment. The Union Cabinet approved the policy on 24 August 2024. It promotes high-performance biomanufacturing, biofoundries and bio-enablers across themes such as bio-based chemicals/enzymes, functional foods, precision biotherapeutics, climate-resilient agriculture, carbon capture/use and marine/space research. DBT is the relevant department. DBT reports that the National Biofoundry Network launched on 27 August 2025 and high-performance biomanufacturing platforms on 1 September 2025. These are programme/infrastructure milestones, not proof of commercial scale, safety or jobs achieved.",
-    "te": "Worked example: engineered microbes may make an enzyme. Scale-up must address feedstock, contamination, batch consistency, energy, waste handling, containment and cost. Telugu: “జీవ వ్యవస్థను రూపకల్పన చేయడం ఒక దశ; అదే ఫలితాన్ని సురక్షితంగా, స్థిరంగా పెద్దస్థాయిలో తయారు చేయడం మరో దశ.”",
-    "tryq": "Which is the stated expansion of BioE3?",
-    "answer": 2,
-    "revision": "Worked example: engineered microbes may make an enzyme. Scale-up must address feedstock, contamination, batch consistency, energy, waste handling, containment and cost.",
-    "sources": [
-      "sci-bioe3",
-      "sci-bioe3-progress",
-      "sci-synbio"
+    "title": "Quantum and high-performance computing",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "coreMeaning": "Quantum and HPC use specialised computation; the exam asks mechanism, institution and application separately.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Worked example: engineered microbes may make an enzyme. Scale-up must address feedstock, contamination, batch consistency, energy, waste handling, containment and cost. Telugu: “జీవ వ్యవస్థను రూపకల్పన చేయడం ఒక దశ; అదే ఫలితాన్ని సురక్షితంగా, స్థిరంగా పెద్దస్థాయిలో తయారు చేయడం మరో దశ.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Quantum and HPC use specialised computation; the exam asks mechanism, institution and application separately.",
+    "telugu": "Quantum మరియు HPC ప్రత్యేక గణన విధానాలతో డేటా సమస్యలను వేగంగా పరిష్కరిస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Core meaning:</strong> Quantum and HPC use specialised computation; the exam asks mechanism, institution and application separately.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Quantum and HPC use specialised computation; the exam asks mechanism, institution and application separately.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">Quantum మరియు HPC ప్రత్యేక గణన విధానాలతో డేటా సమస్యలను వేగంగా పరిష్కరిస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "Quantum మరియు HPC ప్రత్యేక గణన విధానాలతో డేటా సమస్యలను వేగంగా పరిష్కరిస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Quantum and HPC use specialised computation; the exam asks mechanism, institution and application separately.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science."
   },
   {
     "id": "science-policy-premium-b10",
-    "title": "Deep Ocean Mission and Samudrayaan: pressure, vehicle, evidence",
-    "body": "Pressure in a fluid increases with depth because more water lies above the object. A human-rated submersible therefore needs a pressure-resistant hull, life support, communications, power, navigation and recovery systems; engineering tests must cover components and integrated operation. Deep-ocean science also includes mapping, biodiversity, climate, energy and freshwater research—not only a crewed dive. Deep Ocean Mission has six verticals, including deep-sea technology/human submersible/underwater robotics, ocean climate services, biodiversity, exploration, ocean energy/freshwater and a marine biology station. MoES is the nodal ministry; NIOT Chennai develops MATSYA-6000 for Samudrayaan. PIB 4 Feb 2026 said design/system engineering was complete, subsystems realised and wet tests were conducted in Jan–Feb 2025. A 4 Nov 2026 PIB statement says the first human mission is being progressed toward 5,000–6,000 m by 2028. These milestones are not the same as a completed Indian crewed 6,000 m dive.",
-    "te": "Status ladder: design complete → subsystem tests → wet/integrated tests → uncrewed qualification → crewed mission → scientific outputs. Telugu: “డిజైన్ పూర్తయింది అనేది సముద్రంలో సిబ్బందితో ప్రయాణం పూర్తయిందని కాదు; ప్రతి పరీక్ష దశను వేరు చేయాలి.”",
-    "tryq": "Why does deep-sea engineering require a pressure-resistant human-rated hull?",
-    "answer": 1,
-    "revision": "Status ladder: design complete → subsystem tests → wet/integrated tests → uncrewed qualification → crewed mission → scientific outputs.",
-    "sources": [
-      "sci-dom",
-      "sci-dom-progress"
+    "title": "Artificial intelligence: mechanism to application",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "coreMeaning": "AI systems learn patterns from data and models; useful deployment still needs safety and governance.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Status ladder: design complete → subsystem tests → wet/integrated tests → uncrewed qualification → crewed mission → scientific outputs. Telugu: “డిజైన్ పూర్తయింది అనేది సముద్రంలో సిబ్బందితో ప్రయాణం పూర్తయిందని కాదు; ప్రతి పరీక్ష దశను వేరు చేయాలి.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "AI systems learn patterns from data and models; useful deployment still needs safety and governance.",
+    "telugu": "AIలో data మరియు model నుంచి application వరకు వెళ్తాం; safety లేకుండా deployment పూర్తి కాదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Core meaning:</strong> AI systems learn patterns from data and models; useful deployment still needs safety and governance.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> AI systems learn patterns from data and models; useful deployment still needs safety and governance.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">AIలో data మరియు model నుంచి application వరకు వెళ్తాం; safety లేకుండా deployment పూర్తి కాదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "AIలో data మరియు model నుంచి application వరకు వెళ్తాం; safety లేకుండా deployment పూర్తి కాదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "AI systems learn patterns from data and models; useful deployment still needs safety and governance.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A 2020 consultation document cannot be treated as an adopted policy milestone."
   },
   {
     "id": "science-policy-premium-b11",
-    "title": "National Green Hydrogen Mission: electricity-to-molecule chain",
-    "body": "Electrolysis uses electrical energy to split water: 2H₂O → 2H₂ + O₂. The electrolyser is a converter; it does not create free energy. If the electricity is renewable and the full production pathway meets the official emissions standard, the hydrogen can qualify as green. India’s 2023 standard sets a well-to-gate threshold no greater than 2 kg CO₂-equivalent per kg H₂ averaged over 12 months, including water treatment, electrolysis, purification, drying and compression; it covers electrolysis and biomass routes. The National Green Hydrogen Mission is led by MNRE. Cabinet approved it in January 2023 with an outlay of ₹19,744 crore; its 2030 target is at least 5 million metric tonnes annual green-hydrogen production capacity. A current official explainer (28 Oct 2026) reports about 8,000 tonnes/year commissioned by February 2026, while 862,000 tonnes/year of production capacity had been awarded to companies. These are different statuses: commissioned capacity still needs actual output data; awarded capacity is not commissioned. Renewable-energy capacity, domestic electrolyser manufacturing, pilots, R&D and demand creation are mission levers. Hydrogen storage/transport, conversion losses, water/feedstock, infrastructure and end-use economics constrain deployment.",
-    "te": "Example: a plant powered by high-carbon grid electricity cannot be assumed green merely because water was electrolysed. Check the emissions boundary and verification method. Telugu: “నీటిని విడగొట్టడానికి విద్యుత్ అవసరం. విద్యుత్ మూలం, మొత్తం ఉత్పత్తి దశల ఉద్గారాలు చూసి మాత్రమే green అని నిర్ణయించాలి.”",
-    "tryq": "India’s Green Hydrogen Standard uses which well-to-gate threshold?",
-    "answer": 0,
-    "revision": "Example: a plant powered by high-carbon grid electricity cannot be assumed green merely because water was electrolysed. Check the emissions boundary and verification method.",
-    "sources": [
-      "sci-ghm",
-      "sci-gh-standard",
-      "sci-gh-progress"
+    "title": "Deep Ocean Mission",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.",
+    "coreMeaning": "Deep Ocean Mission links ocean observation, technology and resource knowledge under defined programmes.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "If a question names a mandate, match the institution before matching the acronym.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Example: a plant powered by high-carbon grid electricity cannot be assumed green merely because water was electrolysed. Check the emissions boundary and verification method. Telugu: “నీటిని విడగొట్టడానికి విద్యుత్ అవసరం. విద్యుత్ మూలం, మొత్తం ఉత్పత్తి దశల ఉద్గారాలు చూసి మాత్రమే green అని నిర్ణయించాలి.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Deep Ocean Mission links ocean observation, technology and resource knowledge under defined programmes.",
+    "telugu": "Deep Ocean Mission పరిశీలన, సముద్ర సాంకేతికత మరియు వనరుల జ్ఞానాన్ని కలుపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Core meaning:</strong> Deep Ocean Mission links ocean observation, technology and resource knowledge under defined programmes.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Deep Ocean Mission links ocean observation, technology and resource knowledge under defined programmes.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">Deep Ocean Mission పరిశీలన, సముద్ర సాంకేతికత మరియు వనరుల జ్ఞానాన్ని కలుపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "Deep Ocean Mission పరిశీలన, సముద్ర సాంకేతికత మరియు వనరుల జ్ఞానాన్ని కలుపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Deep Ocean Mission links ocean observation, technology and resource knowledge under defined programmes.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "If a question names a mandate, match the institution before matching the acronym."
   },
   {
     "id": "science-policy-premium-b12",
-    "title": "Emerging technology comparison: mechanism before promise",
-    "body": "AI finds patterns in data and predicts/generates outputs; quantum technology controls quantum states for computing, communication, sensing or materials; nanotechnology engineers matter at roughly 1–100 nm where size-dependent properties may emerge; advanced materials are designed for target properties such as strength, conductivity or heat resistance; synthetic biology designs biological systems; robotics senses, computes and acts through hardware/software; semiconductor research controls charge transport in engineered materials/devices. A mechanism identifies what changes physically or computationally. Application identifies the job. Limitation asks what can fail. Example: a robot may use AI vision, but this does not make its motors quantum; a nanoscale catalyst is not automatically safe; a semiconductor chip is not the same as a complete AI system. Compare each technology on input, transformation, output, enabling infrastructure and risk. Specialist space, defence, ICT, nuclear and detailed biotechnology curricula remain separate.",
-    "te": "Transfer example: a sensor uses a nanostructured material, a ML model classifies the signal, and a robot acts on it. Identify three distinct mechanisms and test each layer; a system-level success claim needs end-to-end evidence. Telugu: “Acronym కాదు—ఏ input, ఏ mechanism, ఏ output, ఏ పరిమితి? అని అడిగితే కలగాపులగం తగ్గుతుంది.”",
-    "tryq": "Which claim about nanomaterials is scientifically safest?",
-    "answer": 0,
-    "revision": "Transfer example: a sensor uses a nanostructured material, a ML model classifies the signal, and a robot acts on it. Identify three distinct mechanisms and test each layer; a system-level success claim needs end-to-end evidence.",
-    "sources": [
-      "sci-nano",
-      "sci-nanosafety",
-      "sci-nist-ai",
-      "sci-synbio",
-      "sci-quantum"
+    "title": "National Hydrogen Mission",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? For AI, move from data and model to deployment, then ask who bears the risk.",
+    "coreMeaning": "Hydrogen policy concerns production, storage, transport and end use—not a single fuel source.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "For AI, move from data and model to deployment, then ask who bears the risk.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Transfer example: a sensor uses a nanostructured material, a ML model classifies the signal, and a robot acts on it. Identify three distinct mechanisms and test each layer; a system-level success claim needs end-to-end evidence. Telugu: “Acronym కాదు—ఏ input, ఏ mechanism, ఏ output, ఏ పరిమితి? అని అడిగితే కలగాపులగం తగ్గుతుంది.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Hydrogen policy concerns production, storage, transport and end use—not a single fuel source.",
+    "telugu": "Hydrogen విలువ గొలుసులో ఉత్పత్తి, నిల్వ, రవాణా మరియు వినియోగం అన్నీ ఉంటాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? For AI, move from data and model to deployment, then ask who bears the risk.</p><p><strong>Core meaning:</strong> Hydrogen policy concerns production, storage, transport and end use—not a single fuel source.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> For AI, move from data and model to deployment, then ask who bears the risk.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Hydrogen policy concerns production, storage, transport and end use—not a single fuel source.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">Hydrogen విలువ గొలుసులో ఉత్పత్తి, నిల్వ, రవాణా మరియు వినియోగం అన్నీ ఉంటాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "Hydrogen విలువ గొలుసులో ఉత్పత్తి, నిల్వ, రవాణా మరియు వినియోగం అన్నీ ఉంటాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Hydrogen policy concerns production, storage, transport and end use—not a single fuel source.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "For AI, move from data and model to deployment, then ask who bears the risk."
   },
   {
     "id": "science-policy-premium-b13",
-    "title": "Policy, mission, agency and evidence: compare without conflation",
-    "body": "Policy sets public direction and principles; a strategy prioritises routes; a mission/programme organises time-bound action, funding and responsibilities; an institution has an enduring mandate; a project performs a specific activity. A nodal ministry coordinates a mission, while agencies/labs/hubs may carry out components. Verify the notification or approved document for the exact relationship. Evidence ladder: announcement/approval → budget authorisation → release/spend → operational facility/activity → technical performance → independent evaluation → user access/outcome. A target is a future benchmark; a milestone is a dated completed step; an outcome is a change attributable with evidence. A press release may document an official report, but its claims still need date, denominator and status. Do not compare capacity with output or physical with logical qubits.",
-    "te": "Use five questions: What exactly is claimed? Who issued it and when? Is it proposal/approval/target/activity/result? What metric and denominator? What would independently test it? Telugu: “లక్ష్యం, కేటాయింపు, ఖర్చు, అమలు, ఫలితం—ఒకే విషయం కావు.”",
-    "tryq": "Which comparison of a policy and a mission is sound?",
-    "answer": 2,
-    "revision": "Use five questions: What exactly is claimed? Who issued it and when? Is it proposal/approval/target/activity/result? What metric and denominator? What would independently test it?",
-    "sources": [
-      "sci-source-method",
-      "sci-ai-progress",
-      "sci-nqm-progress",
-      "sci-dom-progress"
+    "title": "Space, biotechnology and frontier capability",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "coreMeaning": "Frontier sectors need institutions, infrastructure, skills and evaluation, not slogans alone.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Use five questions: What exactly is claimed? Who issued it and when? Is it proposal/approval/target/activity/result? What metric and denominator? What would independently test it? Telugu: “లక్ష్యం, కేటాయింపు, ఖర్చు, అమలు, ఫలితం—ఒకే విషయం కావు.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Frontier sectors need institutions, infrastructure, skills and evaluation, not slogans alone.",
+    "telugu": "Frontier రంగాలకు సంస్థలు, నైపుణ్యాలు, మౌలిక వసతులు మరియు కొలిచే ఫలితాలు అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Core meaning:</strong> Frontier sectors need institutions, infrastructure, skills and evaluation, not slogans alone.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Frontier sectors need institutions, infrastructure, skills and evaluation, not slogans alone.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">Frontier రంగాలకు సంస్థలు, నైపుణ్యాలు, మౌలిక వసతులు మరియు కొలిచే ఫలితాలు అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "Frontier రంగాలకు సంస్థలు, నైపుణ్యాలు, మౌలిక వసతులు మరియు కొలిచే ఫలితాలు అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Frontier sectors need institutions, infrastructure, skills and evaluation, not slogans alone.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A cold-chain service adopted by clinics with lower spoilage is innovation; a lab paper is science."
   },
   {
     "id": "science-policy-premium-b14",
-    "title": "APPSC examination workshop: a repeatable elimination routine",
-    "body": "1) Circle the command word (correct, incorrect, NOT, best). 2) Label each statement as concept, institution, status, date or outcome. 3) Check the source/status date. 4) Eliminate category errors (department vs lab; policy vs mission), mechanism errors (AI vs quantum), and status inflation (target vs achievement). 5) Test remaining options against the exact scope and reject “all/every/guarantees” claims unless the evidence supports them. For mission matching, match the technical problem first, then the domain and nodal body; do not match by acronym familiarity. For chronology, compare dated document titles. For multi-statement items, evaluate each statement independently before using the combination key. For assertion–reason, test truth of assertion, truth of reason and whether the reason explains the assertion. For unfamiliar cases, apply mechanism → responsible institution → implementation evidence → limitation.",
-    "te": "Worked elimination: “Four NQM hubs operationalised” is a reported 2026 activity; “India has achieved all 1,000-qubit targets” does not follow from that sentence. One statement can be true while an appended inference is false. Telugu: “ముందు ప్రశ్నలో NOT/ONLY వంటి పదం గుర్తించండి; తర్వాత ఒక్కో వాక్యాన్ని విడిగా పరీక్షించండి.”",
-    "tryq": "",
-    "answer": "",
-    "revision": "Worked elimination: “Four NQM hubs operationalised” is a reported 2026 activity; “India has achieved all 1,000-qubit targets” does not follow from that sentence. One statement can be true while an appended inference is false.",
-    "sources": [
-      "sci-nqm-progress",
-      "sci-ai-progress",
-      "sci-dom-progress"
+    "title": "Policy questions: evidence and limits",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "coreMeaning": "A policy claim must be checked for date, status, institution, target and evidence.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "A 2020 consultation document cannot be treated as an adopted policy milestone.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Worked elimination: “Four NQM hubs operationalised” is a reported 2026 activity; “India has achieved all 1,000-qubit targets” does not follow from that sentence. One statement can be true while an appended inference is false. Telugu: “ముందు ప్రశ్నలో NOT/ONLY వంటి పదం గుర్తించండి; తర్వాత ఒక్కో వాక్యాన్ని విడిగా పరీక్షించండి.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "A policy claim must be checked for date, status, institution, target and evidence.",
+    "telugu": "విధాన ప్రశ్నలో తేదీ, స్థితి, సంస్థ, లక్ష్యం మరియు ఆధారం విడిగా తనిఖీ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Core meaning:</strong> A policy claim must be checked for date, status, institution, target and evidence.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> A 2020 consultation document cannot be treated as an adopted policy milestone.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A policy claim must be checked for date, status, institution, target and evidence.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">విధాన ప్రశ్నలో తేదీ, స్థితి, సంస్థ, లక్ష్యం మరియు ఆధారం విడిగా తనిఖీ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "విధాన ప్రశ్నలో తేదీ, స్థితి, సంస్థ, లక్ష్యం మరియు ఆధారం విడిగా తనిఖీ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "A policy claim must be checked for date, status, institution, target and evidence.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "A 2020 consultation document cannot be treated as an adopted policy milestone."
   },
   {
     "id": "science-policy-premium-b15",
-    "title": "Master revision, PYQ evidence and closed-book retrieval",
-    "body": "Four-policy spine: 1958 scientific capacity; 1983 indigenous technology; 2003 science/technology linked to development; 2013 innovation and delivery made explicit. Draft STIP 2020 stays in the proposal lane unless an adoption instrument is found. Institution chain: policy department ≠ research council/lab ≠ statutory funder ≠ mission implementer. Mechanisms: qubit measurement is probabilistic; HPC partitions computation; AI training differs from inference; electrolysis converts electricity to chemical energy; pressure rises with ocean depth; biology needs containment and scale-up checks. Task008A reviewed 32 selected Group 2 Mains 2025 S&T questions. Q76 (National Clean Energy Fund purpose), Q85 (industrial emissions programme), Q99 (NAPCC objective), Q102 (core missions), Q115 (MNRE objectives) and Q134 (NOT-associated/International Solar Alliance) are RELATED skill/context observations, not direct questions on this chapter’s policy chronology or frontier mechanisms. The bounded sample found zero direct exact-topic items. These six do not establish annual frequency or AP SI direct-question frequency. AP SI mapping is syllabus-based; direct AP SI evidence remains limited.",
-    "te": "Close the chapter by recalling without notes: (a) four policy-year pairs and their distinct emphasis; (b) who funds, coordinates and implements; (c) one mechanism and one limit for NQM, NSM, IndiaAI, BioE3, DOM and green hydrogen; (d) why six related PYQs are not direct-topic evidence. Telugu: “గుర్తుపెట్టడం మాత్రమే కాదు—కొత్త ఉదాహరణలో status, mechanism, institution, evidence వేరు చేయగలిగితేనే transfer.”",
-    "tryq": "Recall: which is the best four-policy memory ladder?",
-    "answer": 1,
-    "revision": "Close the chapter by recalling without notes: (a) four policy-year pairs and their distinct emphasis; (b) who funds, coordinates and implements; (c) one mechanism and one limit for NQM, NSM, IndiaAI, BioE3, DOM and green hydrogen; (d) why six related PYQs are not direct-topic evidence.",
-    "sources": [
-      "sci-pyq",
-      "sci-spr",
-      "sci-tps",
-      "sci-sti2013",
-      "sci-draft2020",
-      "sci-nqm",
-      "sci-ai",
-      "sci-bioe3",
-      "sci-dom",
-      "sci-ghm"
+    "title": "Revision map and exam audit",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.",
+    "coreMeaning": "Timeline plus institution plus mechanism is the fastest reliable revision structure.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "If a question names a mandate, match the institution before matching the acronym.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
     ],
-    "worked": "Close the chapter by recalling without notes: (a) four policy-year pairs and their distinct emphasis; (b) who funds, coordinates and implements; (c) one mechanism and one limit for NQM, NSM, IndiaAI, BioE3, DOM and green hydrogen; (d) why six related PYQs are not direct-topic evidence. Telugu: “గుర్తుపెట్టడం మాత్రమే కాదు—కొత్త ఉదాహరణలో status, mechanism, institution, evidence వేరు చేయగలిగితేనే transfer.”"
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Timeline plus institution plus mechanism is the fastest reliable revision structure.",
+    "telugu": "పునశ్చరణకు timeline, institution, mechanism అనే మూడు నిలువు వరుసలు సరిపడే పటం ఇస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "sources": [
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Core meaning:</strong> Timeline plus institution plus mechanism is the fastest reliable revision structure.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> If a question names a mandate, match the institution before matching the acronym.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Timeline plus institution plus mechanism is the fastest reliable revision structure.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">పునశ్చరణకు timeline, institution, mechanism అనే మూడు నిలువు వరుసలు సరిపడే పటం ఇస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "పునశ్చరణకు timeline, institution, mechanism అనే మూడు నిలువు వరుసలు సరిపడే పటం ఇస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Timeline plus institution plus mechanism is the fastest reliable revision structure.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "If a question names a mandate, match the institution before matching the acronym."
   }
 ]

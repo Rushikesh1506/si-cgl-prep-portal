@@ -317,7 +317,7 @@
       "Ireland is the source for the Directive Principles of State Policy, not Duties.",
       "Canada is the source for a strong-Centre federation and residuary powers with the Union, not Duties.",
       "The USA is the source for justiciable Fundamental Rights and judicial review, not Duties.",
-      "Correct: Fundamental Duties are attributed to the USSR, added later by the 42nd Amendment."
+      "Correct: Fundamental Duties are attributed to the USSR, added later by the 42 nd Amendment."
     ],
     "approach": "Match the feature to its own country — don't let 'both are Part IV-adjacent' blur Duties into DPSP's source country.",
     "telugu": "ప్రాథమిక విధులు (Fundamental Duties) సోవియట్ యూనియన్ (USSR) నుంచి తీసుకున్నారు. ఆదేశిక సూత్రాలు (DPSP) ఐర్లాండ్ నుంచి — వీటిని కలపొద్దు, రెండూ Part IVకి సంబంధించినవే అయినా మూలాలు వేర్వేరు.",
@@ -332,7 +332,7 @@
         "Ireland is the source for the Directive Principles of State Policy, not Duties.",
         "Canada is the source for a strong-Centre federation and residuary powers with the Union, not Duties.",
         "The USA is the source for justiciable Fundamental Rights and judicial review, not Duties.",
-        "Correct: Fundamental Duties are attributed to the USSR, added later by the 42nd Amendment."
+        "Correct: Fundamental Duties are attributed to the USSR, added later by the 42 nd Amendment."
       ]
     },
     "conceptIds": [
@@ -491,7 +491,7 @@
       "This is not Article 1's wording, and 'unitary' misdescribes India's federal structure.",
       "A confederation is a looser association where member units retain more sovereignty than Indian States do — not the term used or the actual arrangement."
     ],
-    "approach": "Memorise the EXACT phrase — 'Union of States,' not 'Federation of States' — since the exact wording itself (and what it does/doesn't imply) is directly tested.",
+    "approach": "Memorise the EXACT phrase — 'Union of States, ' not 'Federation of States' — since the exact wording itself (and what it does/doesn't imply) is directly tested.",
     "telugu": null,
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
@@ -615,7 +615,7 @@
     ],
     "correct": 0,
     "expl": [
-      "Correct: Education is a Concurrent List subject (moved there in part by the 42nd Amendment), so both Parliament and State legislatures can legislate on it.",
+      "Correct: Education is a Concurrent List subject (moved there in part by the 42 nd Amendment), so both Parliament and State legislatures can legislate on it.",
       "The Union List is Parliament's exclusive domain — 'Education' is not an exclusive Union subject.",
       "The State List would make it exclusively a State subject — but both levels can legislate on Education.",
       "Education is explicitly listed, so it is not a residuary (unlisted) subject."
@@ -630,7 +630,7 @@
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: Education is a Concurrent List subject (moved there in part by the 42nd Amendment), so both Parliament and State legislatures can legislate on it.",
+        "Correct: Education is a Concurrent List subject (moved there in part by the 42 nd Amendment), so both Parliament and State legislatures can legislate on it.",
         "The Union List is Parliament's exclusive domain — 'Education' is not an exclusive Union subject.",
         "The State List would make it exclusively a State subject — but both levels can legislate on Education.",
         "Education is explicitly listed, so it is not a residuary (unlisted) subject."
@@ -1167,17 +1167,17 @@
     "qtype": "CONCEPTUAL",
     "stem": "Which amendment lowered the voting age from 21 to 18?",
     "options": [
-      "42nd Amendment",
-      "44th Amendment",
-      "61st Amendment",
-      "73rd Amendment"
+      "42 nd Amendment",
+      "44 th Amendment",
+      "61 st Amendment",
+      "73 rd Amendment"
     ],
     "correct": 2,
     "expl": [
-      "The 42nd Amendment made sweeping changes elsewhere (covered in the Constitution Making & Preamble chapter) but not this specific change.",
-      "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14) — not the voting-age change.",
-      "Correct: the 61st Amendment (1988) lowered the voting age to 18 under Article 326.",
-      "The 73rd Amendment introduced Panchayati Raj institutions — unrelated to voting age."
+      "The 42 nd Amendment made sweeping changes elsewhere (covered in the Constitution Making & Preamble chapter) but not this specific change.",
+      "The 44 th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14) — not the voting-age change.",
+      "Correct: the 61 st Amendment (1988) lowered the voting age to 18 under Article 326.",
+      "The 73 rd Amendment introduced Panchayati Raj institutions — unrelated to voting age."
     ],
     "approach": "Match the specific amendment number to the specific change — four real, taught amendments are offered here, and only one made this particular change.",
     "telugu": null,
@@ -1189,10 +1189,10 @@
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "The 42nd Amendment made sweeping changes elsewhere (covered in the Constitution Making & Preamble chapter) but not this specific change.",
-        "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14) — not the voting-age change.",
-        "Correct: the 61st Amendment (1988) lowered the voting age to 18 under Article 326.",
-        "The 73rd Amendment introduced Panchayati Raj institutions — unrelated to voting age."
+        "The 42 nd Amendment made sweeping changes elsewhere (covered in the Constitution Making & Preamble chapter) but not this specific change.",
+        "The 44 th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14) — not the voting-age change.",
+        "Correct: the 61 st Amendment (1988) lowered the voting age to 18 under Article 326.",
+        "The 73 rd Amendment introduced Panchayati Raj institutions — unrelated to voting age."
       ]
     },
     "conceptIds": [
@@ -1481,7 +1481,7 @@
       "This is factually wrong — Article 37 explicitly says the opposite: DPSP are NOT court-enforceable."
     ],
     "approach": "Article 37 itself is the single textual anchor for 'non-justiciable but still fundamental' — know this Article number and its two-part claim precisely.",
-    "telugu": "\\u0c06\\u0c30\\u0c4d\\u0c1f\\u0c3f\\u0c15\\u0c32\\u0c4d 37 \\u0c2a\\u0c4d\\u0c30\\u0c15\\u0c3e\\u0c30\\u0c02 \\u0c06\\u0c26\\u0c47\\u0c36\\u0c3f\\u0c15 \\u0c38\\u0c42\\u0c24\\u0c4d\\u0c30\\u0c3e\\u0c32\\u0c41 \\u0c15\\u0c4b\\u0c30\\u0c4d\\u0c1f\\u0c41\\u0c32\\u0c4b \\u0c05\\u0c2e\\u0c32\\u0c41 \\u0c1a\\u0c47\\u0c2f\\u0c32\\u0c47\\u0c35\\u0c41 \\u0c15\\u0c3e\\u0c28\\u0c40, \\u0c2a\\u0c3e\\u0c32\\u0c28\\u0c32\\u0c4b \\u0c35\\u0c3e\\u0c1f\\u0c3f \\u0c2a\\u0c3e\\u0c24\\u0c4d\\u0c30 \\u0c2e\\u0c4c\\u0c32\\u0c3f\\u0c15\\u0c2e\\u0c48\\u0c28\\u0c26\\u0c3f \\u0c05\\u0c28\\u0c3f \\u0c38\\u0c4d\\u0c2a\\u0c37\\u0c4d\\u0c1f\\u0c02 \\u0c1a\\u0c47\\u0c38\\u0c4d\\u0c24\\u0c41\\u0c02\\u0c26\\u0c3f \\u2014 \\u0c08 \\u0c30\\u0c46\\u0c02\\u0c21\\u0c41 \\u0c05\\u0c02\\u0c36\\u0c3e\\u0c32\\u0c28\\u0c42 \\u0c17\\u0c41\\u0c30\\u0c4d\\u0c24\\u0c41\\u0c2a\\u0c46\\u0c1f\\u0c4d\\u0c1f\\u0c41\\u0c15\\u0c4b\\u0c02\\u0c21\\u0c3f.",
+    "telugu": "ఆర్టికల్ 37 ప్రకారం ఆదేశిక సూత్రాలు కోర్టులో అమలు చేయలేవు కానీ, పాలనలో వాటి పాత్ర మౌలికమైనది అని స్పష్టం చేస్తుంది — ఈ రెండు అంశాలనూ గుర్తుపెట్టుకోండి.",
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q35",
@@ -1511,19 +1511,19 @@
     "qtype": "RECOGNITION",
     "stem": "Fundamental Duties were added to the Constitution by which amendment?",
     "options": [
-      "42nd Amendment",
-      "44th Amendment",
-      "86th Amendment",
-      "61st Amendment"
+      "42 nd Amendment",
+      "44 th Amendment",
+      "86 th Amendment",
+      "61 st Amendment"
     ],
     "correct": 0,
     "expl": [
-      "Correct: the 42nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation.",
-      "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14), not this addition.",
-      "The 86th Amendment added the 11th Fundamental Duty (about education for children aged 6-14) to an ALREADY-existing Part IVA — it didn't create the Part itself.",
-      "The 61st Amendment lowered the voting age (Section 8), not this."
+      "Correct: the 42 nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation.",
+      "The 44 th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14), not this addition.",
+      "The 86 th Amendment added the 11 th Fundamental Duty (about education for children aged 6-14) to an ALREADY-existing Part IVA — it didn't create the Part itself.",
+      "The 61 st Amendment lowered the voting age (Section 8), not this."
     ],
-    "approach": "Two amendments are relevant to Fundamental Duties: the 42nd created Part IVA; the 86th later added one more duty to it. Don't confuse 'created' with 'added one more to an existing Part.'",
+    "approach": "Two amendments are relevant to Fundamental Duties: the 42 nd created Part IVA; the 86 th later added one more duty to it. Don't confuse 'created' with 'added one more to an existing Part.'",
     "telugu": null,
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
@@ -1533,10 +1533,10 @@
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: the 42nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation.",
-        "The 44th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14), not this addition.",
-        "The 86th Amendment added the 11th Fundamental Duty (about education for children aged 6-14) to an ALREADY-existing Part IVA — it didn't create the Part itself.",
-        "The 61st Amendment lowered the voting age (Section 8), not this."
+        "Correct: the 42 nd Amendment (1976) added Fundamental Duties (Part IVA), on the Swaran Singh Committee's recommendation.",
+        "The 44 th Amendment narrowed Emergency grounds and strengthened safeguards (Section 14), not this addition.",
+        "The 86 th Amendment added the 11 th Fundamental Duty (about education for children aged 6-14) to an ALREADY-existing Part IVA — it didn't create the Part itself.",
+        "The 61 st Amendment lowered the voting age (Section 8), not this."
       ]
     },
     "conceptIds": [
@@ -1868,7 +1868,7 @@
       "Correct: this is the equal-respect model confirmed across the previous chapter's Preamble teaching and the 2024 Supreme Court ruling."
     ],
     "approach": "This directly reuses the previous chapter's Dr Balram Singh teaching \\u2014 apply it here to the new context of 'secularism as a chapter feature' rather than treating it as unconnected new content.",
-    "telugu": "\\u0c2d\\u0c3e\\u0c30\\u0c24 \\u0c32\\u0c4c\\u0c15\\u0c3f\\u0c15\\u0c35\\u0c3e\\u0c26\\u0c02 \\u0c05\\u0c02\\u0c1f\\u0c47 \\u0c05\\u0c28\\u0c4d\\u0c28\\u0c3f \\u0c2e\\u0c24\\u0c3e\\u0c32\\u0c15\\u0c42 \\u0c38\\u0c2e\\u0c3e\\u0c28 \\u0c17\\u0c4c\\u0c30\\u0c35\\u0c02 \\u2014 \\u0c2a\\u0c42\\u0c30\\u0c4d\\u0c24\\u0c3f \\u0c35\\u0c3f\\u0c2d\\u0c1c\\u0c28 \\u0c17\\u0c4b\\u0c21 \\u0c15\\u0c3e\\u0c26\\u0c41, \\u0c38\\u0c4d\\u0c15\\u0c42\\u0c32\\u0c30\\u0c4d \\u0c05\\u0c02\\u0c36\\u0c3e\\u0c32\\u0c28\\u0c41 \\u0c28\\u0c3f\\u0c2f\\u0c02\\u0c24\\u0c4d\\u0c30\\u0c3f\\u0c02\\u0c1a\\u0c35\\u0c1a\\u0c4d\\u0c1a\\u0c41.",
+    "telugu": "భారత లౌకికవాదం అంటే అన్ని మతాలకూ సమాన గౌరవం — పూర్తి విభజన గోడ కాదు, స్కూలర్ అంశాలను నియంత్రించవచ్చు.",
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q44",
@@ -1949,7 +1949,7 @@
     "correct": 3,
     "expl": [
       "I's inclusion makes 'both' incorrect, since I misdescribes India's actual model.",
-      "I is false \\u2014 India's model is 'equal respect + principled distance,' meaningfully different from the US strict-separation model.",
+      "I is false \\u2014 India's model is 'equal respect + principled distance, ' meaningfully different from the US strict-separation model.",
       "II is correct and directly taught \\u2014 rejecting it along with I is too broad.",
       "Correct: II accurately describes the Indian model; I incorrectly imports the US model wholesale."
     ],
@@ -1964,7 +1964,7 @@
     "explanation": {
       "perOption": [
         "I's inclusion makes 'both' incorrect, since I misdescribes India's actual model.",
-        "I is false \\u2014 India's model is 'equal respect + principled distance,' meaningfully different from the US strict-separation model.",
+        "I is false \\u2014 India's model is 'equal respect + principled distance, ' meaningfully different from the US strict-separation model.",
         "II is correct and directly taught \\u2014 rejecting it along with I is too broad.",
         "Correct: II accurately describes the Indian model; I incorrectly imports the US model wholesale."
       ]
@@ -1982,7 +1982,7 @@
     "tier": "mandatory",
     "diff": "L1",
     "qtype": "RECOGNITION",
-    "stem": "A 'welfare State,' as this chapter uses the term, means a State that:",
+    "stem": "A 'welfare State, ' as this chapter uses the term, means a State that:",
     "options": [
       "Actively works toward citizens' social and economic wellbeing",
       "Has no role in economic policy at all",
@@ -2027,14 +2027,14 @@
     "qtype": "RECOGNITION",
     "stem": "Which route allows Parliament to change certain constitutional provisions WITHOUT invoking Article 368 at all?",
     "options": [
-      "Simple-majority ordinary legislation (e.g. Article 3 State reorganisation)",
+      "Simple-majority ordinary legislation (e. g. Article 3 State reorganisation)",
       "Special majority amendment",
       "A Presidential ordinance",
       "Special majority plus State ratification"
     ],
     "correct": 0,
     "expl": [
-      "Correct: simple-majority ordinary legislation (e.g. under Article 3) changes certain constitutional arrangements entirely outside Article 368.",
+      "Correct: simple-majority ordinary legislation (e. g. under Article 3) changes certain constitutional arrangements entirely outside Article 368.",
       "This route IS part of Article 368's procedure, the opposite of what's being asked.",
       "A Presidential ordinance is a temporary law-making power for urgent situations, unrelated to this specific amendment-route question.",
       "This route is also part of Article 368's procedure (the more demanding version)."
@@ -2049,7 +2049,7 @@
     "difficulty": "L1",
     "explanation": {
       "perOption": [
-        "Correct: simple-majority ordinary legislation (e.g. under Article 3) changes certain constitutional arrangements entirely outside Article 368.",
+        "Correct: simple-majority ordinary legislation (e. g. under Article 3) changes certain constitutional arrangements entirely outside Article 368.",
         "This route IS part of Article 368's procedure, the opposite of what's being asked.",
         "A Presidential ordinance is a temporary law-making power for urgent situations, unrelated to this specific amendment-route question.",
         "This route is also part of Article 368's procedure (the more demanding version)."
@@ -2070,7 +2070,7 @@
     "qtype": "CONCEPTUAL",
     "stem": "Which category of provisions requires BOTH a special majority AND ratification by at least half the State legislatures to amend?",
     "options": [
-      "Specified federal provisions, e.g. the President's election, Union-State executive power, the judiciary, the Seventh Schedule, and Article 368 itself",
+      "Specified federal provisions, e. g. the President's election, Union-State executive power, the judiciary, the Seventh Schedule, and Article 368 itself",
       "Any provision Parliament chooses to treat this way",
       "Only Fundamental Rights",
       "Only the Preamble"
@@ -2080,7 +2080,7 @@
       "Correct: this is the exact named category from Section 13 \\u2014 provisions touching the federal structure specifically.",
       "This option wrongly implies Parliament has discretion over which route applies \\u2014 the Constitution itself specifies which provisions need ratification.",
       "Most Fundamental Rights provisions need only the special majority (Article 368), not State ratification, unless they also fall in the named federal category.",
-      "The Preamble was amended by the 42nd Amendment using the special-majority route (as taught in the previous chapter), not the ratification route."
+      "The Preamble was amended by the 42 nd Amendment using the special-majority route (as taught in the previous chapter), not the ratification route."
     ],
     "approach": "Memorise the NAMED category (federal-structure-affecting provisions) rather than a vague 'important provisions' rule \\u2014 the specific list is what's tested.",
     "telugu": null,
@@ -2095,7 +2095,7 @@
         "Correct: this is the exact named category from Section 13 \\u2014 provisions touching the federal structure specifically.",
         "This option wrongly implies Parliament has discretion over which route applies \\u2014 the Constitution itself specifies which provisions need ratification.",
         "Most Fundamental Rights provisions need only the special majority (Article 368), not State ratification, unless they also fall in the named federal category.",
-        "The Preamble was amended by the 42nd Amendment using the special-majority route (as taught in the previous chapter), not the ratification route."
+        "The Preamble was amended by the 42 nd Amendment using the special-majority route (as taught in the previous chapter), not the ratification route."
       ]
     },
     "conceptIds": [
@@ -2169,7 +2169,7 @@
       "This general point is from Kesavananda Bharati; Minerva Mills' specific contribution is narrower and different (the three elements above)."
     ],
     "approach": "This is the confirmed real exam trap: attributing a Minerva Mills-specific holding to the more famous Kesavananda Bharati \\u2014 know which case added which specific element.",
-    "telugu": "\\u0c15\\u0c47\\u0c36\\u0c35\\u0c3e\\u0c28\\u0c02\\u0c26 \\u0c2d\\u0c3e\\u0c30\\u0c24\\u0c3f (1973) \\u0c2c\\u0c47\\u0c38\\u0c3f\\u0c15\\u0c4d \\u0c38\\u0c4d\\u0c1f\\u0c4d\\u0c30\\u0c15\\u0c4d\\u0c1a\\u0c30\\u0c4d \\u0c38\\u0c3f\\u0c26\\u0c4d\\u0c27\\u0c3e\\u0c02\\u0c24\\u0c3e\\u0c28\\u0c4d\\u0c28\\u0c3f \\u0c2e\\u0c4a\\u0c26\\u0c1f\\u0c3f\\u0c38\\u0c3e\\u0c30\\u0c3f \\u0c38\\u0c4d\\u0c25\\u0c3f\\u0c30\\u0c2a\\u0c30\\u0c1a\\u0c3f\\u0c02\\u0c26\\u0c3f. \\u0c2e\\u0c3f\\u0c28\\u0c30\\u0c4d\\u0c35\\u0c3e \\u0c2e\\u0c3f\\u0c32\\u0c4d\\u0c38\\u0c4d (1980) \\u0c2a\\u0c30\\u0c3f\\u0c2e\\u0c3f\\u0c24 \\u0c38\\u0c35\\u0c30\\u0c23 \\u0c05\\u0c27\\u0c3f\\u0c15\\u0c3e\\u0c30\\u0c02, \\u0c28\\u0c4d\\u0c2f\\u0c3e\\u0c2f \\u0c38\\u0c2e\\u0c40\\u0c15\\u0c4d\\u0c37, \\u0c39\\u0c15\\u0c4d\\u0c15\\u0c41\\u0c32\\u0c41-\\u0c06\\u0c26\\u0c47\\u0c36\\u0c3f\\u0c15 \\u0c38\\u0c42\\u0c24\\u0c4d\\u0c30\\u0c3e\\u0c32 \\u0c38\\u0c3e\\u0c2e\\u0c30\\u0c38\\u0c4d\\u0c2f\\u0c02 \\u2014 \\u0c08 \\u0c2e\\u0c42\\u0c21\\u0c3f\\u0c02\\u0c1f\\u0c3f\\u0c28\\u0c3f \\u0c2c\\u0c47\\u0c38\\u0c3f\\u0c15\\u0c4d \\u0c38\\u0c4d\\u0c1f\\u0c4d\\u0c30\\u0c15\\u0c4d\\u0c1a\\u0c30\\u0c4d\\u0c32\\u0c4b \\u0c1a\\u0c47\\u0c30\\u0c4d\\u0c1a\\u0c3f\\u0c02\\u0c26\\u0c3f \\u2014 \\u0c08 \\u0c30\\u0c46\\u0c02\\u0c21\\u0c41 \\u0c15\\u0c47\\u0c38\\u0c4d\\u200c\\u0c32\\u0c28\\u0c41 \\u0c15\\u0c32\\u0c2a\\u0c15\\u0c02\\u0c21\\u0c3f.",
+    "telugu": "కేశవానంద భారతి (1973) బేసిక్ స్ట్రక్చర్ సిద్ధాంతాన్ని మొదటిసారి స్థిరపరచింది. మినర్వా మిల్స్ (1980) పరిమిత సవరణ అధికారం, న్యాయ సమీక్ష, హక్కులు-ఆదేశిక సూత్రాల సామరస్యం — ఈ మూడింటిని బేసిక్ స్ట్రక్చర్లో చేర్చింది — ఈ రెండు కేస్‌లను కలపకండి.",
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q51",
@@ -2242,16 +2242,16 @@
     "qtype": "COMPARISON",
     "stem": "Which correctly matches the case with its decade?",
     "options": [
-      "Kesavananda Bharati \\u2014 1980s; Minerva Mills \\u2014 1970s",
-      "Both decided in the 1970s",
-      "Both decided in the 1980s",
-      "Kesavananda Bharati \\u2014 1970s; Minerva Mills \\u2014 1980s"
+      "Kesavananda Bharati \\u2014 1980 s; Minerva Mills \\u2014 1970 s",
+      "Both decided in the 1970 s",
+      "Both decided in the 1980 s",
+      "Kesavananda Bharati \\u2014 1970 s; Minerva Mills \\u2014 1980 s"
     ],
     "correct": 3,
     "expl": [
       "This reverses the actual chronology.",
-      "Minerva Mills was decided in 1980, not the 1970s.",
-      "Kesavananda Bharati was decided in 1973, not the 1980s.",
+      "Minerva Mills was decided in 1980, not the 1970 s.",
+      "Kesavananda Bharati was decided in 1973, not the 1980 s.",
       "Correct: Kesavananda Bharati was decided in 1973; Minerva Mills in 1980 \\u2014 roughly seven years apart."
     ],
     "approach": "Keep the actual years (1973 and 1980) precise \\u2014 these cases are close enough in subject matter that their specific years get swapped under exam pressure.",
@@ -2265,8 +2265,8 @@
     "explanation": {
       "perOption": [
         "This reverses the actual chronology.",
-        "Minerva Mills was decided in 1980, not the 1970s.",
-        "Kesavananda Bharati was decided in 1973, not the 1980s.",
+        "Minerva Mills was decided in 1980, not the 1970 s.",
+        "Kesavananda Bharati was decided in 1973, not the 1980 s.",
         "Correct: Kesavananda Bharati was decided in 1973; Minerva Mills in 1980 \\u2014 roughly seven years apart."
       ]
     },
@@ -2460,17 +2460,17 @@
       "Yes, but only with State ratification",
       "Yes, automatically, like Article 19",
       "Yes, if the Financial Emergency is declared simultaneously",
-      "No \\u2014 Articles 20 and 21 can NEVER be suspended, even during a National Emergency, after the 44th Amendment"
+      "No \\u2014 Articles 20 and 21 can NEVER be suspended, even during a National Emergency, after the 44 th Amendment"
     ],
     "correct": 3,
     "expl": [
       "State ratification is irrelevant to Emergency rights-suspension mechanics; it applies to a different kind of amendment process entirely.",
       "Article 19's automatic suspension (and only for war/external-aggression grounds, not armed rebellion) is a DIFFERENT rule from Articles 20/21's absolute protection \\u2014 don't apply Article 19's rule to Articles 20/21.",
       "A simultaneous Financial Emergency has no bearing on Articles 20/21's protection during a National Emergency.",
-      "Correct: the 44th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency."
+      "Correct: the 44 th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency."
     ],
     "approach": "This is a precise, conditional rule \\u2014 Article 19 behaves differently (automatic suspension, limited grounds) from Articles 20/21 (never suspendable) \\u2014 don't collapse them into one blanket 'rights suspended during Emergency' claim.",
-    "telugu": "\\u0c06\\u0c30\\u0c4d\\u0c1f\\u0c3f\\u0c15\\u0c32\\u0c4d 20, 21 \\u0c0e\\u0c2a\\u0c4d\\u0c2a\\u0c41\\u0c21\\u0c42 \\u0c30\\u0c26\\u0c4d\\u0c26\\u0c41 \\u0c1a\\u0c47\\u0c2f\\u0c32\\u0c47\\u0c30\\u0c41, \\u0c1c\\u0c3e\\u0c24\\u0c40\\u0c2f \\u0c05\\u0c24\\u0c4d\\u0c2f\\u0c35\\u0c38\\u0c30 \\u0c2a\\u0c30\\u0c3f\\u0c38\\u0c4d\\u0c25\\u0c3f\\u0c24\\u0c3f\\u0c32\\u0c4b\\u0c28\\u0c42 \\u2014 44\\u0c35 \\u0c38\\u0c35\\u0c30\\u0c23 \\u0c24\\u0c30\\u0c41\\u0c35\\u0c3e\\u0c24 \\u0c08 \\u0c30\\u0c15\\u0c4d\\u0c37\\u0c23 \\u0c2c\\u0c32\\u0c2a\\u0c21\\u0c3f\\u0c02\\u0c26\\u0c3f. \\u0c06\\u0c30\\u0c4d\\u0c1f\\u0c3f\\u0c15\\u0c32\\u0c4d 19 \\u0c35\\u0c47\\u0c30\\u0c47 \\u0c28\\u0c3f\\u0c2f\\u0c2e\\u0c02 \\u2014 \\u0c2f\\u0c41\\u0c26\\u0c4d\\u0c27\\u0c02/\\u0c2c\\u0c3e\\u0c39\\u0c4d\\u0c2f \\u0c26\\u0c41\\u0c30\\u0c3e\\u0c15\\u0c4d\\u0c30\\u0c2e\\u0c23 \\u0c35\\u0c47\\u0c30\\u0c47 \\u0c05\\u0c2f\\u0c3f\\u0c24\\u0c47 \\u0c38\\u0c4d\\u0c35\\u0c2f\\u0c02\\u0c17\\u0c3e \\u0c38\\u0c38\\u0c4d\\u0c2a\\u0c46\\u0c02\\u0c21\\u0c4d \\u0c05\\u0c35\\u0c41\\u0c24\\u0c41\\u0c02\\u0c26\\u0c3f, \\u0c38\\u0c3e\\u0c2f\\u0c41\\u0c27 \\u0c24\\u0c3f\\u0c30\\u0c41\\u0c17\\u0c41\\u0c2c\\u0c3e\\u0c1f\\u0c41 \\u0c35\\u0c47\\u0c30\\u0c47 \\u0c05\\u0c2f\\u0c3f\\u0c24\\u0c47 \\u0c15\\u0c3e\\u0c26\\u0c41.",
+    "telugu": "ఆర్టికల్ 20, 21 ఎప్పుడూ రద్దు చేయలేరు, జాతీయ అత్యవసర పరిస్థితిలోనూ — 44వ సవరణ తరువాత ఈ రక్షణ బలపడింది. ఆర్టికల్ 19 వేరే నియమం — యుద్ధం/బాహ్య దురాక్రమణ వేరే అయితే స్వయంగా సస్పెండ్ అవుతుంది, సాయుధ తిరుగుబాటు వేరే అయితే కాదు.",
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "polity-nature.q58",
@@ -2482,7 +2482,7 @@
         "State ratification is irrelevant to Emergency rights-suspension mechanics; it applies to a different kind of amendment process entirely.",
         "Article 19's automatic suspension (and only for war/external-aggression grounds, not armed rebellion) is a DIFFERENT rule from Articles 20/21's absolute protection \\u2014 don't apply Article 19's rule to Articles 20/21.",
         "A simultaneous Financial Emergency has no bearing on Articles 20/21's protection during a National Emergency.",
-        "Correct: the 44th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency."
+        "Correct: the 44 th Amendment specifically made Articles 20 and 21 non-suspendable under any circumstance, even during a National Emergency."
       ]
     },
     "conceptIds": [
@@ -2543,10 +2543,10 @@
     "qtype": "SPEED_ELIMINATION",
     "stem": "Match: Article 352 \\u2192 ___; Article 356 \\u2192 ___; Article 360 \\u2192 ___ (National / State / Financial)",
     "options": [
-      "352\\u2192National, 356\\u2192State, 360\\u2192Financial",
-      "352\\u2192State, 356\\u2192National, 360\\u2192Financial",
-      "352\\u2192National, 356\\u2192Financial, 360\\u2192State",
-      "352\\u2192Financial, 356\\u2192National, 360\\u2192State"
+      "352\\u2192 National, 356\\u2192 State, 360\\u2192 Financial",
+      "352\\u2192 State, 356\\u2192 National, 360\\u2192 Financial",
+      "352\\u2192 National, 356\\u2192 Financial, 360\\u2192 State",
+      "352\\u2192 Financial, 356\\u2192 National, 360\\u2192 State"
     ],
     "correct": 0,
     "expl": [
@@ -2555,7 +2555,7 @@
       "This swaps State and Financial.",
       "This scrambles all three pairings."
     ],
-    "approach": "Speed check: the three Emergency Articles are taught in ascending numerical order matching National\\u2192State\\u2192Financial \\u2014 use that sequence to eliminate scrambled options quickly.",
+    "approach": "Speed check: the three Emergency Articles are taught in ascending numerical order matching National\\u2192 State\\u2192 Financial \\u2014 use that sequence to eliminate scrambled options quickly.",
     "telugu": null,
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
@@ -2584,7 +2584,7 @@
     "tier": "mixed",
     "diff": "L3",
     "qtype": "TRICKY",
-    "stem": "\\u2018India is a unitary state because residuary power rests with the Union and the Centre appoints Governors.\\u2019 Evaluate using the Feature-Mechanism-Scope method.",
+    "stem": "\\u2018 India is a unitary state because residuary power rests with the Union and the Centre appoints Governors.\\u2019 Evaluate using the Feature-Mechanism-Scope method.",
     "options": [
       "Disagree \\u2014 both facts are accurate centralising features, but the classification test is independent constitutional authority at both levels in NORMAL times, which India's States have",
       "Agree \\u2014 both facts are true, so the conclusion follows",
@@ -2598,7 +2598,7 @@
       "This misstates where residuary power actually sits (with the Union, per the Canadian model).",
       "This wrongly imports an Emergency-only condition into a normal-times classification question."
     ],
-    "approach": "This question restates Section 15's own guided worked example almost exactly \\u2014 apply the same three-step reasoning (Feature\\u2192Mechanism\\u2192Scope) rather than reacting to the surface claim.",
+    "approach": "This question restates Section 15's own guided worked example almost exactly \\u2014 apply the same three-step reasoning (Feature\\u2192 Mechanism\\u2192 Scope) rather than reacting to the surface claim.",
     "telugu": null,
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",

@@ -1,0 +1,528 @@
+[
+  {
+    "title": "Understanding the Vedic Age",
+    "subtitle": "Begin with time, people and the questions historians can answer",
+    "body": "<h3>What does “Vedic” mean?</h3><p>The <strong>Vedic Age</strong> is the period we study mainly through the <strong>Vedas</strong> — India’s oldest surviving sacred literature — together with archaeological evidence such as pottery and settlement remains. “Veda” simply means <em>knowledge</em>. The language of these texts is Vedic Sanskrit, an early form of Sanskrit.</p><p>Fix one correction early, because it quietly prevents several later traps: <strong>language is not race.</strong> “Indo-Aryan” names a family of related languages and the people who used them — not one biological population that looked or lived identically everywhere in the subcontinent.</p><h3>Read BCE before learning the dates</h3><p><strong>BCE</strong> = Before Common Era, <strong>CE</strong> = Common Era. BCE counts <em>backwards</em>: 1500 BCE happened before 1000 BCE, which happened before 600 BCE. “<strong>c.</strong>” before a date means <em>circa</em>, approximately.</p><p>Lock in this chapter’s two blocks:</p><ul><li><strong>Early / Rigvedic — c.1500–1000 BCE</strong></li><li><strong>Later Vedic — c.1000–600 BCE</strong></li></ul><p>These are the standard introductory brackets (some books stretch the later end to c.500 BCE — if your exam states its own convention, use that one). The boundary year is a teaching tool, not a date when society flipped overnight.</p><h3>What changes, and what continues?</h3><p>Early Vedic life centres on the northwest, with cattle as the dominant form of wealth. Later Vedic life shifts its centre of gravity east into the Ganga–Yamuna belt: farming becomes more settled and important, kings claim more power, and rituals grow more elaborate.</p><p><strong>But nothing disappears overnight.</strong> Cattle stay valuable later too; families and worship continue right through. Picture a shop that used to stock mostly one item and slowly adds more of another — not a shop that shuts down and reopens as something unrecognisable.</p><p>One more correction worth remembering: Harappan cities were already declining well before this chapter’s story begins. “Harappans vanished and Vedic people replaced them overnight” is a popular myth, not the evidence.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> 1500 → 1000 → 600 — the numbers only get smaller as you move later. Bigger date = older.</p>",
+    "te": "వేదం అంటే ‘జ్ఞానం’. భాష వేరు, జాతి వేరు — వీటిని కలపొద్దు. BCE సంఖ్యలు వెనక్కి లెక్కిస్తాయి: పెద్ద సంఖ్య (1500) పాతది, చిన్న సంఖ్య (600) ఈమధ్యది. తొలి వేదకాలంలో వాయవ్య ప్రాంతం, పశువులు ముఖ్యం; తరువాతి కాలంలో గంగా-యమున ప్రాంతం, వ్యవసాయం, రాజుల అధికారం పెరుగుతాయి. కానీ పాతవి పూర్తిగా పోవు — ప్రాధాన్యత మాత్రమే మారుతుంది. గుర్తుంచుకోండి: 1500→1000→600, సంఖ్య తగ్గినకొద్దీ కాలం గడుస్తుంది.",
+    "rows": [
+      [
+        "Early / Rigvedic",
+        "c.1500–1000 BCE; Rigvedic textual setting"
+      ],
+      [
+        "Later Vedic",
+        "c.1000–600 BCE; later textual and regional developments"
+      ],
+      [
+        "c. / BCE",
+        "Approximately / dates before the Common Era"
+      ],
+      [
+        "Period boundary",
+        "A useful convention, not simultaneous universal change"
+      ]
+    ],
+    "trap": "“Later” does not mean every older practice ended. A later surviving copy also does not date the original hymn.",
+    "worked": "Place 1300 BCE and 800 BCE: first compare the numbers, then place each inside the stated bracket. 1300 belongs to the early bracket; 800 belongs to the later one. Neither date alone identifies every institution at a particular site.",
+    "tryq": "A community still keeps cattle in 800 BCE. Must the date or the cattle evidence be wrong?",
+    "answer": "No. The later bracket and continuing cattle wealth are compatible. A period is identified by a contextual cluster, not an exclusive cattle marker.",
+    "revision": "Early c.1500–1000 → Later c.1000–600 BCE; change in emphasis with important continuities.",
+    "sources": [
+      "V-NIOS",
+      "V-CULTURE",
+      "V-ECON"
+    ]
+  },
+  {
+    "title": "Sources of Vedic History",
+    "subtitle": "Separate the age of an idea from the age of its surviving carrier",
+    "body": "<h3>Composition, transmission and manuscript</h3><p>Keep three words apart, because exam questions live in the gap between them. <strong>Composition</strong> is when a verse was first created. <strong>Oral transmission</strong> is how it was preserved — recited and taught across generations with real techniques for accuracy. A <strong>manuscript</strong> is a handwritten physical copy made later.</p><p><strong>The trap:</strong> dating the manuscript does not date the composition. A manuscript written a thousand years after a verse was first composed can still faithfully preserve that much older verse. Historians date the age of an idea using language, internal references and textual layers — not the age of the paper it happens to survive on.</p><h3>Literary evidence and material evidence</h3><p>A <strong>literary source</strong> (a hymn, a ritual text) tells you what its author valued, requested or prescribed — not a census of what everyone actually did. A hymn asking for cattle tells you cattle mattered; it does not count every cow in the region.</p><p><strong>Archaeology</strong> studies physical remains — pottery, tools, hearths, settlement layers. A dated tool proves an object existed in that context; it does not by itself tell you what language its owner spoke.</p><p><strong>Quick contrast with Harappa:</strong> an excavated drain is material evidence you can date directly. Harappan seals carry a script nobody has deciphered yet, so a seal cannot be read as a sentence the way a transmitted Rigvedic hymn can. Different source types answer different questions.</p><h3>External evidence: the treaty clue</h3><p>A Hittite–Mitanni treaty found at <strong>Boghazkoi (Boğazköy), in Anatolia — modern Türkiye</strong> — names gods matching <strong>Mitra, Varuna, Indra and Nasatya</strong>, roughly in the second millennium BCE. This is strong evidence of a shared linguistic/cultural connection between distant Indo-European-speaking peoples. It is <em>not</em> an Indian inscription, and it does not place a Vedic king ruling in Anatolia.</p><p>Don’t confuse famous inscriptions with each other either: <strong>Ashokan edicts</strong> belong to the much later Mauryan period; the <strong>Allahabad/Prayaga prashasti</strong> praises the Gupta king Samudragupta; <strong>Hathigumpha</strong> is about Kharavela of Kalinga. Four different names, four different centuries — don’t let familiarity swap one in for another.</p><h3>A repeatable evidence check</h3><p>Before you accept what a source seems to be telling you, ask four questions: <strong>(1) What kind of source is it? (2) From which context/region? (3) What does it directly show? (4) What extra claim is someone adding on top?</strong> That fourth question catches most exam traps — the source is usually fine; the add-on claim is where the error lives.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> “Kind → Context → Shows → Add-on” (K-C-S-A). Run every unfamiliar source through this four-step check before trusting a conclusion about it.</p>",
+    "te": "పెద్దలు పాడిన పాటను ఈరోజు నోటుపుస్తకంలో రాశారనుకోండి — నోటుపుస్తకం కొత్తది కాబట్టి పాట కూడా ఇవాళే పుట్టిందని కాదు. రాత ప్రతి (manuscript) తేదీ వేరు, అసలు రచన తేదీ వేరు — ఎప్పుడూ కలపొద్దు. కుండ దొరికితే ఆ వస్తువు గురించి ఆధారం దొరికినట్టు; దాన్ని వాడిన వ్యక్తి ఏ భాష మాట్లాడాడో చెప్పడానికి వేరే ఆధారం కావాలి. బొఘాజ్‌కోయ్ ఒప్పందం టర్కీలో దొరికింది — అది భారత రాజుల శాసనం కాదు, భాషా సంబంధానికి ఆధారం మాత్రమే. ఏ ఆధారం చూసినా నాలుగు ప్రశ్నలు వేసుకోండి: ఏ రకం? ఎక్కడిది? ఏం చూపిస్తుంది? దానిపై అదనంగా ఎవరు ఏం కలుపుతున్నారు?",
+    "rows": [
+      [
+        "Hymn",
+        "Literary/oral composition; examine its purpose and layer"
+      ],
+      [
+        "Manuscript",
+        "Surviving physical copy; its date is not automatically the composition date"
+      ],
+      [
+        "Pottery/tool",
+        "Material evidence; requires archaeological context"
+      ],
+      [
+        "Treaty record",
+        "External documentary/inscriptional evidence; verify reading and provenance"
+      ]
+    ],
+    "trap": "A late copy does not mean a late composition. A foreign divine-name reference is not proof that an Indian Vedic king ruled that foreign region.",
+    "worked": "A later copy preserves a hymn mentioning cattle. The copy is physical evidence of preservation; the verse is literary evidence of a concern. Neither alone establishes the original composition year or a cattle census.",
+    "tryq": "A newly found treaty includes a familiar divine name. What should you check before claiming a connection?",
+    "answer": "Check the reading, provenance, date and linguistic context. Similarity can suggest investigation; it cannot alone establish identical institutions.",
+    "revision": "Source type → context → direct observation → bounded inference.",
+    "sources": [
+      "V-NIOS",
+      "V-UNESCO",
+      "V-IRANICA",
+      "V-PYQ"
+    ]
+  },
+  {
+    "title": "The Four Vedas and Vedic Literature",
+    "subtitle": "Learn two classifications without mixing them",
+    "body": "<h3>First classification: which Vedic collection?</h3><p>There are exactly <strong>four Vedas</strong>, and each has one clear giveaway:</p><ul><li><strong>Rigveda</strong> — the oldest collection, hymns to deities. Exact numbers worth memorising: <strong>10 mandalas, 1,028 hymns.</strong></li><li><strong>Samaveda</strong> — verses arranged for <em>chanting/singing</em>; most are borrowed straight from the Rigveda.</li><li><strong>Yajurveda</strong> — sacrificial <em>formulas and ritual procedure</em> (how to actually perform a yajna). Its Shukla (White) and Krishna (Black) are two transmitted recensions — nothing to do with skin colour, just two versions of the text.</li><li><strong>Atharvaveda</strong> — charms, healing, everyday-life concerns alongside other hymns.</li></ul><h3>Second classification: what kind of Vedic text?</h3><p>This is a separate, second classification — don’t mix it with the four Vedas above:</p><ul><li><strong>Samhita</strong> — the collection of mantras/hymns itself.</li><li><strong>Brahmana</strong> — prose that explains rituals and why they’re performed.</li><li><strong>Aranyaka</strong> — “forest texts”; ritual symbolism and reflection.</li><li><strong>Upanishad</strong> — philosophical inquiry into self, reality and knowledge.</li></ul><p>Think of two separate library-desk questions: “<em>Which collection</em> is this from?” answers Rigveda/Samaveda/Yajurveda/Atharvaveda. “<em>What kind of writing</em> is this?” answers Samhita/Brahmana/Aranyaka/Upanishad. A passage can belong to one of each at the same time.</p><h3>How to identify an unfamiliar passage</h3><p>Read what the passage is <em>doing</em>, not just which words appear in it: praise → Samhita; explaining a ritual procedure → Brahmana; symbolic reflection on ritual → Aranyaka; questioning self/reality → Upanishad.</p><p><strong>One word, three meanings — the exam’s favourite trap:</strong> a <em>Brahmana</em> text explains ritual; <em>Brahmana/Brahmin</em> can also name a social category; <em>brahman</em> (no capital, philosophical) means ultimate reality. Same-looking word, three different jobs — always check what the sentence is actually about.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> “RSYA — sing, say, pray, heal”: Rigveda (hymns), Samaveda (sing), Yajurveda (sacrificial say-how), Atharvaveda (heal/charms). For genre: Collect → Explain → Reflect → Question = Samhita, Brahmana, Aranyaka, Upanishad.</p>",
+    "te": "నాలుగు వేదాలు: ఋగ్వేదం (పాత స్తుతులు), సామవేదం (పాడే మంత్రాలు), యజుర్వేదం (యజ్ఞవిధానం), అథర్వవేదం (మంత్రాలు, ఔషధాలు, రోజువారీ విషయాలు). ఇది ఒక వర్గీకరణ. రెండో వర్గీకరణ వేరు: సంహిత (మంత్రాల సంపుటి), బ్రాహ్మణం (యజ్ఞ వివరణ), ఆరణ్యకం (అడవిలో చేసే తాత్విక చింతన), ఉపనిషత్తు (ఆత్మ గురించి ప్రశ్నలు). వీటిని కలపొద్దు — ఏ వేదం అని ఒక ప్రశ్న, ఏ రకమైన గ్రంథం అని వేరే ప్రశ్న. ‘బ్రాహ్మణ’ అనే పదానికి మూడు అర్థాలు ఉంటాయి — గ్రంథం, సామాజిక వర్గం, తాత్విక భావన — వాక్యం చూసి నిర్ణయించండి.",
+    "rows": [
+      [
+        "Rigveda",
+        "Hymns; oldest Vedic collection; conventionally 10 mandalas and 1,028 hymns"
+      ],
+      [
+        "Samaveda",
+        "Verses arranged for chanting; many drawn from Rigveda"
+      ],
+      [
+        "Yajurveda",
+        "Sacrificial formulas and ritual procedure"
+      ],
+      [
+        "Atharvaveda",
+        "Charms, healing concerns and everyday-life material as well as other hymns"
+      ],
+      [
+        "Samhita / Brahmana",
+        "Collection / ritual explanation"
+      ],
+      [
+        "Aranyaka / Upanishad",
+        "Ritual symbolism and reflection / philosophical inquiry"
+      ]
+    ],
+    "trap": "Four Vedas and four genre labels are different classifications. “Brahmana” has more than one context-dependent meaning.",
+    "worked": "A passage explains how to perform a sacrifice. Choose Brahmana rather than Upanishad when the question asks its main genre: the decisive clue is ritual explanation, not the fact that both belong to Vedic literature.",
+    "tryq": "A hymn copied in 1800 CE contains older orally preserved verses. Which date alone is insufficient to date its original composition?",
+    "answer": "The copy date. First separate composition, transmission and the surviving carrier; then seek linguistic and contextual evidence.",
+    "revision": "Four collections: Rig, Sama, Yajur, Atharva. Genres: collection, explanation, reflection, inquiry—not a rigid universal timeline.",
+    "sources": [
+      "V-NIOS",
+      "V-HERITAGE",
+      "V-UPANISHAD",
+      "V-CULTURE"
+    ]
+  },
+  {
+    "title": "Geography and Regional Developments",
+    "subtitle": "Locate the textual horizon before explaining change",
+    "body": "<h3>Sapta Sindhu: the seven-river setting</h3><p><strong>Sapta</strong> = seven, <strong>Sindhu</strong> here means the Indus/river-region. The textbook seven-river list = the Indus + five Punjab rivers + Sarasvati. This is where the earliest hymns are set — the <strong>northwestern subcontinent</strong>, not all of India.</p><p>Cattle (<em>gomat</em> = owning cattle) dominate as wealth here, and cattle-raiding vocabulary carries a real sense of conflict — but farming and crafts already exist side by side with herding. <em>Yava</em> usually means barley, though early usage may be a broader word for grain.</p><h3>Rivers: ancient name and familiar identification</h3><p>Memorise the river pairs by drilling them, not by reading them once:</p><p>The full ancient-name → modern-river lookup is in the “Compare and remember” table at the end of this section — drill it there until the pairs are automatic.</p><p><strong>Exam favourite wrong pair:</strong> swapping Parushni (Ravi) with Vipash (Beas). Test each pair on its own — don’t approve a swapped pair just because both names sound like Punjab rivers.</p><p><strong>Try it:</strong> a question offers “Vitasta–Chenab” as a pair. Chenab is actually Asikni’s match, not Vitasta’s (Vitasta = Jhelum) — the pair fails even though both names are genuinely from this river list. Checking each name against the table individually, rather than accepting a pair that “feels right,” is the only reliable method here.</p><h3>From a northwestern to a broader eastern horizon</h3><p><strong>Doab</strong> = land between two rivers. In Later Vedic times the centre of activity shifts to <strong>Kuru–Panchala</strong> in the Ganga–Yamuna doab, and further still to <strong>Kosala</strong> (roughly eastern UP) and <strong>Videha</strong> (roughly north Bihar).</p><p>Why move east? Better land and water for settled cultivation, population growth, and political competition all pull communities that way. This is a real historical pattern — but it’s not a single migration route with an arrow on a map, and it doesn’t mean the east was empty before.</p><p>The PGW map in this chapter shows site distribution, not a travel route or a language boundary — read its legend before drawing any conclusion from it.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> River order west to east: Sindhu, Vitasta, Asikni, Parushni, Vipash, Shutudri — then Sarasvati closes the list. Chapter direction: Northwest → Kuru–Panchala → Kosala–Videha, moving east each time.</p>",
+    "te": "సప్త సింధు అంటే ఏడు నదుల ప్రాంతం — సింధు, పంజాబ్‌లోని ఐదు నదులు, సరస్వతి. ఇది వాయవ్య ప్రాంతం, యావత్ భారతదేశం కాదు. నదుల పేర్లు గట్టిగా బట్టీ వేయండి: పరుష్ణి=రావి, విపాశ=బియాస్ — వీటిని తారుమారు చేయడం ఎగ్జామ్‌లో సాధారణ తప్పు. తరువాతి వేదకాలంలో కురు-పాంచాల (గంగా-యమున మధ్య), తరువాత కోసల, విదేహ వైపు ప్రాధాన్యం మారుతుంది — ఇది ఒకే వలస మార్గం కాదు, క్రమంగా తూర్పు వైపు మారిన ధోరణి. గంగను సరస్వతితో మార్చకండి.",
+    "rows": [
+      [
+        "Sindhu",
+        "Indus"
+      ],
+      [
+        "Vitasta / Asikni",
+        "Jhelum / Chenab"
+      ],
+      [
+        "Parushni / Vipash",
+        "Ravi / Beas"
+      ],
+      [
+        "Shutudri",
+        "Sutlej"
+      ],
+      [
+        "Sarasvati",
+        "Part of the conventional seven-river list; identification requires qualification"
+      ],
+      [
+        "Kuru–Panchala / Kosala–Videha",
+        "Ganga–Yamuna setting / farther east, eastern UP and north Bihar"
+      ]
+    ],
+    "trap": "Ganga is not a substitute for Sarasvati in the listed Sapta Sindhu convention. The PGW distribution map is not the map of everyone’s language.",
+    "worked": "A question pairs Parushni with Beas and Vipash with Ravi. Both rivers sound familiar, but the associations are reversed. Match each ancient name individually instead of approving a pair because both names belong to Punjab.",
+    "tryq": "A source located in Videha is compared with early northwestern hymns. What context changed besides date?",
+    "answer": "The regional horizon changed. Geography, genre and date all need checking before drawing a uniform social conclusion.",
+    "revision": "Northwest → Kuru–Panchala → broader eastern horizon is an organising comparison, not a compulsory itinerary.",
+    "sources": [
+      "V-NIOS",
+      "V-CULTURE",
+      "V-ECON"
+    ]
+  },
+  {
+    "title": "Political Organisation",
+    "subtitle": "Move from units and functions to the growth of royal claims",
+    "body": "<h3>People, kinship and authority</h3><p>Family → <strong>Vis</strong> (a clan/community grouping) → <strong>Jana</strong> (a people/tribe) is the basic scale. The <strong>Rajan</strong> is the chief who protects the jana and its cattle. These are kin-based titles — not districts, not a modern bureaucracy.</p><p>Match each function to its exact title — this single table answers most political-organisation questions:</p><p>You’ll find the full Rajan–Purohita–Senani–Vrajapati–Kulapa–Gramani–Vispati–Suta lookup in the “Compare and remember” table at the end of this section — use it to drill the match.</p><p><strong>Solving method:</strong> spot the clue word in the question first (pasture → Vrajapati; army → Senani; family → Kulapa), then pick the title. Don’t work backwards from a familiar-sounding word.</p><p><strong>Try it:</strong> “Which official was responsible for grazing lands and water sources used by the community’s cattle?” The clue is “grazing/pasture,” so the answer is <strong>Vrajapati</strong> — not Gramani (that clue would be “village”) and not Vispati (that clue would be “clan/vis,” a wider kin-unit, not a pasture).</p><h3>Sabha, Samiti and Vidatha</h3><p><strong>Sabha</strong> and <strong>Samiti</strong> are assemblies that mattered to collective decisions and could even constrain the chief; <strong>Vidatha</strong> is an older, broader gathering tied to social, religious and distributive activities. Resist the urge to map these onto Lok Sabha/Rajya Sabha — they’re not a two-house legislature, and exactly how power was shared between chief and assembly varied and isn’t fully reconstructable.</p><h3>Why does territorial kingship strengthen?</h3><p>Here’s the mechanism in one line: more settled farming → more regular surplus → chiefs can make stronger, more regular claims on that surplus → repeated claims harden into real royal power, especially when reinforced by grand public rituals.</p><p>Three rituals to know by name: <strong>Rajasuya</strong> (royal consecration), <strong>Ashvamedha</strong> (horse sacrifice asserting sovereignty), <strong>Vajapeya</strong> (a prestigious sacrifice tied to status and power). All three <em>legitimise</em> power that economic change had already started building — they are not evidence of a modern state or universal consent.</p><p>Early <strong>bali</strong> = a voluntary-ish offering/contribution; later <strong>bhaga</strong> = a more regular share of produce. Both are a long way from a modern fixed-rate tax — don’t translate either as “income tax.”</p><p class=\"mnemonic\"><strong>Memory hook:</strong> “Pasture–Army–Family–Village” = Vrajapati–Senani–Kulapa–Gramani. Say the clue, say the title, in that order, every time.</p>",
+    "te": "పేరు కంఠస్థం చేసేముందు పని గుర్తుంచుకోండి: పశువులు మేసే ప్రదేశం అంటే Vrajapati; సైన్యానికి నాయకత్వం అంటే Senani; కుటుంబ పెద్ద అంటే Kulapa; గ్రామ పెద్ద అంటే Gramani. సభ, సమితి పార్లమెంటు కాదు — అవి సామూహిక నిర్ణయాలు తీసుకునే సమావేశాలు. రాజు అధికారం ఎందుకు పెరిగిందో ఈ గొలుసు గుర్తుంచుకోండి: స్థిరమైన వ్యవసాయం → మిగులు పంట → రాజు దానిపై క్రమంగా వాటా అడగడం → ఆ అధికారం యజ్ఞాలతో (రాజసూయ, అశ్వమేధం) బలపడటం. యజ్ఞం చేశాడంటే అందరూ ఓటు వేశారని అర్థం కాదు.",
+    "rows": [
+      [
+        "Rajan",
+        "Chief/protector of the jana"
+      ],
+      [
+        "Purohita",
+        "Priestly adviser and ritual specialist"
+      ],
+      [
+        "Senani",
+        "Military leadership"
+      ],
+      [
+        "Vrajapati",
+        "Authority associated with pasture grounds in Sharma’s account"
+      ],
+      [
+        "Kulapa",
+        "Head of a family"
+      ],
+      [
+        "Gramani",
+        "Head of a smaller group; functions evolve with settlement"
+      ],
+      [
+        "Bali, early context",
+        "Offering/contribution; not automatically a modern fixed land tax"
+      ],
+      [
+        "Vispati / Vishpati",
+        "Head/lord of the vis; community/clan context, not a fixed modern district"
+      ],
+      [
+        "Suta",
+        "Charioteer; later bard/herald associations require their source context"
+      ],
+      [
+        "Vidatha",
+        "Collective gathering; not a single official"
+      ],
+      [
+        "Rajasuya / Ashvamedha / Vajapeya",
+        "Consecration / horse sacrifice / prestigious status ritual"
+      ]
+    ],
+    "trap": "Assembly is not a modern elected legislature. Vrajapati is a functional title; Vajapeya is a ritual.",
+    "worked": "Read “authority over pasture grounds”. Eliminate Kulapa because the clue is not family head; Purohita because it is not ritual advice; Vajapeya because it is a rite. Vrajapati matches the actual function. This explains the choice without fabricating an official SI key.",
+    "tryq": "A new source mentions cattle gifts and a royal consecration. Does the cattle clue cancel stronger royal claims?",
+    "answer": "No. Continuing cattle wealth and stronger royal legitimation can coexist. Establish date and context before assigning the full political setting.",
+    "revision": "Unit ≠ office ≠ assembly ≠ ritual. Check the category, then the function.",
+    "sources": [
+      "V-NIOS",
+      "V-OFFICE",
+      "V-IGNOU",
+      "V-SUTA",
+      "V-CULTURE"
+    ]
+  },
+  {
+    "title": "Economy and Occupations",
+    "subtitle": "Explain the mechanism behind the early–later contrast",
+    "body": "<h3>Pastoral wealth within a mixed economy</h3><p>Cattle dominate Early Vedic wealth, gift-giving and conflict — <em>gomat</em> means owning cattle, and cattle-raiding vocabulary carries a real sense of conflict. But crop cultivation and crafts (carpentry, weaving, metalwork, tanning, chariot-making) already exist side by side with herding. <strong>“Main occupation” never means “only occupation.”</strong></p><p>Exchange happens mostly through <strong>barter</strong>, gifts and ritual fees — there is no universal coin currency yet. A gold ornament is valuable; it is not a minted coin everyone uses.</p><h3>Agriculture, surplus and specialists</h3><p>Here’s the logic, step by step: a village that grows only enough food for itself cannot support a full-time craftsman or priest. Once farming becomes settled enough to regularly produce <strong>more food than the farmers themselves need</strong> — a <strong>surplus</strong> — that extra food can feed people who aren’t growing food at all: smiths, priests, chiefs.</p><p><strong>Important correction:</strong> “not farming” does not mean “not producing.” A smith who eats on someone else’s surplus grain is still producing tools — he’s just not the one growing wheat. This same surplus mechanism is the real engine behind stronger kingship (Section 5): more surplus → easier to claim a regular share → more durable royal authority.</p><p><strong>Make it concrete:</strong> picture 50 farming families, each needing 10 units of grain a year to live — that’s 500 units just for survival. If together they grow 600 units, there are 100 units of surplus. That alone can feed roughly 10 people who grow no food themselves: a few smiths, a priest, a chief’s household. No surplus, no smith; more surplus, more specialists the community can support — that’s the whole mechanism in one number.</p><h3>Metals: do not translate carelessly</h3><p>Iron shows up in Later Vedic contexts — the word <em>shyama/krishna ayas</em> (“dark metal”) is linked to iron, but plain early <em>ayas</em> should not be read as iron automatically. Iron helped agriculture and land-clearing in places, but “iron alone instantly created kingdoms” is an oversimplified cause — labour, seed knowledge, water management and local conditions all mattered too, and the spread of iron varied by region and date.</p><h3>Changing emphasis, not replacement</h3><p>Later sources show a wider crop range (including rice) and heavier emphasis on agriculture and grain-dues. That doesn’t erase cattle — herding and cattle wealth continue right alongside the growing farm economy.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> No farm surplus → no full-time smith, no full-time priest, no strong king. Surplus is the hinge connecting economy to everything else in this chapter.</p>",
+    "te": "ఒక కుటుంబానికి సరిపడా పంట మాత్రమే పండిస్తే, పొలంలో పనిచేయని కమ్మరికి ఆహారం ఇవ్వలేరు. పంట మిగులు (surplus) వచ్చినప్పుడే వృత్తిదారులకు, పూజారులకు, రాజుకు ఆహారం అందుతుంది. వాళ్లు పంట పండించకపోయినా వస్తువులు తయారుచేస్తారు కాబట్టి వాళ్లను ‘ఉత్పత్తి చేయనివాళ్లు’ అనకూడదు. ఇనుము ఉపయోగపడింది, కానీ శ్రమ, నీరు, పంటల జ్ఞానం కూడా అవసరమే — ఇనుము ఒక్కటే రాజ్యాలను సృష్టించలేదు. తరువాతి కాలంలో వ్యవసాయం పెరిగినా పశువుల విలువ తగ్గలేదు.",
+    "rows": [
+      [
+        "Pastoralism",
+        "Herding-centred livelihood; cultivation/crafts can coexist"
+      ],
+      [
+        "Yava",
+        "Commonly barley; early cereal usage needs context"
+      ],
+      [
+        "Surplus",
+        "Produce beyond immediate consumption; can support specialists and claims"
+      ],
+      [
+        "Ayas / dark ayas",
+        "Early unqualified metal term is not automatically iron / later dark-metal context associated with iron"
+      ],
+      [
+        "Exchange",
+        "Barter, gifts and valuables do not establish universal coin currency"
+      ]
+    ],
+    "trap": "“Main occupation” does not mean “only occupation”. Iron is a contributing factor, not a complete historical cause.",
+    "worked": "A hypothetical source lists grain dues, cattle gifts and a craft worker. Grain dues support an agrarian interpretation; cattle show continuity; the craft worker can be supported by food exchange. None of the three facts cancels the others.",
+    "tryq": "A settlement has an iron object but no secure layer or date. Can it be assigned a Vedic king immediately?",
+    "answer": "No. First date and contextualise the object. A metal type does not establish a named ruler, language or full political constitution.",
+    "revision": "Herding + crops + crafts coexist; later agriculture strengthens. Surplus helps explain specialists and political claims.",
+    "sources": [
+      "V-NIOS",
+      "V-ECON",
+      "V-OFFICE"
+    ]
+  },
+  {
+    "title": "Society, Family and Varna",
+    "subtitle": "Distinguish a social ideal from the lives of all people",
+    "body": "<h3>Family and kinship</h3><p>Vedic family life is <strong>patriarchal</strong> — male-led authority and descent. But this isn’t the whole story: some women composed hymns and took part in religious life in the Early Vedic period. <strong>Hold both facts at once</strong> — a structure can be patriarchal and still contain real exceptions; neither fact cancels the other.</p><p>The <strong>fourfold varna</strong> — <strong>Brahmana</strong> (priests/learning), <strong>Kshatriya</strong> (rulers/warriors), <strong>Vaishya</strong> (cultivators/traders), <strong>Shudra</strong> (service/labour) — first appears as a scheme in the <strong>Purusha Sukta, Rigveda Mandala 10</strong>, one of the later layers of the Rigveda. It is a broad textual classification, not a stand-in for the thousands of local <em>jatis</em> that developed historically.</p><p>Later Vedic texts tighten hereditary rules and ritual entitlements. <strong>Gotra</strong> marks a lineage — rules against marrying within the same gotra are about kinship classification, not proof every household obeyed them. General rule to carry forward: <strong>a prescriptive text tells you what its author wanted; it doesn’t by itself prove everyone complied.</strong></p><h3>Read one historical passage</h3><p><strong>Rigveda 9.112.3</strong> describes one family where the speaker is “a poet,” his father “a physician,” his mother “a grinder.” What this genuinely shows: different occupations existed within a single family, pushing back against the idea that occupation was always rigidly hereditary from birth. What it does <em>not</em> show: that every family was free of hierarchy, or that society was equal — one verse is evidence of variety, not a census.</p><h3>Why “flexible” does not mean “equal”</h3><p>Occupational variety in one family example challenges a claim of <em>complete</em> rigidity everywhere — it does not erase differences in status, wealth or power elsewhere. The four varnas are conventionally tied to priestly learning (Brahmana), ruling (Kshatriya), cultivation/trade (Vaishya) and service (Shudra) in the developing normative scheme — these are textual classifications, not a neutral census of every person’s actual job.</p><h3>Women: retain both participation and inequality</h3><p>Named learned women such as <strong>Gargi</strong> and <strong>Maitreyi</strong> appear in philosophical traditions even after restrictions had generally grown stronger in Later Vedic sources — their presence must not be erased. But one exceptional, famous woman cannot tell you how common that opportunity was for other women. Ask about period, region, source genre and what exactly the example establishes — not more, not less.</p><h3>Read a source, then limit the inference</h3><p>Go back to Rigveda 9.112.3: a poet, a physician father and a mother engaged in grinding show occupational variety within one family. The defensible conclusion stops there. “All early families were occupationally unrestricted and equal” is a bigger claim than this one passage can carry — don’t let a good example tempt you into a sweeping statement an exam will mark wrong.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> “Flexible ≠ Equal.” Occupational variety in one example doesn’t cancel patriarchy or status differences — keep the two ideas separate when an option tries to merge them.</p>",
+    "te": "ఒక మహిళ పండితురాలు (గార్గి, మైత్రేయి వంటివారు) అని తెలిస్తే, ఆమెకు అవకాశం ఉందని అర్థం — అందరు మహిళలకూ అదే అవకాశం ఉందని కాదు. పురుషాధిక్యత (patriarchy) ఉన్నా కొందరు మహిళలు చదువుకున్నారు — రెండు నిజాలూ కలిసే ఉంటాయి. వర్ణాలు (బ్రాహ్మణ, క్షత్రియ, వైశ్య, శూద్ర) నాలుగు వర్గాలు మాత్రమే — తరువాత వచ్చిన అనేక జాతులు వీటికి సమానం కాదు. ఒక గ్రంథంలో నియమం రాసి ఉందంటే రచయిత కోరుకున్నది తెలుస్తుంది; నిజంగా అందరూ పాటించారో లేదో వేరే ఆధారం కావాలి. ఒక కుటుంబంలో వేర్వేరు వృత్తులు ఉన్నాయని ఒక పద్యం చూపిస్తే, అది వైవిధ్యానికి ఆధారం — అందరూ సమానులని కాదు.",
+    "rows": [
+      [
+        "Patriarchy",
+        "Structure of authority; not proof no woman ever learned"
+      ],
+      [
+        "Varna / jati",
+        "Broad textual category / historically varied local social group"
+      ],
+      [
+        "Prescription / description",
+        "What should happen / what evidence says happened"
+      ],
+      [
+        "Change / exception",
+        "Growing restrictions can coexist with learned women"
+      ],
+      [
+        "Brahmana / Kshatriya / Vaishya / Shudra",
+        "Fourfold normative scheme, not every later jati or an occupational census"
+      ],
+      [
+        "Gotra",
+        "Lineage classification; not a chanting collection or royal rite"
+      ]
+    ],
+    "trap": "One example can disprove a universal exclusion, but cannot prove universal equality. Prescribed roles are not automatically observed behaviour.",
+    "worked": "A text says a category should perform an occupation. You can conclude that the text prescribes it. You cannot yet conclude that every member followed it. For that extra claim, seek descriptive or material evidence of practice.",
+    "tryq": "A household contains people doing three different tasks. Does it prove that every household in the region was the same?",
+    "answer": "No. It supports variety in that example. Generalising to an entire population requires wider evidence.",
+    "revision": "Varna ≠ every jati; prescription ≠ census; learned women ≠ universal equality.",
+    "sources": [
+      "V-NIOS",
+      "V-OFFICE",
+      "V-ECON",
+      "V-PURUSHA",
+      "V-PASSAGE",
+      "V-UPANISHAD"
+    ]
+  },
+  {
+    "title": "Religion, Deities and Philosophy",
+    "subtitle": "Separate a deity, a ritual and a philosophical question",
+    "body": "<h3>Hymns and offerings</h3><p>The full deity-association lookup is in the “Compare and remember” table at the end of this section.</p><p>These associations are the fastest way to solve an identification question — but a deity can appear in more than one context, so treat the table as your first guess, not an absolute rule.</p><h3>Why ritual and power become connected</h3><p>As kingship grows stronger (Section 5), rituals grow more elaborate and priesthood becomes a specialised, important profession. <strong>Rajasuya</strong> (consecration), <strong>Ashvamedha</strong> (horse sacrifice), <strong>Vajapeya</strong> (status sacrifice) are the three big royal rites — a grand public sacrifice let a king display wealth, give gifts and claim legitimacy, with priests as essential specialists. That’s a real political function — not proof that belief was “just” political theatre.</p><h3>What does philosophical inquiry ask?</h3><p>The Upanishads ask a different kind of question altogether: not “how do I perform this ritual correctly?” but “what is the self (<strong>atman</strong>), and what is ultimate reality (<strong>brahman</strong>)?” They also develop ideas of <strong>karma</strong> (action and consequence), <strong>rebirth</strong>, and <strong>liberation</strong>.</p><p><strong>Important:</strong> philosophy didn’t replace ritual — the two run side by side. A Brahmana text explains ritual procedure; an Aranyaka reflects on ritual symbolism; an Upanishad questions the self and reality. Same broad tradition, three different depths of inquiry, developing together rather than one wiping out the other.</p><p><strong>Try it</strong> (two invented example lines, not quotations from an actual text — use them only to practise telling genres apart): a passage reading like “the priest pours the offering while reciting this formula” is doing a Brahmana’s job — explaining ritual procedure. A passage reading like “a student asks the teacher what remains once name and form are set aside” is doing Upanishadic inquiry — questioning what lies beneath appearances. Same broad Vedic tradition; completely different job.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> “IAVSU” — Indra (war), Agni (fire), Varuna (order), Soma (drink/deity), Ushas (dawn). For genre depth: Brahmana explains → Aranyaka reflects → Upanishad questions.</p>",
+    "te": "దేవత పేరు, యజ్ఞం పేరు, తాత్విక భావన మూడూ వేర్వేరు. ఇంద్రుడు యుద్ధం-వర్షం; అగ్ని అగ్నిదేవుడు, ఆహుతులు చేరవేస్తాడు; వరుణుడు ఋతం (విశ్వ క్రమం)తో సంబంధం. రాజసూయ, అశ్వమేధం రాజ్యాభిషేక యజ్ఞాలు — వీటితో రాజు అధికారాన్ని చట్టబద్ధం చేసుకున్నాడు, కానీ అది అందరూ ఓటు వేశారని కాదు. ఉపనిషత్తులు కొత్త ప్రశ్న అడుగుతాయి: ఆత్మ అంటే ఏమిటి, బ్రహ్మం అంటే ఏమిటి అని. తాత్విక ఆలోచన వచ్చిందని యజ్ఞాలు ఆగిపోలేదు — రెండూ కలిసి కొనసాగాయి.",
+    "rows": [
+      [
+        "Indra / Agni",
+        "Martial-rain association / fire and mediation"
+      ],
+      [
+        "Varuna",
+        "Rita (cosmic/moral order)"
+      ],
+      [
+        "Rajasuya / Ashvamedha",
+        "Consecration / horse-sacrifice context"
+      ],
+      [
+        "Brahmana / Upanishad",
+        "Ritual exposition / philosophical enquiry"
+      ],
+      [
+        "Soma / Ushas",
+        "Deity and ritual drink / dawn (goddess of dawn)"
+      ],
+      [
+        "Atman / brahman",
+        "Self / ultimate reality in philosophical context"
+      ],
+      [
+        "Continuity",
+        "Philosophical inquiry did not instantly abolish ritual"
+      ]
+    ],
+    "trap": "Brahman (idea), Brahmana (text) and Brahmana (social category) need different interpretations. Philosophy and ritual can coexist.",
+    "worked": "A passage asks about the self and reality rather than how to prepare an offering. Upanishadic inquiry is the best fit. “All sacrifice disappeared” is a separate claim and is not implied by the passage.",
+    "tryq": "A text contains both a ritual discussion and philosophical reflection. Must one part be historically impossible?",
+    "answer": "No. The traditions and genres overlap. Identify the purpose of each passage rather than inventing an absolute replacement.",
+    "revision": "Deity ≠ rite ≠ idea. Hymns, elaborate rites and philosophical inquiry overlap.",
+    "sources": [
+      "V-NIOS",
+      "V-HERITAGE",
+      "V-UPANISHAD",
+      "V-CULTURE"
+    ]
+  },
+  {
+    "title": "Archaeological Connections",
+    "subtitle": "Learn what a pot, a layer and a tool can establish",
+    "body": "<h3>What is Painted Grey Ware?</h3><p><strong>Painted Grey Ware (PGW)</strong> is a pottery type — fine grey fabric with painted, often geometric, dark decoration. It’s found at many northern sites relevant to the Later Vedic regional setting, which is why it’s taught alongside this chapter — but “Ware” is a pottery classification, not the name of a text or an ethnic group. Look at the supplied photograph: grey surface, painted pattern — that’s the whole definition.</p><h3>Context comes before identification</h3><p><strong>Stratigraphy</strong> is the study of archaeological layers. An object found in an undisturbed layer can be reliably linked to that layer’s date and context; a disturbed deposit can’t be trusted the same way. Before you let a potsherd “prove” anything, ask: where exactly was it found, and was that layer secure?</p><h3>Correlation is not identity</h3><p>Here is the one rule that stops nearly every archaeology trap question: <strong>a pot can tell you about date, craft and trade contact. A pot cannot tell you what language its owner spoke, which god they worshipped, or which kingdom they belonged to.</strong> Those require separate, independent evidence — language from texts, religion from texts/ritual remains, political identity from inscriptions or texts. Don’t stack three unproven claims on one securely dated object.</p><p><strong>Try it:</strong> an excavation report states “grey ware with black painted lines, found in a layer radiocarbon-dated to c.900 BCE, in the Ganga–Yamuna doab.” You can safely conclude: this is PGW, from a securely dated Later Vedic-period layer, in the expected region. You cannot conclude: that its users spoke Vedic Sanskrit, followed Vedic rituals, or belonged to a named Later Vedic kingdom — none of that is written on a pot.</p><h3>From observation to inference</h3><p>Work it as a ladder: observe the object and its secure context → compare its form with other dated finds → only then consider separate hypotheses about language, religion or politics, each needing its own independent evidence. The same logic applies to maps: the supplied PGW distribution map shows where sites exist, not a migration route and not a single population’s linguistic boundary — read its legend before drawing conclusions from the dots.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> “Pot proves place and date. Pot does not prove language, religion or kingdom.” Say this line whenever a question tries to leap from a potsherd to a people.</p>",
+    "te": "కుండ చూసి దాని రంగు, తయారీ కాలం, దొరికిన పొర గురించి చెప్పవచ్చు. కానీ దాన్ని వాడిన వ్యక్తి ఏ భాష మాట్లాడాడో, ఏ దేవుడిని పూజించాడో కుండ మీద రాసి ఉండదు — వాటికి వేరే ఆధారం కావాలి. పొర చెదిరిపోయి ఉంటే (disturbed layer) తేదీ నమ్మదగినది కాదు. పటంలో చుక్కలు కనిపిస్తే అది ఒకే జాతి ప్రయాణించిన దారి అని అనుకోకండి — ముందు లెజెండ్ చూడండి.",
+    "rows": [
+      [
+        "PGW",
+        "Material/pottery classification; not automatically a language or people"
+      ],
+      [
+        "Secure layer",
+        "Supports contextual association; disturbance must be checked"
+      ],
+      [
+        "Iron object",
+        "Metal/technology evidence; not a named ruler"
+      ],
+      [
+        "Text–pottery correlation",
+        "A qualified comparison, not one-to-one cultural identity"
+      ]
+    ],
+    "trap": "An undated sherd cannot establish a household’s date, language, religion and political structure all at once.",
+    "worked": "A learner dates a sherd correctly and then assigns its owner’s language from that date alone. Dating repairs one problem but leaves the linguistic inference unsupported. Seek independent linguistic evidence before accepting it.",
+    "tryq": "Two differently labelled pottery symbols occur near each other on a modern map. Does proximity prove identical contemporary communities?",
+    "answer": "No. Check the legend, each category’s date and the context. Nearby points can represent different periods or kinds of evidence.",
+    "revision": "Object → context/date → comparison → qualified inference. Do not skip the independent evidence needed for language.",
+    "sources": [
+      "V-NIOS",
+      "V-ECON",
+      "V-IRANICA"
+    ]
+  },
+  {
+    "title": "Early vs Later Vedic Master Comparison",
+    "subtitle": "Reconstruct a pattern without turning tendencies into absolutes",
+    "body": "<h3>Read each row as a change plus a qualification</h3><p>Every comparison has three parts: <strong>early emphasis → later development → what the change does NOT prove.</strong> Skip the third part and you’ll walk straight into a false-binary trap (“cattle prominent” does not mean “no more cattle later”).</p><p>The six-row table at the end of this section (“Compare and remember”) lays out all six axes side by side — use it as your revision board; the chains below explain the mechanism behind two of those rows.</p><p><strong>One more habit worth building:</strong> a short source can omit an activity without denying it existed. A record that mentions herding but says nothing about crops does not prove crops were absent — silence is not evidence of absence.</p><h3>Explain a transition rather than merely naming it</h3><p><strong>Economy → Polity chain:</strong> settled farming → regular surplus → surplus supports specialists and regular produce claims → repeated claims harden into stronger royal authority.</p><p><strong>Religion chain:</strong> elaborate royal rituals need specialist priests and heavy patronage → that same tradition later asks whether ritual performance alone is enough → philosophical inquiry (Upanishads) grows alongside ritual, not instead of it. Explaining the mechanism like this lets you solve a brand-new source question even if it never uses this chapter’s exact examples.</p><h3>How to use the board below</h3><p>Cover the “Later Vedic” column, say it out loud, then cover the “does NOT mean” column and say that too. If your own answer ever uses “all”, “only” or “instantly” without a specific reason, stop and check the evidence before committing.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> Three-part read: early → later → what it does NOT prove. Never stop after the second part.</p>",
+    "te": "ప్రతి పోలికలో మూడు భాగాలు ఉంటాయి: తొలి కాలంలో ఏమి ముఖ్యం, తరువాతి కాలంలో ఏమి మారింది, ఈ మార్పు వల్ల ఏమి తప్పుగా అనుకోకూడదు. ‘పశువులు ముఖ్యం’ అంటే తరువాత పశువులు పోయాయని కాదు — ప్రాధాన్యత మారింది అంతే. రెండు ముఖ్యమైన గొలుసులు గుర్తుపెట్టుకోండి: వ్యవసాయం→మిగులు→రాజు అధికారం బలపడటం; మరియు యజ్ఞాలు పెద్దవి కావడం→పూజారుల ప్రాముఖ్యత→తాత్విక ప్రశ్నలు (ఉపనిషత్తులు) కలిసి పెరగడం.",
+    "rows": [
+      [
+        "Geography",
+        "Northwest / Sapta Sindhu emphasis",
+        "Kuru–Panchala, broader Ganga plains and eastward horizon",
+        "No compulsory single route or all-India uniformity"
+      ],
+      [
+        "Textual emphasis",
+        "Rigvedic hymns; layered composition",
+        "Other collections, Brahmanas and developing reflective/philosophical texts",
+        "Genres and composition periods overlap"
+      ],
+      [
+        "Polity",
+        "Kin-based jana and chief; assemblies matter",
+        "Stronger territorial and hereditary royal claims",
+        "Not a fully uniform bureaucracy"
+      ],
+      [
+        "Economy",
+        "Cattle especially prominent; crops and crafts present",
+        "Cultivation and produce claims strengthen",
+        "Cattle and crafts continue"
+      ],
+      [
+        "Social organisation",
+        "Kinship and patriarchal family; inequalities already exist",
+        "Stronger normative hereditary/varna distinctions",
+        "Varna is not every jati; prescription is not census"
+      ],
+      [
+        "Women",
+        "Evidence of participation alongside patriarchal structures",
+        "Restrictions strengthen in some sources; learned women remain",
+        "Neither universal equality nor total universal silence"
+      ],
+      [
+        "Religion",
+        "Hymns, deities and offerings",
+        "Elaborate sacrifices and philosophical inquiry develop",
+        "Neither ritual nor older deity traditions vanish"
+      ],
+      [
+        "Archaeology",
+        "Do not assign identity from an isolated object",
+        "PGW/iron/settlement evidence offers regional comparisons",
+        "Pottery is not a direct language label"
+      ]
+    ],
+    "trap": "Do not turn a tendency into an exclusive marker. Rejecting every absolute word is also an invalid shortcut.",
+    "worked": "Suppose dated later texts mention grain claims and consecration, but also cattle gifts. Independent dating and the whole cluster support stronger later authority; cattle continuity does not undo that context.",
+    "tryq": "Can “more hereditary kingship” and “some assembly activity” occur together?",
+    "answer": "Yes. A tendency towards stronger kingship does not logically prove that every assembly disappeared immediately.",
+    "revision": "Recall six axes: place, texts, production, power, society, religion—then state one limit for each.",
+    "sources": [
+      "V-NIOS",
+      "V-OFFICE",
+      "V-ECON",
+      "V-UPANISHAD"
+    ]
+  },
+  {
+    "title": "Important Exam Traps",
+    "subtitle": "Practise elimination by matching the exact claim",
+    "body": "<h3>Use category before memory</h3><p>Is the question asking about a text collection, a genre, an office, an assembly, a ritual, a deity, a place or an object? A perfectly real Sanskrit word answers the wrong category every time it’s used out of place — Vajapeya (a ritual) can never correctly answer a question about an office, no matter how much it sounds like Vrajapati.</p><h3>Read the entire statement</h3><p>In multi-statement questions, grade statement I and statement II <em>separately</em> before you look at the answer combinations. A true first half does not rescue a false second half: “Agriculture strengthened later, therefore cattle disappeared” has a true first clause and a false conclusion stitched onto it — reject the whole statement.</p><p>The same discipline applies to incorrect-pair questions: Parushni–Ravi and Vipash–Beas are both correct; swap them and both names still “sound like” Punjab rivers — that familiarity is exactly the trap. Test every pair on its own, never as a group.</p><h3>Observed PYQ demands and broader practice</h3><p>Actual prior-exam evidence here is a small, specific sample: a Group 2 Screening question on the external divine-name association, and an SI Prelims question on a pastoral-office term. That’s enough to tell you these distinctions genuinely get tested — it’s not enough to promise you exact annual weightage. Treat this chapter’s sixty practice questions as fresh, original practice built around the same distinctions, not as recycled real exam papers.</p><h3>Repair a misconception with a new case</h3><p>All five traps are listed again, with their correct distinctions, in the “Compare and remember” table at the end of this section — use it as a pre-exam checklist.</p><p>If you got a question wrong, don’t just memorise the right letter — apply the same distinction to a changed example (a new river pair, a new office, a new source type) until you can explain it without this table in front of you.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> “Category first, letter second.” Before you even look at the four options, decide what kind of thing the question is asking about — then eliminate.</p>",
+    "te": "మొదట ప్రశ్న ఏ కేటగిరీ గురించి అడుగుతుందో చూడండి — గ్రంథం, అధికారి, సభ, యజ్ఞం, దేవత? తెలిసిన సంస్కృత పదం తప్పు కేటగిరీలో వాడితే తప్పే. రెండు వాక్యాలుంటే వాటిని విడిగా పరీక్షించండి — మొదటిది నిజమైనా రెండోది దాని నుంచి రాదు. పరుష్ణి-రావి, విపాశ-బియాస్ జంటలను విడిగా సరిచూడండి — రెండు పేర్లు పంజాబ్‌వి అని తారుమారు చేయవద్దు. తప్పైతే సరైన అక్షరం బట్టీ వేయకుండా, అదే తప్పును కొత్త ఉదాహరణలో గుర్తించగలగాలి.",
+    "rows": [
+      [
+        "Copy / composition",
+        "Carrier date does not automatically date a hymn"
+      ],
+      [
+        "Vrajapati / Vajapeya",
+        "Pastoral office / ritual"
+      ],
+      [
+        "Sabha–Samiti / modern houses",
+        "Ancient gatherings / distinct modern institutions"
+      ],
+      [
+        "Brahman / Brahmana",
+        "Philosophical idea / context-dependent text or social category"
+      ],
+      [
+        "PGW / language",
+        "Material category / separate claim requiring evidence"
+      ],
+      [
+        "Absolute words",
+        "Check evidence; do not reject mechanically"
+      ]
+    ],
+    "trap": "Do not confuse an original practice item with a historical PYQ. A good elimination method explains the error, not just the letter.",
+    "worked": "Statement I: a PGW sherd is a material object. Statement II: it necessarily identifies the user’s language. Accept I; reject II because the evidence-to-language step is missing. A secure date would not repair that missing step.",
+    "tryq": "“All options containing the word only are wrong.” Is this a safe elimination rule?",
+    "answer": "No. A precisely worded fact or definition can be exclusive. Match the claim against evidence rather than counting trigger words.",
+    "revision": "Category → exact association → statement-by-statement check → evidence limit.",
+    "sources": [
+      "V-PYQ",
+      "V-NIOS",
+      "V-OFFICE",
+      "V-HERITAGE"
+    ]
+  },
+  {
+    "title": "Revision and Exam Practice",
+    "subtitle": "Retrieve first, then attempt unfamiliar questions",
+    "body": "<h3>Your 30-second board</h3><p><strong>Time:</strong> Early c.1500–1000, Later c.1000–600 BCE. <strong>Place:</strong> Northwest → Kuru–Panchala/east. <strong>Economy:</strong> cattle-prominent → agriculture strengthens, cattle continue. <strong>Power:</strong> kin-based chief+assembly → stronger hereditary kingship. <strong>Society:</strong> patriarchy and inequality already present → stronger varna rules, with real exceptions. <strong>Religion:</strong> hymns → elaborate ritual + philosophical inquiry, side by side.</p><h3>Close the explanation and reconstruct</h3><ol><li>Name all four Vedas and one distinguishing clue-word for each.</li><li>Why can a manuscript be centuries younger than the hymn it preserves?</li><li>Match Purohita, Senani, Vrajapati, Kulapa and Suta to their functions.</li><li>Explain the surplus chain from farming to stronger kingship, in your own words.</li><li>State one thing a PGW sherd can prove, and one thing it cannot prove alone.</li><li>Give one early→later change and one thing that stayed the same, without using the word “all.”</li></ol><p>If you stumble on any of these, go back to that exact section rather than re-reading the whole chapter — targeted repair beats re-reading everything.</p><h3>Worked versus independent practice</h3><p>Twelve guided MCQs sit next to the relevant teaching — attempt them as you reach each section. The remaining forty-eight below are independent practice, drawn from the same 60-question bank. Try each one yourself before revealing the explanation; every option is explained, right or wrong, so a mistake teaches you as much as a correct answer.</p><p class=\"mnemonic\"><strong>Memory hook:</strong> Explain it in your own words first — out loud or on paper. If you can only recognise the right option but can’t explain why the other three are wrong, you’re not done with that topic yet.</p>",
+    "te": "ముందుగా పుస్తకం మూసి మీ మాటల్లో చెప్పండి — జవాబు గుర్తొచ్చిందా అన్నదానితో ఆగొద్దు, మిగిలిన మూడు ఎంపికలు ఎందుకు తప్పో కూడా చెప్పగలగాలి. తప్పైతే ఆ ప్రశ్న అక్షరాన్ని బట్టీ వేయకుండా, అదే భావనను కొత్త ఉదాహరణకు అన్వయించి చూడండి. అలా చేస్తేనే నిజంగా నేర్చుకున్నట్టు.",
+    "rows": [
+      [
+        "Immediate retrieval",
+        "Reconstruct collections, functions and contrasts"
+      ],
+      [
+        "Delayed retrieval",
+        "Return after a gap; use a changed example"
+      ],
+      [
+        "Worked bank reuse",
+        "12 worked + 48 independent = 60 distinct items"
+      ],
+      [
+        "Evidence limit",
+        "No measured novice learning, retention or exam-frequency claim"
+      ]
+    ],
+    "trap": "A correctly remembered letter is not a transferable historical explanation.",
+    "worked": "A hypothetical source combines a later dated ritual prescription and a differently located household account. Before comparing society, control for date, region and genre. Prescription and description do not have the same evidential reach.",
+    "tryq": "A source asks about pasture authority; a new one asks about military leadership. Which distinction must change your answer?",
+    "answer": "Match function to title: Vrajapati for the taught pasture clue; Senani for military leadership. The shared political setting does not make the titles interchangeable.",
+    "revision": "Explain the correct association, reject each distractor and apply the distinction to a new case.",
+    "sources": [
+      "V-PYQ",
+      "V-NIOS",
+      "V-OFFICE"
+    ]
+  }
+]

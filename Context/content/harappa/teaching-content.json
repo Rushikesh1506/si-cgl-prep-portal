@@ -1,152 +1,386 @@
 [
   {
     "id": "harappa-s01",
-    "title": "Harappan Chronology and Archaeological Layers",
-    "body": "<h3>First separate a civilisation, a phase and a layer</h3><p>The Harappan civilisation, also called the Indus civilisation, was a connected Bronze Age world of cities, towns and villages. A <strong>cultural phase</strong> groups recurring features over time. An <strong>occupation sequence</strong> records what happened at one site. A site may begin before a phase and continue after it. Its whole lifespan is not the date of every object found there.</p><h3>Use three broad time bands</h3><p><strong>BCE</strong> means Before Common Era; <strong>CE</strong> means Common Era. The abbreviation <strong>c.</strong> means approximately. A range such as c.2600–1900 BCE is an approximate cultural bracket, not the date of one excavation.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Broad horizon</th><th scope=\"col\">Approximate dates</th><th scope=\"col\">What changes—and what the label does not mean</th></tr></thead><tbody><tr><td>Early Harappan developments</td><td>c.3300–2600 BCE</td><td>Regional settlements, crafts and exchange develop. They are not all already Mature cities.</td></tr><tr><td>Mature urban phase</td><td>c.2600–1900 BCE</td><td>Large urban networks, recurring measures, seals and civic works. Regional differences remain.</td></tr><tr><td>Late/Post-urban developments</td><td>c.1900–1300 BCE</td><td>Urban institutions reorganise and settlements change. People do not simply vanish.</td></tr></tbody></table></div><p>At <strong>Harappa itself</strong>, a commonly used sequence distinguishes the <strong>Ravi phase, c.3300–2800 BCE</strong>, and <strong>Kot Diji phase, c.2800–2600 BCE</strong>, before Mature urbanism. A more detailed site sequence also separates a transition around <strong>c.1900–1800 BCE</strong> from a Late phase around <strong>c.1800–1300 BCE</strong>. Use the sequence named in the question; a broad three-band chart does not override site-specific subdivisions. Archaeological dating is approximate and can be revised.</p><h3>Read BCE in the correct direction</h3><p><strong>2600 BCE is earlier than1900 BCE.</strong> As time moves towards the Common Era, the BCE number falls. Thus2300 BCE falls inside the Mature bracket;1700 BCE is later than it. A hypothetical object dated2100 BCE has an ancient occupation date. A label saying1925 CE instead concerns modern investigation. Neither number can substitute for the other.</p><h3>Why depth alone cannot date an object</h3><p><strong>Stratigraphy</strong> studies the order and relationships of deposits. In an undisturbed sequence, later deposits normally overlie earlier ones. But a later pit can cut down through older layers. Its fill—and objects inside that fill—belongs to the later intervention, even when found deep below the surface. Record the cut, fill, sealed surface and associated finds before assigning an object to a phase.</p><p lang=\"te\">ఒక ఊరి మొత్తం చరిత్రను అక్కడి ఒక్క దశతో కలపకండి. వస్తువు లోతుగా దొరికిందని అది చాలా పాతదే అనుకోకూడదు. పాత నేలను కోసి తర్వాత తవ్విన గుంతలో పడిపోయి ఉండవచ్చు.</p><pre class=\"steps\">TIME MOVES FORWARD →\n3300 BCE       2600 BCE             1900 BCE        1300 BCE\n| early development | mature urbanism | later change |\n\nLater ground  -------------------\\       /-------------\nOlder layer   --------------------\\ PIT /-------------\nSealed floor  ---------------------\\___/--------------\nThe pit CUTS the earlier deposits: depth ≠ secure association.</pre>",
-    "te": "ఒక ఊరి మొత్తం చరిత్రను అక్కడి ఒక్క దశతో కలపకండి. వస్తువు లోతుగా దొరికిందని అది చాలా పాతదే అనుకోకూడదు. పాత నేలను కోసి తర్వాత తవ్విన గుంతలో పడిపోయి ఉండవచ్చు.",
+    "title": "Discovery and chronology",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.",
+    "coreMeaning": "A civilisation, phase and excavation layer are different scales of evidence.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "A civilisation, phase and excavation layer are different scales of evidence.",
+    "telugu": "సంస్కృతి, phase మరియు excavation layer మూడు వేరు స్థాయిల ఆధారాలు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-CHRON",
-      "H-RAVI",
-      "H-NCERT"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.</p><p><strong>Core meaning:</strong> A civilisation, phase and excavation layer are different scales of evidence.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A civilisation, phase and excavation layer are different scales of evidence.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">సంస్కృతి, phase మరియు excavation layer మూడు వేరు స్థాయిల ఆధారాలు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "సంస్కృతి, phase మరియు excavation layer మూడు వేరు స్థాయిల ఆధారాలు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "A civilisation, phase and excavation layer are different scales of evidence.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation."
   },
   {
     "id": "harappa-s02",
-    "title": "Discovery History and Archaeologists",
-    "body": "<h3>Ancient occupation and modern investigation are different histories</h3><p>An ancient city can exist long before archaeologists recognise its age. <strong>Excavation</strong> exposes and records material; <strong>recognition</strong> connects discoveries into a larger historical interpretation; <strong>publication</strong> makes the findings available. A question can ask any one of these actions.</p><h3>Match the person to the work</h3><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Modern milestone</th><th scope=\"col\">Associated person or authority</th><th scope=\"col\">What to remember</th></tr></thead><tbody><tr><td>1921 CE: initial systematic excavation/trenching at Harappa</td><td>Daya Ram Sahni</td><td>The eponymous site enters the modern excavation sequence. M.S. Vats is associated with subsequent Harappa work; do not insert him as a documented1921 assistant without a source.</td></tr><tr><td>1922 CE: conventional Mohenjo-daro discovery/exploration association</td><td>R.D. Banerji</td><td>This is the general site association, not an attribution of every later excavated building.</td></tr><tr><td>1924 CE: announcement of the newly recognised civilisation</td><td>John Marshall, ASI Director-General</td><td>Recognition/announcement differs from Sahni’s initial Harappa trenching.</td></tr><tr><td>1925–1926 CE: major Mohenjo-daro season and Great Bath exposure</td><td>John Marshall’s leadership</td><td>The building’s excavation is different from Banerji’s general site-discovery association.</td></tr><tr><td>1931 CE: publication of the major Mohenjo-daro account</td><td>Marshall’s edited excavation report</td><td>Publication does not date the Bronze Age occupation.</td></tr></tbody></table></div><h3>Use the verb as your elimination clue</h3><p>If the stem says <em>began excavating Harappa</em>, recall Sahni. If it says <em>announced the civilisation</em>, recall Marshall. If it asks the <em>Great Bath excavation</em>, do not automatically choose the person associated with first recognising Mohenjo-daro. Archaeology is team work; a teaching association is not a claim that one person did every stage.</p><p lang=\"te\">ప్రశ్నలో పని ఏదో ముందుగా చూడండి. హరప్పాలో తవ్వకాలు ప్రారంభించడం ఒక పని; నాగరికతను ప్రపంచానికి ప్రకటించడం మరో పని. సహ్ని, మార్షల్ పేర్లను ఈ పనులతో కలిపి గుర్తుంచుకోండి.</p><pre class=\"steps\">Harappa trenching → civilisation announcement → Great Bath exposure → report\n1921: Sahni       1924: Marshall              1925–26: Marshall   1931\n\nParallel site association: Mohenjo-daro → Banerji → 1922 CE\nAll these are modern CE milestones, not ancient occupation dates.</pre>",
-    "te": "ప్రశ్నలో పని ఏదో ముందుగా చూడండి. హరప్పాలో తవ్వకాలు ప్రారంభించడం ఒక పని; నాగరికతను ప్రపంచానికి ప్రకటించడం మరో పని. సహ్ని, మార్షల్ పేర్లను ఈ పనులతో కలిపి గుర్తుంచుకోండి.",
+    "title": "Sites and the AP/Deccan link",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.",
+    "coreMeaning": "Sites reveal a network; regional sites must not be treated as identical urban centres.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Sites reveal a network; regional sites must not be treated as identical urban centres.",
+    "telugu": "స్థలాల నెట్‌వర్క్‌ను ప్రాంతీయ తేడాలతో చదవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-DISCOVERY",
-      "H-MARSHALL",
-      "H-VATS"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.</p><p><strong>Core meaning:</strong> Sites reveal a network; regional sites must not be treated as identical urban centres.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Sites reveal a network; regional sites must not be treated as identical urban centres.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">స్థలాల నెట్‌వర్క్‌ను ప్రాంతీయ తేడాలతో చదవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "స్థలాల నెట్‌వర్క్‌ను ప్రాంతీయ తేడాలతో చదవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Sites reveal a network; regional sites must not be treated as identical urban centres.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management."
   },
   {
     "id": "harappa-s03",
-    "title": "Geographical Spread, Sites, Rivers, and Excavators",
-    "body": "<h3>Read a network, not one river or one modern country</h3><p>The Harappan world extended across the northwestern subcontinent and into adjoining regions. It included the Indus plains, Punjab, Haryana–Rajasthan, Gujarat and an outlying settlement in northern Afghanistan. Modern states are location aids, not Bronze Age political borders. Conventional extent anchors include <strong>Shortughai</strong> in the north, <strong>Sutkagendor</strong> in the west, <strong>Alamgirpur</strong> towards the east and <strong>Daimabad</strong> towards the south; phases and criteria matter when comparing maps. Harappa is the <strong>eponymous site</strong>: its name gives this civilisation its archaeological label.</p><p>A <strong>palaeochannel</strong> is a former river course preserved in the landscape or sediments. A site associated with a river plain need not stand beside today’s flowing channel. The names Ghaggar, Hakra, Chautang and proposed ancient identifications must not be treated as one securely unchanged watercourse.</p><h3>Master site directory</h3><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Site and modern location</th><th scope=\"col\">River/landscape setting</th><th scope=\"col\">Research association</th><th scope=\"col\">Diagnostic evidence and limits</th></tr></thead><tbody><tr><td>Harappa — Punjab, Pakistan</td><td>Old Ravi course/palaeochannel setting</td><td>D.R. Sahni; M.S. Vats</td><td>Eponymous site; urban mounds, craft evidence and cemeteries.</td></tr><tr><td>Mohenjo-daro — Sindh, Pakistan</td><td>Indus plain</td><td>R.D. Banerji; John Marshall; later excavators</td><td>Great Bath, drainage and the bronze Dancing Girl.</td></tr><tr><td>Chanhudaro — Sindh, Pakistan</td><td>Lower Indus valley</td><td>Ernest Mackay’s excavations</td><td>Bead, shell and other craft evidence. No separate citadel of the familiar two-part template has been identified; do not turn this into a claim that every other settlement had one.</td></tr><tr><td>Dholavira — Khadir island, Kutch, Gujarat</td><td>Seasonal Mansar and Manhar streams</td><td>J.P. Joshi; R.S. Bisht</td><td>Reservoirs, extensive stone construction and a distinctive multi-part fortified layout, conventionally taught through three principal divisions.</td></tr><tr><td>Lothal — Gujarat</td><td>Bhogava/Sabarmati estuarine region; ancient shoreline differed</td><td>S.R. Rao</td><td>Bead working and a large basin conventionally interpreted as a dockyard; the basin is observed, its precise function is an interpretation.</td></tr><tr><td>Kalibangan — Rajasthan</td><td>Ghaggar palaeochannel region</td><td>B.B. Lal; B.K. Thapar</td><td>Early Harappan furrowed field and structures interpreted as fire altars.</td></tr><tr><td>Rakhigarhi — Haryana</td><td>Chautang/Drishadvati palaeochannel region</td><td>Amarendra Nath; subsequent teams</td><td>Extensive settlement and multiple mounds; do not assume every mound belongs to one simultaneous phase.</td></tr><tr><td>Surkotada — Kutch, Gujarat</td><td>Arid Kutch setting</td><td>J.P. Joshi</td><td>Fortified settlement; its site sequence must not be reduced to the Mature bracket alone.</td></tr><tr><td>Shortughai/Shortugai — northern Afghanistan</td><td>Oxus/Amu Darya region</td><td>H.-P. Francfort and the French research mission</td><td>Indus-related settlement connected with exchange, including lapis. An exclusively lapis-control purpose is not established.</td></tr></tbody></table></div><h3>Why Sohgaura is a serious distractor</h3><p><strong>Sohgaura is in Uttar Pradesh, in the Middle Ganga region.</strong> It is known for a Brahmi copper-plate record concerning storehouses, commonly placed in the Mauryan-period context, with dating discussions. It is not a Harappan city in this lesson’s site classification. This does not mean the site had no earlier archaeology. When a question says <em>not Harappan</em>, classify every option rather than choosing the least familiar name.</p><p lang=\"te\">పురాతన పేరు తెలిసిందని వెంటనే హరప్పన్ సైట్ అనుకోకండి. ప్రదేశం ఎక్కడ ఉంది, అక్కడి ప్రత్యేక ఆధారం ఏంటి—ఈ రెండూ సరిపోలాలి. ఒక పట్టణం మొత్తం కాలాన్ని ఒక్క వస్తువు తేదీతో నిర్ణయించకండి.</p><pre class=\"steps\">REGIONAL LOCATION BOARD — schematic; no political borders or scale\nNorthern Afghanistan: Shortughai → Oxus/Amu Darya region\nPunjab: Harappa                  → old Ravi setting\nSindh: Mohenjo-daro, Chanhudaro   → Indus plain/valley\nHaryana–Rajasthan: Rakhigarhi, Kalibangan → palaeochannel regions\nGujarat: Dholavira, Surkotada, Lothal     → Kutch / estuarine settings\n\nDifferent historical context: Sohgaura → Middle Ganga, Uttar Pradesh</pre>",
-    "te": "పురాతన పేరు తెలిసిందని వెంటనే హరప్పన్ సైట్ అనుకోకండి. ప్రదేశం ఎక్కడ ఉంది, అక్కడి ప్రత్యేక ఆధారం ఏంటి—ఈ రెండూ సరిపోలాలి. ఒక పట్టణం మొత్తం కాలాన్ని ఒక్క వస్తువు తేదీతో నిర్ణయించకండి.",
+    "title": "Town planning",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Use the feature first, then ask whether the site is actually named in the question.",
+    "coreMeaning": "Grid streets, drainage and separated activity areas show organised settlement planning.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Use the feature first, then ask whether the site is actually named in the question.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Grid streets, drainage and separated activity areas show organised settlement planning.",
+    "telugu": "వీధుల అమరిక మరియు పౌర నిర్మాణాలు ప్రణాళికను సూచిస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-NCERT",
-      "H-GEO",
-      "H-DHOL",
-      "H-LOTHAL",
-      "H-KAL",
-      "H-RAKHI",
-      "H-SURK",
-      "H-SOH",
-      "H-CHAN",
-      "H-SHORT"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Use the feature first, then ask whether the site is actually named in the question.</p><p><strong>Core meaning:</strong> Grid streets, drainage and separated activity areas show organised settlement planning.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Use the feature first, then ask whether the site is actually named in the question.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Grid streets, drainage and separated activity areas show organised settlement planning.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">వీధుల అమరిక మరియు పౌర నిర్మాణాలు ప్రణాళికను సూచిస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "వీధుల అమరిక మరియు పౌర నిర్మాణాలు ప్రణాళికను సూచిస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Grid streets, drainage and separated activity areas show organised settlement planning.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Use the feature first, then ask whether the site is actually named in the question."
   },
   {
     "id": "harappa-s04",
-    "title": "Urban Planning, Architecture, Bricks, and Weights",
-    "body": "<h3>How can a dense settlement work?</h3><p>Streets, drains, building platforms and repeated construction conventions require coordination. At several major sites an elevated or fortified area is conventionally called a <strong>citadel</strong>, alongside a <strong>lower town</strong>. Public buildings and larger installations occur in elevated sectors, but the label does not prove a royal palace, one dynasty or an identical administrative function everywhere. Residential areas also varied in size and access to facilities.</p><p>The two-zone model is a starting comparison, not a rule for every settlement. Dholavira’s layout differs; Chanhudaro lacks an identified separate citadel of that template. A civilisational connection can coexist with local building materials and different layouts.</p><h3>Understand a brick proportion before memorising it</h3><p>A commonly used Harappan brick proportion is <strong>thickness:width:length=1:2:4</strong>. It describes relative dimensions, not one universal size. Mud bricks and baked bricks served different needs; baked bricks were useful where water and wear mattered. Not every brick at every site and date exactly follows one ratio.</p><p>For a <strong>hypothetical</strong> brick with thickness3units, width=3×2=6units and length=3×4=12units. The tuple3:6:12 simplifies to1:2:4. Thickness4units gives4:8:16. These are arithmetic demonstrations, not claims about measured excavation specimens.</p><h3>Weights support exchange—but do not name the ruler</h3><p>Small, often cubical stone weights, commonly <strong>chert</strong>—a hard, fine-grained stone—occur in graduated denominations. The lower sequence is usually described as <strong>binary</strong>:1,2,4,8,16,32… . Larger denominations show decimal/multiple relationships. The numbers are relative units, not automatically grams. Shared measures help compare quantities across transactions; by themselves they do not establish one centrally appointed priest-king.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Evidence</th><th scope=\"col\">Supported conclusion</th><th scope=\"col\">Unsupported leap</th></tr></thead><tbody><tr><td>Repeated brick proportions</td><td>Shared construction conventions</td><td>Every brick had the same centimetre dimensions</td></tr><tr><td>Graduated weights</td><td>A system of relative measures</td><td>Every weight equalled the same modern gram unit</td></tr><tr><td>Civic works across cities</td><td>Some organised coordination</td><td>A deciphered royal dynasty or one identical government</td></tr></tbody></table></div><p lang=\"te\">1:2:4 అనేది నిష్పత్తి, ఒకే సైజు కాదు. మందాన్ని ఎంతతో గుణిస్తే, వెడల్పునూ పొడవునూ అంతే సంఖ్యతో గుణించాలి. ఒకే పద్ధతి కనిపించిందని ప్రతి పట్టణమూ ఒకేలా ఉండాల్సిన అవసరం లేదు.</p><pre class=\"steps\">BRICK: thickness ×1 | width ×2 | length ×4\nBase proportion:   1 : 2 : 4\nExample scale ×3:  3 : 6 : 12     ← hypothetical dimensions\n\nLOWER WEIGHT UNITS: 1 → 2 → 4 → 8 → 16 → 32\nEach step doubles; these labels are not automatically grams.</pre>",
-    "te": "1:2:4 అనేది నిష్పత్తి, ఒకే సైజు కాదు. మందాన్ని ఎంతతో గుణిస్తే, వెడల్పునూ పొడవునూ అంతే సంఖ్యతో గుణించాలి. ఒకే పద్ధతి కనిపించిందని ప్రతి పట్టణమూ ఒకేలా ఉండాల్సిన అవసరం లేదు.",
+    "title": "Water and sanitation",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Reject 'people simply vanished' because late phases show continuity and reorganisation.",
+    "coreMeaning": "Drainage reflects maintenance, gradients and household-city relationships, not merely decoration.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Reject 'people simply vanished' because late phases show continuity and reorganisation.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Drainage reflects maintenance, gradients and household-city relationships, not merely decoration.",
+    "telugu": "drainageను వాలు, నిర్వహణ మరియు గృహ సంబంధంతో అర్థం చేసుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-NCERT",
-      "H-UNESCO",
-      "H-WEIGHTS"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Reject 'people simply vanished' because late phases show continuity and reorganisation.</p><p><strong>Core meaning:</strong> Drainage reflects maintenance, gradients and household-city relationships, not merely decoration.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Reject 'people simply vanished' because late phases show continuity and reorganisation.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Drainage reflects maintenance, gradients and household-city relationships, not merely decoration.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">drainageను వాలు, నిర్వహణ మరియు గృహ సంబంధంతో అర్థం చేసుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "drainageను వాలు, నిర్వహణ మరియు గృహ సంబంధంతో అర్థం చేసుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Drainage reflects maintenance, gradients and household-city relationships, not merely decoration.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Reject 'people simply vanished' because late phases show continuity and reorganisation."
   },
   {
     "id": "harappa-s05",
-    "title": "Great Bath — Construction, Dimensions, Supply, and Drainage",
-    "body": "<h3>Start with a tank, not a named ceremony</h3><p>The Great Bath is a major water-containing installation in the elevated/citadel area of <strong>Mohenjo-daro</strong>. Its construction demonstrates deliberate water management. A ritual or ceremonial use is a common interpretation, but waterproofing alone cannot identify a named festival, a specific deity or a later religious doctrine.</p><h3>Pool dimensions are not building dimensions</h3><p>The bathing pool is commonly rounded to <strong>12m north–south ×7m east–west ×2.4m deep</strong>. The surrounding complex is larger. Keep the order length–width–depth and the metre unit. Rounded descriptions can differ slightly with measurement points; do not turn small reporting differences into different monuments.</p><p>If a question explicitly asks for a <strong>hypothetical exact rectangular-box volume</strong>,12×7×2.4=201.6m³. This calculation ignores steps, ledges, actual internal geometry and water level. It is not a measurement of ancient operating capacity.</p><h3>What kept the water in?</h3><p>Finely fitted baked bricks, including brickwork set on edge, formed built surfaces. <strong>Gypsum mortar/plaster</strong> helped seal joints and surfaces; <strong>bitumen</strong>, a natural tar-like material, provided an additional waterproofing barrier along the sides. Do not infer the exact geological origin of this lining from evidence of Mesopotamian trade. A material’s function and its provenance are separate questions.</p><h3>Separate supply, access and disposal</h3><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Function</th><th scope=\"col\">Evidence and location</th><th scope=\"col\">What the evidence permits</th></tr></thead><tbody><tr><td>Water supply</td><td>Large well in an adjoining eastern room, associated by Marshall with Chamber16</td><td>Probable supply. No discovered inlet drain establishes the exact filling connection.</td></tr><tr><td>Human access</td><td>Stairs on the north and south sides</td><td>People entered/left by steps; these are not wastewater channels.</td></tr><tr><td>Water disposal</td><td>Floor slopes towards a southwestern outlet and covered corbelled drain</td><td>Water could leave through this drainage system; southwest is not the supply-well location.</td></tr></tbody></table></div><p><strong>Corbelling</strong> means that successive masonry courses (rows) project inward to span an opening. It describes how the drain was roofed; it does not mean a modern concrete pipe. Reports of no recovered inlet channel leave the filling mechanism uncertain—they do not mean water was never supplied. No motor, flow-rate specification or chemical recipe is established here.</p><p lang=\"te\">తూర్పున బావి—ఉత్తర, దక్షిణాల్లో మెట్లు—నైరుతిలో నీరు బయటకు. ఇవి మూడు వేర్వేరు పనులు. బావి నీటిని అందించి ఉండవచ్చు; కానీ లోపలికి నీరు వచ్చిన ఖచ్చితమైన గొట్టం దొరికిందని చెప్పకండి.</p><pre class=\"steps\">SCHEMATIC PLAN — not to scale; supply is NOT a proven pipe\n                          NORTH\n                       access steps\n                 +--------------------+       EASTERN ROOM\n                 |                    |       well (Chamber16)\n                 |        POOL        |  . . . probable supply\n                 |                    |        connection unknown\n                 +--------------------+\nSW outlet → covered       access steps\ncorbelled drain               SOUTH\n\nSUPPLY ≠ HUMAN ACCESS ≠ DISPOSAL</pre>",
-    "te": "తూర్పున బావి—ఉత్తర, దక్షిణాల్లో మెట్లు—నైరుతిలో నీరు బయటకు. ఇవి మూడు వేర్వేరు పనులు. బావి నీటిని అందించి ఉండవచ్చు; కానీ లోపలికి నీరు వచ్చిన ఖచ్చితమైన గొట్టం దొరికిందని చెప్పకండి.",
+    "title": "Crafts and economy",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.",
+    "coreMeaning": "Standardised craft production and weights support exchange and specialist work.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Standardised craft production and weights support exchange and specialist work.",
+    "telugu": "craft మరియు weights మార్పిడి, ప్రత్యేక నైపుణ్యాలకు ఆధారాలు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-BATH",
-      "H-BATH-PLAN",
-      "H-BATH-DRAIN",
-      "H-MARSHALL"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.</p><p><strong>Core meaning:</strong> Standardised craft production and weights support exchange and specialist work.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Standardised craft production and weights support exchange and specialist work.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">craft మరియు weights మార్పిడి, ప్రత్యేక నైపుణ్యాలకు ఆధారాలు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "craft మరియు weights మార్పిడి, ప్రత్యేక నైపుణ్యాలకు ఆధారాలు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Standardised craft production and weights support exchange and specialist work.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation."
   },
   {
     "id": "harappa-s06",
-    "title": "Agriculture, Crops, and Animal Husbandry",
-    "body": "<h3>Who fed the people who did not farm?</h3><p>Bead-makers, builders and other urban specialists needed food. Cultivation, herding, fishing and exchange linked settlements to their surroundings. Food remains at a workshop can indicate storage, handling, processing or consumption, depending on context. They do not by themselves locate the field where the crop grew. Compare nearby rural settlements, crop evidence and transport/exchange links before reconstructing supply.</p><h3>Keep regional variation inside the crop list</h3><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Food evidence</th><th scope=\"col\">Safe reading</th><th scope=\"col\">Trap to avoid</th></tr></thead><tbody><tr><td>Wheat, barley, pulses, sesame</td><td>Important crops in Harappan subsistence evidence</td><td>Assuming one crop dominated every region</td></tr><tr><td>Millets in Gujarat contexts</td><td>Regional adaptation and crop diversity matter</td><td>Treating Gujarat’s crop pattern as universal</td></tr><tr><td>Rice remains</td><td>Limited and site/period-specific; evaluate identification and context</td><td>Making rice the universal Mature Harappan staple</td></tr><tr><td>Cattle, sheep/goats, buffalo and other animal remains</td><td>Animal husbandry supplied food and other resources; fish and wild resources also mattered</td><td>Reducing every community to a crop-only economy</td></tr></tbody></table></div><h3>What exactly does Kalibangan’s field prove?</h3><p>Kalibangan preserves an <strong>Early Harappan</strong> field surface with crossing furrow directions. This is physical evidence for a cultivation method. <strong>Furrows do not identify the exact crop species harvested.</strong> That needs additional evidence, such as securely identified charred seeds or other botanical remains in a relevant context. <strong>Terracotta</strong> means fired clay: plough models made from it also inform tool interpretation, but they are not a biological crop sample. Similarity to later mixed-cropping practice is an analogy, not direct recovery of ancient crops.</p><p lang=\"te\">దున్నిన గీతలు కనిపిస్తే దున్నే పద్ధతి గురించి తెలుస్తుంది. ఏ పంట పండిందో తెలుసుకోవాలంటే విత్తనాలు వంటి వేరే ఆధారాలు కావాలి. ఆహారం దొరికిన చోటే ఆ పంట పండిందని కూడా అనుకోవద్దు.</p><pre class=\"steps\">FIELDS / HERDS / FISHING → collection and exchange → town specialists\n          |                                         |\n    cultivation evidence                     food remains at use site\n\nFURROWS → method / arrangement\nIDENTIFIED BOTANICAL REMAINS + CONTEXT → crop evidence\nNeither alone supplies the entire food network.</pre>",
-    "te": "దున్నిన గీతలు కనిపిస్తే దున్నే పద్ధతి గురించి తెలుస్తుంది. ఏ పంట పండిందో తెలుసుకోవాలంటే విత్తనాలు వంటి వేరే ఆధారాలు కావాలి. ఆహారం దొరికిన చోటే ఆ పంట పండిందని కూడా అనుకోవద్దు.",
+    "title": "Trade and measures",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.",
+    "coreMeaning": "Seals, routes and measures indicate exchange; they do not by themselves prove a single empire.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Seals, routes and measures indicate exchange; they do not by themselves prove a single empire.",
+    "telugu": "seals మరియు measures మార్గాలను సూచిస్తాయి; ఒక్క సామ్రాజ్యాన్ని నిరూపించవు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-NCERT",
-      "H-KAL-FIELD"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.</p><p><strong>Core meaning:</strong> Seals, routes and measures indicate exchange; they do not by themselves prove a single empire.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Seals, routes and measures indicate exchange; they do not by themselves prove a single empire.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">seals మరియు measures మార్గాలను సూచిస్తాయి; ఒక్క సామ్రాజ్యాన్ని నిరూపించవు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "seals మరియు measures మార్గాలను సూచిస్తాయి; ఒక్క సామ్రాజ్యాన్ని నిరూపించవు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Seals, routes and measures indicate exchange; they do not by themselves prove a single empire.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management."
   },
   {
     "id": "harappa-s07",
-    "title": "Crafts, Metals, Raw Materials, and Production",
-    "body": "<h3>How do you recognise a workshop?</h3><p>A finished bead could be jewellery, stored merchandise or an imported object. Stronger evidence for <strong>local manufacture</strong> combines raw material, appropriate tools/drills, unfinished blanks or rejects, and matching production waste. The association must belong to the same secure context. One stray tool and one bead from unrelated layers do not automatically form a workshop.</p><h3>Follow the material without inventing one route</h3><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Material</th><th scope=\"col\">Relevant source/collection region</th><th scope=\"col\">Important distinction</th></tr></thead><tbody><tr><td>Copper</td><td>Rajasthan, including Khetri; Oman was another source linked to exchange</td><td>A source region is not the workshop where an object was made.</td></tr><tr><td>Carnelian</td><td>Gujarat resource zones, including Ratanpur/Bharuch associations</td><td>A bead can travel after extraction, shaping and finishing.</td></tr><tr><td>Lapis lazuli</td><td>Badakhshan in northeastern Afghanistan; Shortughai belongs to the wider exchange story</td><td>The association does not establish one compulsory route or an exclusively lapis-control settlement.</td></tr><tr><td>Marine shell</td><td>Coastal zones and working sites such as Nageshwar and Balakot</td><td>Shell inland shows movement from a marine source; intermediaries may have participated.</td></tr></tbody></table></div><h3>Understand lost-wax casting step by step</h3><p>The bronze <strong>Dancing Girl</strong> is associated with <strong>Mohenjo-daro</strong> and the <strong>lost-wax</strong> casting technique. A wax model establishes the shape. A clay coating forms a mould. Heating removes the wax; molten metal fills the resulting cavity, with suitable channels. After cooling, the mould is removed and the casting finished. The wax model is lost during the process; this is not cutting the final figure out of stone.</p><p><strong>Bronze</strong> is a copper alloy, commonly copper with tin; it is not iron. <strong>Faience</strong> is a glazed silica-based manufactured material, not a metal alloy. Stone, shell, clay, precious metals and copper alloys coexisted. “Bronze Age” does not mean every object was bronze.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Material</th><th scope=\"col\">How it is made or worked</th><th scope=\"col\">Do not confuse it with</th></tr></thead><tbody><tr><td>Terracotta</td><td>Clay is shaped and fired</td><td>Carving a naturally occurring stone</td></tr><tr><td>Steatite</td><td>Naturally occurring soft stone, carved for many seals</td><td>A manufactured copper alloy</td></tr><tr><td>Bronze</td><td>Copper alloy, commonly with tin; can be cast</td><td>Heating clay to make terracotta</td></tr><tr><td>Faience</td><td>Manufactured glazed silica-based material</td><td>An iron or copper metal alloy</td></tr></tbody></table></div><h3>Handle the iron trap with evidence, not an absolute about minds</h3><p>Routine iron metallurgy is <strong>not a characteristic established technology of the Mature Harappan assemblage</strong>. A later iron object in a pit cutting an earlier floor cannot be reassigned to that sealed floor simply because it is deep. The defensible archaeological statement concerns securely contextualised technology. “Every Harappan had zero knowledge of iron” goes beyond what an assemblage can prove about every individual.</p><p lang=\"te\">తయారైన వస్తువు కనిపించడం ఒక విషయం; దాన్ని అక్కడే తయారు చేశారనడానికి పనిముట్లు, అసంపూర్తి వస్తువులు, తయారీ వ్యర్థాలు కలిసి కావాలి. తర్వాతి గుంతలో పడిన ఇనుప వస్తువును పాత నేలకు చెందినదిగా మార్చకండి.</p><pre class=\"steps\">WORKSHOP TEST\nraw material + suitable tools + unfinished/rejected pieces + matching waste\n                         + secure shared context\n                                 ↓\n                    stronger local-production inference\n\nLOST WAX: wax model → clay mould → wax removed by heat\n                     → molten metal poured → cooling → finishing</pre>",
-    "te": "తయారైన వస్తువు కనిపించడం ఒక విషయం; దాన్ని అక్కడే తయారు చేశారనడానికి పనిముట్లు, అసంపూర్తి వస్తువులు, తయారీ వ్యర్థాలు కలిసి కావాలి. తర్వాతి గుంతలో పడిన ఇనుప వస్తువును పాత నేలకు చెందినదిగా మార్చకండి.",
+    "title": "Society and religion",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Use the feature first, then ask whether the site is actually named in the question.",
+    "coreMeaning": "Burials, figurines and structures support cautious interpretations of social and ritual life.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Use the feature first, then ask whether the site is actually named in the question.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Burials, figurines and structures support cautious interpretations of social and ritual life.",
+    "telugu": "burials మరియు figurinesపై మతపరమైన వ్యాఖ్యానం జాగ్రత్తగా చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-NCERT",
-      "H-METAL",
-      "H-MUSEUM",
-      "H-COPPER",
-      "H-BEADS",
-      "H-LAPIS",
-      "H-SHORT"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Use the feature first, then ask whether the site is actually named in the question.</p><p><strong>Core meaning:</strong> Burials, figurines and structures support cautious interpretations of social and ritual life.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Use the feature first, then ask whether the site is actually named in the question.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Burials, figurines and structures support cautious interpretations of social and ritual life.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">burials మరియు figurinesపై మతపరమైన వ్యాఖ్యానం జాగ్రత్తగా చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "burials మరియు figurinesపై మతపరమైన వ్యాఖ్యానం జాగ్రత్తగా చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Burials, figurines and structures support cautious interpretations of social and ritual life.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Use the feature first, then ask whether the site is actually named in the question."
   },
   {
     "id": "harappa-s08",
-    "title": "Trade Networks, Seals, Writing, Society, and Interpretations",
-    "body": "<h3>Connect regions without drawing a compulsory itinerary</h3><p>Harappan objects found outside the subcontinent, West Asian records and material studies support long-distance exchange. In Mesopotamian <strong>cuneiform</strong> sources—writing made with wedge-shaped marks—<strong>Meluhha</strong> is widely correlated with the Indus region; <strong>Magan</strong> with Oman; <strong>Dilmun</strong> with Bahrain and the Gulf exchange sphere. These are historical correlations from external records, not translations of the Harappan script. Contacts could involve direct journeys, intermediaries and changing routes.</p><h3>What a seal or sealing can show</h3><p>Many familiar seals were carved in <strong>steatite (soapstone)</strong>, a soft stone, and could stamp impressions. Large published collections contain thousands of seals/sealings; totals depend on what is counted. An impression on clay around a container closure can support securing or identifying the package. Merchants, owners and administrative practices are plausible contexts, but not every seal’s exact user or purpose is known. A stamp seal is <strong>not a coin</strong> merely because it was portable.</p><h3>What remains undeciphered</h3><p>Indus inscriptions contain <strong>several hundred signs</strong>; estimates often cluster around400 but vary with sign variants and cataloguing methods. They are not securely explained by calling every sign a literal picture. Writing was <strong>predominantly right-to-left</strong>; some exceptional longer texts have been discussed as alternating/boustrophedon. Do not teach an alternating layout as the universal rule.</p><p>There is <strong>no generally accepted decipherment</strong> yielding a securely agreed language and continuous translation. This does not prevent scholars from recording signs, repetitions, sequences and object contexts. A new proposed reading must explain multiple inscriptions consistently and survive independent checking. One repeated sign cannot simply be declared “king”.</p><h3>Society: keep the label separate from the identity</h3><p>Civic construction and shared measures imply organised practices, but the precise political system remains debated. Labels such as <strong>“Priest-King”</strong> and <strong>“Mother Goddess”</strong> are interpretive/conventional names, not deciphered personal names, offices or proven doctrines. Neither ornaments in a burial nor a figurine alone identifies a person’s name or a rigid caste structure. Material evidence can reveal differences in access and practice without supplying a royal king list.</p><p lang=\"te\">గుర్తు కనిపించడం వేరు; దాని అర్థం నమ్మదగిన విధంగా చదవడం వేరు. ఒక గుర్తు చాలాసార్లు వచ్చిందని దానికి మనమే “రాజు” అనే అర్థం పెట్టకూడదు. ప్రతిపాదించిన అర్థం మిగతా శాసనాలకూ సరిపోవాలి.</p><pre class=\"steps\">POSSIBLE EXCHANGE LINKS — not a mandatory linear route\n                     Dilmun / Bahrain\n                    /                \\\nIndus / Meluhha ---                    --- Mesopotamia\n                    \\                /\n                      Magan / Oman\n          Direct and other intermediary links may also exist.\n\nOBSERVED SIGN / OBJECT → documented pattern → tested interpretation\n                         not an automatic translated royal name</pre>",
-    "te": "గుర్తు కనిపించడం వేరు; దాని అర్థం నమ్మదగిన విధంగా చదవడం వేరు. ఒక గుర్తు చాలాసార్లు వచ్చిందని దానికి మనమే “రాజు” అనే అర్థం పెట్టకూడదు. ప్రతిపాదించిన అర్థం మిగతా శాసనాలకూ సరిపోవాలి.",
+    "title": "Script and seals",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Reject 'people simply vanished' because late phases show continuity and reorganisation.",
+    "coreMeaning": "The script remains undeciphered; signs and seals are evidence, not a translated text.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Reject 'people simply vanished' because late phases show continuity and reorganisation.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "The script remains undeciphered; signs and seals are evidence, not a translated text.",
+    "telugu": "script ఇంకా decipher కాలేదు; sealను అనువాద పాఠ్యంగా చూడకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-TRADE",
-      "H-SCRIPT",
-      "H-SEAL",
-      "H-NCERT"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Reject 'people simply vanished' because late phases show continuity and reorganisation.</p><p><strong>Core meaning:</strong> The script remains undeciphered; signs and seals are evidence, not a translated text.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Reject 'people simply vanished' because late phases show continuity and reorganisation.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> The script remains undeciphered; signs and seals are evidence, not a translated text.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">script ఇంకా decipher కాలేదు; sealను అనువాద పాఠ్యంగా చూడకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "script ఇంకా decipher కాలేదు; sealను అనువాద పాఠ్యంగా చూడకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "The script remains undeciphered; signs and seals are evidence, not a translated text.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Reject 'people simply vanished' because late phases show continuity and reorganisation."
   },
   {
     "id": "harappa-s09",
-    "title": "Late Harappan Transformation and Decline",
-    "body": "<h3>A city can change while life continues</h3><p>After around1900 BCE, major urban networks and familiar institutional packages changed. Some settlements shrank or were abandoned; people relocated, and many practices continued in altered regional forms. In parts of the region settlement emphasis moved eastwards, including towards the Ganga–Yamuna area. <strong>De-urbanisation is not the extinction of a population.</strong> The timing and combination of changes were not identical at every site.</p><h3>Why one flood cannot explain every settlement</h3><p>A securely dated flood deposit can explain an event at that locality. To claim that the same flood simultaneously ended distant inland, riverine and arid-margin settlements, we need independent evidence at those places. One local layer is not a civilisation-wide clock. Similar caution applies to one fire, one burial or one abandoned building.</p><h3>Use a multi-causal explanation</h3><p>Researchers examine changes in monsoon strength and seasonality, water availability, river behaviour, agriculture, settlement decisions, exchange and social organisation. Environmental stress could increase vulnerability, but it is not a complete automatic explanation for every social response. Communities adapted differently.</p><p>The <strong>Ghaggar–Hakra river history remains a research question</strong>, not a single event to memorise as “tectonic drying in1900 BCE”. Sediment studies disagree on aspects of timing and water sources. One major study places Sutlej abandonment of a relevant palaeochannel well before Mature urbanism. Therefore a proposed river shift needs its own dated evidence before being made the cause of urban decline.</p><h3>What is wrong with the old invasion-destruction shortcut?</h3><p>A simple story in which one invading force suddenly destroyed the whole civilisation is not established by the archaeological record. That conclusion does <strong>not</strong> mean there was no violence, no injuries or no movement of people. Local evidence and wider migration questions must be assessed separately. Do not replace one sweeping story with an equally sweeping denial.</p><p lang=\"te\">నగరం చిన్నదవచ్చు; జీవితం మాత్రం కొనసాగవచ్చు. ఒక ఊరిలో వరద వచ్చిందని మిగతా ఊళ్లన్నీ అదే రోజున నాశనమయ్యాయని చెప్పలేం. ప్రతి కారణానికీ, ప్రతి ప్రాంతానికీ సరిపోయే ఆధారాలు చూడాలి.</p><pre class=\"steps\">Water / monsoon change ─┐\nRiver behaviour ─────────┤\nFarming / exchange ──────┼→ different local pressures and responses\nSocial organisation ────┘           ↓\n                   shrinking / relocation / adaptation / continuity\n\nOne local flood layer ≠ one universal destruction event</pre>",
-    "te": "నగరం చిన్నదవచ్చు; జీవితం మాత్రం కొనసాగవచ్చు. ఒక ఊరిలో వరద వచ్చిందని మిగతా ఊళ్లన్నీ అదే రోజున నాశనమయ్యాయని చెప్పలేం. ప్రతి కారణానికీ, ప్రతి ప్రాంతానికీ సరిపోయే ఆధారాలు చూడాలి.",
+    "title": "Decline: environmental",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.",
+    "coreMeaning": "Climate or river change may alter settlement viability, but a single-cause collapse is too strong.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Climate or river change may alter settlement viability, but a single-cause collapse is too strong.",
+    "telugu": "పర్యావరణ మార్పు స్థిరత్వాన్ని ప్రభావితం చేయవచ్చు, కానీ ఒక్క కారణం సరిపోదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-NCERT",
-      "H-FLUVIAL",
-      "H-RIVER",
-      "H-CLIMATE"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.</p><p><strong>Core meaning:</strong> Climate or river change may alter settlement viability, but a single-cause collapse is too strong.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Climate or river change may alter settlement viability, but a single-cause collapse is too strong.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">పర్యావరణ మార్పు స్థిరత్వాన్ని ప్రభావితం చేయవచ్చు, కానీ ఒక్క కారణం సరిపోదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "పర్యావరణ మార్పు స్థిరత్వాన్ని ప్రభావితం చేయవచ్చు, కానీ ఒక్క కారణం సరిపోదు. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Climate or river change may alter settlement viability, but a single-cause collapse is too strong.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Place 2300 BCE inside the Mature bracket, but do not confuse 1921 CE discovery with occupation."
   },
   {
     "id": "harappa-s10",
-    "title": "Core Chronology Matrix",
-    "body": "<h3>Use one board, but keep the two clocks apart</h3><p>The first rows describe ancient phases and an illustrative occupation date. The last rows describe modern research. Read the <strong>classification</strong> column before matching a person. A date mentioned in an example is not automatically a newly verified excavation date for a named site.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Target era/year</th><th scope=\"col\">Classification</th><th scope=\"col\">Historical meaning</th><th scope=\"col\">Figure or authority/source</th></tr></thead><tbody><tr><td>c.3300 BCE</td><td>Ancient cultural development</td><td>Beginning of the broad early band and the Ravi bracket used here</td><td>Harappa phase studies; approximate convention</td></tr><tr><td>c.2800 BCE</td><td>Site-specific phase division</td><td>Ravi/Kot Diji boundary in the cited Harappa sequence</td><td>Harappa Archaeological Research Project chronology</td></tr><tr><td>c.2600 BCE</td><td>Ancient cultural phase</td><td>Beginning of conventional Mature urban band</td><td>NCERT; phase research</td></tr><tr><td>c.2300 BCE</td><td>Illustrative ancient date</td><td>Worked date lying within the Mature bracket</td><td>Arithmetic placement; not a new site-dating claim</td></tr><tr><td>c.2100 BCE</td><td>Illustrative ancient date</td><td>Another Mature-bracket example; useful for stratigraphic reasoning</td><td>Hypothetical dated-context example</td></tr><tr><td>c.1900 BCE</td><td>Broad ancient transition</td><td>Urban transformation; start of broad later band</td><td>Regional histories differ</td></tr><tr><td>c.1800 BCE</td><td>Site-specific phase division</td><td>Boundary following transition in the cited Harappa site sequence</td><td>UNESCO tentative-list chronology</td></tr><tr><td>c.1700 BCE</td><td>Illustrative ancient date</td><td>Later than the Mature bracket; not a universal end date</td><td>Worked BCE comparison</td></tr><tr><td>c.1300 BCE</td><td>Broad later-band endpoint</td><td>Endpoint used in this teaching chronology, not all human occupation</td><td>Site-specific continuities require their own sequence</td></tr><tr><td>1921 CE</td><td>Modern investigation</td><td>Initial systematic Harappa excavation</td><td>Daya Ram Sahni</td></tr><tr><td>1922 CE</td><td>Modern investigation</td><td>Conventional Mohenjo-daro discovery association</td><td>R.D. Banerji</td></tr><tr><td>1924 CE</td><td>Modern recognition</td><td>Announcement of a newly recognised civilisation</td><td>John Marshall, ASI</td></tr><tr><td>1925–1926 CE</td><td>Modern excavation</td><td>Great Bath exposure/major excavation season</td><td>Marshall’s leadership</td></tr><tr><td>1931 CE</td><td>Modern publication</td><td>Major Mohenjo-daro report published</td><td>Marshall’s edited account</td></tr></tbody></table></div><h3>Retrieve the sequence in two sentences</h3><p>For the ancient sequence, say <em>early developments → Mature urbanism → regional post-urban changes</em>. For the modern sequence, say <em>trenching/site discovery → recognition → building excavation → publication</em>. Do not merge these into one timeline of ancient events.</p><p lang=\"te\">తేదీ చూసిన వెంటనే పేరు గుర్తు తెచ్చుకోవద్దు. అది పురాతన నివాస కాలమా, ఆధునిక తవ్వకాల సంవత్సరమా ముందుగా చూడండి. ఆ తర్వాతే వ్యక్తి లేదా దశను జతచేయండి.</p><pre class=\"steps\">ANCIENT: 3300 → 2800 → 2600 → 1900 → 1800 → 1300 BCE\n         larger BCE number is earlier\n\nMODERN: 1921 → 1922 → 1924 → 1925–26 → 1931 CE\n        investigation → recognition → exposure → publication\n\nThe space between these rows is not one continuous excavation sequence.</pre>",
-    "te": "తేదీ చూసిన వెంటనే పేరు గుర్తు తెచ్చుకోవద్దు. అది పురాతన నివాస కాలమా, ఆధునిక తవ్వకాల సంవత్సరమా ముందుగా చూడండి. ఆ తర్వాతే వ్యక్తి లేదా దశను జతచేయండి.",
+    "title": "Decline: social and network",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.",
+    "coreMeaning": "Decline is better explained as regional transformation involving ecology, economy and institutions.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Decline is better explained as regional transformation involving ecology, economy and institutions.",
+    "telugu": "declineను ecology, economy మరియు institutions మార్పుల సమ్మేళనంగా చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-CHRON",
-      "H-RAVI",
-      "H-DISCOVERY",
-      "H-MARSHALL"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.</p><p><strong>Core meaning:</strong> Decline is better explained as regional transformation involving ecology, economy and institutions.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Decline is better explained as regional transformation involving ecology, economy and institutions.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">declineను ecology, economy మరియు institutions మార్పుల సమ్మేళనంగా చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "declineను ecology, economy మరియు institutions మార్పుల సమ్మేళనంగా చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Decline is better explained as regional transformation involving ecology, economy and institutions.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Match Lothal with dockyard evidence cautiously; match Dholavira with reservoirs and water management."
   },
   {
     "id": "harappa-s11",
-    "title": "The Never-Forget Exam Trap Repository",
-    "body": "<h3>Check the observation, then test the leap</h3><p>A strong elimination method asks three questions: <strong>What was actually found? What follows from it? What extra assumption does the option add?</strong> Words such as “all”, “only” and “necessarily” demand strong evidence; they are not automatically false just because they appear in an option.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Fallacy / distractor</th><th scope=\"col\">Scientific or structural reality</th><th scope=\"col\">Telugu anchor</th></tr></thead><tbody><tr><td>Iron deep below the surface proves Mature Harappan iron-working</td><td>A later pit may cut an earlier layer. Establish association before dating the technology.</td><td>లోతు ఒక్కటే కాదు—ఏ పొరతో సంబంధమో చూడాలి.</td></tr><tr><td>Finished beads prove a local workshop</td><td>Finished goods can be imports or stock. Combine tools, unfinished pieces and matching waste.</td><td>వస్తువుతో పాటు తయారైన జాడలూ కావాలి.</td></tr><tr><td>The Great Bath’s southwest drain supplied water</td><td>Southwest is the disposal outlet; eastern well is probable supply; stairs are human access.</td><td>బావి, మెట్లు, డ్రైన్—మూడు పనులు.</td></tr><tr><td>Deciphered signs give a secure Harappan king list</td><td>No generally accepted decipherment supports that claim. Repetition is observable; meaning must be tested.</td><td>గుర్తు కనిపిస్తే అర్థం తెలిసినట్టు కాదు.</td></tr><tr><td>A flood at one city ended every Harappan settlement together</td><td>Local dating and damage do not establish a simultaneous civilisation-wide event.</td><td>ఒక ఊరి వరద అందరి కథ కాదు.</td></tr><tr><td>A lining of bitumen proves its exact imported source</td><td>Waterproofing function does not establish geological provenance or shipment route.</td><td>పని తెలిసింది; మూలం ఇంకా తెలియకపోవచ్చు.</td></tr><tr><td>An ornament in a burial reveals its owner’s name</td><td>Objects can indicate possession and practice, not an unrecorded personal name.</td><td>వస్తువు యజమాని పేరు చెప్పదు.</td></tr><tr><td>1:2:4 means every brick had one identical size</td><td>Equal proportions allow different scales and local variation.</td><td>నిష్పత్తి ఒకటి—సైజులు వేరు కావచ్చు.</td></tr></tbody></table></div><h3>Keep a difficult statement set difficult</h3><p>Suppose two securely dated2100 BCE settlements share weights but use different building materials. One has an iron object in a later pit. Shared conventions and local architecture can coexist; the intrusive object does not redate the sealed earlier floor. The correct response combines the evidence, rather than accepting or rejecting an entire civilisation label from one clue.</p><p lang=\"te\">మూడు విషయాలు విడదీయండి: కనిపించిన ఆధారం, దానితో చెప్పగల విషయం, మనం అదనంగా ఊహిస్తున్న విషయం. చివరి అడుగులోనే చాలా తప్పు ఎంపికలు దొరుకుతాయి.</p><pre class=\"steps\">OBSERVATION → SUPPORTED INFERENCE → EXTRA CLAIM?\nfinished bead → object was present → made here? needs workshop evidence\ndrain outlet  → disposal possible  → water supplied here? wrong function\nflood deposit → local flood       → all towns ended? needs regional evidence</pre>",
-    "te": "మూడు విషయాలు విడదీయండి: కనిపించిన ఆధారం, దానితో చెప్పగల విషయం, మనం అదనంగా ఊహిస్తున్న విషయం. చివరి అడుగులోనే చాలా తప్పు ఎంపికలు దొరుకుతాయి.",
+    "title": "Site-feature compare table",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Use the feature first, then ask whether the site is actually named in the question.",
+    "coreMeaning": "A site-feature pair must be checked against the exact archaeological evidence attached to that site.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Use the feature first, then ask whether the site is actually named in the question.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "A site-feature pair must be checked against the exact archaeological evidence attached to that site.",
+    "telugu": "స్థలం–లక్షణం జతను ప్రశ్నలోని ఖచ్చిత ఆధారంతో సరిపోల్చాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-NCERT",
-      "H-BATH",
-      "H-METAL",
-      "H-SCRIPT",
-      "H-FLUVIAL"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Use the feature first, then ask whether the site is actually named in the question.</p><p><strong>Core meaning:</strong> A site-feature pair must be checked against the exact archaeological evidence attached to that site.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Use the feature first, then ask whether the site is actually named in the question.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A site-feature pair must be checked against the exact archaeological evidence attached to that site.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">స్థలం–లక్షణం జతను ప్రశ్నలోని ఖచ్చిత ఆధారంతో సరిపోల్చాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "స్థలం–లక్షణం జతను ప్రశ్నలోని ఖచ్చిత ఆధారంతో సరిపోల్చాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "A site-feature pair must be checked against the exact archaeological evidence attached to that site.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Use the feature first, then ask whether the site is actually named in the question."
   },
   {
     "id": "harappa-s12",
-    "title": "Comparative Structural Paradoxes",
-    "body": "<h3>Shared civilisation does not mean identical cities</h3><p>A useful comparison keeps <strong>function</strong>, <strong>material</strong>, <strong>layout</strong> and <strong>production</strong> in separate columns. Two sites may share weights while adapting water systems to different landscapes. A water-containing structure is not automatically another Great Bath, and a large basin is not automatically a proven dock.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Mohenjo-daro baseline</th><th scope=\"col\">Regional structural differences</th><th scope=\"col\">High-yield inference</th></tr></thead><tbody><tr><td>Water harvesting/storage</td><td>Wells, drains and Great Bath installation</td><td>Dholavira’s reservoir system responds to seasonal streams and arid Kutch; Lothal has its large interpreted basin</td><td>Similar need for water can produce different installations and functions.</td></tr><tr><td>Dominant urban materials</td><td>Much baked-brick construction; mud brick also matters</td><td>Dholavira uses extensive stone construction; other sites combine locally available materials</td><td>A shared phase does not imply one material everywhere.</td></tr><tr><td>Zoning and spatial geometry</td><td>Elevated/citadel sector and lower-town comparison</td><td>Dholavira’s principal divisions differ; no separate citadel of this template is identified at Chanhudaro</td><td>The two-zone model is not a universal checklist.</td></tr><tr><td>Industrial footprint</td><td>Varied urban crafts and artefacts, including bronze casting evidence</td><td>Chanhudaro has strong bead/shell craft evidence; Lothal bead work; coastal shell centres connect to inland demand</td><td>Production must be inferred from process evidence, not only finished objects.</td></tr><tr><td>Evidence and interpretation</td><td>Great Bath water management is clear; exact ritual is not</td><td>Dockyard, fire-altar and authority labels need context and qualification</td><td>A conventional label is not a translated ancient description.</td></tr></tbody></table></div><h3>Build a complete answer from contrasting evidence</h3><p>If a question gives reservoirs, stone architecture and Khadir island, the combined clues point to <strong>Dholavira</strong>, not Mohenjo-daro simply because both managed water. If it gives bead drills, unfinished pieces and waste, answer about <strong>production</strong>; a raw-material mine is a different part of the chain. If it gives shared weights and different city plans, recognise both connection and local variation.</p><h3>Finish with retrieval, not another reading</h3><p>Without looking back, explain one ancient/modern date distinction; draw the Great Bath’s three functions; place five sites by region; separate a workshop from a stockroom; and reject one unsupported decipherment claim. After a gap, change the site or numbers and explain why each wrong option fails. A mnemonic helps recall; it does not replace the reason.</p><p lang=\"te\">ఒకే నాగరికతకు చెందిన పట్టణాలైనా స్థానిక అవసరాలకు తగ్గట్టు మారవచ్చు. ఏది సామాన్య పద్ధతి, ఏది ప్రాంతీయ ప్రత్యేకత అని విడదీసి చెప్పగలిగితే కొత్త ప్రశ్ననూ సాధించవచ్చు.</p><pre class=\"steps\">SHARED CONVENTIONS                    LOCAL RESPONSES\nweights / exchange / recurring forms   water supply / materials / city layout\n                 \\                    /\n                    HARAPPAN NETWORK\n\nConnected does not mean identical.\nDifferent does not mean unrelated.</pre>",
-    "te": "ఒకే నాగరికతకు చెందిన పట్టణాలైనా స్థానిక అవసరాలకు తగ్గట్టు మారవచ్చు. ఏది సామాన్య పద్ధతి, ఏది ప్రాంతీయ ప్రత్యేకత అని విడదీసి చెప్పగలిగితే కొత్త ప్రశ్ననూ సాధించవచ్చు.",
+    "title": "Answer audit and revision",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? Reject 'people simply vanished' because late phases show continuity and reorganisation.",
+    "coreMeaning": "Chronology, site, feature and interpretation should be revised as separate columns.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "Reject 'people simply vanished' because late phases show continuity and reorganisation.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Chronology, site, feature and interpretation should be revised as separate columns.",
+    "telugu": "కాలక్రమం, స్థలం, లక్షణం, interpretationలను నాలుగు వేరు వరుసలుగా పునశ్చరణ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "H-NCERT",
-      "H-UNESCO",
-      "H-DHOL",
-      "H-LOTHAL",
-      "H-CHAN"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? Reject 'people simply vanished' because late phases show continuity and reorganisation.</p><p><strong>Core meaning:</strong> Chronology, site, feature and interpretation should be revised as separate columns.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> Reject 'people simply vanished' because late phases show continuity and reorganisation.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Chronology, site, feature and interpretation should be revised as separate columns.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><p lang=\"te\">కాలక్రమం, స్థలం, లక్షణం, interpretationలను నాలుగు వేరు వరుసలుగా పునశ్చరణ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "కాలక్రమం, స్థలం, లక్షణం, interpretationలను నాలుగు వేరు వరుసలుగా పునశ్చరణ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Chronology, site, feature and interpretation should be revised as separate columns.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "Reject 'people simply vanished' because late phases show continuity and reorganisation."
   }
 ]

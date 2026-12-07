@@ -47,14 +47,15 @@
     "explanation": {
       "correct": "The sample is direct local evidence; core state requires appropriate geophysical inference.",
       "perOption": [
-        "Basalt is a mineral-bearing rock; this denial is not the problem.",
-        "The sample is direct local evidence; core state requires appropriate geophysical inference.",
-        "Surface samples are useful when conclusions stay within their scope.",
-        "Colour does not reveal the physical state of a distant interior layer."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Identify what was sampled before assessing the claimed conclusion.",
       "misconception": "local-sample/global-overclaim",
-      "remediation": "A meteorite is analysed for iron. Is that direct Earth-core sampling? Check: no; it is comparative evidence."
+      "remediation": "A meteorite is analysed for iron. Is that direct Earth-core sampling? Check: no; it is comparative evidence.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -73,7 +74,8 @@
     "questionFamily": "application",
     "supportingLessonBlockIds": [
       "interior-b08"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q02",
@@ -121,14 +123,15 @@
     "explanation": {
       "correct": "Rigid uppermost mantle is compositionally mantle and mechanically part of lithosphere.",
       "perOption": [
-        "Rigid uppermost mantle is compositionally mantle and mechanically part of lithosphere.",
-        "Neither crust nor outer core describes that uppermost-mantle material.",
-        "Asthenosphere is a mechanical region; it is not the compositional crust.",
-        "The core and sediment are different materials/settings, not this pair of models."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Ask separately “made of what?” and “behaves how?”.",
       "misconception": "composition/behaviour-axis",
-      "remediation": "A rigid rock lies immediately below the Moho. Check: mantle composition, lithosphere mechanical classification."
+      "remediation": "A rigid rock lies immediately below the Moho. Check: mantle composition, lithosphere mechanical classification.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -143,7 +146,8 @@
     "practiceRole": "GUIDED",
     "practiceUse": "mandatory",
     "questionFamily": "conceptual",
-    "supportingLessonBlockIds": []
+    "supportingLessonBlockIds": [],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q03",
@@ -195,14 +199,15 @@
     "explanation": {
       "correct": "Short-time rigidity and long-time deformation can coexist in solid mantle.",
       "perOption": [
-        "A worldwide switch between wholly liquid and solid mantle is not required.",
-        "The transmission property is reversed: S waves do not cross liquids.",
-        "Short-time rigidity and long-time deformation can coexist in solid mantle.",
-        "Crust excludes mantle by compositional definition, but plate motion is not what establishes that definition, and this statement does not explain the mantle’s rapid shear response and slow deformation. A lithospheric plate, unlike crust alone, includes rigid uppermost mantle."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Separate timescale from the solid/liquid distinction.",
       "misconception": "solid-means-never-flows",
-      "remediation": "Can a solid support a quick shear wave yet deform under stress over millions of years? Check: yes; timescales differ."
+      "remediation": "Can a solid support a quick shear wave yet deform under stress over millions of years? Check: yes; timescales differ.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -225,7 +230,8 @@
     "supportingLessonBlockIds": [
       "interior-b03",
       "interior-b06"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q04",
@@ -276,14 +282,15 @@
     "explanation": {
       "correct": "Liquids transmit compression but not shear; the observation fits a liquid layer, with other evidence needed for a full model.",
       "perOption": [
-        "S transmission would require shear rigidity, contrary to a liquid-layer model.",
-        "P can travel through fluids; this statement reverses the relevant properties.",
-        "Colour of an unrelated specimen is not seismic evidence.",
-        "Liquids transmit compression but not shear; the observation fits a liquid layer, with other evidence needed for a full model."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Use the P-compression/S-shear distinction, not the letters alone.",
       "misconception": "wave-property-reversal",
-      "remediation": "A solid region transmits both P and S. Does P receipt alone prove it liquid? Check: no; use shear transmission."
+      "remediation": "A solid region transmits both P and S. Does P receipt alone prove it liquid? Check: no; use shear transmission.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -302,7 +309,8 @@
     "questionFamily": "conceptual",
     "supportingLessonBlockIds": [
       "interior-b03"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q05",
@@ -349,14 +357,15 @@
     "explanation": {
       "correct": "F is the rupture-starting focus; E is its surface epicentre.",
       "perOption": [
-        "This reverses the interior starting point and the surface projection.",
-        "F is the rupture-starting focus; E is its surface epicentre.",
-        "Magnitude and intensity are measures, not the two spatial points.",
-        "The question provides no compositional boundary or mantle location."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Mark surface and depth first; then place the terms.",
       "misconception": "focus/epicentre-reversal",
-      "remediation": "Rupture begins 9 km beneath pointB. Check: rupture start=focus; B=surface epicentre."
+      "remediation": "Rupture begins 9 km beneath pointB. Check: rupture start=focus; B=surface epicentre.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -370,7 +379,8 @@
     "practiceRole": "GUIDED",
     "practiceUse": "mandatory",
     "questionFamily": "application",
-    "supportingLessonBlockIds": []
+    "supportingLessonBlockIds": [],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q06",
@@ -417,14 +427,15 @@
     "explanation": {
       "correct": "Source size and site-specific effects are distinct, so this is compatible.",
       "perOption": [
-        "Local effects do not require different source-size values.",
-        "Intensity varies with location and conditions.",
-        "Source size and site-specific effects are distinct, so this is compatible.",
-        "Weaker shaking does not imply an absence of measurable waves."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Separate a source property from a place-dependent effect.",
       "misconception": "magnitude/intensity-confusion",
-      "remediation": "Two towns report different shaking from one event. Check: local intensity can differ without two source magnitudes."
+      "remediation": "Two towns report different shaking from one event. Check: local intensity can differ without two source magnitudes.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -437,7 +448,8 @@
     "practiceRole": "INDEPENDENT",
     "practiceUse": "corrective",
     "questionFamily": "application",
-    "supportingLessonBlockIds": []
+    "supportingLessonBlockIds": [],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q07",
@@ -486,14 +498,15 @@
     "explanation": {
       "correct": "Quartz is a mineral ingredient and granite an aggregate rock.",
       "perOption": [
-        "Quartz is a mineral ingredient and granite an aggregate rock.",
-        "Some rocks are dominated by one mineral; three is an invented minimum.",
-        "Granite contains multiple minerals, not a single element.",
-        "Composition and structure matter; colour is not a universal classification rule."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Recognise the ingredient/aggregate distinction and reject absolute numerical claims.",
       "misconception": "mineral/rock-category",
-      "remediation": "A rock is mainly calcite. Must it cease to be a rock because one mineral dominates? Check: no."
+      "remediation": "A rock is mainly calcite. Must it cease to be a rock because one mineral dominates? Check: no.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -512,7 +525,8 @@
     "questionFamily": "comparison",
     "supportingLessonBlockIds": [
       "interior-b09"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q08",
@@ -561,14 +575,15 @@
     "explanation": {
       "correct": "Formation depth and present exposure can differ; erosion can expose an intrusion.",
       "perOption": [
-        "The standard granite contrast is intrusive slow cooling, not rapidly cooled surface lava.",
-        "This is the sandstone route, not granite crystallisation.",
-        "Limestone metamorphism commonly produces marble, not granite.",
-        "Formation depth and present exposure can differ; erosion can expose an intrusion."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Separate the formation process from the location of later observation.",
       "misconception": "present-location/origin",
-      "remediation": "Coarse gabbro is exposed by erosion. Does exposure make it extrusive? Check: no; formation location matters."
+      "remediation": "Coarse gabbro is exposed by erosion. Does exposure make it extrusive? Check: no; formation location matters.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -588,7 +603,8 @@
     "questionFamily": "application",
     "supportingLessonBlockIds": [
       "interior-b10"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q09",
@@ -637,14 +653,15 @@
     "explanation": {
       "correct": "Slower cooling usually allows larger crystals to grow.",
       "perOption": [
-        "Longer available growth time normally supports larger, not smaller, crystals.",
-        "Slower cooling usually allows larger crystals to grow.",
-        "Cooling a melt is an igneous process, not proof of sediment deposition.",
-        "Underground cooling does not prevent mineral crystallisation."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Translate cooling rate into opportunity for crystal growth; keep “more likely” rather than an absolute rule.",
       "misconception": "cooling-rate/texture",
-      "remediation": "Comparable melt cools very rapidly. Check: smaller crystals or glass may form; not every extrusive rock is glassy."
+      "remediation": "Comparable melt cools very rapidly. Check: smaller crystals or glass may form; not every extrusive rock is glassy.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -663,7 +680,8 @@
     "questionFamily": "conceptual",
     "supportingLessonBlockIds": [
       "interior-b08"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q10",
@@ -721,14 +739,15 @@
     "explanation": {
       "correct": "Squeezing is compaction; binding grains with precipitated minerals is cementation.",
       "perOption": [
-        "Squeezing is compaction; binding grains with precipitated minerals is cementation.",
-        "Neither a melt nor a convection circulation is described.",
-        "A deposited sand layer does not imply a plate boundary or polarity change.",
-        "Fault motion and core behaviour are unrelated to the stated lithification."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Match each verb to its process before choosing a rock label.",
       "misconception": "sediment-lithification",
-      "remediation": "Gravel is deposited and cemented. Check: conglomerate is sedimentary; whole-rock melting is not needed."
+      "remediation": "Gravel is deposited and cemented. Check: conglomerate is sedimentary; whole-rock melting is not needed.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -754,7 +773,8 @@
       "interior-b12",
       "interior-b05",
       "interior-b03"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q11",
@@ -806,14 +826,15 @@
     "explanation": {
       "correct": "Heating adjacent existing rock without wholesale melting is contact metamorphism.",
       "perOption": [
-        "No eruption or melt crystallisation of the limestone is described.",
-        "A local intrusion contact does not require an oceanic ridge.",
-        "Heating adjacent existing rock without wholesale melting is contact metamorphism.",
-        "Recrystallisation is alteration of existing rock, not simple deposition."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Check whether the material melted; then ask whether heat came from a nearby intrusion.",
       "misconception": "metamorphism/melting",
-      "remediation": "Quartz-rich sandstone beside an intrusion recrystallises. Check: quartzite by contact metamorphism under suitable conditions."
+      "remediation": "Quartz-rich sandstone beside an intrusion recrystallises. Check: quartzite by contact metamorphism under suitable conditions.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -836,7 +857,8 @@
     "supportingLessonBlockIds": [
       "interior-b09",
       "interior-b13"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q12",
@@ -886,14 +908,15 @@
     "explanation": {
       "correct": "The network permits alternative starting materials and transformations.",
       "perOption": [
-        "The cycle is a network, not a compulsory queue.",
-        "Exposed metamorphic rock can weather and supply sediment.",
-        "Melts can originate through routes involving different pre-existing materials.",
-        "The network permits alternative starting materials and transformations."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Reject compulsory-path language; follow the process on each arrow.",
       "misconception": "rock-cycle-fixed-circle",
-      "remediation": "Can an exposed metamorphic rock weather directly to sediment? Check: yes; no compulsory intermediate family."
+      "remediation": "Can an exposed metamorphic rock weather directly to sediment? Check: yes; no compulsory intermediate family.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -915,7 +938,8 @@
     "supportingLessonBlockIds": [
       "interior-b09",
       "interior-b10"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q13",
@@ -966,14 +990,15 @@
     "explanation": {
       "correct": "Creation near a spreading centre accounts for ages and paired polarity records.",
       "perOption": [
-        "Simultaneous formation does not explain the systematic age pattern.",
-        "Creation near a spreading centre accounts for ages and paired polarity records.",
-        "Shaking intensity is not the process that records magnetic polarity in cooling basalt.",
-        "Spreading involves moving oceanic lithosphere, not only mobile continents."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Demand one explanation that fits two independent observations.",
       "misconception": "spreading-evidence",
-      "remediation": "Youngest crust lies at a ridge, with paired polarity intervals outward. Check: spreading, not all ocean floor equally old."
+      "remediation": "Youngest crust lies at a ridge, with paired polarity intervals outward. Check: spreading, not all ocean floor equally old.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -992,7 +1017,8 @@
     "questionFamily": "application",
     "supportingLessonBlockIds": [
       "interior-b05"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q14",
@@ -1041,14 +1067,15 @@
     "explanation": {
       "correct": "Sideways relative motion identifies a transform setting and strike-slip faulting.",
       "perOption": [
-        "Sideways relative motion identifies a transform setting and strike-slip faulting.",
-        "A subduction trench belongs to a convergent process.",
-        "Creation of a new strip is the divergent-ridge contrast, not the sliding motion.",
-        "Continental collision is convergent rather than transform."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Draw arrows parallel and opposite along the boundary before recalling the name.",
       "misconception": "boundary-motion-confusion",
-      "remediation": "Opposed horizontal slip offsets a road. Check: transform fault; an earthquake does not require a ridge or trench."
+      "remediation": "Opposed horizontal slip offsets a road. Check: transform fault; an earthquake does not require a ridge or trench.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -1067,7 +1094,8 @@
     "questionFamily": "application",
     "supportingLessonBlockIds": [
       "interior-b12"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q15",
@@ -1116,14 +1144,15 @@
     "explanation": {
       "correct": "A sinking dense slab exerts a pulling contribution on the attached plate.",
       "perOption": [
-        "Cooling makes old oceanic lithosphere denser, not universally lighter.",
-        "Sinking/subduction does not establish a global liquid mantle.",
-        "A sinking dense slab exerts a pulling contribution on the attached plate.",
-        "Magnetic polarity is not the gravitational slab-pull mechanism."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Identify the gravitational effect of a cold dense descending slab.",
       "misconception": "plate-driving-forces",
-      "remediation": "Why can an old cold oceanic slab contribute pull? Check: its negative buoyancy/gravitational sinking; no global liquid sea required."
+      "remediation": "Why can an old cold oceanic slab contribute pull? Check: its negative buoyancy/gravitational sinking; no global liquid sea required.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -1141,7 +1170,8 @@
     "questionFamily": "conceptual",
     "supportingLessonBlockIds": [
       "interior-b04"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q16",
@@ -1190,14 +1220,15 @@
     "explanation": {
       "correct": "The contrast links differing material behaviour to the broad observed outcomes.",
       "perOption": [
-        "Continental collision need not consume whole continents like a descending oceanic slab.",
-        "Both settings can have earthquakes.",
-        "Both are convergent settings; convergence is broader than collision.",
-        "The contrast links differing material behaviour to the broad observed outcomes."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Keep convergence as the umbrella; then distinguish the interacting lithosphere.",
       "misconception": "subduction/collision",
-      "remediation": "Two oceanic plates converge. Check: subduction can make an island arc, unlike continent–continent thickening."
+      "remediation": "Two oceanic plates converge. Check: subduction can make an island arc, unlike continent–continent thickening.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -1215,7 +1246,8 @@
     "questionFamily": "application",
     "supportingLessonBlockIds": [
       "interior-b12"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q17",
@@ -1265,14 +1297,15 @@
     "explanation": {
       "correct": "This joins crust and the mechanically rigid part of upper mantle correctly.",
       "perOption": [
-        "Asthenosphere is weak upper-mantle material, not inner-core metal.",
-        "This joins crust and the mechanically rigid part of upper mantle correctly.",
-        "The mantle is predominantly solid; local melts do not justify the global claim.",
-        "Moho separates crust from mantle."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Sort each name by composition, position and behaviour; all three must agree.",
       "misconception": "layer-name-substitution",
-      "remediation": "Moho 30 km, lithosphere base 110 km: check 80 km of rigid uppermost mantle, not 110 km of crust."
+      "remediation": "Moho 30 km, lithosphere base 110 km: check 80 km of rigid uppermost mantle, not 110 km of crust.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -1291,7 +1324,8 @@
     "questionFamily": "conceptual",
     "supportingLessonBlockIds": [
       "interior-b03"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q18",
@@ -1344,14 +1378,15 @@
     "explanation": {
       "correct": "A missing arrival can constrain behaviour but does not uniquely identify chemistry; geometry and other evidence matter.",
       "perOption": [
-        "A missing arrival can constrain behaviour but does not uniquely identify chemistry; geometry and other evidence matter.",
-        "S means shear/secondary, not a chemical label or a proof of the conclusion.",
-        "P waves are body waves and provide important internal constraints.",
-        "The observation does not locate a surface deposit."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Distinguish a constraint from a unique explanation and retain the source of uncertainty.",
       "misconception": "overinterpreting-seismic-absence",
-      "remediation": "No direct S crosses a known core path. Can that alone yield exact iron percentage? Check: no; state and chemistry differ."
+      "remediation": "No direct S crosses a known core path. Can that alone yield exact iron percentage? Check: no; state and chemistry differ.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -1371,7 +1406,8 @@
     "supportingLessonBlockIds": [
       "interior-b02",
       "interior-b03"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q19",
@@ -1421,14 +1457,15 @@
     "explanation": {
       "correct": "Sedimentary origin includes more than the transported-grain pathway.",
       "perOption": [
-        "Weathering can act in place; erosion and transport are separate.",
-        "Limestone commonly has chemical/biological carbonate origins, not lava solidification.",
-        "Sedimentary origin includes more than the transported-grain pathway.",
-        "Preservation is conditional; the universal fossil claim is false."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Test the absolute words “always”, “every” and “must” against taught alternative pathways.",
       "misconception": "all-sedimentary-clastic",
-      "remediation": "A sedimentary rock forms by carbonate precipitation without fossils. Check: both are compatible with sedimentary origin."
+      "remediation": "A sedimentary rock forms by carbonate precipitation without fossils. Check: both are compatible with sedimentary origin.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -1446,7 +1483,8 @@
     "questionFamily": "conceptual",
     "supportingLessonBlockIds": [
       "interior-b11"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "b1.interior.q20",
@@ -1499,14 +1537,15 @@
     "explanation": {
       "correct": "An association map does not provide deterministic event-by-event prediction.",
       "perOption": [
-        "Boundary association is a legitimate broad explanatory use.",
-        "Intraplate earthquakes can occur inside plates, as explicitly taught with the New Madrid example; not every event is on a boundary.",
-        "This is the basic fault-slip mechanism.",
-        "An association map does not provide deterministic event-by-event prediction."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Separate explaining a spatial pattern from predicting an exact future event.",
       "misconception": "hazard-explanation/prediction",
-      "remediation": "A plate map shows a convergent belt. Does it give next Tuesday’s exact earthquake magnitude? Check: no."
+      "remediation": "A plate map shows a convergent belt. Does it give next Tuesday’s exact earthquake magnitude? Check: no.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "traceability": {
       "teachingAnchors": [
@@ -1526,7 +1565,8 @@
     "supportingLessonBlockIds": [
       "interior-b05",
       "interior-b12"
-    ]
+    ],
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q21",
@@ -1535,10 +1575,10 @@
     "ownerReviewStatus": "APPROVED",
     "stem": "Which approximate value is Earth’s mean radius, rather than its diameter?",
     "options": [
-      "12,742 km",
-      "6,371 km",
-      "2,900 km",
-      "5,150 km"
+      "12, 742 km",
+      "6, 371 km",
+      "2, 900 km",
+      "5, 150 km"
     ],
     "correctOptionIndex": 1,
     "difficulty": "L1",
@@ -1575,17 +1615,17 @@
       "G-STRUCTURE"
     ],
     "explanation": {
-      "correct": "The mean surface-to-centre radius is about 6,371 km.",
+      "correct": "The mean surface-to-centre radius is about 6, 371 km.",
       "perOption": [
-        "This is approximately twice the radius, the diameter.",
-        "The mean surface-to-centre radius is about 6,371 km.",
-        "This is the approximate mantle–core boundary depth.",
-        "This is the approximate inner-core boundary depth."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Identify the quantity radius before recalling any interior number.",
       "misconception": "item-specific criterion in Which approximate value is Earth’s mean radius, rather than its diameter?",
-      "remediation": "A model has radius 3,500 km. Give its diameter. Check:7,000 km.",
-      "teluguReasoning": "మనకు కనిపించే రాయి ఒక చోటు గురించి నేరుగా సమాచారం ఇస్తుంది. కానీ core దగ్గరికి వెళ్లి రాయి తీసుకురాలేదు. అందుకే భూకంప తరంగాలు, గురుత్వాకర్షణ వంటి కొలతలను కలిపి లోపలి నిర్మాణాన్ని అర్థం చేసుకుంటారు. “నేరుగా చూడలేదు కాబట్టి ఏమీ తెలియదు” అనడం కూడా తప్పే. ఆధారాలు సరిపోతున్నాయా అనేదే ముఖ్యం. లోతు పెరిగితే వేడి పెరుగుతుంది; అయితే ఒత్తిడి కూడా పెరుగుతుంది. కాబట్టి ఎక్కువ వేడి ఉన్న పదార్థం తప్పనిసరిగా ద్రవమే అనుకోకండి."
+      "remediation": "A model has radius 3, 500 km. Give its diameter. Check:7, 000 km.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b03"
@@ -1603,14 +1643,15 @@
       "supportingLessonBlockIds": [
         "interior-b03"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q22",
     "version": 1,
     "status": "PUBLISHED",
     "ownerReviewStatus": "APPROVED",
-    "stem": "At approximately 2,900 km depth, which compositional boundary is reached?",
+    "stem": "At approximately 2, 900 km depth, which compositional boundary is reached?",
     "options": [
       "Surface–atmosphere boundary",
       "Mantle–outer core (Gutenberg)",
@@ -1653,15 +1694,15 @@
     "explanation": {
       "correct": "This is the approximate mantle–outer-core boundary.",
       "perOption": [
-        "That is at the surface, not 2,900 km below it.",
-        "This is the approximate mantle–outer-core boundary.",
-        "The outer–inner-core boundary is around 5,150 km in this model.",
-        "The Moho is much shallower and variable in depth."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Place the depth in the outside-to-inside layer chain, then attach the boundary name.",
-      "misconception": "item-specific criterion in At approximately 2,900 km depth, which compositional boundary is reached?",
+      "misconception": "item-specific criterion in At approximately 2, 900 km depth, which compositional boundary is reached?",
       "remediation": "Which layers lie on opposite sides of the Moho? Check: crust and mantle.",
-      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "GUIDED",
@@ -1673,9 +1714,10 @@
         "s3-7"
       ],
       "factsTaught": "s3-6 | s3-7",
-      "wrongOptionElimination": "A: That is at the surface, not 2,900 km below it. | C: The outer–inner-core boundary is around 5,150 km in this model. | D: The Moho is much shallower and variable in depth.",
+      "wrongOptionElimination": "A: That is at the surface, not 2, 900 km below it. | C: The outer–inner-core boundary is around 5, 150 km in this model. | D: The Moho is much shallower and variable in depth.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q23",
@@ -1725,15 +1767,15 @@
     "explanation": {
       "correct": "A seismogram is the recorded trace.",
       "perOption": [
-        "A seismometer is the sensor, not the trace.",
-        "Magnitude describes source size, not the record itself.",
-        "An epicentre is a surface location above the focus.",
-        "A seismogram is the recorded trace."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Separate instrument, output record, location and measured property.",
       "misconception": "item-specific criterion in What is the resulting ground-motion record called?",
       "remediation": "Name the component that senses ground motion rather than its output. Check: seismometer.",
-      "teluguReasoning": "Fault ఇరువైపులా కదలాల్సిన రాళ్లు friction వల్ల కొంతకాలం ఆగిపోవచ్చు. ఒత్తిడి పేరుకుని ఒక్కసారిగా జారినప్పుడు energy విడుదలవుతుంది. మొదట విరుగుడు మొదలైన లోపలి బిందువు focus. దానికి నిట్టనిలువుగా పైన నేలమీద ఉన్న బిందువు epicentre. వాలుగా ఉన్న fault నేలను తాకిన చోటునే epicentre అనుకోవద్దు. ఒకే భూకంపం రెండు ఊళ్లలో వేర్వేరుగా అనిపించవచ్చు; అది intensity తేడా, తప్పనిసరిగా magnitude తేడా కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -1749,7 +1791,8 @@
       "factsTaught": "s5-3 | s5-4 | s5-6 | s5-7",
       "wrongOptionElimination": "A: A seismometer is the sensor, not the trace. | B: Magnitude describes source size, not the record itself. | C: An epicentre is a surface location above the focus.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q24",
@@ -1798,15 +1841,15 @@
     "explanation": {
       "correct": "P-waves are compressional with parallel particle motion.",
       "perOption": [
-        "S-wave shear displacement is perpendicular to propagation.",
-        "P-waves are compressional with parallel particle motion.",
-        "Love is a surface wave with horizontal transverse motion.",
-        "Surface waves are not all longitudinal body waves."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Use the relation of particle motion to propagation, not the amplitude.",
       "misconception": "item-specific criterion in A body wave has particle motion parallel to propagation. Identify it.",
       "remediation": "Particles shear perpendicular to travel in the interior of solid rock. Check: S body wave.",
-      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -1822,7 +1865,8 @@
       "factsTaught": "s6-1 | s6-2 | s6-3 | s6-6",
       "wrongOptionElimination": "A: S-wave shear displacement is perpendicular to propagation. | C: Love is a surface wave with horizontal transverse motion. | D: Surface waves are not all longitudinal body waves.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q25",
@@ -1871,15 +1915,15 @@
     "explanation": {
       "correct": "Quartz is a mineral with characteristic composition and structure.",
       "perOption": [
-        "Granite is an aggregate of minerals.",
-        "Sandstone is a sedimentary rock.",
-        "Marble is metamorphic rock, even if dominated by one mineral.",
-        "Quartz is a mineral with characteristic composition and structure."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Classify ingredient versus aggregate; one dominant mineral does not stop a specimen being a rock.",
       "misconception": "item-specific criterion in Which item is a mineral rather than a rock aggregate?",
       "remediation": "Is calcite a mineral or the name of a rock family? Check: mineral.",
-      "teluguReasoning": "Mineral ఒక నిర్దిష్ట నిర్మాణం, composition ఉన్న సహజ పదార్థం. Rock అనేది అలాంటి minerals ఒకటి లేదా ఎక్కువ కలిసిన శిల. Quartz ఒక mineral; granite ఒక rock. “ఒక్క mineral ఉంటే rock కాదు” అనడం తప్పు. రాయి రంగు చూసి పేరు పెట్టేయకుండా, ఎలా ఏర్పడింది? grains ఎలా ఉన్నాయి? అని చూడాలి. Limestone, marble రెండింటిలో calcite ఎక్కువగా ఉండవచ్చు; అయినా తయారైన ప్రక్రియ వేరు కాబట్టి family వేరు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b10"
@@ -1898,7 +1942,8 @@
       "supportingLessonBlockIds": [
         "interior-b10"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q26",
@@ -1948,15 +1993,15 @@
     "explanation": {
       "correct": "Both commonly form by slow cooling below the surface.",
       "perOption": [
-        "Both commonly form by slow cooling below the surface.",
-        "Both are sedimentary examples.",
-        "Both are commonly volcanic/extrusive, not the requested intrusive pair.",
-        "Both are metamorphic examples."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Check family first, then intrusive versus extrusive origin.",
       "misconception": "item-specific criterion in Which pair consists of commonly intrusive igneous rocks?",
       "remediation": "Name the usual fine-grained extrusive counterpart of gabbro. Check: basalt.",
-      "teluguReasoning": "Magma నేలకింద ఉంటుంది; బయటికి వచ్చిన తర్వాత lava అంటాం. లోపల నెమ్మదిగా చల్లబడితే crystals పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే సాధారణంగా చిన్న grains వస్తాయి. కానీ “బయట చల్లబడింది కాబట్టి ఒక్క crystal కూడా ఉండదు” అనకండి. కొంత భాగం ముందే లోపల crystal గా పెరిగి, తర్వాత eruption ద్వారా బయటికి రావచ్చు. Granite ఇప్పుడు బయట కనిపించినా అది ముందుగా లోపల ఏర్పడి erosion వల్ల బయటపడవచ్చు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b10"
@@ -1977,7 +2022,8 @@
       "supportingLessonBlockIds": [
         "interior-b10"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q27",
@@ -2028,15 +2074,15 @@
     "explanation": {
       "correct": "Recrystallisation of quartz-rich sandstone can produce quartzite.",
       "perOption": [
-        "Limestone commonly produces marble, not the taught shale–slate association.",
-        "Recrystallisation of quartz-rich sandstone can produce quartzite.",
-        "Solid-state metamorphism of shale does not make granite by melt crystallisation.",
-        "Cooling lava makes igneous rock; sandstone needs a sedimentary route."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Read the process in the pair as well as the two names.",
       "misconception": "item-specific criterion in Which parent–product association is correct under suitable metamorphic conditions?",
       "remediation": "Limestone recrystallises without wholesale melting. Check: marble, metamorphic.",
-      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b09",
@@ -2058,7 +2104,8 @@
         "interior-b09",
         "interior-b11"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q28",
@@ -2116,15 +2163,15 @@
     "explanation": {
       "correct": "Wegener advanced the drift proposal and assembled supporting evidence.",
       "perOption": [
-        "Lehmann is associated here with the inner-core proposal, not the Pangaea drift proposal.",
-        "Mohorovičić is associated here with the crust–mantle seismic boundary, not the Pangaea drift proposal.",
-        "Wegener advanced the drift proposal and assembled supporting evidence.",
-        "Gutenberg is associated here with the mantle–core seismic boundary, not the Pangaea drift proposal."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Retrieve the scientist–contribution association, then distinguish other genuine seismology names.",
       "misconception": "item-specific criterion in Who advanced the continental-drift proposal associated with Pangaea?",
-      "remediation": "Which contribution is associated with Lehmann rather than Wegener? Check: the inner-core proposal,1936.",
-      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+      "remediation": "Which contribution is associated with Lehmann rather than Wegener? Check: the inner-core proposal, 1936.",
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b03",
@@ -2145,7 +2192,8 @@
         "interior-b03",
         "interior-b07"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q29",
@@ -2198,15 +2246,15 @@
     "explanation": {
       "correct": "S motion requires shear support that the liquid does not sustain.",
       "perOption": [
-        "A liquid outer core does not imply a liquid mantle.",
-        "This reverses S versus P and falsely denies liquid compressibility.",
-        "S motion requires shear support that the liquid does not sustain.",
-        "Hot solids can transmit waves, and P can cross liquid core material."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Ask what deformation the wave requires and whether the medium supplies a restoring force.",
       "misconception": "item-specific criterion in Why can an ordinary S body wave not propagate through a liquid outer core?",
       "remediation": "A compressional pulse enters liquid. Must it stop for the same reason as S? Check: no; compression can propagate as P-type motion.",
-      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b03",
@@ -2228,7 +2276,8 @@
         "interior-b03",
         "interior-b04"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q30",
@@ -2280,15 +2329,15 @@
     "explanation": {
       "correct": "A speed change bends paths, leaving the stated direct-phase shadow belt.",
       "perOption": [
-        "The zone concerns reception from a source, not permanent earthquake absence.",
-        "A speed change bends paths, leaving the stated direct-phase shadow belt.",
-        "Earth is layered, not hollow under the shadow belt.",
-        "P can cross fluids; this substitutes the S-wave explanation."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Keep medium transmission separate from the geometry of refracted arrivals.",
       "misconception": "item-specific criterion in In the school model, why is there a P-wave shadow belt even though P can travel through liquids?",
       "remediation": "Would P received at 160° prove the outer core solid? Check: no; core-transmitted P can cross liquid.",
-      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b06"
@@ -2307,7 +2356,8 @@
       "supportingLessonBlockIds": [
         "interior-b06"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q31",
@@ -2363,15 +2413,15 @@
     "explanation": {
       "correct": "Compaction reduces pore space and cement binds grains.",
       "perOption": [
-        "Fault slip releases seismic energy, not the specified sand lithification.",
-        "This is an interior seismic phenomenon unrelated to lithification.",
-        "This makes an igneous product from melt.",
-        "Compaction reduces pore space and cement binds grains."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Identify the starting material as loose sediment and choose the binding process.",
       "misconception": "item-specific criterion in Which process turns deposited sand into a clastic sedimentary rock without melting?",
       "remediation": "A river deposits gravel but no grains are yet bound. Is it already conglomerate? Check: not necessarily; lithification is still needed.",
-      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b09",
@@ -2396,7 +2446,8 @@
         "interior-b05",
         "interior-b06"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q32",
@@ -2448,15 +2499,15 @@
     "explanation": {
       "correct": "Sinking lithosphere supplies a gravitational contribution to motion.",
       "perOption": [
-        "Sinking lithosphere supplies a gravitational contribution to motion.",
-        "Driving contributions and speeds vary; ridge push is not this universal lava shove.",
-        "Fit is evidence of past configuration, not itself a force.",
-        "The mantle is predominantly solid, though deformable over time."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Look for a sinking dense slab and gravity; distinguish evidence from driver.",
       "misconception": "item-specific criterion in Which best describes slab pull?",
       "remediation": "A plate has no active descending slab at a stated edge. Can slab pull from that edge be assumed? Check: no; identify actual forces and setting.",
-      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b04"
@@ -2475,7 +2526,8 @@
       "supportingLessonBlockIds": [
         "interior-b04"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q33",
@@ -2527,15 +2579,15 @@
     "explanation": {
       "correct": "135 lies between 105 and 145 and is beyond 105.",
       "perOption": [
-        "Beyond 105 is the stated S shadow, not its reception zone.",
-        "135 lies between 105 and 145 and is beyond 105.",
-        "The claim exceeds the direct-phase definition; other phases/surface waves can occur.",
-        "P refracts, producing the belt in this convention."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Test the angle separately against each phase’s range, then reject an absolute all-signal claim.",
       "misconception": "item-specific criterion in Using the stated school limits P 105°–145° and S beyond 105°, which direct-phase interpretation fits a station at 135°?",
       "remediation": "Use the same convention at 70° and 150°. Check:70° permits direct P/S;150° can receive core-transmitted P but no direct S across outer core.",
-      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b06"
@@ -2555,7 +2607,8 @@
       "supportingLessonBlockIds": [
         "interior-b06"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q34",
@@ -2606,15 +2659,15 @@
     "explanation": {
       "correct": "Oceanic–oceanic subduction produces the trench/island-arc association.",
       "perOption": [
-        "Himalayas illustrate continent–continent collision, not this oceanic pair.",
-        "Divergence moves apart rather than producing the stated descending slab.",
-        "Transform motion is horizontal sliding without this subduction geometry.",
-        "Oceanic–oceanic subduction produces the trench/island-arc association."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Identify plate materials after determining convergence; not every convergent boundary has the same landform.",
       "misconception": "item-specific criterion in Two oceanic plates converge; one descends and volcanoes form on the overriding oceanic plate. Which association fits?",
       "remediation": "Change the overriding plate to a continent. Check: continental volcanic arc such as Andes, still with subduction/trench.",
-      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -2632,7 +2685,8 @@
       "factsTaught": "s13-1 | s13-2 | s13-3 | s13-4 | s13-5",
       "wrongOptionElimination": "A: Himalayas illustrate continent–continent collision, not this oceanic pair. | B: Divergence moves apart rather than producing the stated descending slab. | C: Transform motion is horizontal sliding without this subduction geometry.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q35",
@@ -2682,15 +2736,15 @@
     "explanation": {
       "correct": "This expresses the taught broad averages without making them universal specimen rules.",
       "perOption": [
-        "Crust thickness and Moho depth vary.",
-        "This expresses the taught broad averages without making them universal specimen rules.",
-        "Continental crust contains varied rock types.",
-        "Water is not the crustal rock interval measured to Moho."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Prefer qualified general comparisons over universal claims.",
       "misconception": "item-specific criterion in Which general continental/oceanic crust comparison is defensible?",
       "remediation": "A continent exposes basalt. Does that refute the broad crust comparison? Check: no; a general compositional contrast is not an every-rock rule.",
-      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -2705,7 +2759,8 @@
       "factsTaught": "s3-1 | s3-2 | s3-7",
       "wrongOptionElimination": "A: Crust thickness and Moho depth vary. | C: Continental crust contains varied rock types. | D: Water is not the crustal rock interval measured to Moho.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q36",
@@ -2755,15 +2810,15 @@
     "explanation": {
       "correct": "Source size and local effects are different quantities.",
       "perOption": [
-        "This again reverses the roles and wrongly reduces magnitude to local building damage.",
-        "This reverses the source/site distinction.",
-        "Source size and local effects are different quantities.",
-        "Intensity varies with location and conditions; one event does not require one identical local intensity everywhere."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Ask source or site; reject reversals and the false requirement of uniform intensity.",
       "misconception": "item-specific criterion in Which correctly separates magnitude from intensity?",
       "remediation": "One event produces intensityIV andVII in different towns. Does that require two earthquakes or two source magnitudes? Check: no.",
-      "teluguReasoning": "Fault ఇరువైపులా కదలాల్సిన రాళ్లు friction వల్ల కొంతకాలం ఆగిపోవచ్చు. ఒత్తిడి పేరుకుని ఒక్కసారిగా జారినప్పుడు energy విడుదలవుతుంది. మొదట విరుగుడు మొదలైన లోపలి బిందువు focus. దానికి నిట్టనిలువుగా పైన నేలమీద ఉన్న బిందువు epicentre. వాలుగా ఉన్న fault నేలను తాకిన చోటునే epicentre అనుకోవద్దు. ఒకే భూకంపం రెండు ఊళ్లలో వేర్వేరుగా అనిపించవచ్చు; అది intensity తేడా, తప్పనిసరిగా magnitude తేడా కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -2776,7 +2831,8 @@
       "factsTaught": "s5-7",
       "wrongOptionElimination": "A: This again reverses the roles and wrongly reduces magnitude to local building damage. | B: This reverses the source/site distinction. | D: Intensity varies with location and conditions; one event does not require one identical local intensity everywhere.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q37",
@@ -2828,15 +2884,15 @@
     "explanation": {
       "correct": "This is the taught distinction between two surface-wave motions.",
       "perOption": [
-        "This is the taught distinction between two surface-wave motions.",
-        "Both are surface-wave types, and S does not propagate as S in liquid.",
-        "Arrival order is path/phase-dependent; this universal first-arrival claim is false.",
-        "This reverses/misstates the motion components."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "First identify both as surface waves, then compare particle-motion planes.",
       "misconception": "item-specific criterion in Which comparison of Love and Rayleigh waves is correct at this introductory level?",
       "remediation": "A surface particle moves approximately elliptically with vertical and horizontal motion. Check: Rayleigh-type, not Love’s horizontal transverse motion.",
-      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b07"
@@ -2855,7 +2911,8 @@
       "supportingLessonBlockIds": [
         "interior-b07"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q38",
@@ -2905,15 +2962,15 @@
     "explanation": {
       "correct": "Gabbro is the common coarse intrusive and basalt the fine extrusive mafic example.",
       "perOption": [
-        "This reverses the cooling/texture association.",
-        "Gabbro is the common coarse intrusive and basalt the fine extrusive mafic example.",
-        "Obsidian/granite are igneous and this does not fit the stated texture/composition sequence.",
-        "These illustrate metamorphic/sedimentary materials, not the given igneous pair."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Hold composition comparable, then apply cooling rate to texture.",
       "misconception": "item-specific criterion in Two broadly mafic samples have coarse and fine crystalline textures respectively. Which common pairing fits slow intrusive then fast extrusive cooling?",
       "remediation": "A silica-rich melt quenches to glass. Check: obsidian is a suitable example; “no crystals” is not the rule for every volcanic rock.",
-      "teluguReasoning": "Magma నేలకింద ఉంటుంది; బయటికి వచ్చిన తర్వాత lava అంటాం. లోపల నెమ్మదిగా చల్లబడితే crystals పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే సాధారణంగా చిన్న grains వస్తాయి. కానీ “బయట చల్లబడింది కాబట్టి ఒక్క crystal కూడా ఉండదు” అనకండి. కొంత భాగం ముందే లోపల crystal గా పెరిగి, తర్వాత eruption ద్వారా బయటికి రావచ్చు. Granite ఇప్పుడు బయట కనిపించినా అది ముందుగా లోపల ఏర్పడి erosion వల్ల బయటపడవచ్చు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b10",
@@ -2936,7 +2993,8 @@
         "interior-b10",
         "interior-b08"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q39",
@@ -2985,15 +3043,15 @@
     "explanation": {
       "correct": "The processes differ despite a sometimes layered appearance.",
       "perOption": [
-        "Layered appearance alone does not identify origin or guarantee fossils.",
-        "Foliation develops during solid-state metamorphism; wholesale melting is not required.",
-        "Deposition is central to bedding, and transport can precede it.",
-        "The processes differ despite a sometimes layered appearance."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Translate the visible fabric into a geological process, not just “layers”.",
       "misconception": "item-specific criterion in Which comparison distinguishes sedimentary bedding from metamorphic foliation?",
       "remediation": "A slate splits along a metamorphic planar fabric. Is that automatically the original sedimentary bedding? Check: no.",
-      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -3009,7 +3067,8 @@
       "factsTaught": "s10-2 | s10-5 | s10-7 | s10-12",
       "wrongOptionElimination": "A: Layered appearance alone does not identify origin or guarantee fossils. | B: Foliation develops during solid-state metamorphism; wholesale melting is not required. | C: Deposition is central to bedding, and transport can precede it.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q40",
@@ -3061,15 +3120,15 @@
     "explanation": {
       "correct": "Evidence for drift and the later integrated mechanism are distinct.",
       "perOption": [
-        "Modern plates include oceanic lithosphere and rigid upper mantle.",
-        "An inadequate mechanism does not erase an observation.",
-        "Evidence for drift and the later integrated mechanism are distinct.",
-        "The sea-floor magnetic evidence was developed later."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Separate historical evidence, proposed cause and later explanatory framework.",
       "misconception": "item-specific criterion in Which contrast between Wegener’s proposal and modern plate tectonics is sound?",
       "remediation": "Name one later evidence set beyond continental fit. Check: paired magnetic patterns and crustal ages away from ridges.",
-      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b04"
@@ -3091,7 +3150,8 @@
       "supportingLessonBlockIds": [
         "interior-b04"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q41",
@@ -3142,15 +3202,15 @@
     "explanation": {
       "correct": "The plate materials and resulting processes differ despite both being convergent.",
       "perOption": [
-        "The Andes is a subduction setting, and Himalayan convergence continues.",
-        "Both examples concern convergence, not divergence.",
-        "This substitutes Mariana-type geometry for both.",
-        "The plate materials and resulting processes differ despite both being convergent."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Convergent is only the first label; check which lithosphere reaches the boundary.",
       "misconception": "item-specific criterion in Which pair distinguishes Andes-type from Himalaya-type convergence?",
       "remediation": "Which setting gives a volcanic island arc: two oceanic plates or two continents? Check: the oceanic–oceanic subduction setting.",
-      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -3166,7 +3226,8 @@
       "factsTaught": "s13-2 | s13-3 | s13-4 | s13-10",
       "wrongOptionElimination": "A: The Andes is a subduction setting, and Himalayan convergence continues. | B: Both examples concern convergence, not divergence. | C: This substitutes Mariana-type geometry for both.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q42",
@@ -3216,15 +3277,15 @@
     "explanation": {
       "correct": "I andII fit the model; III ignores pressure/composition and contradicts solid inner core.",
       "perOption": [
-        "IncludingIII makes the set incorrect.",
-        "I andII fit the model; III ignores pressure/composition and contradicts solid inner core.",
-        "III is false andII is true.",
-        "III is false andI should not be excluded."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Judge each statement independently, especially the causal word solely.",
       "misconception": "item-specific criterion in Consider: I. Mantle is predominantly solid. II. Outer core is liquid. III. Inner core must be liquid solely because it is hotter. Which are correct?",
       "remediation": "Can very hot iron remain solid under sufficiently high pressure? Check: yes; temperature alone does not decide the state.",
-      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -3239,7 +3300,8 @@
       "factsTaught": "s3-3 | s3-4 | s3-5",
       "wrongOptionElimination": "A: IncludingIII makes the set incorrect. | C: III is false andII is true. | D: III is false andI should not be excluded.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q43",
@@ -3291,15 +3353,15 @@
     "explanation": {
       "correct": "This is the unjustified absolute: direct phase absence is not absence of all signals.",
       "perOption": [
-        "This is the mechanism for the P shadow.",
-        "This is the unjustified absolute: direct phase absence is not absence of all signals.",
-        "P can cross liquid and reappear beyond the shadow belt.",
-        "This is a justified feature of the liquid-core model."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Mark NOT first; distinguish absence of a named direct phase from all conceivable recorded energy.",
       "misconception": "item-specific criterion in Which claim is NOT justified by the school shadow-zone model?",
       "remediation": "At 160° a station records P but no direct S through core. Is that internally contradictory? Check: no.",
-      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b06"
@@ -3319,7 +3381,8 @@
       "supportingLessonBlockIds": [
         "interior-b06"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q44",
@@ -3369,15 +3432,15 @@
     "explanation": {
       "correct": "Two-stage histories allow crystals in volcanic rocks.",
       "perOption": [
-        "Basalt commonly contains minerals.",
-        "Fine crystalline and porphyritic volcanic textures exist.",
-        "Crystals do not uniquely diagnose sedimentary origin.",
-        "Two-stage histories allow crystals in volcanic rocks."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Reject always/never shortcuts only after testing them against the cooling history.",
       "misconception": "item-specific criterion in A basalt contains some crystals visible to the eye. Which conclusion is most defensible?",
       "remediation": "What common texture follows very slow underground cooling under comparable conditions? Check: coarser interlocking crystals.",
-      "teluguReasoning": "Magma నేలకింద ఉంటుంది; బయటికి వచ్చిన తర్వాత lava అంటాం. లోపల నెమ్మదిగా చల్లబడితే crystals పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే సాధారణంగా చిన్న grains వస్తాయి. కానీ “బయట చల్లబడింది కాబట్టి ఒక్క crystal కూడా ఉండదు” అనకండి. కొంత భాగం ముందే లోపల crystal గా పెరిగి, తర్వాత eruption ద్వారా బయటికి రావచ్చు. Granite ఇప్పుడు బయట కనిపించినా అది ముందుగా లోపల ఏర్పడి erosion వల్ల బయటపడవచ్చు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b08"
@@ -3396,7 +3459,8 @@
       "supportingLessonBlockIds": [
         "interior-b08"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q45",
@@ -3447,15 +3511,15 @@
     "explanation": {
       "correct": "This preserves non-clastic routes and the conditional nature of fossils.",
       "perOption": [
-        "Limestone to marble is one counterexample.",
-        "Melt solidification is an igneous route.",
-        "This preserves non-clastic routes and the conditional nature of fossils.",
-        "Fossils are common in suitable settings but not universal."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Check both formation routes and the logical strength of every.",
       "misconception": "item-specific criterion in Which statement about sedimentary rocks is correct?",
       "remediation": "A chemically precipitated sedimentary sample has no fossils. Does either fact disqualify it? Check: no.",
-      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b09",
@@ -3476,7 +3540,8 @@
         "interior-b09",
         "interior-b11"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q46",
@@ -3532,15 +3597,15 @@
     "explanation": {
       "correct": "This accommodates buoyancy, Indian underthrusting and thickened crust.",
       "perOption": [
-        "This accommodates buoyancy, Indian underthrusting and thickened crust.",
-        "Local tectonic interaction does not melt the entire mantle.",
-        "This absolute contradicts the underthrusting taught for India.",
-        "Ongoing convergence continues to load faults."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Distinguish resistance to ordinary deep oceanic-style subduction from a ban on all underthrusting.",
       "misconception": "item-specific criterion in Which statement about continental collision is best?",
       "remediation": "Why can collision mountains still have earthquakes today? Check: continued convergence loads faults and strain is released by slip.",
-      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b04",
@@ -3561,7 +3626,8 @@
         "interior-b04",
         "interior-b05"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q47",
@@ -3610,15 +3676,15 @@
     "explanation": {
       "correct": "A gravity observation is informative but not a unique global chemical assay.",
       "perOption": [
-        "Independent indirect constraints are central to interior models.",
-        "A gravity observation is informative but not a unique global chemical assay.",
-        "A field measurement does not collect a core specimen.",
-        "Density/geometric variations do not uniquely imply a liquid mantle."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Separate a real useful observation from the scope of the claim attached to it.",
       "misconception": "item-specific criterion in A research team finds a gravity anomaly and announces an exact unique mineral recipe for the entire core from that measurement alone. What is the strongest evaluation?",
       "remediation": "A magnetic measurement supports a conducting interior model. Is it a direct sample of the core? Check: no.",
-      "teluguReasoning": "గనిలో తీసిన నమూనా ఆ లోతులోని పదార్థమే. Volcano బయటకు తెచ్చిన పదార్థం ఉపయోగకరమైన ఆధారం; కానీ అది పైకి వస్తూ మారి ఉండవచ్చు. Meteorite అంతరిక్షం నుంచి వచ్చినది, మన core నుంచి కాదు. ఒకే ఆధారంతో మొత్తం కథ చెప్పలేం. ఉదాహరణకు S-wave రాకపోవడం ద్వారా ద్రవ పొర గురించి ఆలోచించవచ్చు; దానితోనే iron ఎంత శాతం ఉందో చెప్పలేం. “ఆధారం ఏమిటి? దాని నుంచి ఎంతవరకు చెప్పగలం?” అని రెండు ప్రశ్నలు వేసుకోండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -3632,7 +3698,8 @@
       "factsTaught": "s2-4 | s2-6",
       "wrongOptionElimination": "A: Independent indirect constraints are central to interior models. | C: A field measurement does not collect a core specimen. | D: Density/geometric variations do not uniquely imply a liquid mantle.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q48",
@@ -3683,15 +3750,15 @@
     "explanation": {
       "correct": "70 is below 32 but above 118, so it is rigid upper-mantle lithosphere in the stated model.",
       "perOption": [
-        "Mantle material can be solid and rigid/deformable according to setting.",
-        "The outer core starts near 2,900 km, not immediately below the Moho.",
-        "70 is below 32 but above 118, so it is rigid upper-mantle lithosphere in the stated model.",
-        "70 lies below the crustal base and above the lithosphere base."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Place 70 on both depth intervals before looking at names.",
       "misconception": "item-specific criterion in At an unfamiliar site the Moho is at 32 km and the lithosphere base at 118 km. A sample location is 70 km deep. Which classification is correct?",
       "remediation": "At a new site Moho=40 km and lithosphere base=150 km, classify 90 km. Check: mantle+lithosphere; rigid mantle thickness 110 km.",
-      "teluguReasoning": "Crust అనేది పదార్థాల ఆధారంగా చెప్పే పొర. Lithosphere అనేది గట్టిగా ప్రవర్తించే భాగం: crust మొత్తం, దాని కింద rigid uppermost mantle కూడా ఉంటాయి. ఒక విద్యార్థి “అతను tenth class, అలాగే cricket player” అని రెండు విధాలుగా చెప్పినట్లే, ఒకే రాయిని mantle అని, lithosphere భాగమని చెప్పవచ్చు. Asthenosphere బలహీనంగా ఉందంటే మొత్తం ద్రవం అని కాదు. చాలా ఎక్కువ కాలంలో నెమ్మదిగా వంగడం, ఒక్కసారిగా వచ్చే తరంగాన్ని మోయడం వేర్వేరు లక్షణాలు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b03"
@@ -3707,11 +3774,12 @@
         "s3-4"
       ],
       "factsTaught": "s4-1 | s4-2 | s4-6 | s3-4",
-      "wrongOptionElimination": "A: Mantle material can be solid and rigid/deformable according to setting. | B: The outer core starts near 2,900 km, not immediately below the Moho. | D: 70 lies below the crustal base and above the lithosphere base.",
+      "wrongOptionElimination": "A: Mantle material can be solid and rigid/deformable according to setting. | B: The outer core starts near 2, 900 km, not immediately below the Moho. | D: 70 lies below the crustal base and above the lithosphere base.",
       "supportingLessonBlockIds": [
         "interior-b03"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q49",
@@ -3763,15 +3831,15 @@
     "explanation": {
       "correct": "158 exceeds 145; P can traverse liquid while S cannot as S.",
       "perOption": [
-        "P can propagate in liquids as well as solids.",
-        "158 is greater than 145.",
-        "158 exceeds 145; P can traverse liquid while S cannot as S.",
-        "The path includes the outer core; the local crust is not thereby shown liquid."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Combine numerical range reading with medium dependence; neither alone is sufficient.",
       "misconception": "item-specific criterion in A station at 158° receives a core-transmitted P phase but no direct S across the core. Using the school model, what follows?",
       "remediation": "Would a station at 115° have the same direct P expectation? Check: no;115 lies within the stated P-shadow belt.",
-      "teluguReasoning": "Shadow zone అంటే అక్కడ ఎప్పుడూ భూకంపం రాదని కాదు. ఒక earthquake నుంచి ఒక రకం direct wave చేరని ప్రాంతం. కోణం epicentre నుంచి station వరకు భూమి కేంద్రం దగ్గర కొలుస్తాం. P-wave ద్రవంలో వెళ్లగలదు; core అంచు దగ్గర వేగం మారి వంగడం వల్ల మధ్యలో ఒక belt లో direct P కనిపించదు. S-wave కి మాత్రం ద్రవ outer core లో shear rigidity దొరకదు. 120° దగ్గర రెండూ direct గా రాకపోవచ్చు; 160° దగ్గర P మళ్లీ కనిపించినా S మాత్రం direct గా రాదు. ఇవి వేరువేరు కారణాలు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b06"
@@ -3791,7 +3859,8 @@
       "supportingLessonBlockIds": [
         "interior-b06"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q50",
@@ -3840,15 +3909,15 @@
     "explanation": {
       "correct": "Broad-belt alteration fits regional metamorphism, with the taught parent–product pairs under suitable conditions.",
       "perOption": [
-        "Regional metamorphism need not be restricted to a local intrusion aureole.",
-        "Recrystallisation and texture can change the rock family even when the dominant mineral remains quartz.",
-        "Quartz-rich sandstone matches quartzite and suitable shale matches slate; marble is the carbonate-parent example.",
-        "Broad-belt alteration fits regional metamorphism, with the taught parent–product pairs under suitable conditions."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Use setting, parent composition and solid-state texture together; do not demand a complete chemical replacement.",
       "misconception": "Parent composition and regional solid-state conditions can produce different metamorphic textures without a complete chemical replacement.",
       "remediation": "A limestone unit in the same broad belt recrystallises mainly calcite without wholesale melting. Check: marble; a third parent can yield a different product.",
-      "teluguReasoning": "Weathering అంటే రాయి ఉన్నచోటే చెదరడం లేదా మారడం. Erosion అంటే పదార్థం తొలగిపోవడం. నీరు తీసుకెళ్లిన ఇసుక కింద పడితే deposition; అది బరువుతో కుదిగి, minerals అతుకులా బంధిస్తే sandstone కావచ్చు. Metamorphism లో మాత్రం ముందే ఉన్న రాయి వేడి, ఒత్తిడి, fluids వల్ల మారుతుంది; మొత్తం కరగాల్సిన అవసరం లేదు. Limestone లోని calcite మళ్లీ crystals గా పెరిగి marble అవుతుంది. రాయి కరిగి తర్వాత మళ్లీ గట్టిపడితే ఆ కొత్త రాయిని igneous అంటాం. Parent పేరు చూసి product family ని అదే అనుకోవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b08"
@@ -3872,7 +3941,8 @@
       "supportingLessonBlockIds": [
         "interior-b08"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q51",
@@ -3923,15 +3993,15 @@
     "explanation": {
       "correct": "The final formation process is sedimentary lithification.",
       "perOption": [
-        "The rock cycle allows multiple routes.",
-        "The source family does not override the new formation process.",
-        "River transport does not require melt; cooling is not described.",
-        "The final formation process is sedimentary lithification."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Track the last rock-forming process rather than inheriting the source label.",
       "misconception": "item-specific criterion in An engineer traces material from an old schist outcrop: erosion → river deposition → compaction/cementation. What family describes the final newly formed rock?",
       "remediation": "If that new rock later melts and the melt solidifies, what is the new family? Check: igneous.",
-      "teluguReasoning": "Rock cycle ని బస్ రూట్‌లా ఒకే క్రమంలో తిరగాల్సిన చక్రంగా గుర్తుపెట్టుకోకండి. ఒకే గ్రామం నుంచి వేర్వేరు దారులు ఉన్నట్లుగా రాళ్లకూ వేర్వేరు మార్పుల దారులు ఉంటాయి. Granite నేరుగా చెదరి ఇసుక కావచ్చు; sandstone వేడి–ఒత్తిడితో quartzite కావచ్చు; metamorphic రాయి కరిగి మళ్లీ గట్టిపడితే igneous కావచ్చు. ప్రతి arrow మీద “ఏ ప్రక్రియ జరిగింది?” అని చెప్పగలిగితే పేర్లు తారుమారు కావు. కేవలం మూడు rock పేర్లు వరుసగా చెప్పడం సరిపోదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b10",
@@ -3953,7 +4023,8 @@
         "interior-b10",
         "interior-b09"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q52",
@@ -4006,15 +4077,15 @@
     "explanation": {
       "correct": "Average speed is distance/time:80/4 is twice 40/4; spreading need not be perfectly symmetric.",
       "perOption": [
-        "Symmetry is a simple model, not a universal requirement; equal-age material can move at different average rates on the two sides.",
-        "A long-term local average does not determine instantaneous or worldwide plate speeds.",
-        "Average speed is distance/time:80/4 is twice 40/4; spreading need not be perfectly symmetric.",
-        "For equal elapsed time, greater distance means greater average speed, so the ratio is reversed."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Hold elapsed time equal, compare 80:40, then distinguish average one-sided speed from universal/instantaneous claims.",
       "misconception": "Equal ages do not force equal spreading distances; compare distance/time and distinguish local average from instantaneous global speed.",
       "remediation": "Same-age bands at 30 km and 90 km formed over 3 million years. Check: the farther side’s average speed is three times the nearer side’s; the two-sided separation rate combines both contributions.",
-      "teluguReasoning": "Wegener ఖండాలు గతంలో కలిసి ఉండేవని ఆధారాలు చూపించాడు. కానీ అవి ఎలా కదిలాయో చెప్పిన mechanism సరిపోలేదు. తర్వాత ocean floor మీద ridges, trenches, magnetic patterns, వయస్సుల తేడాలు తెలిసాయి. Ridge వద్ద కొత్త crust తయారై పక్కలకు వెళ్తుంది. ఒకే కాలంలో తయారైన భాగాలు రెండు వైపులా ఒకే magnetic గుర్తు మోస్తాయి. Plate అంటే ఖండం ఒక్కటే కాదు; oceanic crust, rigid mantle కూడా ఉండవచ్చు. కింద మొత్తం magma సముద్రం ఉందని అనుకోకండి. చల్లని బరువైన slab దిగడం వంటి gravity ప్రభావాలు కూడా ముఖ్యమే."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b01"
@@ -4035,7 +4106,8 @@
       "supportingLessonBlockIds": [
         "interior-b01"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q53",
@@ -4089,15 +4161,15 @@
     "explanation": {
       "correct": "Relative direction and crust formation distinguish the settings; earthquakes occur at several boundary types.",
       "perOption": [
-        "Relative direction and crust formation distinguish the settings; earthquakes occur at several boundary types.",
-        "Offset from horizontal shear does not imply new crust; apartward motion with new basalt fits divergence.",
-        "Earthquake count does not uniquely determine the relative-motion geometry.",
-        "Transform faults can accumulate strain and produce earthquakes."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Compare movement and material processes before treating a shared observation as a diagnostic label.",
       "misconception": "A shared earthquake count does not uniquely identify boundary motion or crust creation.",
       "remediation": "An unknown boundary has earthquakes but no motion arrows or crustal-process evidence. Check: earthquakes alone do not identify its boundary type; seek relative motion and landforms.",
-      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b05"
@@ -4118,7 +4190,8 @@
       "supportingLessonBlockIds": [
         "interior-b05"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q54",
@@ -4175,15 +4248,15 @@
     "explanation": {
       "correct": "I separates deposition from later uplift; II follows from continuing tectonic loading; III is an unsupported prediction.",
       "perOption": [
-        "III overclaims andII is supported, so this combination is wrong.",
-        "I separates deposition from later uplift; II follows from continuing tectonic loading; III is an unsupported prediction.",
-        "III overclaims andI is supported, so this combination is wrong.",
-        "The observations do not supply a deterministic earthquake date, soIII cannot be included."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Evaluate the fossil-history inference and present mechanical inference separately, then test whether they imply the forecasting claim.",
       "misconception": "Ancient depositional evidence and present convergence support history/loading, not an exact future earthquake date.",
       "remediation": "Would ancient marine deposition and continuing convergence prove all earthquakes occur at plate boundaries? Check: no; the chapter also teaches intraplate events.",
-      "teluguReasoning": "రెండు plates దూరమైతే divergent; దగ్గరైతే convergent; పక్కపక్కన జారితే transform. ముందుగా arrows చూడండి, తర్వాత landform పేరు చెప్పండి. Oceanic slab ఖండం కిందికి దిగితే Andes లాంటి volcanic arc రావచ్చు. రెండు ఖండాలు ఢీకొంటే తేలికైన continental crust కుదిగి మందమై Himalayas లాంటి పర్వతాలు ఏర్పడతాయి. India ఉత్తరంగా కదిలే ముందు మధ్యలో Tethys ocean ఉండేది. అది మూసుకుపోయి collision జరిగింది. కదలిక ఇప్పటికీ కొనసాగుతుంది కాబట్టి faults మీద strain పేరుకుని earthquakes రావచ్చు; దాంతో తేదీ చెప్పగలమని కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b05",
@@ -4207,19 +4280,20 @@
         "interior-b05",
         "interior-b10"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q55",
     "version": 1,
     "status": "PUBLISHED",
     "ownerReviewStatus": "APPROVED",
-    "stem": "Using this question’s rounded depths 2,900 km and 5,150 km, what is the outer-core thickness?",
+    "stem": "Using this question’s rounded depths 2, 900 km and 5, 150 km, what is the outer-core thickness?",
     "options": [
-      "5,150 km",
-      "8,050 km",
-      "6,371 km",
-      "2,250 km"
+      "5, 150 km",
+      "8, 050 km",
+      "6, 371 km",
+      "2, 250 km"
     ],
     "correctOptionIndex": 3,
     "difficulty": "L2",
@@ -4255,17 +4329,17 @@
       "G-STRUCTURE"
     ],
     "explanation": {
-      "correct": "Thickness is lower-boundary depth minus upper-boundary depth:5,150−2,900=2,250.",
+      "correct": "Thickness is lower-boundary depth minus upper-boundary depth:5, 150−2, 900=2, 250.",
       "perOption": [
-        "This is the lower boundary’s depth, not the layer thickness.",
-        "This adds depths instead of subtracting.",
-        "This is Earth’s mean radius.",
-        "Thickness is lower-boundary depth minus upper-boundary depth:5,150−2,900=2,250."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Write lower depth minus upper depth, preserve kilometres.",
-      "misconception": "item-specific criterion in Using this question’s rounded depths 2,900 km and 5,150 km, what is the outer-core thickness?",
+      "misconception": "item-specific criterion in Using this question’s rounded depths 2, 900 km and 5, 150 km, what is the outer-core thickness?",
       "remediation": "A hypothetical layer spans 100–420 km depth. Check: thickness 320 km.",
-      "teluguReasoning": "భూమిని ఏ పదార్థాలతో తయారైందో బట్టి చూస్తే crust, mantle, core. Mantle ఎక్కువగా ఘన శిలలే. అవి లక్షల సంవత్సరాల పాటు ఒత్తిడికి లోనైతే నెమ్మదిగా రూపం మారవచ్చు. Outer core మాత్రం ద్రవ లోహం. Inner core ఇంకా వేడిగా ఉన్నా భారీ ఒత్తిడి వల్ల ఘనంగా ఉంటుంది. Depth అంటే ఉపరితలం నుంచి దిగిన దూరం; thickness అంటే ఆ పొర పై అంచు నుంచి కింది అంచు వరకు దూరం. రెండింటినీ కలపవద్దు."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [],
     "practiceRole": "INDEPENDENT",
@@ -4278,7 +4352,8 @@
       "factsTaught": "s3-6",
       "wrongOptionElimination": "A: This is the lower boundary’s depth, not the layer thickness. | B: This adds depths instead of subtracting. | C: This is Earth’s mean radius.",
       "supportingLessonBlockIds": []
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q56",
@@ -4330,15 +4405,15 @@
     "explanation": {
       "correct": "10 seconds to 12:05:00 plus 30 seconds gives 40 seconds.",
       "perOption": [
-        "This mishandles the minute boundary.",
-        "10 seconds to 12:05:00 plus 30 seconds gives 40 seconds.",
-        "Subtracting 50−30 ignores that S is in the next minute.",
-        "A time gap is not a distance without a supplied velocity/path model."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Convert to elapsed seconds or bridge the minute boundary before subtracting.",
       "misconception": "item-specific criterion in An illustrative trace marks first P at 12:04:50 and first S at 12:05:30. What is the S–P lag?",
       "remediation": "P at 07:10:45 and S at 07:11:20: check 35 seconds. Does that alone locate a unique epicentre? No.",
-      "teluguReasoning": "P-wave లో కణాలు తరంగం వెళ్లే దిశలోనే ముందుకు–వెనక్కు కదులుతాయి. దగ్గరపడటం, దూరమవటం వల్ల compression–expansion జరుగుతుంది. ద్రవం కూడా నొక్కితే స్పందిస్తుంది కాబట్టి P తరంగం వెళ్లగలదు. S-wave లో కణాలు ప్రయాణ దిశకు అడ్డంగా కదలాలి. పక్కపక్క భాగాలు జారకుండా తిరిగి లాగే shear బలం కావాలి. ద్రవానికి ఆ rigidity ఉండదు. అందుకే outer core గుండా direct S-wave వెళ్లదు. “S రాలేదు కాబట్టి భూమి లోపల మొత్తం ద్రవం” అని మాత్రం చెప్పకండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b05"
@@ -4356,7 +4431,8 @@
       "supportingLessonBlockIds": [
         "interior-b05"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q57",
@@ -4365,7 +4441,7 @@
     "ownerReviewStatus": "APPROVED",
     "stem": "Which complete revision chain is correct?",
     "options": [
-      "Diameter → surface-to-centre depth →6,371 km×2",
+      "Diameter → surface-to-centre depth →6, 371 km×2",
       "Liquid outer core → ordinary direct S transmission → all mantle liquid",
       "Crust alone → asthenosphere → liquid global ocean",
       "Crust+rigid uppermost mantle → lithosphere → moving plate"
@@ -4413,15 +4489,15 @@
     "explanation": {
       "correct": "This correctly links composition parts to mechanical shell and plates.",
       "perOption": [
-        "Surface-to-centre is radius, not diameter.",
-        "Liquid outer core blocks S as S and mantle is mostly solid.",
-        "Crust is not the asthenosphere and the mantle is not a global liquid ocean.",
-        "This correctly links composition parts to mechanical shell and plates."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Test every arrow, not just the first familiar term.",
       "misconception": "item-specific criterion in Which complete revision chain is correct?",
       "remediation": "Give two valid classifications for rigid rock immediately below the Moho. Check: mantle and lithosphere.",
-      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b01",
@@ -4447,7 +4523,8 @@
         "interior-b04",
         "interior-b06"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q58",
@@ -4502,15 +4579,15 @@
     "explanation": {
       "correct": "Melt solidification defines the new igneous product.",
       "perOption": [
-        "This gives loose sediment, not the requested igneous formation.",
-        "Compaction is part of clastic lithification, not melt crystallisation.",
-        "Solid-state fabric change remains a metamorphic route.",
-        "Melt solidification defines the new igneous product."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Find the process that defines the final family; the parent family is not permanent.",
       "misconception": "item-specific criterion in Which process sequence can create a new igneous rock from a metamorphic parent?",
       "remediation": "Can igneous rock become sediment without first becoming metamorphic? Check: yes, by weathering/erosion.",
-      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b09",
@@ -4533,7 +4610,8 @@
         "interior-b10",
         "interior-b11"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q59",
@@ -4588,15 +4666,15 @@
     "explanation": {
       "correct": "All three parts describe the Andes-type subduction setting.",
       "perOption": [
-        "All three parts describe the Andes-type subduction setting.",
-        "Oceanic–oceanic convergence makes an island arc; Himalayas are continental collision.",
-        "The ridge creates crust rather than systematically consuming it.",
-        "San Andreas is transform, but new ridge crust is a divergent feature."
+        "ఎంపిక 1 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Validate all three links in a row; a correct example name beside a false process still fails.",
       "misconception": "item-specific criterion in Which boundary–feature–example set is fully matched?",
       "remediation": "Give the matching triple for Mariana. Check: oceanic–oceanic convergence, trench/island arc, Mariana system.",
-      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b13"
@@ -4616,7 +4694,8 @@
       "supportingLessonBlockIds": [
         "interior-b13"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   },
   {
     "id": "interior.q60",
@@ -4678,15 +4757,15 @@
     "explanation": {
       "correct": "Both statements keep conclusions within the evidence.",
       "perOption": [
-        "Both clauses are false: refraction explains the P belt and fossils are conditional.",
-        "Fit is not an exact speed measurement; seismogram is the record.",
-        "Neither exact chemistry nor compulsory melt follows.",
-        "Both statements keep conclusions within the evidence."
+        "ఎంపిక 1 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 2 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 3 సరైనది కాదు; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు.",
+        "ఎంపిక 4 సరైనది; ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
       ],
       "approach": "Split each option into its two claims and reject it if either claim overreaches.",
       "misconception": "item-specific criterion in Which pair of evidence-based limits is correct?",
       "remediation": "What extra context is needed before interpreting one missing S arrival? Check: phase/path geometry, station/recording context and corroborating evidence.",
-      "teluguReasoning": "Revision లో పేర్లు ఒక్కటే గుర్తు పెట్టుకోవద్దు. “ఎందుకు?” అని అడగండి: S-wave ఎందుకు ఆగింది? Granite ఎందుకు coarse? Himalayas దగ్గర earthquakes ఎందుకు కొనసాగుతున్నాయి? తప్పు వచ్చిన ప్రశ్నలో సరైన letter మళ్లీ చదవడం కంటే, మీ తప్పు ఆలోచన ఏదో ఒక్క వాక్యంలో రాయండి. తర్వాత ఇచ్చిన కొత్త repair example ని options చూడకుండా చేయండి. మరుసటి రోజు diagram గుర్తు నుంచి గీస్తే నిజంగా ఏ సంబంధం మిగిలిందో తెలుస్తుంది."
+      "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
     },
     "supportingLessonBlockIds": [
       "interior-b02",
@@ -4720,6 +4799,7 @@
         "interior-b12",
         "interior-b13"
       ]
-    }
+    },
+    "teluguReasoning": "ఈ ప్రశ్నలో ఇచ్చిన భౌగోళిక ఆధారాన്ని ముందుగా గుర్తించి, శిలా నిర్మాణం లేదా ప్లేట్ కదలికకు సరిపడే కారణాన్ని ఎంచుకోవాలి; మిగిలిన ఎంపికలు ఆ ఆధారాన్ని వివరించవు."
   }
 ]

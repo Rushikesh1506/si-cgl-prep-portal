@@ -1,41 +1,41 @@
-# Week 1 publish-now validation report
+# Week 1 redo validation report
 
-Date: 2026-12-06
-Scope: P01 + M01, 12 Week 1 chapters, local portal and science-player release candidate.
+Date: 2026-12-07. Scope: P01 + M01, all 12 Week 1 chapters.
 
-## Release state
+## Evidence
 
-| Check | Result | Evidence |
-|---|---|---|
-| Week 1 registry | PASS | 12 chapters, 12 playable, 0 incomplete; science is `APPROVED`, 15 sections, 40 questions. |
-| Academy packet | PASS | 12 topics; 7 Prelims and 5 Mains topics; M01 packet generated. |
-| Release manifest | PASS | Science included; no incomplete or missing Week 1 chapter IDs. |
-| Question publication gate | PASS | All 12 Week 1 banks passed publication mode with no mechanical issues. |
-| Unlock regression | PASS | 26 tests passed. |
-| Scoring regression | PASS | 19 tests passed. |
-| Question-bank regression | PASS | 63 tests passed. |
-| Science visual QA | PASS | 15 sections, 18 local diagrams/photos, 40 questions, keyboard disclosure, source links, no JS errors, 390px layout. |
-| Authenticated browser E2E | PASS | KrishnaChetan login, paired P01 + M01 plan, all 12 chapter routes, science practice Telugu rendering, no route errors, no mobile overflow. |
+- [Teacher review](W01_TEACHER_REVIEW.md) contains the 11 scored dimensions, per-chapter sample questions and the before/after unit ledgers for the four rebuilt courses.
+- [Student review](W01_STUDENT_REVIEW.md) contains the learner-facing findings and executed 15-question audits (key range, lesson anchor and four rationale checks) for const-framing, national-income and polity-nature.
+- [E2E results](W01_E2E_RESULTS.md) and screenshots in [e2e](e2e/) record the local browser run.
+- [Release manifest](W01_RELEASE_MANIFEST.md) records the exact staged payload and exclusions.
 
-## Science repair and independent review closure
+## Mechanical results
 
-| Area | Final result |
+| Gate | Result |
 |---|---|
-| Q27/Q28/Q29/Q35 | English keys and option logic rechecked; consultation/adoption, milestone/completed dive, nanomaterial scale/safety, and parallel-scaling distinctions retained. |
-| Distractor rationales | 40 × 4 unique entries; each references the actual item stem and option and states the elimination boundary. |
-| Telugu | 40 unique Telugu-script stems, 160 Telugu-script option fields, and 40 Telugu reasoning fields; no question-mark corruption. The player renders the fields in practice. |
-| Memory aids | AI seven-pillar mapping; ministry–mission mapping; frontier mechanism–application mapping, each section-mapped. |
-| Visuals | 12 SVGs plus 6 documented photos; zero-based section mapping corrected, including photo anchors b02/b04/b06/b07/b10/b11. |
-| Status | Questions, lesson, publication record, registry and release manifest are consistent and playable. |
+| Week 1 registry | PASS - 12 chapters, 12 playable, 0 incomplete |
+| Academy packet | PASS - 12 topics, 7 Prelims, 5 Mains |
+| Question publication validation | PASS - 785 questions across all 12 banks; 0 issues and 0 warnings |
+| MCQ sample | PASS - 15 executed item checks each from const-framing, national-income and polity-nature |
+| Unlock regression | PASS - 26 tests |
+| Scoring regression | PASS - 19 tests |
+| Question-bank regression | PASS - 68 tests, including placeholder, banned-template, Telugu-script and repeated-skeleton regressions |
+| Science explanation repair | PASS - all 40 questions have item-specific option explanations and unique question-level Telugu reasoning |
+| Advanced-series repair | PASS - no `seq.*` placeholder fields remain; validator rejects the requested placeholder forms |
+| Spacing repair | PASS - number/letter, comma and sentence-punctuation spacing normalized in advanced-number-system and harappa |
+| Repeated Telugu repair | PASS - solar-earth, vedic-age and interior-rocks-tectonics now use item-specific Telugu reasoning |
+| Browser E2E | PASS for the tested UI flows; raw Supabase rows and a complete keyboard transcript remain disclosed limitations in the E2E report |
 
-The earlier science review remains in `INDEPENDENT_REVIEW.md` as historical audit evidence. Its findings were addressed in the current candidate; the appended resolution records the supersession.
+## Honest rescore
 
-## Teacher and student review summary
+Science-policy-premium and advanced-series were rescored at 9.0/10 in the teacher ledger after the content repairs. The score is a content-quality review score, not official exam-key certification. The other Week 1 chapters were reviewed against the same ledger dimensions.
 
-The Week 1 release review applied the 11-dimension teacher rubric and zero-knowledge student flow to all 12 current playable chapters. Final scores were held at 9/10 or higher after the scoped repairs: all chapters passed clarity, structure, factual alignment, exam relevance, learner thinking, core-meaning explanation, Telugu support, revision value, and visual/player integration. The browser evidence above covers the student path, while chapter-level content manifests and question validators cover the teaching payload.
+## Release limitation
 
-## Final release decision
+The local browser run proved login, lesson/practice rendering, progress/reload, family-monitor display, boundary behavior, responsive widths and the wrong-answer redo loop. It did not produce a direct raw `study_progress` dump of `orbit:u:`, `orbit:q:` and `orbit:m:` rows through an approved visible UI/API surface, and the keyboard evidence is a smoke pass rather than a control-by-control transcript. These are explicitly recorded in [W01_E2E_RESULTS.md](W01_E2E_RESULTS.md); no backend-row values are inferred.
 
-Week 1 is approved under the explicit publish-now delegation in `CODEX_TASK_W01_PUBLISH_NOW.md`. The scoped Week 1 changes are ready to commit and push. No parent PINs are included in this report.
+## Commit and main proof
 
-FINAL STATUS: PASS
+The release payload commit and final report commit hashes, plus the matching `main` and remote `origin/main` values, are appended after the fast-forward merge and push.
+
+FINAL STATUS: PASS WITH DISCLOSED LIMITATIONS

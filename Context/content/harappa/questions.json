@@ -20,8 +20,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b02",
-    "remediationBlockId": "harappa-b02",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "phase-versus-discovery",
     "applicability": [
       {
@@ -51,7 +51,7 @@
       ],
       "approach": "Draw 2600 BCE on the earlier side and 1900 BCE on the later side. Place each offered date between or outside those endpoints; separate CE excavation dates.",
       "misconception": "phase versus discovery",
-      "remediation": "At b02 rebuild the three phase bands. Then place 2400 BCE and 1800 BCE without looking at this item’s choices."
+      "remediation": "b1.harappa.q01: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "b02: the conventional Mature bracket c. 2600–1900 BCE; b01: BCE ordering and CE excavation events.",
@@ -79,8 +79,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b03",
-    "remediationBlockId": "harappa-b03",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "region-and-site-feature-associations",
     "applicability": [
       {
@@ -111,7 +111,7 @@
       ],
       "approach": "Use Khadir/Kutch as the location filter, then confirm reservoirs and stone construction. Do not choose a site from the fame of its name alone.",
       "misconception": "region and site-feature associations",
-      "remediation": "At b03 compare Dholavira with Lothal in a two-column card: location and distinguishing evidence. Hide the names and retrieve each."
+      "remediation": "b1.harappa.q02: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b03: Dholavira is on Khadir in Kutch; b04: reservoirs and extensive stone construction illustrate local adaptation.",
@@ -139,8 +139,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b06",
-    "remediationBlockId": "harappa-b06",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "manufacture-versus-use",
     "applicability": [
       {
@@ -170,7 +170,7 @@
       ],
       "approach": "Sort each context into finished-object possession versus stages of manufacture. Prefer secure-context evidence combining unfinished beads, tools and matching waste.\n\nతెలుగులో ఆలోచించండి: సిద్ధమైన పూసలకంటే, పనిముట్లు–పూర్తికాని పూసలు–మిగిలిన ముక్కలు కలిసి ఉండటం తయారీకి బలమైన ఆధారం.",
       "misconception": "manufacture versus use",
-      "remediation": "At b06 sketch raw material → unfinished object → tool/waste evidence → finished object. Classify a stored finished necklace separately from a drill-and-waste assemblage."
+      "remediation": "b1.harappa.q03: revisit harappa-s05."
     },
     "traceability": {
       "factsTaught": "b06: production chain, unfinished/rejected objects, tools and manufacturing waste; finished stock can be imported.",
@@ -181,12 +181,12 @@
     "id": "b1.harappa.q04",
     "version": 4,
     "status": "PUBLISHED",
-    "stem": "A hypothetical brick follows thickness:width:length=1:2:4. Its thickness is3units. What should its width and length be?",
+    "stem": "A hypothetical brick follows thickness: width: length=1:2:4. Its thickness is3 units. What should its width and length be?",
     "options": [
-      "6units and9units",
-      "12units and6units",
-      "6units and12units",
-      "3units and6units"
+      "6 units and9 units",
+      "12 units and6 units",
+      "6 units and12 units",
+      "3 units and6 units"
     ],
     "correctOptionIndex": 2,
     "difficulty": "L2",
@@ -198,8 +198,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b04",
-    "remediationBlockId": "harappa-b04",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "proportion-versus-fixed-centimetres",
     "applicability": [
       {
@@ -227,12 +227,12 @@
         "Multiplying each ratio term by3 gives3:6:12, so width6 and length12.",
         "These values give3:3:6, not1:2:4."
       ],
-      "approach": "Keep thickness, width and length in that order. Multiply 1,2 and 4 by the given thickness 3; reject a reversed order or an unscaled ratio term.\n\nతెలుగులో ఆలోచించండి: మందం ఎంతైతే, దానితో నిష్పత్తిలోని మూడు సంఖ్యలనూ గుణించండి. క్రమం మార్చొద్దు.",
+      "approach": "Keep thickness, width and length in that order. Multiply 1, 2 and 4 by the given thickness 3; reject a reversed order or an unscaled ratio term.\n\nతెలుగులో ఆలోచించండి: మందం ఎంతైతే, దానితో నిష్పత్తిలోని మూడు సంఖ్యలనూ గుణించండి. క్రమం మార్చొద్దు.",
       "misconception": "proportion versus fixed centimetres",
-      "remediation": "At b04 scale a hypothetical 2-unit-thick brick to width 4 and length 8. State why this calculation does not identify the brick’s excavated source."
+      "remediation": "b1.harappa.q04: revisit harappa-s04."
     },
     "traceability": {
-      "factsTaught": "b04 and b11: thickness:width:length 1:2:4; worked scaling is mathematical, not archaeological provenance.",
+      "factsTaught": "b04 and b11: thickness: width: length 1:2:4; worked scaling is mathematical, not archaeological provenance.",
       "wrongOptionElimination": "Rejected-option diagnostics: A: These values give3:6:9, or1:2:3, which fails the final proportion. | B: These reverse width and length;3:12:6 is1:4:2. | D: These values give3:3:6, not1:2:4."
     }
   },
@@ -257,8 +257,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b09",
-    "remediationBlockId": "harappa-b09",
+    "lessonBlockId": "harappa-s06",
+    "remediationBlockId": "harappa-s06",
     "misconceptionTag": "existence-versus-decipherment",
     "applicability": [
       {
@@ -288,7 +288,7 @@
       ],
       "approach": "Separate observing repeated signs from translating their meaning. Reject a claim that moves directly from frequency or one apparent fit to a named dynasty or complete reading.\n\nతెలుగులో ఆలోచించండి: గుర్తులు కనిపించడం మాత్రమే వాటి అర్థం తెలిసినట్టు కాదు.",
       "misconception": "existence versus decipherment",
-      "remediation": "At b09 make two columns: observable sign features / claims requiring a decipherment. Place repetition in the first and a ruler’s translated name in the second."
+      "remediation": "b1.harappa.q05: revisit harappa-s06."
     },
     "traceability": {
       "factsTaught": "b09: recorded signs and repeated groups can be analysed; a generally accepted complete decipherment is unavailable.",
@@ -316,8 +316,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b07",
-    "remediationBlockId": "harappa-b07",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "source-production-owner",
     "applicability": [
       {
@@ -347,7 +347,7 @@
       ],
       "approach": "Accept only the movement established by marine origin plus inland deposition. Test manufacture, the final owner’s travel and intermediaries as separate claims.\n\nతెలుగులో ఆలోచించండి: సముద్రపు ముడి పదార్థం లోపలి ప్రాంతానికి వచ్చింది. కానీ చివరి యజమాని సముద్ర ప్రయాణం చేశాడని తేలదు.",
       "misconception": "source production owner",
-      "remediation": "At b07 draw source → possible intermediaries → inland find. Add waste and unfinished pieces in a second scenario, then say which new production inference becomes stronger.\n\nమళ్లీ సాధన: ముడి పదార్థం ఎక్కడిది, ఎవరు ఎక్కడికి వెళ్లారు—ఈ రెండు ప్రశ్నలను విడిగా రాసి చూడండి."
+      "remediation": "b1.harappa.q06: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b07: marine shell can move inland through intermediaries; b06: local working needs production evidence.",
@@ -375,8 +375,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b08",
-    "remediationBlockId": "harappa-b08",
+    "lessonBlockId": "harappa-s06",
+    "remediationBlockId": "harappa-s06",
     "misconceptionTag": "coordination-versus-government",
     "applicability": [
       {
@@ -406,7 +406,7 @@
       ],
       "approach": "Judge I and II separately. Common measures and civic works support coordination; ask what extra evidence would uniquely establish the named central appointment in II.\n\nతెలుగులో ఆలోచించండి: వ్యవస్థీకరణకు ఆధారం ఉండొచ్చు; దానితోనే పాలకుడి పేరు లేదా ఖచ్చితమైన పాలనారూపం తేలదు.",
       "misconception": "coordination versus government",
-      "remediation": "At b08 write one supported organisation claim and one unsupported named-ruler claim. Explain why absence of a ruler-list does not prove absence of leadership."
+      "remediation": "b1.harappa.q07: revisit harappa-s06."
     },
     "traceability": {
       "factsTaught": "b08: coordination is supported without a securely identified named government; priest-king is an interpretive label.",
@@ -434,8 +434,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b06",
-    "remediationBlockId": "harappa-b06",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "site-material-process-swap",
     "applicability": [
       {
@@ -465,7 +465,7 @@
       ],
       "approach": "Check the three components independently: object, findplace and manufacture. A correct site cannot rescue an incorrect material or process.",
       "misconception": "site material process swap",
-      "remediation": "At b06 reconstruct the wax-model → mould → metal-casting sequence. Then contrast it with terracotta firing before retrying the site/material card."
+      "remediation": "b1.harappa.q08: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b06: the museum Dancing Girl association is Mohenjo-daro, bronze and lost-wax casting; stone carving and clay firing are distinct.",
@@ -493,8 +493,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b10",
-    "remediationBlockId": "harappa-b10",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "local-versus-regional-cause",
     "applicability": [
       {
@@ -524,7 +524,7 @@
       ],
       "approach": "Underline “beyond that single context.” Keep the local observation separate from any claim about simultaneous events at distant cities.\n\nతెలుగులో ఆలోచించండి: ఒక చోట వరద వచ్చిందని, అన్నిచోట్లా అదే సమయంలో అదే జరిగిందని చెప్పలేం.",
       "misconception": "local versus regional cause",
-      "remediation": "At b10 start with one flood deposit, then list what would be needed at a second distant settlement before proposing a shared event."
+      "remediation": "b1.harappa.q09: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "b10: flood layers need local context and dating; civilisation-wide causation requires comparative chronology and evidence.",
@@ -552,8 +552,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b05",
-    "remediationBlockId": "harappa-b05",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "consumption-versus-food-source",
     "applicability": [
       {
@@ -583,7 +583,7 @@
       ],
       "approach": "Treat food remains as consumption evidence first. Choose an investigation that can test surrounding production and exchange rather than assuming where food was grown.\n\nతెలుగులో ఆలోచించండి: ఆహారం దొరికిన చోటే అది పండించారని అనుకోవద్దు; చుట్టుపక్కల ఉత్పత్తి, మార్పిడి ఆధారాలూ చూడాలి.",
       "misconception": "consumption versus food source",
-      "remediation": "At b05 trace field → movement → workshop meal. Name which evidence would test the field and which only records the meal."
+      "remediation": "b1.harappa.q10: revisit harappa-s05."
     },
     "traceability": {
       "factsTaught": "b05: rural producers and urban specialists can be linked by surplus and exchange; food consumption does not locate cultivation.",
@@ -594,7 +594,7 @@
     "id": "b1.harappa.q11",
     "version": 5,
     "status": "PUBLISHED",
-    "stem": "Consider:I.Standardised brick proportions can aid coordinated construction. II.Therefore all Harappan bricks had one identical size in centimetres. Which is correct?",
+    "stem": "Consider: I. Standardised brick proportions can aid coordinated construction. II. Therefore all Harappan bricks had one identical size in centimetres. Which is correct?",
     "options": [
       "II alone is supported",
       "I is supported; II does not follow",
@@ -611,8 +611,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b04",
-    "remediationBlockId": "harappa-b04",
+    "lessonBlockId": "harappa-s11",
+    "remediationBlockId": "harappa-s11",
     "misconceptionTag": "relative-proportion-versus-universal-size",
     "applicability": [
       {
@@ -642,7 +642,7 @@
       ],
       "approach": "Test the proportion claim before the centimetre claim. Compare two different scaled 1:2:4 triples to see whether a common ratio forces identical size.\n\nతెలుగులో ఆలోచించండి: నిష్పత్తి ఒకేలా ఉండొచ్చు; నిజమైన కొలతలు వేర్వేరుగా ఉండొచ్చు.",
       "misconception": "relative proportion versus universal size",
-      "remediation": "At b04 compare 2:4:8 with 3:6:12 as hypothetical units. Say what stays the same and what changes, without asserting an excavated brick size."
+      "remediation": "b1.harappa.q11: revisit harappa-s11."
     },
     "traceability": {
       "factsTaught": "b04: shared brick proportions aid coordination but allow differently scaled sizes; b11: scaling every term preserves the ratio.",
@@ -670,8 +670,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b03",
-    "remediationBlockId": "harappa-b03",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "negative-instruction-and-location",
     "applicability": [
       {
@@ -701,7 +701,7 @@
       ],
       "approach": "Mark “contradicts.” Compare each place with its taught regional anchor, and select the mismatch rather than a familiar correct pair.",
       "misconception": "negative instruction and location",
-      "remediation": "At b03 redraw a country/region column beside the four sites. Cover the region column and retrieve it before checking the options again."
+      "remediation": "b1.harappa.q12: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b03: Lothal and Dholavira are in Gujarat; Harappa is in Punjab, Pakistan; Mohenjo-daro is in Sindh, Pakistan.",
@@ -729,8 +729,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b06",
-    "remediationBlockId": "harappa-b06",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "material-versus-process",
     "applicability": [
       {
@@ -760,7 +760,7 @@
       ],
       "approach": "Match each material to its manufacturing category: alloy, fired clay, glazed silica-based material or carved stone. Reject a swapped process, even if its name sounds technical.",
       "misconception": "material versus process",
-      "remediation": "At b06 make four material/process cards. Put firing clay with terracotta and casting alloy with bronze, then explain the difference in plain words."
+      "remediation": "b1.harappa.q13: revisit harappa-s05."
     },
     "traceability": {
       "factsTaught": "b06: bronze alloy, terracotta fired clay, faience manufactured glazed silica and steatite stone are distinct categories.",
@@ -788,8 +788,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b08",
-    "remediationBlockId": "harappa-b08",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "grave-goods-versus-personal-identity",
     "applicability": [
       {
@@ -819,7 +819,7 @@
       ],
       "approach": "Separate material, recorded arrangement and cross-burial comparison from personal identity. Ask which proposed answer would require a readable name.",
       "misconception": "grave goods versus personal identity",
-      "remediation": "At b08 describe a grave using only observable features. Then mark the additional evidence needed before giving the person a name or profession."
+      "remediation": "b1.harappa.q14: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b08: ornaments support material/context comparisons but do not by themselves provide the deceased person’s personal name.",
@@ -847,8 +847,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b09",
-    "remediationBlockId": "harappa-b09",
+    "lessonBlockId": "harappa-s08",
+    "remediationBlockId": "harappa-s08",
     "misconceptionTag": "single-example-overfit",
     "applicability": [
       {
@@ -878,7 +878,7 @@
       ],
       "approach": "Look for a test beyond the example used to construct the reading. Prefer consistent application to other inscriptions and secure contexts over fame or unrestricted substitutions.\n\nతెలుగులో ఆలోచించండి: ఒక ముద్రకు సరిపోయిన అర్థం, మిగిలిన శాసనాలకూ ఒకే నియమంతో సరిపోతుందో పరీక్షించాలి.",
       "misconception": "single example overfit",
-      "remediation": "At b09 explain how a one-seal guess could fail on a second seal. State why changing sign values without a rule avoids, rather than passes, the test."
+      "remediation": "b1.harappa.q15: revisit harappa-s08."
     },
     "traceability": {
       "factsTaught": "b09: a proposed reading must explain multiple inscriptions consistently and survive independent testing; a bilingual find is hypothetical here.",
@@ -906,8 +906,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b07",
-    "remediationBlockId": "harappa-b07",
+    "lessonBlockId": "harappa-s06",
+    "remediationBlockId": "harappa-s06",
     "misconceptionTag": "seal-versus-coin",
     "applicability": [
       {
@@ -937,7 +937,7 @@
       ],
       "approach": "Use the closure context to identify a plausible function. Keep marking/securing separate from coin denomination, a translated signature and a proved direct destination.",
       "misconception": "seal versus coin",
-      "remediation": "At b07 draw a container closure and its sealing. List what that context supports, then name separate evidence needed for a destination or personal identity."
+      "remediation": "b1.harappa.q16: revisit harappa-s06."
     },
     "traceability": {
       "factsTaught": "b07: sealings can mark or secure goods; a sealing does not itself establish coinage, a direct voyage or a deciphered owner’s name.",
@@ -965,8 +965,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b02",
-    "remediationBlockId": "harappa-b02",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "whole-site-versus-phase",
     "applicability": [
       {
@@ -996,7 +996,7 @@
       ],
       "approach": "Compare a whole occupation interval with one phase inside it. A site may contain deposits before and after the Mature bracket without making every layer the same age.\n\nతెలుగులో ఆలోచించండి: ప్రదేశం ఉన్న మొత్తం కాలం వేరు; అందులోని ఒక్క దశ కాలం వేరు.",
       "misconception": "whole site versus phase",
-      "remediation": "At b02 place a Mature band inside a longer hypothetical occupation bar. Label which interval dates a phase and which describes the whole site."
+      "remediation": "b1.harappa.q17: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "b02: Early/Mature/later deposits can occur within one site history, and site-specific subdivisions can differ.",
@@ -1007,7 +1007,7 @@
     "id": "b1.harappa.q18",
     "version": 6,
     "status": "PUBLISHED",
-    "stem": "Two securely dated2100 BCE sites share weights but differ in stone versus brick construction. An iron object lies in a later pit cutting one site’s sealed floor. Consider: I.Shared conventions can coexist with local construction. II.The iron object alone dates the sealed floor to a later iron-using phase. III.The cutting relationship must be considered before associating that object with the floor. Which conclusions are justified?",
+    "stem": "Two securely dated2100 BCE sites share weights but differ in stone versus brick construction. An iron object lies in a later pit cutting one site’s sealed floor. Consider: I. Shared conventions can coexist with local construction. II. The iron object alone dates the sealed floor to a later iron-using phase. III. The cutting relationship must be considered before associating that object with the floor. Which conclusions are justified?",
     "options": [
       "I only",
       "II and III only",
@@ -1024,8 +1024,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b04",
-    "remediationBlockId": "harappa-b04",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "shared-conventions-and-intrusive-material",
     "applicability": [
       {
@@ -1051,17 +1051,17 @@
       "correct": "I separates shared measures from local construction. III respects stratigraphy. II fails because the iron occurs in a later cut, not the sealed2100 BCE context.",
       "perOption": [
         "I correctly allows regional construction differences, but this choice omits the supported cutting-relationship principle in III.",
-        "III is supported, but II incorrectly imports the later pit?s iron into the sealed earlier floor; this choice also omits supported I.",
+        "III is supported, but II incorrectly imports the later pit? s iron into the sealed earlier floor; this choice also omits supported I.",
         "III correctly requires contextual association, but this choice omits the supported coexistence of shared conventions and local construction in I.",
         "I separates shared measures from local construction. III respects stratigraphy. II fails because the iron occurs in a later cut, not the sealed2100 BCE context."
       ],
       "approach": "Make two decisions before combining statements: can local materials coexist with shared weights, and can iron in a later pit redate a sealed earlier floor? Check both partial-answer options.\n\nతెలుగులో ఆలోచించండి: నిర్మాణంలో ప్రాంతీయ తేడాలు ఉండొచ్చు. తర్వాతి గుంతలోని వస్తువును పాత నేలకు చెందినదిగా కలపకండి; రెండు విషయాలనూ విడిగా నిర్ణయించండి.",
       "misconception": "shared standard versus identical city",
-      "remediation": "At b04 repair regional variation, then at b02 trace the later cut, and at b06 revisit intrusive iron. Explain why accepting only I or only III leaves a supported principle out.\n\nమళ్లీ సాధన: ముందు ప్రాంతీయ నిర్మాణ తేడాను వివరించండి. తర్వాత గుంత ఏ నేలను కోస్తోందో బొమ్మలో చూపండి."
+      "remediation": "b1.harappa.q18: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "b04: common conventions and regional construction can coexist; b02/b06: a later cutting context cannot be assigned to an earlier sealed floor from depth alone.",
-      "wrongOptionElimination": "Rejected-option diagnostics: A: I correctly allows regional construction differences, but this choice omits the supported cutting-relationship principle in III. | B: III is supported, but II incorrectly imports the later pit?s iron into the sealed earlier floor; this choice also omits supported I. | C: III correctly requires contextual association, but this choice omits the supported coexistence of shared conventions and local construction in I."
+      "wrongOptionElimination": "Rejected-option diagnostics: A: I correctly allows regional construction differences, but this choice omits the supported cutting-relationship principle in III. | B: III is supported, but II incorrectly imports the later pit? s iron into the sealed earlier floor; this choice also omits supported I. | C: III correctly requires contextual association, but this choice omits the supported coexistence of shared conventions and local construction in I."
     }
   },
   {
@@ -1085,8 +1085,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b10",
-    "remediationBlockId": "harappa-b10",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "urban-change-versus-total-collapse",
     "applicability": [
       {
@@ -1116,7 +1116,7 @@
       ],
       "approach": "Identify what is changing: cities, measures, exchange or all people and farming. Reject a claim that silently substitutes total disappearance for a regional urban transformation.",
       "misconception": "urban change versus total collapse",
-      "remediation": "At b10 make two lists: urban institutions that can change / activities or populations that can continue. Use a continuing village to test whether the lists can coexist."
+      "remediation": "b1.harappa.q19: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "b10: post-c. 1900 BCE changes varied by region and included both continuities and abandonment.",
@@ -1144,8 +1144,8 @@
       "note": "New teaching question; not an authentic PYQ and not a paraphrased historical question."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s07",
-    "remediationBlockId": "harappa-s07",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "production-versus-ritual-inference",
     "applicability": [
       {
@@ -1176,7 +1176,7 @@
       ],
       "approach": "Keep the two premises separate: production stages support shell working; watertight architecture does not name a festival. Do not transfer the strength of I to II.\n\nతెలుగులో ఆలోచించండి: తయారీ జాడలు ఒక నిర్ణయానికి ఆధారం; కొలనుకు ఒక పండుగ పేరు పెట్టడానికి అవే సరిపోవు.",
       "misconception": "production versus ritual inference",
-      "remediation": "For I return to b06 and reconstruct the workshop evidence. For II return to b13 and compare physical water containment with a named ceremony; test the two claims independently.\n\nమళ్లీ సాధన: మొదటి వాక్యానికి తయారీ జాడలు చూడండి; రెండో వాక్యానికి పండుగను నిర్ధారించే అదనపు ఆధారం ఉందో చూడండి."
+      "remediation": "b1.harappa.q20: revisit harappa-s05."
     },
     "traceability": {
       "factsTaught": "b06: unfinished shell objects and cutting waste support manufacture; b13: tank construction and a named ritual require different evidence.",
@@ -1204,8 +1204,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b01",
-    "remediationBlockId": "harappa-b01",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "discovery-role-swap",
     "applicability": [
       {
@@ -1235,7 +1235,7 @@
       ],
       "approach": "Match the event verb, date and person as a complete row. Reject a row that swaps excavation with announcement or attaches a twentieth-century archaeologist to a BCE occupation date.",
       "misconception": "discovery role swap",
-      "remediation": "At b01 rebuild the discovery-event table from the verbs first, then add names and dates. Do not begin with a list of famous archaeologists."
+      "remediation": "b1.harappa.q21: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "b01: Sahni’s Harappa excavation 1921, Marshall’s announcement 1924 and Great Bath exposure 1925–26 are distinct modern events.",
@@ -1263,8 +1263,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b03",
-    "remediationBlockId": "harappa-b03",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "river-region-swap",
     "applicability": [
       {
@@ -1294,7 +1294,7 @@
       ],
       "approach": "Underline “mismatched.” Retrieve each river/landscape association independently; do not let a correct region make an incorrect river pair appear sound.",
       "misconception": "river region swap",
-      "remediation": "At b03 pair landscape cards with site cards, then contrast Dholavira’s seasonal-stream setting with Harappa’s old Ravi course."
+      "remediation": "b1.harappa.q22: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b03: Harappa–old Ravi, Kalibangan–Ghaggar, Lothal–Bhogava estuary and Dholavira–Khadir/seasonal streams.",
@@ -1322,8 +1322,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b07",
-    "remediationBlockId": "harappa-b07",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "resource-source-swap",
     "applicability": [
       {
@@ -1355,7 +1355,7 @@
       ],
       "approach": "Read the materials in order: copper, carnelian, lapis. Attach a source cue to each before comparing whole rows; distinguish an exchange partner from an extraction association.",
       "misconception": "resource source swap",
-      "remediation": "At b07 cover the source column and rebuild three material/source pairs. On the network diagram identify Shortughai as an outpost rather than automatically the mine."
+      "remediation": "b1.harappa.q23: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b07 resource matrix: Khetri/Rajasthan–copper, Gujarat–carnelian, Badakhshan/Afghanistan–lapis; these are bounded associations, not exclusivity claims.",
@@ -1383,8 +1383,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-b05",
-    "remediationBlockId": "harappa-b05",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "field-versus-crop-species",
     "applicability": [
       {
@@ -1414,7 +1414,7 @@
       ],
       "approach": "Check phase assignment and crop identification as two different claims. Furrow evidence can establish a ploughed field without naming the species actually harvested.\n\nతెలుగులో ఆలోచించండి: దున్నిన గీతలు వ్యవసాయ పద్ధతిని చూపవచ్చు; అసలు పంట పేరుకు వేరే ఆధారం కావాలి.",
       "misconception": "field versus crop species",
-      "remediation": "At b05 compare a furrow photograph with plant remains in a teaching scenario. Say which answers a cultivation-method question and which helps identify a crop.\n\nమళ్లీ సాధన: గీతల చిత్రం, పంట అవశేషాలు—ఏ ఆధారం ఏ ప్రశ్నకు జవాబు ఇస్తుందో పోల్చండి."
+      "remediation": "b1.harappa.q24: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "b05/b03: Kalibangan’s field is Early Harappan; botanical or other independent evidence is needed to identify actual crops beyond furrow patterns.",
@@ -1442,8 +1442,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "units-and-dimension-order",
     "applicability": [
       {
@@ -1464,20 +1464,20 @@
       "H-BATH"
     ],
     "explanation": {
-      "correct": "The commonly cited pool is approximately12m long,7m wide and2.4m deep.",
+      "correct": "The commonly cited pool is approximately12 m long, 7 m wide and2.4 m deep.",
       "perOption": [
-        "The commonly cited pool is approximately12m long,7m wide and2.4m deep.",
-        "The decimal point is lost in the depth;24m is not the cited pool depth.",
-        "This swaps width, length and depth;12m is not the depth.",
+        "The commonly cited pool is approximately12 m long, 7 m wide and2.4 m deep.",
+        "The decimal point is lost in the depth;24 m is not the cited pool depth.",
+        "This swaps width, length and depth;12 m is not the depth.",
         "About39×23×8 are the reported figures in feet, not metres."
       ],
       "approach": "Label length, width and depth, then keep the units in metres. Check for a missing decimal point or feet incorrectly relabelled as metres.",
       "misconception": "units and dimension order",
-      "remediation": "At b13 sketch a rectangular pool and attach 12,7 and 2.4 to the correct axes with metres. State why these are not whole-complex dimensions."
+      "remediation": "b1.harappa.q25: revisit harappa-s04."
     },
     "traceability": {
-      "factsTaught": "b13: approximate pool dimensions 12 m north–south,7 m wide and 2.4 m deep; the surrounding complex is a different measurement.",
-      "wrongOptionElimination": "Rejected-option diagnostics: B: The decimal point is lost in the depth;24m is not the cited pool depth. | C: This swaps width, length and depth;12m is not the depth. | D: About39×23×8 are the reported figures in feet, not metres."
+      "factsTaught": "b13: approximate pool dimensions 12 m north–south, 7 m wide and 2.4 m deep; the surrounding complex is a different measurement.",
+      "wrongOptionElimination": "Rejected-option diagnostics: B: The decimal point is lost in the depth;24 m is not the cited pool depth. | C: This swaps width, length and depth;12 m is not the depth. | D: About39×23×8 are the reported figures in feet, not metres."
     }
   },
   {
@@ -1501,8 +1501,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s06",
+    "remediationBlockId": "harappa-s06",
     "misconceptionTag": "mortar-versus-waterproofing",
     "applicability": [
       {
@@ -1532,7 +1532,7 @@
       ],
       "approach": "Assign a job to each material: brick structure, gypsum joints/sealing and an additional bitumen water barrier. Reject options that swap these roles.",
       "misconception": "mortar versus waterproofing",
-      "remediation": "At b13 use the wall diagram to explain each material’s job without the names. Then restore the names; do not invent thicknesses or a foreign source."
+      "remediation": "b1.harappa.q26: revisit harappa-s06."
     },
     "traceability": {
       "factsTaught": "b13: baked brick, fitted joints with gypsum, and bitumen waterproofing have related but distinct construction functions.",
@@ -1560,8 +1560,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "supply-evidence-versus-inlet",
     "applicability": [
       {
@@ -1591,7 +1591,7 @@
       ],
       "approach": "Separate a probable water source from a recovered inlet mechanism. An outlet, a missing channel and a well do not establish the same thing.\n\nతెలుగులో ఆలోచించండి: బావి నీటి వనరు అయి ఉండవచ్చు. కానీ లోపలికి నీరు తెచ్చిన ఖచ్చితమైన మార్గం బయటపడలేదు.",
       "misconception": "supply evidence versus inlet",
-      "remediation": "At b13 use the three-function board: source, human access, disposal. Preserve “probably” in the well statement and name the missing inlet evidence.\n\nమళ్లీ సాధన: బావి, మెట్లు, నీరు బయటకు వెళ్లే దారిని మూడు వేర్వేరు పనులుగా గుర్తించండి."
+      "remediation": "b1.harappa.q27: revisit harappa-s04."
     },
     "traceability": {
       "factsTaught": "b13: eastern well is probable supply; no recovered inlet channel establishes the exact filling mechanism; disposal is through the southwest outlet.",
@@ -1619,8 +1619,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s08",
+    "remediationBlockId": "harappa-s08",
     "misconceptionTag": "plan-direction-and-flow",
     "applicability": [
       {
@@ -1650,7 +1650,7 @@
       ],
       "approach": "Mark north at the top. Locate human access, probable supply and disposal separately before judging a complete spatial arrangement.",
       "misconception": "plan direction and flow",
-      "remediation": "At b13 redraw the pool on a blank rectangle. Add the three functions from memory and use a dashed, qualified supply connection rather than inventing a pipe."
+      "remediation": "b1.harappa.q28: revisit harappa-s08."
     },
     "traceability": {
       "factsTaught": "b13: north/south steps, eastern-room well, southwest outlet; the diagram is conceptual and not to scale.",
@@ -1678,8 +1678,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "corbel-versus-true-arch",
     "applicability": [
       {
@@ -1709,7 +1709,7 @@
       ],
       "approach": "Focus on how the opening is spanned. Corbelling uses inward-projecting masonry courses; do not substitute a flat slab, a true voussoir arch or an open channel.",
       "misconception": "corbel versus true arch",
-      "remediation": "At b13 sketch successively projecting courses beside a flat slab. Explain the construction distinction before returning to the drain’s water-disposal role."
+      "remediation": "b1.harappa.q29: revisit harappa-s04."
     },
     "traceability": {
       "factsTaught": "b13: corbelled drain roofing is distinguished from slab/lintel spanning and a wedge-shaped true arch; roof form is not a heating mechanism.",
@@ -1720,12 +1720,12 @@
     "id": "b1.harappa.q30",
     "version": 3,
     "status": "PUBLISHED",
-    "stem": "Treat a hypothetical empty tank as an exact rectangular box12m×7m×2.4m, ignoring steps and ledges. What follows?",
+    "stem": "Treat a hypothetical empty tank as an exact rectangular box12 m×7 m×2.4 m, ignoring steps and ledges. What follows?",
     "options": [
-      "Its plan area is201.6m²",
-      "Its geometric box volume is20.16m³",
-      "Its geometric box volume is201.6m³; this is not measured ancient operating capacity",
-      "Its operating water volume must equal201.6m³ at every fill level"
+      "Its plan area is201.6 m²",
+      "Its geometric box volume is20.16 m³",
+      "Its geometric box volume is201.6 m³; this is not measured ancient operating capacity",
+      "Its operating water volume must equal201.6 m³ at every fill level"
     ],
     "correctOptionIndex": 2,
     "difficulty": "L3",
@@ -1737,8 +1737,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "geometric-versus-operating-volume",
     "applicability": [
       {
@@ -1761,18 +1761,18 @@
     "explanation": {
       "correct": "12×7×2.4=201.6; the assumed box differs from a stepped tank and actual fill levels.",
       "perOption": [
-        "The plan area is12×7=84m²;201.6 has arisen by multiplying the depth as well.",
+        "The plan area is12×7=84 m²;201.6 has arisen by multiplying the depth as well.",
         "This is a decimal-place error;84×2.4=201.6.",
         "12×7×2.4=201.6; the assumed box differs from a stepped tank and actual fill levels.",
         "Fill level and internal steps/ledges affect usable volume, so the equivalence is unwarranted."
       ],
       "approach": "Use only the stated box assumption:12×7 gives 84 m²; multiply by 2.4 for 201.6 m³. Then distinguish this geometric result from real usable capacity.\n\nతెలుగులో ఆలోచించండి: ఇది ఇచ్చిన పెట్టె ఆకారానికి చేసే లెక్క మాత్రమే. మెట్లు, అంచులు, నింపిన నీటి మట్టం వల్ల వాడగల పరిమాణం మారుతుంది.",
       "misconception": "geometric versus operating volume",
-      "remediation": "At b13 write the units at both calculation steps. Name one physical feature or fill-level choice that prevents treating the box result as the actual operating volume.\n\nమళ్లీ సాధన: మొదట వైశాల్యం, తర్వాత ఘనపరిమాణం లెక్కించండి. ఆ లెక్కను నిజమైన నీటి సామర్థ్యంతో కలపొద్దు."
+      "remediation": "b1.harappa.q30: revisit harappa-s04."
     },
     "traceability": {
       "factsTaught": "b13: hypothetical box area/volume calculation; steps, ledges and fill level mean it is not a measured ancient operating capacity.",
-      "wrongOptionElimination": "Rejected-option diagnostics: A: The plan area is12×7=84m²;201.6 has arisen by multiplying the depth as well. | B: This is a decimal-place error;84×2.4=201.6. | D: Fill level and internal steps/ledges affect usable volume, so the equivalence is unwarranted."
+      "wrongOptionElimination": "Rejected-option diagnostics: A: The plan area is12×7=84 m²;201.6 has arisen by multiplying the depth as well. | B: This is a decimal-place error;84×2.4=201.6. | D: Fill level and internal steps/ledges affect usable volume, so the equivalence is unwarranted."
     }
   },
   {
@@ -1796,8 +1796,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "physical-function-versus-named-ritual",
     "applicability": [
       {
@@ -1827,7 +1827,7 @@
       ],
       "approach": "Judge containment and a named ceremony separately. Construction supports a physical function; the name of a festival needs an additional contextual or readable textual link.",
       "misconception": "physical function versus named ritual",
-      "remediation": "At b13 contrast “holds water” with “hosted festival X.” At b09 identify what further evidence the second statement requires."
+      "remediation": "b1.harappa.q31: revisit harappa-s04."
     },
     "traceability": {
       "factsTaught": "b13/b09: watertight architecture supports water containment, while ritual use is qualified and no named ceremony is established by the structure alone.",
@@ -1855,8 +1855,8 @@
       "note": "New gap-specific teaching assessment, not a historical PYQ or a reconstruction of the missing owner benchmark."
     },
     "ownerReviewStatus": "APPROVED",
-    "lessonBlockId": "harappa-s05",
-    "remediationBlockId": "harappa-s05",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "contact-versus-material-provenance",
     "applicability": [
       {
@@ -1886,7 +1886,7 @@
       ],
       "approach": "Separate the lining’s physical role from its geographic provenance. General trade contacts or visual similarity cannot, by themselves, identify the exact source of this sample.\n\nతెలుగులో ఆలోచించండి: వస్తువు పని ఏదో తెలుసుకోవడం వేరు; దాని ముడి పదార్థం ఎక్కడిదో నిర్ధారించడం వేరు.",
       "misconception": "contact versus material provenance",
-      "remediation": "At b13 list evidence for waterproofing and evidence needed for material provenance in separate columns. Use b07 to explain why Mesopotamian contact alone cannot fill the second column.\n\nమళ్లీ సాధన: నీరు కారకుండా చేసే పని, ముడి పదార్థం వచ్చిన ప్రదేశం—రెండు వేర్వేరు ఆధారాల జాబితాలు రాయండి."
+      "remediation": "b1.harappa.q32: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "b13: bitumen waterproofing is distinct from unsupported exact source origin; b07: an exchange network does not prove an individual object’s itinerary.",
@@ -1912,10 +1912,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s01",
-    "remediationBlockId": "harappa03-s01",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "evidence-function-scope-1",
     "applicability": [
       {
@@ -1947,7 +1947,7 @@
       ],
       "approach": "Identify the recorded context first: object in pit, pit cutting older floor. Then separate the ancient date from the modern investigation and from the site’s full lifespan.",
       "misconception": "evidence-function-scope-1",
-      "remediation": "Return to harappa03-s01 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q01: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "harappa03-s01: Harappan Chronology and Archaeological Layers",
@@ -1976,10 +1976,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s02",
-    "remediationBlockId": "harappa03-s02",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "evidence-function-scope-2",
     "applicability": [
       {
@@ -2013,7 +2013,7 @@
       ],
       "approach": "Underline the action in each pair. Do not select an option because one familiar person–year match is correct.",
       "misconception": "evidence-function-scope-2",
-      "remediation": "Return to harappa03-s02 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q02: revisit harappa-s04."
     },
     "traceability": {
       "factsTaught": "harappa03-s02: Discovery History and Archaeologists; harappa03-s10: Core Chronology Matrix",
@@ -2043,10 +2043,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s03",
-    "remediationBlockId": "harappa03-s03",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "evidence-function-scope-3",
     "applicability": [
       {
@@ -2085,7 +2085,7 @@
       ],
       "approach": "The stem asks for the mismatch. Test location and diagnostic landscape together for every site.",
       "misconception": "evidence-function-scope-3",
-      "remediation": "Return to harappa03-s03 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q03: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "harappa03-s03: Geographical Spread, Sites, Rivers, and Excavators",
@@ -2114,10 +2114,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s04",
-    "remediationBlockId": "harappa03-s04",
+    "lessonBlockId": "harappa-s06",
+    "remediationBlockId": "harappa-s06",
     "misconceptionTag": "evidence-function-scope-4",
     "applicability": [
       {
@@ -2149,7 +2149,7 @@
       ],
       "approach": "Keep the two tasks separate: scale every brick dimension by 3; double the stated weight unit within the lower-weight binary sequence. Then reject any extra claim about universal size or grams.",
       "misconception": "evidence-function-scope-4",
-      "remediation": "Return to harappa03-s04 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q04: revisit harappa-s06."
     },
     "traceability": {
       "factsTaught": "harappa03-s04: Urban Planning, Architecture, Bricks, and Weights",
@@ -2178,10 +2178,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s05",
-    "remediationBlockId": "harappa03-s05",
+    "lessonBlockId": "harappa-s04",
+    "remediationBlockId": "harappa-s04",
     "misconceptionTag": "evidence-function-scope-5",
     "applicability": [
       {
@@ -2214,7 +2214,7 @@
       ],
       "approach": "Check function, direction and certainty separately. An option can put the well in the right place yet overstate what was excavated.",
       "misconception": "evidence-function-scope-5",
-      "remediation": "Return to harappa03-s05 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q05: revisit harappa-s04."
     },
     "traceability": {
       "factsTaught": "harappa03-s05: Great Bath — Construction, Dimensions, Supply, and Drainage",
@@ -2243,10 +2243,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s06",
-    "remediationBlockId": "harappa03-s06",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "evidence-function-scope-6",
     "applicability": [
       {
@@ -2277,7 +2277,7 @@
       ],
       "approach": "Ask what each observation directly records: a field surface records furrows; a store records food present there. Do not silently add crop species or field location.",
       "misconception": "evidence-function-scope-6",
-      "remediation": "Return to harappa03-s06 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q06: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "harappa03-s06: Agriculture, Crops, and Animal Husbandry",
@@ -2306,10 +2306,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s07",
-    "remediationBlockId": "harappa03-s07",
+    "lessonBlockId": "harappa-s05",
+    "remediationBlockId": "harappa-s05",
     "misconceptionTag": "evidence-function-scope-7",
     "applicability": [
       {
@@ -2345,7 +2345,7 @@
       ],
       "approach": "Prioritise a securely associated process sequence over the number or beauty of finished objects.",
       "misconception": "evidence-function-scope-7",
-      "remediation": "Return to harappa03-s07 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q07: revisit harappa-s05."
     },
     "traceability": {
       "factsTaught": "harappa03-s07: Crafts, Metals, Raw Materials, and Production",
@@ -2374,10 +2374,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s08",
-    "remediationBlockId": "harappa03-s08",
+    "lessonBlockId": "harappa-s06",
+    "remediationBlockId": "harappa-s06",
     "misconceptionTag": "evidence-function-scope-8",
     "applicability": [
       {
@@ -2410,7 +2410,7 @@
       ],
       "approach": "Separate an observable pattern, a tested interpretation and an unverified translation. Then check whether an exceptional layout was made universal.",
       "misconception": "evidence-function-scope-8",
-      "remediation": "Return to harappa03-s08 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q08: revisit harappa-s06."
     },
     "traceability": {
       "factsTaught": "harappa03-s08: Trade Networks, Seals, Writing, Society, and Interpretations",
@@ -2439,10 +2439,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s09",
-    "remediationBlockId": "harappa03-s09",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "evidence-function-scope-9",
     "applicability": [
       {
@@ -2475,7 +2475,7 @@
       ],
       "approach": "Match the scale of the conclusion to the scale of the evidence; preserve both change and continuity.",
       "misconception": "evidence-function-scope-9",
-      "remediation": "Return to harappa03-s09 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q09: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "harappa03-s09: Late Harappan Transformation and Decline",
@@ -2504,10 +2504,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s10",
-    "remediationBlockId": "harappa03-s10",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "evidence-function-scope-10",
     "applicability": [
       {
@@ -2542,7 +2542,7 @@
       ],
       "approach": "Read the era and classification before comparing the numbers or matching an archaeologist.",
       "misconception": "evidence-function-scope-10",
-      "remediation": "Return to harappa03-s10 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q10: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "harappa03-s01: Harappan Chronology and Archaeological Layers; harappa03-s02: Discovery History and Archaeologists; harappa03-s10: Core Chronology Matrix",
@@ -2558,7 +2558,7 @@
     "id": "t03.harappa.q11",
     "version": 1,
     "status": "PUBLISHED",
-    "stem": "Two 2100 BCE settlements share weights but use stone and brick respectively. An iron object is in a later pit cutting one sealed floor. I.Shared measures can coexist with local architecture. II.The iron object alone proves the earlier floor was iron-using. III.The cutting relationship matters to association. Which statements are justified?",
+    "stem": "Two 2100 BCE settlements share weights but use stone and brick respectively. An iron object is in a later pit cutting one sealed floor. I. Shared measures can coexist with local architecture. II. The iron object alone proves the earlier floor was iron-using. III. The cutting relationship matters to association. Which statements are justified?",
     "options": [
       "II and III only",
       "I, II and III",
@@ -2573,10 +2573,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s11",
-    "remediationBlockId": "harappa03-s11",
+    "lessonBlockId": "harappa-s01",
+    "remediationBlockId": "harappa-s01",
     "misconceptionTag": "evidence-function-scope-11",
     "applicability": [
       {
@@ -2622,7 +2622,7 @@
       ],
       "approach": "Evaluate the material comparison and the stratigraphic association independently before choosing the statement combination.",
       "misconception": "evidence-function-scope-11",
-      "remediation": "Return to harappa03-s11 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q11: revisit harappa-s01."
     },
     "traceability": {
       "factsTaught": "harappa03-s01: Harappan Chronology and Archaeological Layers; harappa03-s04: Urban Planning, Architecture, Bricks, and Weights; harappa03-s07: Crafts, Metals, Raw Materials, and Production; harappa03-s11: The Never-Forget Exam Trap Repository; harappa03-s12: Comparative Structural Paradoxes",
@@ -2655,10 +2655,10 @@
     "ownerReviewStatus": "APPROVED",
     "provenance": {
       "sourceType": "ORIGINAL_PRACTICE",
-      "note": "New worked exam-style question, not an official PYQ; earlier32bank questions remain unchanged."
+      "note": "New worked exam-style question, not an official PYQ; earlier32 bank questions remain unchanged."
     },
-    "lessonBlockId": "harappa03-s12",
-    "remediationBlockId": "harappa03-s12",
+    "lessonBlockId": "harappa-s02",
+    "remediationBlockId": "harappa-s02",
     "misconceptionTag": "evidence-function-scope-12",
     "applicability": [
       {
@@ -2699,7 +2699,7 @@
       ],
       "approach": "Use the geography–material–water cluster, then distinguish a local adaptation from absence of wider connections.",
       "misconception": "evidence-function-scope-12",
-      "remediation": "Return to harappa03-s12 and compare the observed evidence with the extra claim in the rejected option. Then explain the rule without looking at the mnemonic."
+      "remediation": "t03.harappa.q12: revisit harappa-s02."
     },
     "traceability": {
       "factsTaught": "harappa03-s03: Geographical Spread, Sites, Rivers, and Excavators; harappa03-s04: Urban Planning, Architecture, Bricks, and Weights; harappa03-s12: Comparative Structural Paradoxes",

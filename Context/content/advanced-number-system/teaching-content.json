@@ -1,142 +1,716 @@
 [
   {
     "id": "advanced-number-system-s01",
-    "title": "Number properties and parity traps",
-    "body": "<p>Recognise a universal claim: “for every integer”, “always divides”, or “greatest fixed power”. One successful example proves existence, never universality.</p><h3>Proof path</h3><ol><li>Modulo m means the remainder in0,…,m−1 after division by positive m. To prove an expression always divisible by m, evaluate all possible n residues or factor it into forced multiples.</li><li>For odd n, write n=2t+1: n²=4t(t+1)+1≡1(mod8), since t(t+1) is even. Thus odd squares are1 mod8. Squares mod4 are0,1; mod8 they are0,1,4. Enumerating residues gives square residues mod11:0,1,3,4,5,9.</li><li>Prime obstruction: a prime p other than a small prime q is not0 modq. If a polynomial in p becomes0 modq, check whether its value could equal q; otherwise it is composite. The exceptional p=q must be checked separately.</li></ol><p><strong>Fast valid method:</strong> For odd fourth powers, square the odd-square residue: n²=8t+1 gives n⁴−1=16t(4t+1). This proves16 divides; test an odd witness before claiming a larger universal power.</p><p><strong>Common trap:</strong> A necessary condition need not be sufficient. “Even” does not mean divisible by4. A prime may be the exceptional small prime used in your modular test.</p><p lang=\"te\">“ప్రతి n కి” అన్నప్పుడు కొన్ని values చూసి pattern చెప్పడం సరిపోదు. ముందుగా అన్ని residue classes cover చేయండి. తర్వాత ఇంకా పెద్ద divisor ఎందుకు ఎప్పుడూ రాదో ఒక counterexample చూపండి.</p>",
-    "te": "“ప్రతి n కి” అన్నప్పుడు కొన్ని values చూసి pattern చెప్పడం సరిపోదు. ముందుగా అన్ని residue classes cover చేయండి. తర్వాత ఇంకా పెద్ద divisor ఎందుకు ఎప్పుడూ రాదో ఒక counterexample చూపండి.",
+    "title": "Residues and parity",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "coreMeaning": "Modulo groups integers by remainder; complete residue coverage proves a universal statement.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Modulo groups integers by remainder; complete residue coverage proves a universal statement.",
+    "telugu": "modulo అంటే మిగులు వర్గం; అన్ని residue cases చూసినప్పుడే universal claim నిరూపితం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Core meaning:</strong> Modulo groups integers by remainder; complete residue coverage proves a universal statement.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Modulo groups integers by remainder; complete residue coverage proves a universal statement.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">modulo అంటే మిగులు వర్గం; అన్ని residue cases చూసినప్పుడే universal claim నిరూపితం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "modulo అంటే మిగులు వర్గం; అన్ని residue cases చూసినప్పుడే universal claim నిరూపితం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Modulo groups integers by remainder; complete residue coverage proves a universal statement.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3."
   },
   {
     "id": "advanced-number-system-s02",
-    "title": "Advanced divisibility and simultaneous restrictions",
-    "body": "<p>Recognise multiple simultaneous tests, or digits constrained by a composite divisor. Factor the divisor before deciding which tests can be combined.</p><h3>Proof path</h3><ol><li>From N=10a+b,10≡1(mod3 or9) gives the digit-sum test;10≡−1(mod11) gives the alternating-sum test. Because100 is divisible by4 and1000 by8, only the last two/three digits matter respectively.</li><li>For ab|N, separate a,b tests are sufficient only when gcd(a,b)=1. Generally use prime maxima:4|N and6|N imply12|N, not24|N. For72 use8 and9, which are coprime.</li><li>A decimal digit is0..9; a leading digit is1..9. Retain distinctness and length as independent constraints. A common shortfall c means each divisor divides N+c, so N+c is a multiple of their LCM.</li></ol><p><strong>Fast valid method:</strong> Eliminate one digit using the9-test before testing8. For11, if total digit sum is known, rewrite the alternating sum as2×(odd-position sum)−total.</p><p><strong>Common trap:</strong> Do not count an impossible leading zero or assume every residue equation has a valid digit solution.</p><p lang=\"te\">Divisible by a మరియు b అంటే lcm(a,b) తో divisible. Coprime అయితేనే a×b తీసుకోవాలి. Digit sum condition ఒక equation ఇస్తుంది; suffix condition ఇంకొకటి ఇస్తుంది.</p>",
-    "te": "Divisible by a మరియు b అంటే lcm(a,b) తో divisible. Coprime అయితేనే a×b తీసుకోవాలి. Digit sum condition ఒక equation ఇస్తుంది; suffix condition ఇంకొకటి ఇస్తుంది.",
+    "title": "Divisibility: why rules work",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "coreMeaning": "Digit rules come from powers of 10 modulo the divisor, not from memorised magic.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Digit rules come from powers of 10 modulo the divisor, not from memorised magic.",
+    "telugu": "divisibility rule ఎందుకు పనిచేస్తుందో 10 యొక్క powers modulo divisorతో చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Core meaning:</strong> Digit rules come from powers of 10 modulo the divisor, not from memorised magic.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Digit rules come from powers of 10 modulo the divisor, not from memorised magic.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">divisibility rule ఎందుకు పనిచేస్తుందో 10 యొక్క powers modulo divisorతో చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "divisibility rule ఎందుకు పనిచేస్తుందో 10 యొక్క powers modulo divisorతో చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Digit rules come from powers of 10 modulo the divisor, not from memorised magic.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21."
   },
   {
     "id": "advanced-number-system-s03",
-    "title": "Remainders, congruences and modular reasoning",
-    "body": "<p>Recognise simultaneous remainder equations, a noninvertible coefficient, or a request to count a solution progression inside an interval.</p><h3>Proof path</h3><ol><li>a≡b(modm) means m|(a−b). Addition and multiplication preserve it. Division requires care: ax≡b(modm) has solutions iff g=gcd(a,m) divides b; reduce to(a/g)x≡b/g(modm/g), where the coefficient is invertible.</li><li>Example4x≡2(mod6): divide by2 to get2x≡1(mod3), so x≡2(mod3), NOT x≡2(mod6). Inverse of2 modulo3 is2 because2·2≡1.</li><li>Generalised CRT: x≡r(modm),x≡s(modn) is consistent iff gcd(m,n)|(s−r). Substitute x=r+mt, solve mt≡s−r(modn), and obtain one class modulo lcm(m,n). For pairwise coprime moduli each class pair has exactly one representative per product-length interval.</li><li>For L≤a+kt≤U with k>0, parameter bounds are ceil((L−a)/k)≤t≤floor((U−a)/k). Strict bounds require adjusting endpoints. A second exclusion, such as7∤x, becomes a congruence on t.</li></ol><p><strong>Fast valid method:</strong> Before solving, test compatibility. Remainders1 mod4 and2 mod6 are incompatible because their difference is odd while gcd=2. This saves all subsequent work.</p><p><strong>Common trap:</strong> Do not multiply noncoprime moduli for the true period; do not invert a coefficient sharing a factor with the modulus.</p><p lang=\"te\">Congruence లో division సాధారణ fraction division లాగా కాదు. gcd coefficient ను divide చేస్తే modulus కూడా divide చేయాలి. తర్వాత coprime inverse వాడవచ్చు.</p>",
-    "te": "Congruence లో division సాధారణ fraction division లాగా కాదు. gcd coefficient ను divide చేస్తే modulus కూడా divide చేయాలి. తర్వాత coprime inverse వాడవచ్చు.",
+    "title": "HCF and Euclid",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? LCM(12, 18)=2²×3²=36.",
+    "coreMeaning": "Euclid works because common divisors of a and b are common divisors of b and a mod b.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "LCM(12, 18)=2²×3²=36.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Euclid works because common divisors of a and b are common divisors of b and a mod b.",
+    "telugu": "Euclidలో common divisor, remainder మార్పులో కూడా commonగానే ఉంటుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against LCM(12, 18)=2²×3²=36.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? LCM(12, 18)=2²×3²=36.</p><p><strong>Core meaning:</strong> Euclid works because common divisors of a and b are common divisors of b and a mod b.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> LCM(12, 18)=2²×3²=36.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Euclid works because common divisors of a and b are common divisors of b and a mod b.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against LCM(12, 18)=2²×3²=36. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">Euclidలో common divisor, remainder మార్పులో కూడా commonగానే ఉంటుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "Euclidలో common divisor, remainder మార్పులో కూడా commonగానే ఉంటుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Euclid works because common divisors of a and b are common divisors of b and a mod b.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "LCM(12, 18)=2²×3²=36."
   },
   {
     "id": "advanced-number-system-s04",
-    "title": "Units digits, last two digits and cyclic powers",
-    "body": "<p>Recognise a huge power where only a residue is wanted. The required modulus belongs to the OUTER expression; an exponent is reduced modulo a proven period of its base.</p><h3>Proof path</h3><ol><li>For a coprime base a modulo m, powers cycle from1: if aᵈ≡1, reduce an exponent modulo d. To prove d is the exact order, test proper divisors of d. A period suffices for evaluation; the exact order is needed when solving aᵏ≡1.</li><li>Modulo100,7²≡49 and7⁴≡1, giving period4;3⁴≡81,3¹⁰≡49,3²⁰≡1, giving period20. Repeated squaring verifies these without giant integers.</li><li>Noncoprime bases need not cycle from exponent0. For example2¹=2,2²¹≡52(mod100): reducing21 to1 modulo20 fails at this early term. For exponents≥2, the last-two-digit sequence of2 has period20. Alternatively work mod4 and25, then reconstruct.</li><li>To solve aᵏ≡1(modmn), with coprime m,n and a coprime to mn, k must be a multiple of the LCM of the two exact orders. For nested powers a^(bᶜ), compute bᶜ modulo the proven period of a.</li></ol><p><strong>Fast valid method:</strong> Use CRT mod4/mod25 for nonunits modulo100. For an odd number congruent−1 modulo100, parity of the exponent decides the residue immediately.</p><p><strong>Common trap:</strong> Never invoke a coprime-base period theorem for a nonunit without proving its eventual cycle and starting index.</p><p lang=\"te\">Cycle length మరియు answer modulus వేరు. Units digit కోసంmod10; last two కోసంmod100. Exponent remainder0 అంటే positive exponent లో cycle చివరి స్థానం, value0 కాదు.</p>",
-    "te": "Cycle length మరియు answer modulus వేరు. Units digit కోసంmod10; last two కోసంmod100. Exponent remainder0 అంటే positive exponent లో cycle చివరి స్థానం, value0 కాదు.",
+    "title": "LCM and prime powers",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? 100! has min(v₂, v₅)=24 trailing zeroes.",
+    "coreMeaning": "LCM keeps the highest prime exponent needed by all numbers.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "100! has min(v₂, v₅)=24 trailing zeroes.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "LCM keeps the highest prime exponent needed by all numbers.",
+    "telugu": "LCMలో ప్రతి primeకు అవసరమైన గరిష్ఠ exponent తీసుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 100! has min(v₂, v₅)=24 trailing zeroes.</p><p><strong>Core meaning:</strong> LCM keeps the highest prime exponent needed by all numbers.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 100! has min(v₂, v₅)=24 trailing zeroes.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> LCM keeps the highest prime exponent needed by all numbers.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">LCMలో ప్రతి primeకు అవసరమైన గరిష్ఠ exponent తీసుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "LCMలో ప్రతి primeకు అవసరమైన గరిష్ఠ exponent తీసుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "LCM keeps the highest prime exponent needed by all numbers.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "100! has min(v₂, v₅)=24 trailing zeroes."
   },
   {
     "id": "advanced-number-system-s05",
-    "title": "Prime exponents and hidden conditions",
-    "body": "<p>Recognise “N² divisible by…”, “exact gcd”, “least multiplier”, or several divisor conditions on the same unknown. Translate the words into exponent inequalities.</p><h3>Proof path</h3><ol><li>If N=∏pᵃ, define vₚ(N)=a. Products add valuations; quotients subtract when defined. vₚ(gcd)=min and vₚ(lcm)=max. A positive integer divides another iff every prime exponent is no greater.</li><li>D|Nʳ implies vₚ(N)≥ceil(vₚ(D)/r). For gcd(N,M)=g, if vₚ(g)<vₚ(M), N must have EXACTLY vₚ(g); if equal, N has at least that many. Primes absent from M may still divide N.</li><li>τ(N)=∏(a+1): for a divisor each exponent independently ranges0..a. Odd divisors set the2-exponent0; even divisors require it≥1. Square divisors use even exponents0,2,…; count∏(floor(a/2)+1). Cube divisors use multiples3.</li></ol><p><strong>Fast valid method:</strong> Convert all constraints to a small exponent table first: prime, required minimum, required parity, upper bound. A large-number search then becomes a finite pattern search.</p><p><strong>Common trap:</strong> Do not invent primes absent from a stated form N=2ᵃ3ᵇ; conversely an unrestricted N may contain primes absent from the gcd argument.</p><p lang=\"te\">vₚ(N) అంటే N లో prime p ఎన్ని factors గా ఉందో. “Exactly” ఉంటే equality; divisible అయితే lower bound. ఈ తేడా వల్లే hidden conditions వస్తాయి.</p>",
-    "te": "vₚ(N) అంటే N లో prime p ఎన్ని factors గా ఉందో. “Exactly” ఉంటే equality; divisible అయితే lower bound. ఈ తేడా వల్లే hidden conditions వస్తాయి.",
+    "title": "Remainders and congruence",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "coreMeaning": "A remainder statement is a congruence class; reduce before multiplying or adding.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "A remainder statement is a congruence class; reduce before multiplying or adding.",
+    "telugu": "congruenceలో ముందుగా సంఖ్యలను చిన్న residuesగా మార్చి తర్వాత operation చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Core meaning:</strong> A remainder statement is a congruence class; reduce before multiplying or adding.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A remainder statement is a congruence class; reduce before multiplying or adding.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">congruenceలో ముందుగా సంఖ్యలను చిన్న residuesగా మార్చి తర్వాత operation చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "congruenceలో ముందుగా సంఖ్యలను చిన్న residuesగా మార్చి తర్వాత operation చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "A remainder statement is a congruence class; reduce before multiplying or adding.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3."
   },
   {
     "id": "advanced-number-system-s06",
-    "title": "Advanced HCF and LCM constraints",
-    "body": "<p>Recognise two unknowns with both gcd and lcm, or a polynomial gcd where a small remainder can replace a large expression.</p><h3>Proof path</h3><ol><li>For positive a,b, gcd(a,b)·lcm(a,b)=ab. Set g=gcd, a=gu,b=gv; then gcd(u,v)=1 and uv=lcm/g. Existence requires g|lcm.</li><li>If lcm/g has r distinct prime factors, each entire prime-power block is assigned to u or v. There are2ʳ ordered pairs. For ratio>1, unordered pairs number2^(r−1); for ratio1, the single equal pair needs separate treatment.</li><li>Euclid: gcd(a,b)=gcd(a,b−ka). Thus gcd(n,n+c)=gcd(n,c). Polynomial expressions can be reduced by substituting n≡−c(mod n+c). An exact gcd requires excluding additional prime factors.</li></ol><p><strong>Fast valid method:</strong> For a sum constraint u+v=s, use uv=L/g and coprimality together. For a sum modulo q, filter the complete prime-block allocations; a quadratic residue obstruction may eliminate them all.</p><p><strong>Common trap:</strong> ab=gL does not by itself guarantee the requested gcd and lcm. Not every factor pair of L/g is coprime.</p><p lang=\"te\">a=gu,b=gv అని రాసిన తర్వాత u,v coprime. Prime power block మొత్తాన్ని ఒక side కి ఇవ్వాలి. ఒకే prime ని రెండు sides కి పంచితే original gcd పెరుగుతుంది.</p>",
-    "te": "a=gu,b=gv అని రాసిన తర్వాత u,v coprime. Prime power block మొత్తాన్ని ఒక side కి ఇవ్వాలి. ఒకే prime ని రెండు sides కి పంచితే original gcd పెరుగుతుంది.",
+    "title": "Last digits and powers",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "coreMeaning": "Power cycles arise because residues repeat under multiplication.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Power cycles arise because residues repeat under multiplication.",
+    "telugu": "power cycles పునరావృత residues వల్ల వస్తాయి; cycle lengthను తనిఖీ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Core meaning:</strong> Power cycles arise because residues repeat under multiplication.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Power cycles arise because residues repeat under multiplication.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">power cycles పునరావృత residues వల్ల వస్తాయి; cycle lengthను తనిఖీ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "power cycles పునరావృత residues వల్ల వస్తాయి; cycle lengthను తనిఖీ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Power cycles arise because residues repeat under multiplication.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21."
   },
   {
     "id": "advanced-number-system-s07",
-    "title": "Number of divisors • advanced extension",
-    "body": "<p>Recognise an inverse problem: divisor count is known but the integer is not. Factor the count to obtain complete exponent patterns before minimising.</p><h3>Proof path</h3><ol><li>For τ(N)=d, multiplicative partitions of d specify all incremented exponent patterns. Example d=21 gives exponents20, or6 and2. This list is finite and proves completeness.</li><li>For a fixed exponent multiset, assigning larger exponents to smaller primes minimises the number: if p<q and a>b, pᵃqᵇ<pᵇqᵃ because(p/q)^(a−b)<1. Required prime labels or congruences can alter the unconstrained minimum.</li><li>Restricted divisors are exponent choices: d multipleA gives lower bounds; N/d square or cube constrains the complementary exponents. Count the intersection prime by prime. Exponent classes repeat modulo lcm(2,3)=6.</li></ol><p><strong>Fast valid method:</strong> For square d and cube N/d, solve e≡0(mod2), e≡a(mod3),0≤e≤a. Do not count a class representative outside the allowed interval.</p><p><strong>Common trap:</strong> If N is square, the COUNT of square divisors equals τ(√N), but the sets of divisors differ: for N=36 the square divisors are1,4,9,36, whereas divisors of√36 are1,2,3,6. The floor formula works whether or not N is square.</p><p lang=\"te\">τ(N)=15 అంటే N exponents నేరుగా15 కాదు. a+1 factors తీసుకోవాలి. Minimum కోసం patterns అన్నీ compare చేయాలి; ఒక pattern లో పెద్ద exponent చిన్న prime కి ఇవ్వాలి.</p>",
-    "te": "τ(N)=15 అంటే N exponents నేరుగా15 కాదు. a+1 factors తీసుకోవాలి. Minimum కోసం patterns అన్నీ compare చేయాలి; ఒక pattern లో పెద్ద exponent చిన్న prime కి ఇవ్వాలి.",
+    "title": "Factors and trailing zeroes",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? LCM(12, 18)=2²×3²=36.",
+    "coreMeaning": "Trailing zeroes count matched factors of 2 and 5; 5 is usually the limiting factor.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "LCM(12, 18)=2²×3²=36.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Trailing zeroes count matched factors of 2 and 5; 5 is usually the limiting factor.",
+    "telugu": "trailing zeroes అంటే 2 మరియు 5 జంటలు; సాధారణంగా 5 తక్కువగా ఉంటుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against LCM(12, 18)=2²×3²=36.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? LCM(12, 18)=2²×3²=36.</p><p><strong>Core meaning:</strong> Trailing zeroes count matched factors of 2 and 5; 5 is usually the limiting factor.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> LCM(12, 18)=2²×3²=36.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Trailing zeroes count matched factors of 2 and 5; 5 is usually the limiting factor.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against LCM(12, 18)=2²×3²=36. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">trailing zeroes అంటే 2 మరియు 5 జంటలు; సాధారణంగా 5 తక్కువగా ఉంటుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "trailing zeroes అంటే 2 మరియు 5 జంటలు; సాధారణంగా 5 తక్కువగా ఉంటుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Trailing zeroes count matched factors of 2 and 5; 5 is usually the limiting factor.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "LCM(12, 18)=2²×3²=36."
   },
   {
     "id": "advanced-number-system-s08",
-    "title": "Factorials, prime powers and trailing zeros • advanced extension",
-    "body": "<p>Recognise an enormous factorial, a binomial coefficient, a factorial sum modulo m, or trailing zeros in a specified base.</p><h3>Proof path</h3><ol><li>Legendre formula vₚ(n!)=floor(n/p)+floor(n/p²)+⋯ until terms vanish. Proof: count one factor p from each multiple of p, an additional factor from each multiple of p², and so on.</li><li>For B=∏pᵉ, base-B trailing zeros of n! equal minₚ floor(vₚ(n!)/e). This follows by asking how many complete copies of B fit in n!. Decimal factorial zeros use v₅ because v₂≥v₅.</li><li>C(n,r)=n!/[r!(n−r)!] is the binomial coefficient. Its p-valuation is the numerator valuation minus BOTH denominator valuations. “Divisible by pʲ but not p^(j+1)” means valuation exactly j.</li><li>Valuations are nondecreasing in n; exact-zero conditions form intervals, found at jumps. For a factorial sum modulo m, find the first K with m|K!; every later factorial vanishes modulo m. Sum only the earlier terms.</li></ol><p><strong>Fast valid method:</strong> For small r, compute valuations of n(n−1)…(n−r+1)/r! instead of three full factorial tables; both methods are identical and must retain denominator factors.</p><p><strong>Common trap:</strong> At least j zeros and exactly j zeros are different. One prime with ample supply cannot compensate for shortage of another prime in the base.</p><p lang=\"te\">Trailing zeros base మీద ఆధారపడతాయి. Decimal లో5 సాధారణ bottleneck; base12 లో2 రెండుసార్లు,3 ఒక్కసారి కావాలి. Exact zeros ఇచ్చినప్పుడు n interval వెతకాలి.</p>",
-    "te": "Trailing zeros base మీద ఆధారపడతాయి. Decimal లో5 సాధారణ bottleneck; base12 లో2 రెండుసార్లు,3 ఒక్కసారి కావాలి. Exact zeros ఇచ్చినప్పుడు n interval వెతకాలి.",
+    "title": "APPSC mixed problems",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? 100! has min(v₂, v₅)=24 trailing zeroes.",
+    "coreMeaning": "Mixed APPSC problems combine representation, bounds and a short verification.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "100! has min(v₂, v₅)=24 trailing zeroes.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Mixed APPSC problems combine representation, bounds and a short verification.",
+    "telugu": "మిశ్రమ సమస్యలో representation, bound, verification మూడు దశలు పాటించాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 100! has min(v₂, v₅)=24 trailing zeroes.</p><p><strong>Core meaning:</strong> Mixed APPSC problems combine representation, bounds and a short verification.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 100! has min(v₂, v₅)=24 trailing zeroes.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Mixed APPSC problems combine representation, bounds and a short verification.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">మిశ్రమ సమస్యలో representation, bound, verification మూడు దశలు పాటించాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "మిశ్రమ సమస్యలో representation, bound, verification మూడు దశలు పాటించాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Mixed APPSC problems combine representation, bounds and a short verification.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "100! has min(v₂, v₅)=24 trailing zeroes."
   },
   {
     "id": "advanced-number-system-s09",
-    "title": "Squares, cubes and least adjustment • advanced extension",
-    "body": "<p>Recognise a minimum multiplier/divisor or a claim that a whole residue progression can contain a square.</p><h3>Proof path</h3><ol><li>For least multiplier k making Nk an rth power, complete each prime exponent a to the next multiple of r: add(−a modr), the least nonnegative deficit. No new prime can decrease k. For both square and cube use r=6.</li><li>For least divisor d with d a cube and N/d square, each exponent e of d is0 mod3, equals the exponent a of N mod2, and lies0..a. Solve independently; absence for one prime makes the whole problem impossible.</li><li>For square-root floors, prove t²≤M<(t+1)²; rounding a decimal approximation is not a floor proof. For square existence in a progression, a residue obstruction modulo4,8,11 or16 is sufficient to prove impossibility, but a permitted residue alone does not prove existence.</li></ol><p><strong>Fast valid method:</strong> Keep a per-prime table of original exponent, d-exponent, remaining exponent. For integer-root estimates, compare consecutive powers exactly.</p><p><strong>Common trap:</strong> Do not use square tests such as “ends in1” as sufficient; many nonsquares pass them. Do not choose a divisor exponent exceeding its original exponent.</p><p lang=\"te\">Square కావాలంటే ప్రతి prime exponent even; cube కి multiple3. రెండూ కావాలంటే multiple6. Multiplier deficits, divisor reductions వేర్వేరు పనులు.</p>",
-    "te": "Square కావాలంటే ప్రతి prime exponent even; cube కి multiple3. రెండూ కావాలంటే multiple6. Multiplier deficits, divisor reductions వేర్వేరు పనులు.",
+    "title": "Error checks",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "coreMeaning": "A necessary condition filters options; a witness or reverse check proves sufficiency.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "A necessary condition filters options; a witness or reverse check proves sufficiency.",
+    "telugu": "necessary condition ఎంపికలను తగ్గిస్తుంది; witness మాత్రమే పూర్తి నిరూపణ ఇస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Core meaning:</strong> A necessary condition filters options; a witness or reverse check proves sufficiency.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A necessary condition filters options; a witness or reverse check proves sufficiency.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">necessary condition ఎంపికలను తగ్గిస్తుంది; witness మాత్రమే పూర్తి నిరూపణ ఇస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "necessary condition ఎంపికలను తగ్గిస్తుంది; witness మాత్రమే పూర్తి నిరూపణ ఇస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "A necessary condition filters options; a witness or reverse check proves sufficiency.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3."
   },
   {
     "id": "advanced-number-system-s10",
-    "title": "Complex simplification and exponents • advanced extension",
-    "body": "<p>Recognise differences of powers, reciprocal exponents or telescoping fractions before calculating large numbers.</p><h3>Proof path</h3><ol><li>For a≠0, a^(−r)=1/aʳ. A quotient requires nonzero denominator; do not cancel through a sum. (x²−1)/(x−1)=x+1 only when x≠1. The excluded value stays excluded after cancellation.</li><li>Difference of squares x²−y²=(x−y)(x+y). Applying this to a repeated power often turns a huge quotient into a much smaller one.</li><li>1/[k(k+1)]=1/k−1/(k+1). More generally1/[u(u+c)]=(1/c)(1/u−1/(u+c)), with c≠0 and denominators nonzero. If consecutive u values step by c, interior terms cancel. Preserve the factor1/c and the endpoints.</li></ol><p><strong>Fast valid method:</strong> For odd-step sums1/[(2k−1)(2k+1)], the decomposition has factor1/2. Write the first two and last terms explicitly to verify the cancellation endpoints.</p><p><strong>Common trap:</strong> (a+b)/(a+c) does not simplify by cancelling a. A negative exponent does not make a positive base negative.</p><p lang=\"te\">Terms కాదు factors cancel చేయాలి. Fraction subtraction ముందు structure చూడండి. Negative exponent అంటే reciprocal; zero base మీద negative exponent undefined.</p>",
-    "te": "Terms కాదు factors cancel చేయాలి. Fraction subtraction ముందు structure చూడండి. Negative exponent అంటే reciprocal; zero base మీద negative exponent undefined.",
+    "title": "Timed revision",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "coreMeaning": "Use the cheapest invariant first and skip a long calculation when the options already separate.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Use the cheapest invariant first and skip a long calculation when the options already separate.",
+    "telugu": "సమయం తక్కువైతే మొదట invariant, తరువాత options, చివర్లో పూర్తి లెక్క. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Core meaning:</strong> Use the cheapest invariant first and skip a long calculation when the options already separate.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Use the cheapest invariant first and skip a long calculation when the options already separate.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">సమయం తక్కువైతే మొదట invariant, తరువాత options, చివర్లో పూర్తి లెక్క. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "సమయం తక్కువైతే మొదట invariant, తరువాత options, చివర్లో పూర్తి లెక్క. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Use the cheapest invariant first and skip a long calculation when the options already separate.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21."
   },
   {
     "id": "advanced-number-system-s11",
-    "title": "Number formation and constrained digits • advanced extension",
-    "body": "<p>Recognise a repeated block, reversal, restricted permutation or cryptarithm. Translate decimal positions into algebra before using divisibility.</p><h3>Proof path</h3><ol><li>A two-digit block u repeated twice gives101u; repeated three times gives10101u. A three-digit block v repeated twice gives1001v. Reversal of100a+10b+c changes it by99(c−a).</li><li>For N=uM, gcd(uM,KM)=M gcd(u,K). But τ(uM)=τ(u)τ(M) only if gcd(u,M)=1; otherwise merge shared prime exponents first.</li><li>Digit permutations with divisibility constraints: choose the digit subset using the sum test, choose a suffix using4 or8, then count prefixes with no leading zero. With the11-test, convert the alternating sum into a required odd-position digit sum, and count assignments to positions.</li><li>A carry equation such as(10A+B)A=110B+C bounds C to0..9. Thus divide10A² by110−A for each possible nonzero A: the quotient must be B and the remainder C. A complete finite table proves uniqueness; a lucky trial does not.</li></ol><p><strong>Fast valid method:</strong> Write a finite candidate table whose columns are digit range, divisibility, leading-zero and distinctness. A rejected row should state the failed condition.</p><p><strong>Common trap:</strong> A decimal block has a fixed length: a block such as03 cannot be treated as the two-digit number3 when the statement requires a nonzero first digit.</p><p lang=\"te\">AB అంటే10A+B; A×B కాదు. Leading zero, repeated digit, distinct digit conditions వేరుగా రాయండి. Equation solve చేసినా digit range check తప్పనిసరి.</p>",
-    "te": "AB అంటే10A+B; A×B కాదు. Leading zero, repeated digit, distinct digit conditions వేరుగా రాయండి. Equation solve చేసినా digit range check తప్పనిసరి.",
+    "title": "Worked proof lab",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? LCM(12, 18)=2²×3²=36.",
+    "coreMeaning": "A proof has a general step and a boundary check; examples alone are not proof.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "LCM(12, 18)=2²×3²=36.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "A proof has a general step and a boundary check; examples alone are not proof.",
+    "telugu": "proofలో general stepతో పాటు boundary check కూడా అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against LCM(12, 18)=2²×3²=36.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? LCM(12, 18)=2²×3²=36.</p><p><strong>Core meaning:</strong> A proof has a general step and a boundary check; examples alone are not proof.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> LCM(12, 18)=2²×3²=36.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A proof has a general step and a boundary check; examples alone are not proof.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against LCM(12, 18)=2²×3²=36. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">proofలో general stepతో పాటు boundary check కూడా అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "proofలో general stepతో పాటు boundary check కూడా అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "A proof has a general step and a boundary check; examples alone are not proof.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "LCM(12, 18)=2²×3²=36."
   },
   {
     "id": "advanced-number-system-s12",
-    "title": "Estimation, bounds and elimination",
-    "body": "<p>Recognise floor equations, an integer constrained between powers, or a count involving OR, NOT and coprimality. Estimate to narrow; use exact boundaries to finish.</p><h3>Proof path</h3><ol><li>For positive m, floor(n/m) changes only at multiples of m. A sum of floors is nondecreasing but may jump by more than1 or have a plateau. Solve the full interval of equality, then apply extra filters.</li><li>For finite sets A,B: |A∪B|=|A|+|B|−|A∩B|; exactly one gives |A|+|B|−2|A∩B|. Multiples-of-a intersection multiples-of-b is multiples-of-lcm(a,b).</li><li>Within1..U, multiples ofd count floor(U/d); withinL..U subtract floor((L−1)/d). For an OR definition with a digit property, overlaps do not disappear: count a complement or explicitly subtract intersections.</li><li>A statement such as “digit sum9 OR divisible by9” contains a redundant first set, because digit sum9 implies divisibility by9. But containing a digit9 does not imply divisibility by9. Definitions inferred from a few input/output pairs need not be unique; a question must state its custom rule.</li></ol><p><strong>Fast valid method:</strong> When eliminating options, write the exact failed condition: parity, bound, residue or exponent count. Elimination is a proof only if one remaining option is positively checked.</p><p><strong>Common trap:</strong> Do not assume a floor sum takes every integer value. “Not divisible by15” removes only its intersection with the counted union, not all multiples of15 in the interval.</p><p lang=\"te\">Approximation candidates తగ్గిస్తుంది; exact inequality answer నిర్ణయిస్తుంది. OR లో overlap తీసేయాలి. “Either but not both” అంటే overlap రెండుసార్లు తీసేయాలి.</p>",
-    "te": "Approximation candidates తగ్గిస్తుంది; exact inequality answer నిర్ణయిస్తుంది. OR లో overlap తీసేయాలి. “Either but not both” అంటే overlap రెండుసార్లు తీసేయాలి.",
+    "title": "Counterexamples",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? 100! has min(v₂, v₅)=24 trailing zeroes.",
+    "coreMeaning": "One counterexample defeats an 'always' claim but cannot prove a positive claim.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "100! has min(v₂, v₅)=24 trailing zeroes.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "One counterexample defeats an 'always' claim but cannot prove a positive claim.",
+    "telugu": "always అనే మాటకు ఒక counterexample చాలు; positive claimకు పూర్తి కారణం కావాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 100! has min(v₂, v₅)=24 trailing zeroes.</p><p><strong>Core meaning:</strong> One counterexample defeats an 'always' claim but cannot prove a positive claim.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 100! has min(v₂, v₅)=24 trailing zeroes.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> One counterexample defeats an 'always' claim but cannot prove a positive claim.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">always అనే మాటకు ఒక counterexample చాలు; positive claimకు పూర్తి కారణం కావాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "always అనే మాటకు ఒక counterexample చాలు; positive claimకు పూర్తి కారణం కావాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "One counterexample defeats an 'always' claim but cannot prove a positive claim.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "100! has min(v₂, v₅)=24 trailing zeroes."
   },
   {
     "id": "advanced-number-system-s13",
-    "title": "Multi-concept mixed problems",
-    "body": "<p>Recognise a chain in which one representation unlocks the next: common offset → divisibility → exponent pattern → minimisation, or CRT → least representative → power cycle.</p><h3>Proof path</h3><ol><li>Prerequisite chain: §2 simultaneous divisibility + §3 compatibility → solution progression; §5 valuation bounds + §7 divisor inversion → complete exponent families; §9 square/cube parity → admissible families; §12 endpoint checks → valid minimum.</li><li>Minimum proof has two parts: a construction satisfying EVERY condition, and a lower-bound or complete-case argument excluding every smaller candidate. A correct candidate alone earns no claim of leastness.</li><li>A residue filter on prime candidates must be checked against excluded primes. For N=c·p², reduce p²≡r modulo q; list all roots and the smallest allowed PRIME in the resulting classes, not the smallest integer.</li></ol><p><strong>Fast valid method:</strong> Draw a dependency arrow before solving: translate → reduce → enumerate → filter → optimise → substitute. Work in the smaller representation as long as possible.</p><p><strong>Common trap:</strong> Do not let a later condition silently change the earlier solution set. In particular, CRT least residue and least solution above a bound are different.</p><p lang=\"te\">ఈ problems లో operations order ముఖ్యం. ముందే పెద్ద calculation చేస్తే hidden condition మిస్ అవుతుంది. Constraints ని translate చేసి, finite patterns చేసి, తర్వాత numerical comparison చేయండి.</p>",
-    "te": "ఈ problems లో operations order ముఖ్యం. ముందే పెద్ద calculation చేస్తే hidden condition మిస్ అవుతుంది. Constraints ని translate చేసి, finite patterns చేసి, తర్వాత numerical comparison చేయండి.",
+    "title": "Transfer practice",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "coreMeaning": "Transfer the method to changed numbers, not the answer pattern.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Transfer the method to changed numbers, not the answer pattern.",
+    "telugu": "కొత్త సంఖ్యలపై అదే methodను మళ్లీ ప్రయోగించాలి; పాత answerను కాపీ చేయకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Core meaning:</strong> Transfer the method to changed numbers, not the answer pattern.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Transfer the method to changed numbers, not the answer pattern.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">కొత్త సంఖ్యలపై అదే methodను మళ్లీ ప్రయోగించాలి; పాత answerను కాపీ చేయకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "కొత్త సంఖ్యలపై అదే methodను మళ్లీ ప్రయోగించాలి; పాత answerను కాపీ చేయకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Transfer the method to changed numbers, not the answer pattern.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "n(n+1) mod 4 gives 0, 2, 2, 0 across residues 0, 1, 2, 3."
   },
   {
     "id": "advanced-number-system-s14",
-    "title": "Extreme simulation and error correction",
-    "body": "<p>Recognise a problem with three or more interacting filters. Decide which cheap necessary condition can eliminate a family before doing any expensive enumeration.</p><h3>Proof path</h3><ol><li>Use an external clock; the local quiz intentionally has no timer, score tracker or persistence. Proposed practice budgets, not exam norms: Level A20 items/40minutes; Level B25/75minutes; Level C15/75minutes. You may split Level B into five sets of5 and Level C into three sets of5 without revealing the remaining answers.</li><li>Before submitting, check: domain and positivity; all original congruences; exact versus at-least valuations; ordered versus unordered; leading zeros/distinctness; true minimum or count completeness. After submitting, compare the general method with the conditional faster method.</li><li>Error categories: MODEL (wrong equation), CONDITION (lost bound/exclusion), PERIOD (wrong modulus/index), COUNT (overlap/order), ARITHMETIC (correct model, bad computation), PROOF (candidate without completeness). Record this on paper and redo the changed-condition prompt without looking at its check first.</li><li>Transfer is tested by changing a bound, base, exponent parity, digit distinctness or count direction. A memorised numeric answer will fail these; identify which step of the proof changes. Difficulty labels are author targets, not student-calibrated or observed official difficulty.</li></ol><p><strong>Fast valid method:</strong> For impossibility, a single necessary contradiction is enough. For existence or uniqueness, all conditions and the complete family must be checked. Use exact integer arithmetic as a second check, never as a substitute for explaining the mathematical structure.</p><p><strong>Common trap:</strong> Do not call an easy calculation Extreme just because the numerals are large. The reserved items require interacting constraints and justification.</p><p lang=\"te\">Simulation లో speed మాత్రమే కాదు, valid proof ముఖ్యం. తప్పు అయితే “calculation mistake” అని ఆపవద్దు: exact condition ఎక్కడ వదిలేశారో గుర్తించి changed-condition question మళ్లీ చేయండి.</p>",
-    "te": "Simulation లో speed మాత్రమే కాదు, valid proof ముఖ్యం. తప్పు అయితే “calculation mistake” అని ఆపవద్దు: exact condition ఎక్కడ వదిలేశారో గుర్తించి changed-condition question మళ్లీ చేయండి.",
+    "title": "Final audit",
+    "hook": "If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "coreMeaning": "Final revision asks what the rule means, why it works and when it fails.",
+    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
+    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
+    "example": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+    "compare": [
+      [
+        "A plausible clue",
+        "A rule verified on every supplied term"
+      ],
+      [
+        "A memorised label",
+        "The mechanism or calculation that justifies it"
+      ]
+    ],
+    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
+    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "inOneLine": "Final revision asks what the rule means, why it works and when it fails.",
+    "telugu": "చివరి పునశ్చరణలో meaning, why, failure condition మూడు ప్రశ్నలు అడగాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
     "sources": [
-      "AUTHOR-PROOF",
-      "ORIGINAL-NS-2026"
-    ]
+      "OWNER-REDO-W01",
+      "COURSE-SOURCE-REGISTER"
+    ],
+    "workedExamples": [
+      {
+        "level": "Foundation",
+        "steps": "Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.",
+        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
+      },
+      {
+        "level": "APPSC",
+        "steps": "Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36.",
+        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
+      },
+      {
+        "level": "Hard",
+        "steps": "Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes.",
+        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
+      }
+    ],
+    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
+    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
+    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Core meaning:</strong> Final revision asks what the rule means, why it works and when it fails.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Final revision asks what the rule means, why it works and when it fails.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Reduce the input to residues; substitute each case; record the result; check the claimed set against gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> Factor or apply the divisor rule; calculate each prime/remainder step; verify the final value using LCM(12, 18)=2²×3²=36. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Use a witness for the boundary; show the arithmetic; reject the larger claim with 100! has min(v₂, v₅)=24 trailing zeroes. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">చివరి పునశ్చరణలో meaning, why, failure condition మూడు ప్రశ్నలు అడగాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
+    "te": "చివరి పునశ్చరణలో meaning, why, failure condition మూడు ప్రశ్నలు అడగాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
+    "revision": "Final revision asks what the rule means, why it works and when it fails.",
+    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
+    "worked": "gcd(252, 105)=gcd(105, 42)=gcd(42, 21)=21."
   }
 ]

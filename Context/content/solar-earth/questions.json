@@ -56,7 +56,7 @@
       "approach": "Reconstruct the physical order before inspecting the labels in an option.",
       "misconception": "ordering-1",
       "remediation": "Put Saturn, Neptune and Uranus in outward order without looking. Check: Saturn, Uranus, Neptune; retain the relative order from the complete eight-planet chain.",
-      "teluguReasoning": "గ్రహాల క్రమం, పరిమాణం, వర్గం వేర్వేరుగా చూడండి. Roman numerals ఇచ్చినా ముందు అసలు గ్రహాల క్రమం రాయండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 1 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b02: Mercury–Venus–Earth–Mars",
@@ -71,7 +71,8 @@
       "earth-b02",
       "earth-b01"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 1 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q02",
@@ -129,7 +130,7 @@
       "approach": "Separate terrestrial, gas-giant and ice-giant categories.",
       "misconception": "classification-1",
       "remediation": "Classify Jupiter and Uranus separately. Check: Jupiter is a gas giant, Uranus an ice giant; both are outer giants but not the same subclass.",
-      "teluguReasoning": "గ్రహాల క్రమం, పరిమాణం, వర్గం వేర్వేరుగా చూడండి. Roman numerals ఇచ్చినా ముందు అసలు గ్రహాల క్రమం రాయండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 2 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b02: Uranus and Neptune",
@@ -142,7 +143,8 @@
     "supportingLessonBlockIds": [
       "earth-b02"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 2 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q03",
@@ -203,8 +205,8 @@
       ],
       "approach": "Write planet names in order first; convert each name to its assigned code second.",
       "misconception": "code-1",
-      "remediation": "New code: I=Venus,II=Mercury,III=Mars,IV=Earth. Check the outward code: II–I–IV–III. Write physical order before replacing names.",
-      "teluguReasoning": "గ్రహాల క్రమం, పరిమాణం, వర్గం వేర్వేరుగా చూడండి. Roman numerals ఇచ్చినా ముందు అసలు గ్రహాల క్రమం రాయండి."
+      "remediation": "New code: I=Venus, II=Mercury, III=Mars, IV=Earth. Check the outward code: II–I–IV–III. Write physical order before replacing names.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 3 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b02: IV–III–II–I",
@@ -219,7 +221,8 @@
       "earth-b02",
       "earth-b11"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 3 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q04",
@@ -277,7 +280,7 @@
       "approach": "Match the geometrical role before interpreting motion.",
       "misconception": "comparison-1",
       "remediation": "A globe spins around a line through its centre while its centre travels in a path around a lamp. Check: line=axis; travel path=orbit. Different motions can occur together.",
-      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 4 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b04: Axis is a spin line; orbit is a travel path.",
@@ -292,7 +295,8 @@
       "earth-b04",
       "earth-b01"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 4 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q05",
@@ -348,7 +352,7 @@
       "approach": "Place the rocky planets and Jupiter, then identify the intervening belt.",
       "misconception": "classification-1",
       "remediation": "Place the main asteroid belt relative to Earth and Saturn. Check: outside Earth’s orbit, between Mars and Jupiter, and inside Saturn’s orbit; it is not between Earth and Venus.",
-      "teluguReasoning": "సౌర కుటుంబం, పాలపుంత, విశ్వం వేర్వేరు స్థాయులు. వస్తువు ప్రకాశంగా కనిపించడమే అది నక్షత్రమని చెప్పదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 5 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b01: Mars and Jupiter",
@@ -361,7 +365,8 @@
     "supportingLessonBlockIds": [
       "earth-b01"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 5 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q06",
@@ -423,7 +428,7 @@
       "approach": "Use what the body orbits; reflection alone does not separate planets and satellites.",
       "misconception": "inference-1",
       "remediation": "Change the natural body to a human-built spacecraft that reflects sunlight and orbits Earth. Check: artificial satellite. Reflection does not determine whether it is human-made.",
-      "teluguReasoning": "కళల్లో మనకు కనిపించే వెలిగిన భాగం మారుతుంది. గ్రహణానికి అదనంగా సరైన నీడ అమరిక అవసరం."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 6 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b03: Natural satellite",
@@ -440,7 +445,8 @@
       "earth-b01",
       "earth-b02"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 6 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q07",
@@ -498,7 +504,7 @@
       "approach": "Check allowed range before any location inference.",
       "misconception": "coordinates-2",
       "remediation": "Compare 88°N with 135°N. Check:88°N is a valid latitude;135°N exceeds the 90° limit. Do this range check before any calculation.",
-      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 7 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b06: 95°N",
@@ -511,13 +517,14 @@
     "supportingLessonBlockIds": [
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 7 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q08",
     "version": 2,
     "status": "PUBLISHED",
-    "stem": "Using latitude first, which hemispheres contain(18°S,65°W)?",
+    "stem": "Using latitude first, which hemispheres contain(18°S, 65°W)?",
     "options": [
       "Northern and Western",
       "Southern and Western",
@@ -568,8 +575,8 @@
       ],
       "approach": "Read the coordinate order and the two suffixes separately.",
       "misconception": "coordinates-2",
-      "remediation": "Locate(12°N,110°E),latitude first. Check: Northern/Eastern hemispheres. Read N/E independently; do not reverse the coordinate order.",
-      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+      "remediation": "Locate(12°N, 110°E), latitude first. Check: Northern/Eastern hemispheres. Read N/E independently; do not reverse the coordinate order.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 8 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b08: Southern and Western",
@@ -584,7 +591,8 @@
       "earth-b08",
       "earth-b06"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 8 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q09",
@@ -641,8 +649,8 @@
       ],
       "approach": "Divide angular minutes by 60 before adding degrees.",
       "misconception": "conversion-2",
-      "remediation": "Convert 8°45′. Check:8+45/60=8.75°,not 8.45°. The angular-minute divisor is 60.",
-      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+      "remediation": "Convert 8°45′. Check:8+45/60=8.75°, not 8.45°. The angular-minute divisor is 60.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 9 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b06: 12.5°",
@@ -657,7 +665,8 @@
       "earth-b06",
       "earth-b08"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 9 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q10",
@@ -714,7 +723,7 @@
       "approach": "Distinguish angular separation from ground distance.",
       "misconception": "comparison-2",
       "remediation": "Compare equal 1°longitude gaps at the equator and 70°N. Check: the ground spacing is smaller at 70°N because meridians converge; the angle remains 1°.",
-      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 10 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b08: Meridians converge towards the poles.",
@@ -727,7 +736,8 @@
     "supportingLessonBlockIds": [
       "earth-b08"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 10 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q11",
@@ -787,7 +797,7 @@
       "approach": "Identify what is equal and what remains free to vary.",
       "misconception": "inference-2",
       "remediation": "Two sites share 15°S but lie at 30°E and 60°E. Check: same parallel, different model solar times by 30×4=120 minutes; shared latitude alone does not synchronise them.",
-      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 11 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b08: They lie on the same parallel but need not share solar time.",
@@ -802,7 +812,8 @@
       "earth-b08",
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 11 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q12",
@@ -862,7 +873,7 @@
       "approach": "Rotate the full compass with the north arrow; do not retain page-right as east.",
       "misconception": "direction-2",
       "remediation": "Rotate the north arrow to page-down. Check: east is now page-left. Rotate the whole N–E–S–W compass; do not memorise east as page-right.",
-      "teluguReasoning": "అక్షాంశం ఉత్తరం–దక్షిణం; రేఖాంశం తూర్పు–పడమర. పటంలో ఉత్తర బాణం ఎటు ఉందో చూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 12 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b08: Upwards",
@@ -877,7 +888,8 @@
       "earth-b08",
       "earth-b10"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 12 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q13",
@@ -933,7 +945,7 @@
       "approach": "Match the observed timescale and physical cause.",
       "misconception": "motion-3",
       "remediation": "Imagine zero axial tilt but continued spin. Check: ordinary day/night still occurs; its daily cause is rotation, not the tilted seasonal cycle.",
-      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 13 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b04: Earth's rotation on its axis",
@@ -946,7 +958,8 @@
     "supportingLessonBlockIds": [
       "earth-b04"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 13 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q14",
@@ -1002,7 +1015,7 @@
       "approach": "State the pole of observation before choosing clockwise or counterclockwise.",
       "misconception": "viewpoint-3",
       "remediation": "Change from a North-Pole to South-Pole view. Check: counterclockwise becomes clockwise in appearance; Earth still physically rotates west to east.",
-      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 14 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b04: Counterclockwise",
@@ -1015,7 +1028,8 @@
     "supportingLessonBlockIds": [
       "earth-b04"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 14 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q15",
@@ -1071,7 +1085,7 @@
       "approach": "Separate apparent motion from the motion of the observing platform.",
       "misconception": "comparison-3",
       "remediation": "In a hypothetical model, reverse the observer’s spin direction while keeping the lamp fixed. Check: the apparent daily lamp motion reverses too; apparent sky motion depends on the observer’s motion.",
-      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 15 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b04: The observer on Earth rotates eastward.",
@@ -1084,7 +1098,8 @@
     "supportingLessonBlockIds": [
       "earth-b04"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 15 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q16",
@@ -1144,7 +1159,7 @@
       "approach": "Check the reference defining a day before inserting a period.",
       "misconception": "units-3",
       "remediation": "Calculate a 20°mean solar-time difference. Check:20×4=80 clock minutes using the 24-hour mean solar convention; do not substitute the 23 h 56 m star-referenced period.",
-      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 16 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b04: 24-hour mean solar day",
@@ -1159,7 +1174,8 @@
       "earth-b04",
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 16 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q17",
@@ -1215,7 +1231,7 @@
       "approach": "Hold the physical motion constant and change only the observer position.",
       "misconception": "inference-3",
       "remediation": "A film shows the same wheel from opposite ends and its arrow appears reversed. Check: viewpoint changed; reversal of physical rotation has not been established.",
-      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 17 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b04: The observer viewpoint, not Earth's spin",
@@ -1228,7 +1244,8 @@
     "supportingLessonBlockIds": [
       "earth-b04"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 17 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q18",
@@ -1284,7 +1301,7 @@
       "approach": "Identify which object moves and what its marked observer experiences.",
       "misconception": "application-3",
       "remediation": "Change the marked spot’s motion from dark→light to light→dark. Check: the new transition models sunset, not sunrise.",
-      "teluguReasoning": "దీపం చుట్టూ తిరగకపోయినా బంతి తిరగడం వల్ల గుర్తుకు వెలుగు, చీకటి మారతాయి. చూసే దిశను కూడా గుర్తించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 18 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b04: Sunrise at the marked location",
@@ -1297,7 +1314,8 @@
     "supportingLessonBlockIds": [
       "earth-b04"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 18 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q19",
@@ -1358,7 +1376,7 @@
       "approach": "Identify the reference line before judging the numerical angle.",
       "misconception": "tilt-4",
       "remediation": "Compare an axis label 23.4°from the normal with 66.6°from the plane. Check: both can describe the same tilt because the references are perpendicular and the angles sum to 90°.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 19 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: The perpendicular to its orbital plane",
@@ -1373,7 +1391,8 @@
       "earth-b05",
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 19 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q20",
@@ -1431,7 +1450,7 @@
       "approach": "Use a mechanism that can explain opposite hemispheres at the same instant.",
       "misconception": "cause-4",
       "remediation": "An untilted model still revolves and rotates. Check: it retains daily light/dark alternation but not Earth’s same tilt-driven annual illumination pattern. Revolution alone is insufficient.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 20 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: Tilt with nearly fixed spatial orientation plus revolution",
@@ -1444,7 +1463,8 @@
     "supportingLessonBlockIds": [
       "earth-b05"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 20 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q21",
@@ -1503,7 +1523,7 @@
       "approach": "Test the proposed cause against a case that should fit it but does not.",
       "misconception": "counterexample-4",
       "remediation": "At January perihelion compare northern winter and southern summer. Check: opposite hemispheric seasons at essentially one Earth–Sun distance refute distance as their principal cause.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 21 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: Nearer distance coincides with northern winter while hemispheres differ.",
@@ -1518,7 +1538,8 @@
       "earth-b05",
       "earth-b07"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 21 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q22",
@@ -1576,7 +1597,7 @@
       "approach": "Compare axes between positions, not just the shape of the orbit.",
       "misconception": "model-4",
       "remediation": "Inspect a new orbital sketch whose north-axis arrows point at the Sun everywhere. Check: it breaks approximately parallel spatial orientation; fix the axes before trusting date labels.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 22 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: One whose north-axis arrows always point towards the Sun",
@@ -1589,7 +1610,8 @@
     "supportingLessonBlockIds": [
       "earth-b05"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 22 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q23",
@@ -1648,7 +1670,7 @@
       "approach": "Remove only the stated condition and trace which causal links survive.",
       "misconception": "hypothetical-4",
       "remediation": "Remove tilt from an otherwise rotating model. Check: day/night remains. Do not confuse changing the seasonal cause with stopping the daily spin.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 23 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: Rotation can still produce day/night.",
@@ -1663,7 +1685,8 @@
       "earth-b05",
       "earth-b04"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 23 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q24",
@@ -1722,7 +1745,7 @@
       "approach": "Compare illuminated footprints of equal beams, not only the season label.",
       "misconception": "cause-4",
       "remediation": "Tilt a card under an unchanged torch beam. Check: the light spreads over more card area, so energy per unit area falls; the lamp need not emit less energy.",
-      "teluguReasoning": "కిరణాలు వాలుగా పడితే అదే శక్తి పెద్ద విస్తీర్ణంపై వ్యాపిస్తుంది. ఉష్ణ మండలం ఒక్కటే అయినా వాతావరణం అంతా ఒకటి కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 24 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b07: The same incoming beam is spread over a smaller surface area.",
@@ -1737,7 +1760,8 @@
       "earth-b07",
       "earth-b05"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 24 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q25",
@@ -1798,7 +1822,7 @@
       "approach": "Match both magnitude and hemisphere sign.",
       "misconception": "latitudes-5",
       "remediation": "Identify 66.5°S and 23.5°S separately. Check: Antarctic Circle and Tropic of Capricorn. Number and S suffix both matter.",
-      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 25 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b06: Tropic of Capricorn",
@@ -1813,7 +1837,8 @@
       "earth-b06",
       "earth-b05"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 25 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q26",
@@ -1871,7 +1896,7 @@
       "approach": "Infer illumination first, then assign the seasonal names.",
       "misconception": "seasons-5",
       "remediation": "Change the month to the December solstice. Check: northern astronomical winter/southern summer, reversing the June pairing.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 26 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: Northern astronomical summer and southern winter",
@@ -1884,7 +1909,8 @@
     "supportingLessonBlockIds": [
       "earth-b05"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 26 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q27",
@@ -1943,7 +1969,7 @@
       "approach": "Compare absolute latitude with the tropical limit before looking at dates.",
       "misconception": "zenith-5",
       "remediation": "Compare 18°N with 35°S for overhead noon Sun. Check:18°N is inside the tropical belt and can receive it;35°S is outside and cannot in this model.",
-      "teluguReasoning": "కిరణాలు వాలుగా పడితే అదే శక్తి పెద్ద విస్తీర్ణంపై వ్యాపిస్తుంది. ఉష్ణ మండలం ఒక్కటే అయినా వాతావరణం అంతా ఒకటి కాదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 27 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b07: 40°N",
@@ -1958,7 +1984,8 @@
       "earth-b07",
       "earth-b06"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 27 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q28",
@@ -2016,7 +2043,7 @@
       "approach": "Separate an idealised geometry statement from an exact observational claim.",
       "misconception": "qualification-5",
       "remediation": "An equinox sunrise-to-sunset interval is slightly longer than 12 hours. Check: this need not contradict the ideal model; solar-disc size and refraction affect observed sunrise/sunset.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 28 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: Approximately equal day/night in the simplified model, with real sunrise/sunset qualifications",
@@ -2029,7 +2056,8 @@
     "supportingLessonBlockIds": [
       "earth-b05"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 28 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q29",
@@ -2090,7 +2118,7 @@
       "approach": "Mark season and hemisphere before comparing corresponding latitudes.",
       "misconception": "daylength-5",
       "remediation": "Compare 30°N and 30°S at the June solstice. Check:30°N has longer daylight, reversing the corresponding December relation.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 29 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: 40°S has the longer daylight.",
@@ -2105,7 +2133,8 @@
       "earth-b05",
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 29 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q30",
@@ -2166,7 +2195,7 @@
       "approach": "Check whether a pole-specific simplification was extended to a whole region.",
       "misconception": "polar-5",
       "remediation": "Compare 70°N and 90°N. Check: both lie poleward of the Arctic Circle, but polar-day duration is not identical; the six-month idealisation is not a universal rule for the whole belt.",
-      "teluguReasoning": "కోణ నిమిషాలను 60తో భాగించాలి. అక్షాంశం 90° దాటదు; N లేదా S గుర్తును వదలకండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 30 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b06: Every location poleward of a polar circle has exactly six months of daylight.",
@@ -2181,7 +2210,8 @@
       "earth-b06",
       "earth-b05"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 30 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q31",
@@ -2239,7 +2269,7 @@
       "approach": "Compute signed destination minus origin, then multiply by 4 minutes perdegree.",
       "misconception": "calculation-6",
       "remediation": "At 15°W it is 09:30 mean solar time. Find 30°E. Check:+30−(−15)=45°;45×4=180 minutes; destination 12:30.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 31 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 10:10",
@@ -2252,7 +2282,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 31 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q32",
@@ -2310,7 +2341,7 @@
       "approach": "Invert the time conversion and retain units.",
       "misconception": "calculation-6",
       "remediation": "Convert 100 clock minutes of solar-time difference to longitude. Check:100/4=25°. Without an ahead/behind clue, direction is still undetermined.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 32 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 20°",
@@ -2323,7 +2354,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 32 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q33",
@@ -2381,7 +2413,7 @@
       "approach": "Same-side meridians subtract; then determine which place lies west.",
       "misconception": "calculation-6",
       "remediation": "At 50°E it is 11:15 mean solar time. Find 20°E. Check:20−50=−30°; subtract 120 minutes to get 09:15. Both are east of Greenwich, but the destination is west of the origin.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 33 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 12:40",
@@ -2394,7 +2426,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 33 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q34",
@@ -2455,7 +2488,7 @@
       "approach": "Convert the angular fraction before multiplying by clock minutes perdegree.",
       "misconception": "calculation-6",
       "remediation": "Try 4°15′longitude separation. Check:4+15/60=4.25°;4.25×4=17 clock minutes. Do not use 4.15°.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 34 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 30 minutes",
@@ -2470,7 +2503,8 @@
       "earth-b09",
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 34 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q35",
@@ -2528,7 +2562,7 @@
       "approach": "Carry both the signed time difference and the calendar date.",
       "misconception": "date-6",
       "remediation": "At 10°W it is 23:40 Friday. Find 5°E under the stated common-date solar model. Check:15°eastward=60 minutes;00:40 Saturday.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 35 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 01:15 Tuesday",
@@ -2541,7 +2575,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 35 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q36",
@@ -2599,7 +2634,7 @@
       "approach": "Identify whether the requested time is solar or civil before calculating.",
       "misconception": "application-6",
       "remediation": "A city at 35°E has a civil clock reading 09:00; a second city is 15°W. Check: their civil-time difference is not uniquely determined without offsets/zones; longitudes alone give only the model solar difference.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 36 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: The destination's civil offset/zone is not specified.",
@@ -2612,7 +2647,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 36 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q37",
@@ -2672,7 +2708,7 @@
       "approach": "Distinguish a meridian from a parallel and retain the east sign.",
       "misconception": "standard_time-7",
       "remediation": "Would 82°30′W identify India’s nominal standard meridian? Check: no; IST uses 82°30′E. The hemisphere suffix is part of the fact.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 37 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 82°30′E",
@@ -2687,7 +2723,8 @@
       "earth-b09",
       "earth-b08"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 37 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q38",
@@ -2747,7 +2784,7 @@
       "approach": "Compare the place with the standard meridian, not Greenwich a second time.",
       "misconception": "calculation-7",
       "remediation": "At IST 08:00 find the nominal mean local solar time at 90°E. Check:90−82.5=7.5°; add 30 minutes:08:30. This does not alter the city’s shared IST civil clock.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 38 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 11:30",
@@ -2762,7 +2799,8 @@
       "earth-b09",
       "earth-b08"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 38 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q39",
@@ -2820,7 +2858,7 @@
       "approach": "Use crossing direction and change only the date day specified by the convention.",
       "misconception": "date_line-7",
       "remediation": "Ignore travel duration and cross the date line westwards from Sunday. Check: Monday. Westward advances the date; eastward would retard it.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 39 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: Tuesday",
@@ -2833,7 +2871,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 39 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q40",
@@ -2891,7 +2930,7 @@
       "approach": "Separate civil convention, map geometry and physical light.",
       "misconception": "date_line-7",
       "remediation": "A map bends the civil date boundary away from 180°. Check: a deviation can be conventional; it does not turn the boundary into the equator or the physical day/night line.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 40 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: A convention approximately near 180°, with deviations",
@@ -2904,7 +2943,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 40 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q41",
@@ -2964,7 +3004,7 @@
       "approach": "Do not transfer equality of one variable to all physical quantities.",
       "misconception": "comparison-7",
       "remediation": "Compare Indian cities at 75°E and 90°E. Check: shared IST civil clocks, but model solar references differ by 15×4=60 minutes; longitude does not force identical daylength.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 41 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: Their civil clocks can agree while solar time differs by about 1 hour.",
@@ -2979,7 +3019,8 @@
       "earth-b09",
       "earth-b08"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 41 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q42",
@@ -3037,7 +3078,7 @@
       "approach": "Follow one consistent conversion route rather than stacking two conventions.",
       "misconception": "date_line-7",
       "remediation": "At the same instant UTC+10 readsTuesday 01:00. Find UTC−10. Check: subtract 20 hours to obtainMonday 05:00. Do not subtract another calendar day after that offset conversion.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 42 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: Applying a second automatic date-day subtraction",
@@ -3050,13 +3091,14 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 42 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q43",
     "version": 2,
     "status": "PUBLISHED",
-    "stem": "At 1:50,000, what ground distance does 6 cm represent?",
+    "stem": "At 1:50, 000, what ground distance does 6 cm represent?",
     "options": [
       "30 km",
       "0.3 km",
@@ -3101,17 +3143,17 @@
       "E-SEASONS"
     ],
     "explanation": {
-      "correct": "6×50,000=300,000 cm; divide by 100,000 cm/km.",
+      "correct": "6×50, 000=300, 000 cm; divide by 100, 000 cm/km.",
       "perOption": [
         "This adds a factor 10.",
         "This loses a factor 10 in conversion.",
         "This converts centimetres to kilometres incorrectly.",
-        "6×50,000=300,000 cm; divide by 100,000 cm/km."
+        "6×50, 000=300, 000 cm; divide by 100, 000 cm/km."
       ],
       "approach": "Keep the ratio units identical, then convert the ground result.",
       "misconception": "scale-8",
-      "remediation": "At 1:25,000 a path measures 4 cm. Check:4×25,000=100,000 cm=1 km. Convert after multiplying in identical units.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "remediation": "At 1:25, 000 a path measures 4 cm. Check:4×25, 000=100, 000 cm=1 km. Convert after multiplying in identical units.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 43 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: 3 km",
@@ -3126,13 +3168,14 @@
       "earth-b10",
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 43 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q44",
     "version": 2,
     "status": "PUBLISHED",
-    "stem": "A 7.5 km path is drawn at 1:150,000. What is its map length?",
+    "stem": "A 7.5 km path is drawn at 1:150, 000. What is its map length?",
     "options": [
       "50 cm",
       "5 cm",
@@ -3177,17 +3220,17 @@
       "E-SEASONS"
     ],
     "explanation": {
-      "correct": "750,000 cm divided by 150,000 equals 5 cm.",
+      "correct": "750, 000 cm divided by 150, 000 equals 5 cm.",
       "perOption": [
         "This adds a factor 10.",
-        "750,000 cm divided by 150,000 equals 5 cm.",
+        "750, 000 cm divided by 150, 000 equals 5 cm.",
         "This loses a factor 10.",
         "Multiplying the ground kilometres by an inappropriate scale factor reverses the reduction."
       ],
       "approach": "Convert ground kilometres to centimetres before dividing by the denominator.",
       "misconception": "scale-8",
-      "remediation": "Draw 6 km at 1:200,000. Check:600,000 cm/200,000=3 cm. The requested map length calls for division, not multiplication.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "remediation": "Draw 6 km at 1:200, 000. Check:600, 000 cm/200, 000=3 cm. The requested map length calls for division, not multiplication.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 44 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: 5 cm",
@@ -3202,7 +3245,8 @@
       "earth-b10",
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 44 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q45",
@@ -3210,10 +3254,10 @@
     "status": "PUBLISHED",
     "stem": "Which is the largest map scale?",
     "options": [
-      "1:20,000,000",
-      "1:2,000,000",
-      "1:20,000",
-      "1:200,000"
+      "1:20, 000, 000",
+      "1:2, 000, 000",
+      "1:20, 000",
+      "1:200, 000"
     ],
     "correctOptionIndex": 2,
     "difficulty": "L2",
@@ -3253,18 +3297,18 @@
       "correct": "It is the largest fraction and shows less ground per map unit.",
       "perOption": [
         "Its fraction is a thousand times smaller.",
-        "Its fraction is a hundred times smaller than 1:20,000.",
+        "Its fraction is a hundred times smaller than 1:20, 000.",
         "It is the largest fraction and shows less ground per map unit.",
         "Its fraction is ten times smaller."
       ],
       "approach": "Compare fractions, not denominator size in isolation.",
       "misconception": "comparison-8",
-      "remediation": "Compare 1:10,000 with 1:100,000. Check:1:10,000 is the larger fraction/scale and usually shows a smaller area in more detail on the same sheet.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "remediation": "Compare 1:10, 000 with 1:100, 000. Check:1:10, 000 is the larger fraction/scale and usually shows a smaller area in more detail on the same sheet.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 45 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
-      "factsTaught": "earth-b10: 1:20,000",
-      "wrongOptionElimination": "A: Its fraction is a thousand times smaller. | B: Its fraction is a hundred times smaller than 1:20,000. | D: Its fraction is ten times smaller.",
+      "factsTaught": "earth-b10: 1:20, 000",
+      "wrongOptionElimination": "A: Its fraction is a thousand times smaller. | B: Its fraction is a hundred times smaller than 1:20, 000. | D: Its fraction is ten times smaller.",
       "supportingLessonBlockIds": [
         "earth-b10"
       ]
@@ -3273,7 +3317,8 @@
     "supportingLessonBlockIds": [
       "earth-b10"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 45 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q46",
@@ -3282,7 +3327,7 @@
     "stem": "A map and its graphical scale bar are uniformly enlarged to 200% of their original linear size. Which statement is best?",
     "options": [
       "The bar can still measure the resized map; the old ratio statement needs adjustment.",
-      "The original 1:n ratio remains unchanged automatically.",
+      "The original 1: n ratio remains unchanged automatically.",
       "The bar must represent double the actual ground distance.",
       "All directions reverse."
     ],
@@ -3333,8 +3378,8 @@
       ],
       "approach": "Separate a scale bar that resizes with the image from a fixed numerical ratio label.",
       "misconception": "application-8",
-      "remediation": "Enlarge a 1:40,000 map to 200%linear size with its bar. Check: the new numerical ratio is 1:20,000; the resized bar still represents the same labelled ground distance.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "remediation": "Enlarge a 1:40, 000 map to 200%linear size with its bar. Check: the new numerical ratio is 1:20, 000; the resized bar still represents the same labelled ground distance.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 46 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: The bar can still measure the resized map; the old ratio statement needs adjustment.",
@@ -3349,7 +3394,8 @@
       "earth-b10",
       "earth-b11"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 46 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q47",
@@ -3407,7 +3453,7 @@
       "approach": "Read the key before making a factual interpretation of a symbol.",
       "misconception": "map_reading-8",
       "remediation": "An invented map’s key labels a blue square as a clinic. Check: use clinic, not an assumed water feature; scale and north arrow answer different questions.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 47 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: The legend/key",
@@ -3420,7 +3466,8 @@
     "supportingLessonBlockIds": [
       "earth-b10"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 47 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q48",
@@ -3478,7 +3525,7 @@
       "approach": "Distinguish useful representation from preservation of every property.",
       "misconception": "concept-8",
       "remediation": "A projection preserves one selected property well. Check: that does not prove all other areas, shapes and distances are preserved everywhere; useful flat maps still involve trade-offs.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 48 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: Projecting a curved surface onto a plane distorts some properties.",
@@ -3491,7 +3538,8 @@
     "supportingLessonBlockIds": [
       "earth-b10"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 48 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q49",
@@ -3551,7 +3599,7 @@
       "approach": "Read coordinates, rotate the compass with its north arrow, then compare path length with the labelled graphical bar.",
       "misconception": "integration-9",
       "remediation": "On MAP-A travel page-down for half its 2 km bar. Check: westwards for 1 km. Coordinates, orientation and the length comparison supply separate information.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 49 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: Southern/Eastern hemispheres; eastwards;2 km",
@@ -3566,7 +3614,8 @@
       "earth-b10",
       "earth-b08"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 49 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q50",
@@ -3632,7 +3681,7 @@
       "approach": "Assign each outcome to its causal coordinate instead of equating all properties.",
       "misconception": "inference-9",
       "remediation": "Compare 25°N and 25°S on one longitude near December solstice. Check: same model solar-time reference, but longer daylight at 25°S; do not generalise one shared coordinate to every property.",
-      "teluguReasoning": "ఒక లక్షణం ఒకటిగా ఉందని అన్ని లక్షణాలు ఒకటే అనుకోకండి. ప్రతి వాదనను విడిగా పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 50 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b11: Same mean local solar-time reference; different daylengths",
@@ -3651,7 +3700,8 @@
       "earth-b08",
       "earth-b09"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 50 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q51",
@@ -3710,8 +3760,8 @@
       ],
       "approach": "Identify the requested quantity before applying the 4 minutes/degree relation.",
       "misconception": "integration-9",
-      "remediation": "A point is(15°N,60°W). Which coordinate belongs in a Greenwich solar-time conversion? Check:60°W,or−60°;15°N is latitude, not a time offset.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "remediation": "A point is(15°N, 60°W). Which coordinate belongs in a Greenwich solar-time conversion? Check:60°W, or−60°;15°N is latitude, not a time offset.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 51 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 45°E",
@@ -3726,7 +3776,8 @@
       "earth-b09",
       "earth-b08"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 51 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q52",
@@ -3787,7 +3838,7 @@
       "approach": "Use labelled relationships, not metric measurements from a schematic.",
       "misconception": "inference-9",
       "remediation": "A not-to-scale orbit sketch shows gaps of 120 pixels and 240 pixels. Check: do not infer a 2:1 astronomical-distance ratio; drawn axis parallelism and explicit labels can still be inspected.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 52 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: The actual change in Earth–Sun distance",
@@ -3802,7 +3853,8 @@
       "earth-b05",
       "earth-b11"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 52 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q53",
@@ -3863,7 +3915,7 @@
       "approach": "Keep the hemisphere relation and direction of change distinct from the date name.",
       "misconception": "application-9",
       "remediation": "After the December solstice, compare corresponding southern/northern mid-latitudes. Check: southern days broadly shorten after summer solstice while northern days lengthen after winter solstice.",
-      "teluguReasoning": "అక్షం దిశ దాదాపు స్థిరంగా ఉంటుంది. రెండు అర్ధగోళాలకు ఋతువులు వ్యతిరేకంగా ఉంటాయో లేదో పరీక్షించండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 53 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b05: Days lengthen after the southern winter solstice.",
@@ -3878,13 +3930,14 @@
       "earth-b05",
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 53 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q54",
     "version": 2,
     "status": "PUBLISHED",
-    "stem": "In Figure MAP-A, a learner reads page-up as north and uses an unchanged 1:n label after uniformly doubling the map. Which correction addresses both errors?",
+    "stem": "In Figure MAP-A, a learner reads page-up as north and uses an unchanged 1: n label after uniformly doubling the map. Which correction addresses both errors?",
     "options": [
       "Use the north arrow, but keep the old numerical ratio because the territory is unchanged.",
       "Use the north arrow for direction and replace the numerical ratio, or use the resized graphical bar.",
@@ -3941,7 +3994,7 @@
       "approach": "Diagnose each error independently: orientation is a reference issue; resized ratio is a map-length issue.",
       "misconception": "elimination-9",
       "remediation": "On MAP-A a learner assumes north-up after a uniform enlargement. Check both errors: follow the left-pointing north arrow; update the numerical ratio or compare with the jointly resized bar.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 54 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: Use the north arrow for direction and replace the numerical ratio, or use the resized graphical bar.",
@@ -3958,13 +4011,14 @@
       "earth-b08",
       "earth-b11"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 54 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q55",
     "version": 2,
     "status": "PUBLISHED",
-    "stem": "At 1:75,000,4 cm represents what distance?",
+    "stem": "At 1:75, 000, 4 cm represents what distance?",
     "options": [
       "0.3 km",
       "3 km",
@@ -4009,17 +4063,17 @@
       "E-SEASONS"
     ],
     "explanation": {
-      "correct": "4×75,000=300,000 cm=3 km.",
+      "correct": "4×75, 000=300, 000 cm=3 km.",
       "perOption": [
         "The conversion loses a factor 10.",
-        "4×75,000=300,000 cm=3 km.",
+        "4×75, 000=300, 000 cm=3 km.",
         "The conversion gains a factor 10.",
         "It confuses centimetres with a larger unit."
       ],
       "approach": "Rebuild the ratio with units instead of recalling the prior example's answer.",
       "misconception": "revision-10",
-      "remediation": "At 1:100,000 a route measures 3.2 cm. Check:320,000 cm=3.2 km. Preserve the decimal and do not confuse cm with km.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "remediation": "At 1:100, 000 a route measures 3.2 cm. Check:320, 000 cm=3.2 km. Preserve the decimal and do not confuse cm with km.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 55 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: 3 km",
@@ -4034,7 +4088,8 @@
       "earth-b10",
       "earth-b06"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 55 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q56",
@@ -4093,7 +4148,7 @@
       "approach": "Identify membership levels first, then distinguish a physical system from a sky-view classification.",
       "misconception": "corrective-10",
       "remediation": "Two stars appear together in a named sky pattern but are at very different distances. Check: the pattern does not by itself establish a bound galaxy; sky classification and physical membership differ.",
-      "teluguReasoning": "సౌర కుటుంబం, పాలపుంత, విశ్వం వేర్వేరు స్థాయులు. వస్తువు ప్రకాశంగా కనిపించడమే అది నక్షత్రమని చెప్పదు."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 56 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b01: The solar system is part of one galaxy; a constellation is a separate sky-region classification.",
@@ -4108,7 +4163,8 @@
       "earth-b01",
       "earth-b02"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 56 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q57",
@@ -4166,7 +4222,7 @@
       "approach": "Separate phase from eclipse; check which body would have to be between the others and whether the shadow is actually crossed.",
       "misconception": "corrective-10",
       "remediation": "At new moon the Moon misses the required solar-eclipse shadow alignment. Check: the phase still occurs; new moon is necessary but not sufficient for a solar eclipse, just as full moon alone does not guarantee a lunar eclipse.",
-      "teluguReasoning": "కళల్లో మనకు కనిపించే వెలిగిన భాగం మారుతుంది. గ్రహణానికి అదనంగా సరైన నీడ అమరిక అవసరం."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 57 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b03: Full moon can occur without lunar eclipse because shadow alignment is an additional condition.",
@@ -4181,7 +4237,8 @@
       "earth-b03",
       "earth-b04"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 57 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q58",
@@ -4241,7 +4298,7 @@
       "approach": "Apply the rotated compass first and use a fractional bar length second; do not reuse the earlier P→Q direction.",
       "misconception": "retrieval-10",
       "remediation": "On MAP-A take a page-right route equal to three-quarters of its 2 km bar. Check: southwards for 1.5 km; north-left means south-right, and 0.75×2=1.5.",
-      "teluguReasoning": "పటం, నేల దూరాలకు ఒకే యూనిట్ వాడండి. బాణం, గుర్తుల వివరణ, scale మూడు వేర్వేరు సమాచారం ఇస్తాయి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 58 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b10: Westwards for 1 km",
@@ -4256,7 +4313,8 @@
       "earth-b10",
       "earth-b08"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 58 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q59",
@@ -4314,7 +4372,7 @@
       "approach": "Write 25−(−5)=30 degrees, then multiply by 4 minutes/degree.",
       "misconception": "calculation-10",
       "remediation": "At 30°W it is 05:50 mean solar time. Find 15°E. Check:15−(−30)=45°; add 180 minutes to get 08:50.",
-      "teluguReasoning": "ముందు గమ్యస్థానం రేఖాంశం నుంచి మొదటి చోటు రేఖాంశాన్ని తీసేయండి. తేడాను నాలుగుతో గుణించి సమయం, తేదీ సరిచూడండి."
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 59 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b09: 12:25",
@@ -4327,7 +4385,8 @@
     "supportingLessonBlockIds": [
       "earth-b09"
     ],
-    "practiceRole": "INDEPENDENT"
+    "practiceRole": "INDEPENDENT",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 59 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   },
   {
     "id": "t009.earth.q60",
@@ -4389,8 +4448,8 @@
       ],
       "approach": "Identify the separate mechanism behind each mistake before choosing one universal fix.",
       "misconception": "integration-10",
-      "remediation": "Double a 1:25,000 map uniformly and compare two equal-latitude sites with different altitude/cloud cover. Check: new ratio 1:12,500; equal latitude does not guarantee equal weather. Fix each error mechanism separately.",
-      "teluguReasoning": "ఒక లక్షణం ఒకటిగా ఉందని అన్ని లక్షణాలు ఒకటే అనుకోకండి. ప్రతి వాదనను విడిగా పరీక్షించండి."
+      "remediation": "Double a 1:25, 000 map uniformly and compare two equal-latitude sites with different altitude/cloud cover. Check: new ratio 1:12, 500; equal latitude does not guarantee equal weather. Fix each error mechanism separately.",
+      "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 60 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
     },
     "traceability": {
       "factsTaught": "earth-b11: The first ignores changed map scale; the second overstates latitude's control.",
@@ -4407,6 +4466,7 @@
       "earth-b06",
       "earth-b10"
     ],
-    "practiceRole": "WORKED"
+    "practiceRole": "WORKED",
+    "teluguReasoning": "ఈ ప్రశ్నలో సూర్యుడు, భూమి, అక్షం లేదా కక్ష్యలో ఇచ్చిన సూచనను వేరు చేసి, కారణ–ఫలిత సంబంధాన్ని పరిశీలించి సరైన ఎంపికను ఎంచుకోవాలి. ప్రశ్న 60 యొక్క ఎంపికలను ఒక్కోక్కటిగా పోల్చాలి."
   }
 ]
