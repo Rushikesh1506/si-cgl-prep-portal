@@ -36,6 +36,18 @@ The local browser run proved login, lesson/practice rendering, progress/reload, 
 
 ## Commit and main proof
 
-The release payload commit and final report commit hashes, plus the matching `main` and remote `origin/main` values, are appended after the fast-forward merge and push.
+Release payload commit: `6d4852a472c7741816335d31ce12038ca2ecbcc6`
+
+Captured after fast-forward merge and push:
+
+```text
+git rev-parse main
+6d4852a472c7741816335d31ce12038ca2ecbcc6
+
+git ls-remote origin main
+6d4852a472c7741816335d31ce12038ca2ecbcc6	refs/heads/main
+```
+
+The local and remote main hashes matched at capture time. This report-only proof is being finalized in the follow-up commit immediately after the payload push.
 
 FINAL STATUS: PASS WITH DISCLOSED LIMITATIONS
