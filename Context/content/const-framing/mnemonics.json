@@ -1,0 +1,58 @@
+[
+  {
+    "id":"M01","unitId":"u02-objectives-resolution","title":"Move, adopt, guide","hook":"Move–Adopt–Guide",
+    "parts":["Move → Nehru introduced the Objectives Resolution on 13 December 1946.","Adopt → The Assembly unanimously accepted it on 22 January 1947.","Guide → Its modified form supplied the basis of the Preamble."],
+    "use":"Attach the event verb to its date; reject an option placing adoption on the introduction date.",
+    "limit":"This sequence omits the Assembly's changing powers and does not imply identical final institutional wording.",
+    "te":"ప్రతిపాదన పెట్టారు → అందరూ ఒప్పుకున్నారు → తరువాతి పత్రానికి దిశ ఇచ్చింది. మొదటి పనినీ రెండో పనినీ కలపకు.",
+    "sources":["F12","F13"]
+  },
+  {
+    "id":"M02","unitId":"u03-assembly-committees","title":"Chairpersons through their work","hook":"Nehru–Union, Patel–Protection, Ambedkar–Draft, Prasad–Procedure",
+    "parts":["Nehru–Union → Union Powers, Union Constitution and States Committees.","Patel–Protection → Advisory Committee, together with Provincial Constitution.","Ambedkar–Draft → Drafting Committee.","Prasad–Procedure → Rules of Procedure and Steering Committees."],
+    "use":"Recall the work family, then expand the full committee name before matching its chairperson.",
+    "limit":"Protection is a memory cue, not an official committee name; subcommittees and minor committees need separate matches.",
+    "te":"పేరు ఒక్కటే గుర్తుపెట్టుకోకుండా ఆ వ్యక్తి చూసిన పనిని జతచేయి. చిన్న బృందాల నాయకులను దీనితో కలపకు.",
+    "sources":["F18"]
+  },
+  {
+    "id":"M03","unitId":"u04-adoption-commencement","title":"Accept the text, sign it, begin","hook":"Adopt–Sign–Start: November 26, January 24, January 26",
+    "parts":["Adopt → 26 November 1949: the Constitution was adopted.","Sign → 24 January 1950: 284 members signed the final text.","Start → 26 January 1950: the major part commenced."],
+    "use":"Underline adoption, signing or commencement in the question, then select the date associated with that action.",
+    "limit":"Start means general commencement here; selected provisions already operated from 26 November 1949.",
+    "te":"ఒప్పుకోవడం → సంతకం → ప్రధాన భాగం అమలు. కొన్ని అంశాలు ముందే అమలయ్యాయనే మినహాయింపు మర్చిపోకు.",
+    "sources":["F26","F28"]
+  },
+  {
+    "id":"M04","unitId":"u05-borrowing-amendment","title":"Borrowing pairs with a purpose","hook":"America–Rights, Ireland–Directions, Britain–Cabinet",
+    "parts":["America–Rights → Fundamental Rights drew inspiration from the American Constitution.","Ireland–Directions → Directive Principles drew inspiration from the Irish Constitution.","Britain–Cabinet → Cabinet government and executive–legislature relations drew largely from Britain."],
+    "use":"Read the institutional feature first, then use its paired country to eliminate reversed source matches.",
+    "limit":"The hook omits the American Preamble precedent and the Government of India Act, 1935; borrowing does not mean wholesale copying.",
+    "te":"దేశం పేరుతో పాటు తీసుకున్న అంశం చెప్పుకో. ఒక పద్ధతి తీసుకున్నారని ఆ దేశపు విధానమంతా తీసుకున్నట్టు కాదు.",
+    "sources":["F36","F37","F38","F39"]
+  },
+  {
+    "id":"M05","unitId":"u08-preamble-promises","title":"Fraternity holds person and nation","hook":"Fraternity → Person + Nation",
+    "parts":["Person → Dignity of the individual.","Nation → Unity and integrity of the nation.","Fraternity → Common belonging connects personal respect with national togetherness."],
+    "use":"When asked what fraternity assures, recall both the personal and national results before choosing an option.",
+    "limit":"This cue does not list the distinct promises of justice, liberty or equality, and fraternity does not require cultural uniformity.",
+    "te":"మనిషి విలువ + దేశం కలిసి ఉండటం. దేశం పేరు చెప్పి మనిషి విలువను తీసేయడం ఈ భావానికి సరిపోదు.",
+    "sources":["F53","F54","F55"]
+  },
+  {
+    "id":"M06","unitId":"u09-preamble-cases","title":"The exact added words","hook":"SSI: Socialist, Secular, Integrity",
+    "parts":["First S → Socialist, added to the State's description.","Second S → Secular, also added to the State's description.","I → Integrity, added alongside unity in the fraternity clause.","42nd Amendment, 1976 → The amendment associated with these additions."],
+    "use":"Expand all letters and reject options replacing Integrity with independence or treating Unity as newly added.",
+    "limit":"SSI identifies textual additions; it does not explain the Preamble's legal status or the basic-structure restriction on amendment.",
+    "te":"మొదటి రెండు పదాలు దేశం స్వభావాన్ని చెప్పే భాగంలో చేరాయి. చివరి పదం దేశం కలిసి ఉండాలనే భాగంలో చేరింది.",
+    "sources":["F56","F59"]
+  },
+  {
+    "id":"M07","unitId":"u12-rights-directives-duties","title":"Three constitutional jobs","hook":"Rights protect, Principles direct, Duties ask responsibility",
+    "parts":["Protect → Part III Fundamental Rights provide enforceable safeguards.","Direct → Part IV Directive Principles guide State policy and governance.","Responsibility → Part IV-A Fundamental Duties concern citizens and are non-justiciable in themselves."],
+    "use":"Identify protection, State direction or citizen responsibility, then check the Part and enforceability in the offered match.",
+    "limit":"The verbs do not cover individual rights, their limitations, particular policy directions or the content of each duty.",
+    "te":"మనకు రక్షణ → ప్రభుత్వానికి దిశ → ప్రజలకు బాధ్యత. మూడు పనులు వేరు కాబట్టి కోర్టులో అమలు గురించి కూడా విడిగా చూడాలి.",
+    "sources":["F71","F72","F73"]
+  }
+]

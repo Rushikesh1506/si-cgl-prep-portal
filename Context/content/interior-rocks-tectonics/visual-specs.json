@@ -1,0 +1,345 @@
+[
+  {
+    "id": "V01",
+    "type": "compare",
+    "sectionIndex": 0,
+    "title": "Sample or inferred signal?",
+    "desc": "Mine rocks and volcanic material are sampled directly; gravity, magnetism and waves support inference.",
+    "caption": "An actual sample still has limits of depth and origin.",
+    "columns": [
+      "Evidence",
+      "What it supplies"
+    ],
+    "rows": [
+      [
+        "Mine and borehole rocks",
+        "Actual material from sampled depths"
+      ],
+      [
+        "Volcanic material",
+        "Actual erupted material; source depth can be uncertain"
+      ],
+      [
+        "Gravity and magnetism",
+        "Signals about material distribution"
+      ],
+      [
+        "Seismic waves",
+        "Transmission through hidden internal regions"
+      ]
+    ]
+  },
+  {
+    "id": "V02",
+    "type": "flow",
+    "sectionIndex": 1,
+    "title": "From locked fault to shaking",
+    "desc": "Friction holds blocks, strain accumulates, sudden slip releases energy and waves spread.",
+    "caption": "Focus is the underground source; epicentre is its surface projection.",
+    "items": [
+      {
+        "label": "Fault locked by friction",
+        "te": "రాపిడితో ఆగిన కదలిక"
+      },
+      {
+        "label": "Strain builds",
+        "te": "రాళ్లలో మార్పు పెరుగుతుంది"
+      },
+      {
+        "label": "Sudden slip at focus",
+        "te": "లోపల ఒక్కసారిగా జారడం"
+      },
+      {
+        "label": "Waves and shaking",
+        "te": "తరంగాలు, కంపనం"
+      }
+    ]
+  },
+  {
+    "id": "V03",
+    "type": "compare",
+    "sectionIndex": 2,
+    "title": "Two waves, different core evidence",
+    "desc": "P waves cross liquids but refract; direct S waves cannot cross liquid outer core.",
+    "caption": "A shadow needs a physical explanation, not just an absent arrival.",
+    "columns": [
+      "Wave",
+      "Material behaviour",
+      "Textbook shadow"
+    ],
+    "rows": [
+      [
+        "P",
+        "Compression crosses liquid",
+        "105–145 degrees"
+      ],
+      [
+        "S",
+        "Liquid blocks direct shear",
+        "Beyond 105 degrees"
+      ],
+      [
+        "Beyond 145 degrees",
+        "P returns",
+        "Direct S remains absent"
+      ]
+    ]
+  },
+  {
+    "id": "V04",
+    "type": "flow",
+    "sectionIndex": 3,
+    "title": "From surface towards the core",
+    "desc": "Crust overlies mantle; the outer core is liquid and inner core solid.",
+    "caption": "Lithosphere combines crust and uppermost mantle; it is not crust alone.",
+    "items": [
+      {
+        "label": "Crust",
+        "te": "బయటి సన్నని పొర"
+      },
+      {
+        "label": "Mantle below Moho",
+        "te": "మోహో కింద మాంటిల్"
+      },
+      {
+        "label": "Liquid outer core",
+        "te": "ద్రవ బయటి కేంద్రం"
+      },
+      {
+        "label": "Solid inner core",
+        "te": "ఘన లోపలి కేంద్రం"
+      }
+    ]
+  },
+  {
+    "id": "V05",
+    "type": "compare",
+    "sectionIndex": 4,
+    "title": "Process produces volcanic form",
+    "desc": "Flow, layering and collapse distinguish major volcanic forms.",
+    "caption": "A volcano need not be a steep cone.",
+    "columns": [
+      "Process",
+      "Form"
+    ],
+    "rows": [
+      [
+        "Mobile basalt builds gently",
+        "Shield"
+      ],
+      [
+        "Lava and fragments accumulate",
+        "Composite"
+      ],
+      [
+        "Major collapse",
+        "Caldera"
+      ],
+      [
+        "Regional fluid outpourings",
+        "Flood basalt"
+      ],
+      [
+        "Submarine spreading volcanism",
+        "Mid-ocean ridge"
+      ]
+    ]
+  },
+  {
+    "id": "V06",
+    "type": "compare",
+    "sectionIndex": 5,
+    "title": "Name the shape and host relationship",
+    "desc": "Intrusions differ by geometry: mass, dome, saucer, fold position, layer-following sheet or cross-cutting wall.",
+    "caption": "Present exposure does not prove surface cooling.",
+    "columns": [
+      "Form",
+      "Diagnostic clue"
+    ],
+    "rows": [
+      [
+        "Batholith",
+        "Large deep granitic mass"
+      ],
+      [
+        "Laccolith",
+        "Dome with relatively level base"
+      ],
+      [
+        "Lopolith",
+        "Upward-facing saucer"
+      ],
+      [
+        "Phacolith",
+        "Fold crest or trough"
+      ],
+      [
+        "Sill",
+        "Follows host layers"
+      ],
+      [
+        "Dyke",
+        "Cuts across host layers"
+      ]
+    ]
+  },
+  {
+    "id": "V07",
+    "type": "flow",
+    "sectionIndex": 6,
+    "title": "Evidence and mechanism are separate questions",
+    "desc": "Continental fit, related rocks and fossils support former connection; proposed forces require separate testing.",
+    "caption": "A weak mechanism does not erase observed geological matches.",
+    "items": [
+      {
+        "label": "Matching margins",
+        "te": "సరిపోయే అంచులు"
+      },
+      {
+        "label": "Rocks, tillite and fossils",
+        "te": "రాళ్లు, మంచు ఆధారాలు, శిలాజాలు"
+      },
+      {
+        "label": "Former connection",
+        "te": "ఒకప్పటి కలయిక"
+      },
+      {
+        "label": "Test proposed forces separately",
+        "te": "బలాన్ని వేరుగా పరీక్షించాలి"
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "type": "flow",
+    "sectionIndex": 7,
+    "title": "Create, move, recycle",
+    "desc": "New crust forms at the ridge, moves away and ages, and older material can descend at a trench.",
+    "caption": "Age and magnetic patterns test the movement history.",
+    "items": [
+      {
+        "label": "New ridge crust",
+        "te": "మధ్యలో కొత్త రాయి"
+      },
+      {
+        "label": "Outward movement",
+        "te": "పక్కలకు కదలిక"
+      },
+      {
+        "label": "Older flanks",
+        "te": "దూరంగా పాత రాయి"
+      },
+      {
+        "label": "Subduction at trenches",
+        "te": "కందకాల వద్ద లోపలికి"
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "type": "compare",
+    "sectionIndex": 8,
+    "title": "Read the relative movement",
+    "desc": "Divergence opens space, convergence closes it, and transform motion slides laterally.",
+    "caption": "Boundary type follows motion rather than the outline of a continent.",
+    "columns": [
+      "Boundary",
+      "Movement",
+      "Crust consequence"
+    ],
+    "rows": [
+      [
+        "Divergent",
+        "Apart",
+        "New crust"
+      ],
+      [
+        "Convergent",
+        "Towards one another",
+        "Subduction or thickening"
+      ],
+      [
+        "Transform",
+        "Past one another",
+        "No systematic creation or consumption"
+      ]
+    ]
+  },
+  {
+    "id": "V10",
+    "type": "timeline",
+    "sectionIndex": 9,
+    "title": "India's journey in NCERT's rounded chronology",
+    "desc": "India's southern position precedes equatorial Deccan outpourings and later collision with Asia.",
+    "caption": "These are textbook approximations, not exact event dates.",
+    "items": [
+      {
+        "when": "140 million years ago",
+        "label": "Near 50 degrees south",
+        "te": "దక్షిణ స్థానం"
+      },
+      {
+        "when": "60 million years ago",
+        "label": "Deccan outpourings near equator",
+        "te": "భూమధ్యరేఖ దగ్గర లావా"
+      },
+      {
+        "when": "40–50 million years ago",
+        "label": "Collision with Asia",
+        "te": "ఆసియాతో ఢీ"
+      },
+      {
+        "when": "Continuing",
+        "label": "Himalayan uplift",
+        "te": "కొనసాగుతున్న నిర్మాణం"
+      }
+    ]
+  },
+  {
+    "id": "V11",
+    "type": "compare",
+    "sectionIndex": 10,
+    "title": "Cooling setting leaves a texture",
+    "desc": "Slower underground cooling commonly allows larger crystals; faster surface cooling commonly gives finer grains.",
+    "caption": "Granite and basalt share igneous origin but differ in cooling setting.",
+    "columns": [
+      "Setting",
+      "Cooling",
+      "Example"
+    ],
+    "rows": [
+      [
+        "Underground",
+        "Slower; larger crystals",
+        "Granite"
+      ],
+      [
+        "Surface",
+        "Faster; finer grains",
+        "Basalt"
+      ]
+    ]
+  },
+  {
+    "id": "V12",
+    "type": "flow",
+    "sectionIndex": 11,
+    "title": "Three routes to three rock families",
+    "desc": "Melt cools to igneous rock, deposits lithify to sedimentary rock, and existing solid rock transforms to metamorphic rock.",
+    "caption": "These are alternative pathways, not a compulsory sequence.",
+    "items": [
+      {
+        "label": "Melt → cooling → igneous",
+        "te": "కరిగినది చల్లబడటం"
+      },
+      {
+        "label": "Sediment → lithification → sedimentary",
+        "te": "కణాలు గట్టి రాయిగా"
+      },
+      {
+        "label": "Solid rock → heat and pressure → metamorphic",
+        "te": "ఘన రాయి రూపాంతరం"
+      }
+    ]
+  }
+]

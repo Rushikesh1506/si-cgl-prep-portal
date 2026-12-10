@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "Classify by the definition",
+    "desc": "Move from counting numbers to whole numbers, integers and rational numbers; irrational numbers join rationals to make real numbers.",
+    "caption": "A number can belong to several nested sets.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "Which digits should you inspect?",
+    "desc": "Divisibility tests grouped by the part of the number needed.",
+    "caption": "For composite divisors combine co-prime tests.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "Count factors without listing them",
+    "desc": "For 72 choose exponents of two and three independently.",
+    "caption": "Each exponent choice produces one distinct positive factor.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "Euclid: keep the remainder",
+    "desc": "Successive division of 391 and 299 ends at the last nonzero remainder 23.",
+    "caption": "Stop when the remainder becomes zero.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "Pieces or repeated events?",
+    "desc": "Distinguish greatest common measures from least common event times.",
+    "caption": "The wording decides whether you need HCF or LCM.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "Turn a negative representative into a remainder",
+    "desc": "Negative seventeen divided by five has quotient negative four and remainder three.",
+    "caption": "The ordinary remainder must be at least zero and below the divisor.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "Powers of three, remainders by seven",
+    "desc": "Positive powers cycle through 3,2,6,4,5,1 modulo seven.",
+    "caption": "Exponent 47 selects position five because 47 = 6 × 7 + 5.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "Final digits of powers of seven",
+    "desc": "The four last digits repeat as seven, nine, three, one.",
+    "caption": "Exponent remainder zero selects the fourth entry.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "Zeros of 125 factorial",
+    "desc": "Count one layer for each power of five within 125.",
+    "caption": "The extra layers count extra fives inside repeated multiples.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "Will the decimal stop?",
+    "desc": "Cancel common factors before examining the denominator.",
+    "caption": "Only two and five may remain for a terminating decimal.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "Complete groups of prime factors",
+    "desc": "Squares require even exponents; cubes require exponents divisible by three.",
+    "caption": "A permitted last digit alone cannot prove a perfect power.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "Choose before calculating",
+    "desc": "Identify the requested quantity, select its rule, enforce conditions and check the result.",
+    "caption": "A fast calculation is useful only after selecting the correct target.",
+    "generatedFrom": "visual-specs.json"
+  }
+]

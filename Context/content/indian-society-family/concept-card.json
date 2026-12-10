@@ -1,0 +1,940 @@
+{
+  "chapterId": "indian-society-family",
+  "subject": "society",
+  "review": {
+    "factCheck": "PASS",
+    "checkedBy": "codex-factcheck-2026-12-08",
+    "factsChecked": 60,
+    "authorSourceRead": "2026-12-08",
+    "corrections": [
+      {
+        "id": "F04",
+        "was": "Joint family is not a native category in the sense that the expression is translated from English usage.",
+        "now": "I. P. Desai observed that expressions for joint family in most Indian languages translate the English term. His point concerns the label used for these households.",
+        "source": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      {
+        "id": "F06",
+        "was": "Matrilineal descent passes property through the mother line, while patrilineal descent passes it through the father line in the textbook distinction.",
+        "now": "Matrilineal descent traces ancestry through women and patrilineal descent through men. NCERT illustrates inheritance with property passing from mother to daughter or from father to son respectively. Descent identifies ancestry. Inheritance concerns what passes to an heir.",
+        "source": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      {
+        "id": "F07",
+        "was": "Patriarchy describes male authority and dominance; matriarchy is a theoretical rather than an empirically established social type.",
+        "now": "Patriarchy places authority in men's hands. In NCERT's comparison, matriarchy would mean comparable dominance by women. The book treats that model as theoretical.",
+        "source": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      {
+        "id": "F11",
+        "was": "Kinship is the network of socially recognised relationships based on descent, marriage and socially accepted ties.",
+        "now": "Kinship includes socially recognised relationships formed through descent, marriage or adoption.",
+        "source": "https://cdn.nios.ac.in/cms/documents/2020/Jul/01/l-14_kinship.pdf"
+      },
+      {
+        "id": "F13",
+        "was": "Direct parent-child, sibling and spousal ties are primary. A primary relative of a primary relative can be secondary. A primary relative of a secondary relative can be tertiary. Use the shortest applicable path from the specified person.",
+        "now": "A person's parents, children, siblings and spouse are primary kin. A relative reached through a primary kin, such as a parent's parent, can be secondary. A father's brother's wife is tertiary in the usual family diagram. Count from the person named and check whether a closer direct link already applies.",
+        "source": "https://cdn.nios.ac.in/cms/documents/2020/Jul/01/l-14_kinship.pdf"
+      },
+      {
+        "id": "F49",
+        "was": "The historical Nayar taravad in Kerala included relatives connected through women. The karanavan, its senior male, managed its economic affairs. A man belonged to his mother's group, while his children belonged to theirs.",
+        "now": "In the historical Nayar example from central Kerala, members of a taravad were connected through women. Its oldest male member, the karanavan, managed its economic affairs. A man belonged to his mother's descent group, and his children belonged to their own mother's group.",
+        "source": "https://egyankosh.ac.in/bitstream/123456789/60589/1/Unit10.pdf"
+      },
+      {
+        "id": "F54",
+        "was": "Sapinda ascent includes the person as generation one. The limit through the mother is the third generation inclusive and through the father the fifth inclusive. Common ancestry must fall within the respective limits for both parties.",
+        "now": "For sapinda descent, count the person first. Include the third generation on the mother's side and the fifth on the father's. Two people are sapindas if one is the other's lineal ancestor within the limit, or their shared lineal ancestor falls within each person's applicable limit.",
+        "source": "https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf"
+      },
+      {
+        "id": "F55",
+        "was": "Prohibited relationships include lineal ascendants and descendants, siblings, uncle and niece, aunt and nephew, children of two brothers, two sisters or a brother and sister, and specified relationships by marriage. The definitions include half, uterine and adoptive relationships.",
+        "now": "Section 3(g) covers a lineal ancestor and descendant, brother and sister, uncle and niece, aunt and nephew, children of two siblings, and specified relationships through marriage. For both sapinda and prohibited relationships, count full, half and uterine blood, birth inside or outside marriage, and adoption.",
+        "source": "https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf"
+      },
+      {
+        "id": "F56",
+        "was": "Section 5 includes no living spouse, specified mental capacity conditions, bridegroom 21 and bride 18, and restrictions on prohibited degrees and sapindas. The last two restrictions admit a qualifying custom governing each party.",
+        "now": "Section 5 requires that neither party have a living spouse, that both meet the specified mental-capacity conditions, and that the bridegroom be at least 21 and the bride at least 18. Clauses (iv) and (v) prohibit marriage within prohibited degrees and between sapindas respectively, unless a qualifying custom or usage governing each party permits their marriage.",
+        "source": "https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf"
+      },
+      {
+        "id": "F57",
+        "was": "The civil marriage route has its own statutory conditions. Section 4 covers no living spouse, specified mental capacity, ages 21 for the male and 18 for the female, and prohibited relationship subject to its statutory custom proviso.",
+        "now": "Under the Special Marriage Act, section 4(a)–(d) requires neither party to have a living spouse, sets mental-capacity conditions and minimum ages of 21 for the male and 18 for the female, and bars prohibited relationships. Section 4(d) permits such a marriage if a qualifying custom governing at least one party allows it. The Explanation specifies a rule notified by the State Government in its Official Gazette.",
+        "source": "https://www.indiacode.nic.in/bitstream/123456789/1387/1/A1954-43E.pdf"
+      },
+      {
+        "id": "F59",
+        "was": "A male below 21 or a female below 18 is a child for this Act. Either party being a child makes it a child marriage. Under the central text section 3 normally makes it voidable at the child party's option. Section 12 specifies circumstances making it void.",
+        "now": "Under the central Act a male under 21 or a female under 18 is a child. If either contracting party is a child, section 3 ordinarily makes the marriage voidable at the option of the party who was a child. Section 12 makes a marriage void in specified circumstances involving a minor child. Section 14 makes a child marriage void from the start if it breached an injunction issued under section 13.",
+        "source": "https://www.indiacode.nic.in/bitstream/123456789/2055/1/A2007-06.pdf"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "sourceAccess": "NCERT XI and XII were downloaded from NCERT. The official APPSC Series A final-key booklet was downloaded from the Commission, and the Telugu wording was read on the scanned page. IGNOU Units 6 and 10 were checked against the chapter's copies of the official PDFs. Other IGNOU units, NIOS, the central Acts and corroborating government publications were checked through indexed official PDFs. Further command-line requests to India Code timed out and eGyanKosh DNS did not resolve.",
+    "ncertXiiAccessibleCopy": "https://sathee.iitk.ac.in/sathee-cuet/student-corner/ncert-books/class-12/sociology/indian-society/chapter-03-social-institutions-continuity-and-change/",
+    "glossaryStatus": "Family, Marriage and Kinship verified against the bilingual official APPSC Group II Screening Test, Series A, 25 February 2024, printed p. 22, Q65(III) and Q66."
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "claim": "A family is a social institution and is linked to political, economic, cultural and educational institutions.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed pp48-49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F02",
+      "claim": "A nuclear family consists of one set of parents and their children.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F03",
+      "claim": "An extended family has more than one couple and often more than two generations living together.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F04",
+      "claim": "I. P. Desai observed that expressions for joint family in most Indian languages translate the English term. His point concerns the label used for these households.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F05",
+      "claim": "Matrilocal residence means a newly married couple stays with the woman's parents; patrilocal residence means it stays with the man's parents.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p50",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F06",
+      "claim": "Matrilineal descent traces ancestry through women and patrilineal descent through men. NCERT illustrates inheritance with property passing from mother to daughter or from father to son respectively. Descent identifies ancestry. Inheritance concerns what passes to an heir.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p50",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§3.2.2, printed pp. 31–32",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf"
+      }
+    },
+    {
+      "id": "F07",
+      "claim": "Patriarchy places authority in men's hands. In NCERT's comparison, matriarchy would mean comparable dominance by women. The book treats that model as theoretical.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p50",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F08",
+      "claim": "Matrilineal societies need not be matriarchal because inheritance through women does not itself mean women control property or public decisions.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p50",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F09",
+      "claim": "Migration of men from Himalayan villages can produce an unusual proportion of women-headed families.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F10",
+      "claim": "Family structures can change through migration, war, work schedules, spouse choice and changing cultural norms.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F11",
+      "claim": "Kinship includes socially recognised relationships formed through descent, marriage or adoption.",
+      "source": {
+        "ref": "IGNOU, Family, Unit 2",
+        "locator": "§2.2, Conceptual Understanding, printed p. 20",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf#page=20"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS, Sociology, lesson 14, Kinship",
+        "locator": "§14.1 and What You Have Learnt, PDF pp. 1–2, 15",
+        "url": "https://cdn.nios.ac.in/cms/documents/2020/Jul/01/l-14_kinship.pdf"
+      }
+    },
+    {
+      "id": "F12",
+      "claim": "Consanguineal kin are related by descent; affinal kin are related through marriage.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3, reprint 2026-27",
+        "locator": "Family, Marriage and Kinship, printed p47",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F13",
+      "claim": "A person's parents, children, siblings and spouse are primary kin. A relative reached through a primary kin, such as a parent's parent, can be secondary. A father's brother's wife is tertiary in the usual family diagram. Count from the person named and check whether a closer direct link already applies.",
+      "source": {
+        "ref": "IGNOU, Kinship, Unit 8",
+        "locator": "§8.1, Primary and Secondary Kin, Consanguineal and Affinal Kin, printed pp. 108–109",
+        "url": "https://www.egyankosh.ac.in/bitstream/123456789/122580/1/Unit-8.pdf#page=2"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS, Sociology, lesson 14, Kinship",
+        "locator": "§14.3, Degree of Kinship, PDF pp. 3–4",
+        "url": "https://cdn.nios.ac.in/cms/documents/2020/Jul/01/l-14_kinship.pdf"
+      }
+    },
+    {
+      "id": "F14",
+      "claim": "A lineage can trace the links to a shared ancestor. A clan claims common descent even when intermediate genealogical links cannot be demonstrated.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§§3.2.1–3.2.2, printed p. 31",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F15",
+      "claim": "Neolocal residence establishes a home apart from either parental household. Avunculocal residence places a couple with or near the husband's maternal uncle.",
+      "source": {
+        "ref": "IGNOU, Marriage",
+        "locator": "§1.4, printed pp. 15–16",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "IGNOU, Family, Marriage and Kinship",
+        "locator": "§6.6.2, printed p. 111",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/74563/1/Block-3.pdf"
+      }
+    },
+    {
+      "id": "F16",
+      "claim": "Marriage rules include endogamy, marrying within a group, and exogamy, marrying outside a prohibited or defined group.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3, reprint 2026-27",
+        "locator": "Family, Marriage and Kinship, printed pp45–46",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F17",
+      "claim": "Cross-cousins are children of opposite-sex siblings. Parallel cousins are children of same-sex siblings. These classifications describe connections and do not themselves establish eligibility for marriage.",
+      "source": {
+        "ref": "IGNOU, Family, Marriage and Kinship",
+        "locator": "§6.4.3, preferential or prescriptive rules, printed p. 106",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/74563/1/Block-3.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F18",
+      "claim": "Families care for children and socialise them. A functionalist account stresses cooperation and division of labour. Conflict approaches ask how work, opportunities and resources are distributed.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, Understanding Social Institutions",
+        "locator": "Perspectives on institutions, printed pp. 41–42; child care, pp. 46–47",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "IGNOU, Family, Marriage and Kinship",
+        "locator": "Functions of the family, printed p. 94",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/74563/1/Block-3.pdf"
+      }
+    },
+    {
+      "id": "F19",
+      "claim": "Family and marriage norms may change, but such changes can face resistance and conflict.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F20",
+      "claim": "A family may be male-headed or female-headed, and its internal structure relates to wider social structures.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed pp48-49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F21",
+      "claim": "Patrilineal descent and patrilocal residence are different concepts: one concerns descent, the other residence.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p50",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F22",
+      "claim": "Matrilineal inheritance does not prove matriarchal political authority.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p50",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F23",
+      "claim": "The term family should not be inferred from one household pattern because family forms vary across societies and regions.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed pp48–50",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F24",
+      "claim": "The textbook distinguishes private family life from public institutions while showing that the two spheres are connected.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F25",
+      "claim": "An institution works according to rules established or acknowledged by law or custom; it can constrain people and offer opportunities.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Introduction, printed p40",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F26",
+      "claim": "NCERT defines family as people directly linked by kin connections, with adults assuming responsibility for caring for children.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Defining Some Basic Concepts, printed pp46–47",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F27",
+      "claim": "NCERT defines marriage as a socially acknowledged and approved sexual union between two adult individuals.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Defining Some Basic Concepts, printed p47",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F28",
+      "claim": "Marriage connects spouses as kin and also connects a wider range of their relatives.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Defining Some Basic Concepts, printed p47",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F29",
+      "claim": "The family of birth is the family of orientation; the family into which a person marries is the family of procreation.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Defining Some Basic Concepts, printed p47",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F30",
+      "claim": "Monogamy permits one spouse at a time; serial monogamy permits successive marriages without simultaneous spouses.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Forms of Marriage, printed p45",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F31",
+      "claim": "Polygamy means multiple mates at one time; polygyny has one husband and multiple wives, while polyandry has one wife and multiple husbands.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Forms of Marriage, printed p45; glossary p60",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F32",
+      "claim": "Even where polygamy is permitted, NCERT says monogamy is more prevalent in actual practice.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Forms of Marriage, printed p45",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F33",
+      "claim": "Endogamy requires marriage within a culturally defined group; exogamy requires marriage outside a specified group.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Rules of Endogamy and Exogamy, printed pp45–46",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F34",
+      "claim": "NCERT describes village exogamy in certain parts of north India and connects distance and patrilineal inequality with reduced natal visits.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Rules of Endogamy and Exogamy, printed p46",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F35",
+      "claim": "NCERT cautions that industrialisation need not turn Indian families nuclear and that trends from one society cannot automatically be generalised.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Family, Marriage and Kinship, printed pp41–42",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F36",
+      "claim": "NCERT questions the gendered functionalist picture of the male breadwinner and female homemaker using empirical evidence of women's employment.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Printed p42",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F37",
+      "claim": "Female-headed households may arise through male migration, widowhood or cessation of remittances; their form does not prove matriarchy.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Female headed households box p42; authority distinctions p43",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F38",
+      "claim": "The Kolams of south-eastern Maharashtra and northern Andhra Pradesh are NCERT's example of accepted female-headed households.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Female headed households box, printed p42",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F39",
+      "claim": "NCERT links software-industry parents' work schedules with grandparents moving in to provide childcare.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3 (2026–27)",
+        "locator": "Section 3.3, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F40",
+      "claim": "The extended family was not the dominant form everywhere in India, now or earlier; its prevalence was limited to particular sections and regions.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3 (2026–27)",
+        "locator": "Nuclear and Extended Family, printed p49",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F41",
+      "claim": "Family life can involve warmth and care as well as conflict, injustice, violence and property disputes.",
+      "source": {
+        "ref": "NCERT XII, Indian Society, chapter 3 (2026–27)",
+        "locator": "Section 3.3, printed p48",
+        "url": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F42",
+      "claim": "Economic change can transform kinship without completely erasing earlier family norms; continuity and change coexist.",
+      "source": {
+        "ref": "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+        "locator": "Families are Linked to other Social Spheres, printed pp43–44",
+        "url": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F43",
+      "claim": "A phratry groups related clans. A moiety is one of two complementary divisions of a society. The number of clans alone does not identify a moiety.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§3.2.1, printed p. 31",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F44",
+      "claim": "In fraternal polyandry a woman's husbands are brothers. Historical accounts describe examples in parts of the Himalayas and in southern India. A regional example does not describe all marriages in that region.",
+      "source": {
+        "ref": "IGNOU, Family, Marriage and Kinship",
+        "locator": "§6.4.4, Polyandry, printed p. 107",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/74563/1/Block-3.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "IGNOU, Ethnographies, Unit 3",
+        "locator": "§3.5, Himalayan Polyandry, PDF p. 9",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/41761/1/Unit-3.pdf"
+      },
+      "context": "The examples cited here are Jaunsar-Bawar in the Himalayas and historical Central Travancore in southern India."
+    },
+    {
+      "id": "F45",
+      "claim": "Hypergamy describes a woman marrying into a higher-ranked group, hypogamy into a lower-ranked group, relative to her own group in the ranking described.",
+      "source": {
+        "ref": "IGNOU, Family, Marriage and Kinship",
+        "locator": "§6.4.3, Hypergamy and Hypogamy, printed p. 105",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/74563/1/Block-3.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F46",
+      "claim": "In levirate a widow marries her deceased husband's brother. In sororate a widower marries his deceased wife's sister.",
+      "source": {
+        "ref": "IGNOU, Family, Marriage and Kinship",
+        "locator": "§6.4.3, items 3 and 4, printed p. 106",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/74563/1/Block-3.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F47",
+      "claim": "Gotra can mark a shared descent group. Gotra exogamy excludes marriage within that gotra and may coexist with caste endogamy.",
+      "source": {
+        "ref": "IGNOU, Family, Marriage and Kinship",
+        "locator": "§6.4.3, Endogamy and Exogamy, printed p. 105",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/74563/1/Block-3.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F48",
+      "claim": "Among the Khasi of Meghalaya the account describes maternal descent, matrilocal residence and exogamous clans. The youngest daughter's inheritance position does not prove female political rule.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§10.6.1(ii), The Khasi, printed pp. 139–140",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/60589/1/Unit10.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "IGNOU, Tribes in India, Unit 9",
+        "locator": "Khasi example and §9.3, PDF pp. 4, 7",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87902/3/Unit-9.pdf"
+      }
+    },
+    {
+      "id": "F49",
+      "claim": "In the historical Nayar example from central Kerala, members of a taravad were connected through women. Its oldest male member, the karanavan, managed its economic affairs. A man belonged to his mother's descent group, and his children belonged to their own mother's group.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§10.6.2(i), The Nayar example, printed pp. 140–141",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/60589/1/Unit10.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F50",
+      "claim": "Studies of central Kerala recorded changes in Nayar residence and increasing emphasis on both parental sides. Historical accounts of a taravad cannot be projected onto every present-day Nayar family.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§10.6.2(i), concluding paragraph on residence, printed p. 141",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/60589/1/Unit10.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F51",
+      "claim": "Avoidance prescribes restraint between specified relatives. A joking relationship permits customary teasing between particular relatives. Neither usage can be inferred from one person's mood.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§3.5.1, printed p. 36",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS, Sociology, lesson 14, Kinship",
+        "locator": "§14.9, printed pp. 149–150",
+        "url": "https://cdn.nios.ac.in/cms/documents/2020/Jul/01/l-14_kinship.pdf"
+      }
+    },
+    {
+      "id": "F52",
+      "claim": "Teknonymy identifies a parent through a child's name. Avunculate gives the mother's brother a special role towards his sister's children. Amitate gives the father's sister a special position towards her brother's children.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§§3.5.2 and 3.5.4, printed pp. 36–37",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS, Sociology, lesson 14, Kinship",
+        "locator": "§14.9, printed pp. 149–150",
+        "url": "https://cdn.nios.ac.in/cms/documents/2020/Jul/01/l-14_kinship.pdf"
+      }
+    },
+    {
+      "id": "F53",
+      "claim": "Couvade comprises customary observances or restrictions undertaken by the father around childbirth. Ordinary practical assistance alone does not establish this usage.",
+      "source": {
+        "ref": "IGNOU, Kinship",
+        "locator": "§3.5.3, printed p. 37",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/87340/1/Block-1.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS, Sociology, lesson 14, Kinship",
+        "locator": "§14.9, printed pp. 149–150",
+        "url": "https://cdn.nios.ac.in/cms/documents/2020/Jul/01/l-14_kinship.pdf"
+      }
+    },
+    {
+      "id": "F54",
+      "claim": "For sapinda descent, count the person first. Include the third generation on the mother's side and the fifth on the father's. Two people are sapindas if one is the other's lineal ancestor within the limit, or their shared lineal ancestor falls within each person's applicable limit.",
+      "source": {
+        "ref": "India Code, Hindu Marriage Act 1955",
+        "locator": "§3(f)(i)–(ii)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "high",
+      "secondSource": {
+        "ref": "Uttar Pradesh Registration Department, Hindu Marriage Act",
+        "locator": "§3(f)(i)–(ii)",
+        "url": "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageActEnglish/hinduMarriageAct.pdf"
+      }
+    },
+    {
+      "id": "F55",
+      "claim": "Section 3(g) covers a lineal ancestor and descendant, brother and sister, uncle and niece, aunt and nephew, children of two siblings, and specified relationships through marriage. For both sapinda and prohibited relationships, count full, half and uterine blood, birth inside or outside marriage, and adoption.",
+      "source": {
+        "ref": "India Code, Hindu Marriage Act 1955",
+        "locator": "§3(g) and Explanation to §§3(f) and (g)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "high",
+      "secondSource": {
+        "ref": "Uttar Pradesh Registration Department, Hindu Marriage Act",
+        "locator": "§3(g) and Explanation to §§3(f) and (g)",
+        "url": "https://igrsup.gov.in/prernadoc/Adhiniyam/pdfMarriage/hinduMarriageActEnglish/hinduMarriageAct.pdf"
+      }
+    },
+    {
+      "id": "F56",
+      "claim": "Section 5 requires that neither party have a living spouse, that both meet the specified mental-capacity conditions, and that the bridegroom be at least 21 and the bride at least 18. Clauses (iv) and (v) prohibit marriage within prohibited degrees and between sapindas respectively, unless a qualifying custom or usage governing each party permits their marriage.",
+      "source": {
+        "ref": "India Code, Hindu Marriage Act 1955",
+        "locator": "§3(a) and §5(i)–(v)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "high",
+      "secondSource": {
+        "ref": "Supreme Court Legal Services Committee, Hindu Marriage Act",
+        "locator": "§3(a) and §5(i)–(v)",
+        "url": "https://sclsc.gov.in/theme/front/pdf/ACTS%20FINAL/THE%20HINDU%20MARRIAGE%20ACT%2C%201955.pdf"
+      }
+    },
+    {
+      "id": "F57",
+      "claim": "Under the Special Marriage Act, section 4(a)–(d) requires neither party to have a living spouse, sets mental-capacity conditions and minimum ages of 21 for the male and 18 for the female, and bars prohibited relationships. Section 4(d) permits such a marriage if a qualifying custom governing at least one party allows it. The Explanation specifies a rule notified by the State Government in its Official Gazette.",
+      "source": {
+        "ref": "India Code, Special Marriage Act 1954",
+        "locator": "§4(a)–(d), proviso and Explanation; §2(b) and First Schedule",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1387/1/A1954-43E.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "high",
+      "secondSource": {
+        "ref": "Kerala Registration Department, Special Marriage Act",
+        "locator": "§4(a)–(d), proviso and Explanation; §2(b) and First Schedule",
+        "url": "https://pearl.registration.kerala.gov.in/downloads/The%20Special%20Marriage%20Act.pdf"
+      }
+    },
+    {
+      "id": "F58",
+      "claim": "Under the central definition, property or valuable security given or agreed to be given in connection with marriage may be dowry before, at or after marriage. Dower or mahr under Muslim personal law is excluded. Sections 3 and 4 address giving or taking and demanding respectively.",
+      "source": {
+        "ref": "India Code, Dowry Prohibition Act 1961",
+        "locator": "Central §§2–4",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1679/4/a1961-28.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "high",
+      "secondSource": {
+        "ref": "Uttar Pradesh Police, Dowry Prohibition Act",
+        "locator": "Central §§2–4",
+        "url": "https://www.uppolice.gov.in/site/writereaddata/siteContent/acts/202202171231581300TheDowryProhibitionAct1961.pdf"
+      }
+    },
+    {
+      "id": "F59",
+      "claim": "Under the central Act a male under 21 or a female under 18 is a child. If either contracting party is a child, section 3 ordinarily makes the marriage voidable at the option of the party who was a child. Section 12 makes a marriage void in specified circumstances involving a minor child. Section 14 makes a child marriage void from the start if it breached an injunction issued under section 13.",
+      "source": {
+        "ref": "India Code, Prohibition of Child Marriage Act 2006",
+        "locator": "Central §§2(a), (b), (f), 3(1), 12 and 14",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/2055/1/A2007-06.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "high",
+      "secondSource": {
+        "ref": "Ministry of Women and Child Development, Prohibition of Child Marriage Act",
+        "locator": "Central §§2(a), (b), (f), 3(1), 12 and 14",
+        "url": "https://stopchildmarriage.wcd.gov.in/public/documents/resources/act.pdf"
+      }
+    },
+    {
+      "id": "F60",
+      "claim": "Sororal polygyny is a form of polygyny in which a man is married to sisters at the same time. If one wife has died before he marries her sister, the successive union instead fits sororate.",
+      "source": {
+        "ref": "IGNOU, Family and Marriage, Unit 9",
+        "locator": "§9.2.2, Types of Marriage, printed p. 128",
+        "url": "https://www.egyankosh.ac.in/bitstream/123456789/120097/1/Unit-9.pdf#page=8"
+      },
+      "secondSource": {
+        "ref": "IGNOU, Marriage, Unit 6",
+        "locator": "§6.3.2, Polygamy, PDF p. 3; for sororate see IGNOU Unit 6, Family, Marriage and Kinship, §6.4.3, printed p. 106 (F46)",
+        "url": "https://egyankosh.ac.in/bitstream/123456789/18789/1/Unit-6.pdf#page=3"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    }
+  ],
+  "allowedNumbers": [],
+  "misconceptions": [
+    {
+      "id": "M01",
+      "wrong": "Nuclear households represent a universal family form.",
+      "right": "Family composition varies between and within societies.",
+      "whyTempting": "People often generalise from the household where they grew up."
+    },
+    {
+      "id": "M02",
+      "wrong": "Extended families have always predominated throughout India.",
+      "right": "Their prevalence has varied by region and social group.",
+      "whyTempting": "A frequently described cultural ideal may appear universal."
+    },
+    {
+      "id": "M03",
+      "wrong": "Tracing descent through women establishes that women govern.",
+      "right": "Descent, inheritance and decision-making describe distinct relationships.",
+      "whyTempting": "Identifying a woman as an heir can suggest that she also controls the property."
+    },
+    {
+      "id": "M04",
+      "wrong": "Patrilineal descent requires a couple to live with the husband's parents.",
+      "right": "Patrilineal descent describes ancestry. Patrilocal residence specifies where the couple lives.",
+      "whyTempting": "A textbook example may show both rules in the same family."
+    },
+    {
+      "id": "M05",
+      "wrong": "Private family life develops independently of public institutions.",
+      "right": "Migration and work schedules can alter who provides care and who lives together.",
+      "whyTempting": "Public institutions and the home occupy different places in everyday life."
+    },
+    {
+      "id": "M06",
+      "wrong": "All cousins have the same genealogical connection.",
+      "right": "The sexes of the connecting siblings distinguish cross-cousins from parallel cousins.",
+      "whyTempting": "One English word covers both paths through the family."
+    }
+  ],
+  "sources": [
+    "NCERT XII, Indian Society, chapter 3, reprint 2026-27",
+    "IGNOU, Family, Unit 2",
+    "NCERT XI, Introducing Sociology, chapter 3, reprint 2026-27",
+    "IGNOU, Kinship, Unit 8",
+    "IGNOU, Kinship",
+    "IGNOU, Marriage",
+    "IGNOU, Family, Marriage and Kinship",
+    "NCERT XI, Introducing Sociology, Understanding Social Institutions",
+    "NCERT XI, Introducing Sociology, chapter 3 (2026–27)",
+    "NCERT XII, Indian Society, chapter 3 (2026–27)",
+    "India Code, Hindu Marriage Act 1955",
+    "India Code, Special Marriage Act 1954",
+    "India Code, Dowry Prohibition Act 1961",
+    "India Code, Prohibition of Child Marriage Act 2006",
+    "IGNOU, Family and Marriage, Unit 9"
+  ],
+  "glossary": [
+    {
+      "en": "Family",
+      "te": "కుటుంబం"
+    },
+    {
+      "en": "Marriage",
+      "te": "వివాహం"
+    },
+    {
+      "en": "Kinship",
+      "te": "బంధుత్వం"
+    }
+  ],
+  "coreIdea": "Family ties connect people through descent, marriage and adoption. To explain a family relationship, ask who lives together, how people trace ancestry, who inherits and who makes decisions.",
+  "whyItMatters": "The APPSC Group II screening paper has tested identifying relatives by descent and recognising a Hindu Marriage Act restriction and its custom exception.",
+  "scope": {
+    "in": [
+      "Family composition, functions, inequality and social change",
+      "Kinship, descent, property, authority and residence",
+      "Marriage forms, spouse selection and kinship usages",
+      "Historically situated regional examples",
+      "Central marriage, dowry and child-marriage provisions"
+    ],
+    "out": [
+      "State amendments and case-specific legal advice"
+    ],
+    "buildsOn": [],
+    "extendsNotRepeats": []
+  },
+  "pyqLinks": [
+    {
+      "exam": "APPSC Group II Screening Test 2024",
+      "paper": "General Studies and Mental Ability, Series A",
+      "q": 66,
+      "tests": "F12",
+      "evidenceId": "G2-S2024-A-Q066",
+      "source": "https://psc.ap.gov.in/Documents/KEYS/112023/FinalKeys/Group-II_ScreeningTest_11_2023_FinalKey.pdf"
+    },
+    {
+      "exam": "APPSC Group II Screening Test 2024",
+      "paper": "General Studies and Mental Ability, Series A",
+      "q": 86,
+      "tests": "F56",
+      "evidenceId": "G2-S2024-A-Q086",
+      "source": "https://psc.ap.gov.in/Documents/KEYS/112023/FinalKeys/Group-II_ScreeningTest_11_2023_FinalKey.pdf"
+    }
+  ]
+}

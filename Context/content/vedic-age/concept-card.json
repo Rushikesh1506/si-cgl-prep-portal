@@ -1,0 +1,1306 @@
+{
+  "chapterId": "vedic-age",
+  "subject": "History",
+  "coreIdea": "The Vedic period is reconstructed from Vedic literature, external references and archaeology. Early and Later Vedic life show changing political, social, economic and religious patterns, with important continuities.",
+  "whyItMatters": "APPSC tests source-function matching, Early versus Later Vedic contrasts, political offices, social change, economy, religion and the limits of evidence.",
+  "scope": {
+    "in": [
+      "Vedic sources",
+      "Early and Later Vedic period",
+      "political organisation",
+      "society and varna",
+      "economy",
+      "religion and philosophy",
+      "Painted Grey Ware",
+      "Boghazkoi reference"
+    ],
+    "out": [
+      "Mahajanapadas and Buddhism as a separate chapter"
+    ],
+    "buildsOn": [
+      "harappa"
+    ],
+    "extendsNotRepeats": []
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "claim": "The Early Vedic period is conventionally placed around c.1500-1000 BCE.",
+      "value": "c.1500-1000 BCE",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "Section 4.1, printed p49; https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 39",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      }
+    },
+    {
+      "id": "F02",
+      "claim": "The Later Vedic period is conventionally placed around c.1000-600 BCE.",
+      "value": "c.1000-600 BCE",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "Section 4.1, printed p49; https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 51",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      }
+    },
+    {
+      "id": "F03",
+      "claim": "The Rigveda is the oldest surviving Vedic collection and contains hymns associated with the Early Vedic setting.",
+      "value": "Rigveda",
+      "risk": "high",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Printed p35; NCERT XII Theme 2 p28 for regional setting"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 49",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      }
+    },
+    {
+      "id": "F04",
+      "claim": "The Samaveda is associated with verses arranged for chanting and many verses are drawn from the Rigveda.",
+      "value": "Samaveda",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History Lesson 4",
+        "locator": "Section 4.1, printed p49"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 51",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      }
+    },
+    {
+      "id": "F05",
+      "claim": "The Yajurveda is associated with sacrificial formulas and ritual procedure.",
+      "value": "Yajurveda",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History Lesson 4",
+        "locator": "Section 4.1, printed p49"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 51",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      }
+    },
+    {
+      "id": "F06",
+      "claim": "The Atharvaveda contains material associated with charms, healing and everyday concerns.",
+      "value": "Atharvaveda",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History Lesson 4",
+        "locator": "Section 4.1, printed p49"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 51",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      }
+    },
+    {
+      "id": "F07",
+      "claim": "Brahmanas explain ritual performance, Aranyakas develop reflective discussion, and Upanishads emphasise philosophical enquiry.",
+      "value": "Brahmanas, Aranyakas, Upanishads",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History Lesson 4",
+        "locator": "Section 4.1, printed p48"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 37-38",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      }
+    },
+    {
+      "id": "F08",
+      "claim": "Boghazkoi evidence names Indra, Varuna, Mitra and the Nasatyas in a treaty context.",
+      "value": "Boghazkoi",
+      "risk": "high",
+      "source": {
+        "ref": "APPSC Group II Screening Test 2024, Series A, official final key",
+        "locator": "Series A, final key, Q18, printed p. 8, option 3"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "IGNCA digital library, Dawn of Iron Age",
+        "locator": "p. 89, Boghaz Keui treaty",
+        "url": "https://ignca.gov.in/Asi_data/5983.pdf#page=102"
+      }
+    },
+    {
+      "id": "F09",
+      "claim": "Painted Grey Ware is an archaeological ceramic tradition associated with Later Vedic settlements in the Ganga-Yamuna region.",
+      "value": "Painted Grey Ware",
+      "risk": "high",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 5; NIOS History Lesson 4",
+        "locator": "NCERT pp48-49; NIOS section 4.5 p53"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 51, 54-55",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      }
+    },
+    {
+      "id": "F10",
+      "claim": "Early Vedic communities are described as centred in the north-west, especially the Indus and its tributaries.",
+      "value": "Indus and tributaries",
+      "risk": "high",
+      "source": {
+        "ref": "NCERT XII Themes in Indian History I, Theme 2 (2026-27)",
+        "locator": "Introduction, printed p28"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 39",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      }
+    },
+    {
+      "id": "F11",
+      "claim": "Later Vedic developments are associated with movement towards the Ganga-Yamuna region and more settled agriculture.",
+      "value": "Ganga-Yamuna region",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History Lesson 4",
+        "locator": "Sections 4.3 and 4.5, printed pp51–53"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 51-55",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      }
+    },
+    {
+      "id": "F12",
+      "claim": "The jana was a tribe and the vis a clan. Kula meant family. Sharma interprets grama in an early Rigvedic context as a smaller fighting group and describes its later association with a village.",
+      "value": "jana, vis, kula, grama",
+      "risk": "high",
+      "source": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 47-49",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 54, 57-58",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      }
+    },
+    {
+      "id": "F13",
+      "claim": "Rajan, purohita and senani are political offices described for Early Vedic organisation.",
+      "value": "rajan, purohita, senani",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History Lesson 4",
+        "locator": "Section 4.10, printed pp57–58"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 39-40",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      }
+    },
+    {
+      "id": "F14",
+      "claim": "Sabha and samiti are assemblies associated with Early Vedic political life.",
+      "value": "sabha and samiti",
+      "risk": "high",
+      "source": {
+        "ref": "NIOS History Lesson 4",
+        "locator": "Section 4.10, printed p58"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 39-40",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      }
+    },
+    {
+      "id": "F15",
+      "claim": "Later Vedic kingship became stronger and royal rituals such as rajasuya and ashvamedha expressed authority.",
+      "value": "rajasuya and ashvamedha",
+      "risk": "high",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 5; NIOS History Lesson 4",
+        "locator": "NCERT pp46–47 for ashvamedha; NIOS section 4.11 p58 for rajasuya"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 43",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      }
+    },
+    {
+      "id": "F16",
+      "claim": "Cattle were an important form of wealth, while agriculture coexisted with pastoral activity.",
+      "value": "cattle and mixed economy",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 4; NIOS History Lesson 4",
+        "locator": "NCERT p38; NIOS section 4.4 pp51–52"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F17",
+      "claim": "Settled cultivation supported a modest surplus from which producers could maintain princes and priests. Crafts diversified, while the surplus remained too small to sustain extensive urban growth.",
+      "value": "agrarian surplus",
+      "risk": "medium",
+      "source": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 54-56",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F18",
+      "claim": "The four varnas are Brahmana, Kshatriya, Vaishya and Shudra in the later social classification.",
+      "value": "four varnas",
+      "risk": "high",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Varnas, printed pp47–48"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 55",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      }
+    },
+    {
+      "id": "F19",
+      "claim": "Social differentiation increased in Later Vedic society, but the four-varna model should not be treated as a complete description of every person.",
+      "value": "social differentiation",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 5; NIOS History Lesson 4",
+        "locator": "NCERT p48, opposition to varna prescriptions; NIOS section 4.7 p55"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F20",
+      "claim": "NCERT names Gargi as a learned woman who participated in debates in royal courts; most Upanishadic thinkers were men.",
+      "value": "Gargi",
+      "risk": "high",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 6, New Questions and Ideas",
+        "locator": "Upanishads, printed p60"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "IGNCA, Sansad ki Kala, Gyan Mandap",
+        "locator": "Gargi and Yagyavalkya at Janaka's court",
+        "url": "https://sansadkikala.ignca.gov.in/details/gyan-mandap/en"
+      }
+    },
+    {
+      "id": "F21",
+      "claim": "Early Vedic religious practice centred on hymns, offerings and deities including Indra, Agni, Soma, Varuna and Ushas.",
+      "value": "Indra, Agni, Soma, Varuna, Ushas",
+      "risk": "high",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 4; NIOS History Lesson 4",
+        "locator": "NCERT pp35,38; NIOS section 4.8 p56"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 41-42",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      }
+    },
+    {
+      "id": "F22",
+      "claim": "Later Vedic ritual became more elaborate, while Upanishadic traditions developed questions about the self and ultimate reality.",
+      "value": "ritual and philosophical enquiry",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI Our Pasts I (pre-2024 edition), chapter 6; NIOS History Lesson 4",
+        "locator": "NCERT pp59–60; NIOS section 4.9 p57"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F23",
+      "claim": "In the Purusha Sukta, Rigveda 10.90, the Brahmana is linked to the mouth, the Rajanya to the arms, the Vaishya to the thighs and the Shudra to the feet. The hymn expresses a social ideal.",
+      "value": "Rigveda 10.90",
+      "risk": "high",
+      "source": {
+        "ref": "IGNCA, Vedic Heritage Portal, Rigveda, Shakala Samhita",
+        "locator": "Mandala 10, hymn 90, verse 12",
+        "url": "https://vedicheritage.gov.in/hi/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-10-sukta-090/"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NCERT XII, Kinship, Caste and Class",
+        "locator": "Social Differences: Within and Beyond the Framework of Caste, extract from the Purusha sukta and discussion of varna",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf"
+      }
+    },
+    {
+      "id": "F24",
+      "claim": "The Rigveda contains hymns composed at different times. Its oral tradition preserved them through careful recitation.",
+      "value": "chronological layers and oral transmission",
+      "risk": "medium",
+      "source": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 45",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "secondSource": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition)",
+        "locator": "ch. 4, pp. 35-36, composition and oral transmission"
+      }
+    },
+    {
+      "id": "F25",
+      "claim": "The Rigveda was preserved through careful recitation and memorisation before being written down centuries later.",
+      "value": "oral preservation",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4, What Books and Burials Tell Us",
+        "locator": "Printed pp35–36"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F26",
+      "claim": "Vishvamitra converses with the Beas and Sutlej in the hymn presented by NCERT.",
+      "value": "Vishvamitra; Beas; Sutlej",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "How historians study the Rigveda, printed pp36–37"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F27",
+      "claim": "NCERT uses the hymn's comparisons with horses and cattle to infer that those animals were valued.",
+      "value": "hymn as historical evidence",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Vishvamitra and the Rivers, printed p37"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F28",
+      "claim": "Most Rigvedic hymns were composed, taught and learnt by men; a few were composed by women.",
+      "value": "women hymn composers",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "One of the oldest books in the world, printed p35"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F29",
+      "claim": "NCERT says early rajas lacked capital cities, palaces and regular armies and did not collect taxes.",
+      "value": "early rajas",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Words to describe people, printed p38"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F30",
+      "claim": "Generally, sons did not automatically succeed fathers as early rajas.",
+      "value": "non-automatic succession",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Printed p39"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F31",
+      "claim": "War wealth was shared among leaders, priests and people, and some financed sacrifices.",
+      "value": "distribution of war wealth",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Cattle, horses and chariots, printed p38"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F32",
+      "claim": "Offerings in yajnas could include ghee, grain and sometimes animals.",
+      "value": "yajna offerings",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Cattle, horses and chariots, printed p38"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F33",
+      "claim": "Jana and vish describe communities; NCERT names Puru, Bharata and Yadu among them.",
+      "value": "Puru; Bharata; Yadu",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Printed p39"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F34",
+      "claim": "Dasa and dasi later meant enslaved men and women, often captured in war.",
+      "value": "dasa; dasi",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 4",
+        "locator": "Printed p39"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F35",
+      "claim": "In the ashvamedha, stopping the guarded wandering horse challenged its sponsoring raja; passage acknowledged his strength.",
+      "value": "ashvamedha",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "How some men became rulers, printed p46"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F36",
+      "claim": "At royal sacrifices, priests received gifts, the raja occupied a prominent seat, and other rajas watched.",
+      "value": "royal sacrifice and rank",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Printed pp46–47"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F37",
+      "claim": "Janapada literally means the land where the jana set its foot and settled.",
+      "value": "janapada",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Janapadas, printed p48"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F38",
+      "claim": "NCERT names Purana Qila, Hastinapura and Atranjikhera as excavated janapada settlements.",
+      "value": "Purana Qila; Hastinapura; Atranjikhera",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Janapadas, printed p48"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F39",
+      "claim": "Janapada settlements had huts, cattle and crops including rice, wheat, barley, pulses, sugarcane, sesame and mustard.",
+      "value": "janapada livelihood",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Janapadas, printed p48"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F40",
+      "claim": "Painted Grey Ware plates and bowls are fine and smooth; their special use is an interpretation, not certainty.",
+      "value": "PGW vessels",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Painted Grey Ware caption, printed p48; designs described on p49"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F41",
+      "claim": "Prescribed Brahmin duties included Vedic learning, teaching, sacrifices and receiving gifts; Kshatriyas fought and protected people.",
+      "value": "Brahmin and Kshatriya duties",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Varnas, printed p47"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F42",
+      "claim": "Vaishyas were expected to farm, herd and trade; Shudras were assigned service to the other groups.",
+      "value": "Vaishya and Shudra duties",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Varnas, printed pp47–48"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F43",
+      "claim": "NCERT records restrictions on women and Shudras studying the Vedas and opposition to birth-based varna and ritual exclusion.",
+      "value": "prescription and resistance",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 5",
+        "locator": "Varnas, printed p48"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F44",
+      "claim": "Upanishad means approaching and sitting near; these texts include teacher–student conversations.",
+      "value": "Upanishad meaning",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 6",
+        "locator": "Upanishads, printed pp59–60"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F45",
+      "claim": "Satyakama Jabala, named after his mother Jabali, was accepted by Gautama as a student despite his disadvantaged origin.",
+      "value": "Satyakama Jabala; Jabali; Gautama",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 6",
+        "locator": "Upanishads, printed p60"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F46",
+      "claim": "The ashrama model names brahmacharya, grihastha, vanaprastha and samnyasa as stages of life.",
+      "value": "four ashramas",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 6",
+        "locator": "The system of ashramas, printed p64"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F47",
+      "claim": "NCERT presents the ashrama ideal for Brahmin, Kshatriya and Vaishya men, with different restrictions for women.",
+      "value": "limits of the ashrama ideal",
+      "risk": "medium",
+      "source": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition), chapter 6",
+        "locator": "The system of ashramas, printed p64"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F48",
+      "claim": "The earlier Rigvedic family books are mandalas 2–7. Books 1 and 10 contain later additions. Similar divine names and vocabulary in Iranian and Vedic sources support historical comparison.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 7",
+        "locator": "p. 45",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 37",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F49",
+      "claim": "The Rigveda has 1,028 hymns grouped into ten mandalas. Samhita means a collection. The Yajurveda has Black and White recensions. Shruti denotes sacred revelation understood as heard.",
+      "source": {
+        "ref": "NIOS History, The Vedic Age",
+        "locator": "§4.1, pp. 48–49",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+        "locator": "printed pp. 51",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F50",
+      "claim": "The six Vedangas aid Vedic study: shiksha deals with pronunciation, chandas with metre, vyakarana with grammar, nirukta with explanation of words, kalpa with ritual procedure and jyotisha with calendrical timing.",
+      "source": {
+        "ref": "Government of India, Vedic Heritage Portal",
+        "locator": "Vedangas, six ancillary disciplines, unpaginated",
+        "url": "https://vedicheritage.gov.in/vedangas/"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 38",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F51",
+      "claim": "Smriti means remembered tradition. Manusmriti is a prescriptive work of this tradition. A rule laid down in a normative text is evidence of an ideal and cannot by itself establish universal compliance.",
+      "source": {
+        "ref": "NCERT XII, Themes in Indian History I, Kinship, Caste and Class",
+        "locator": "Brahmanical codes and Manusmriti, pp. 55–56; classification in Vedic Heritage Portal, Introduction",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "IGNCA, Vedic Heritage Portal",
+        "locator": "Introduction, Shruti and Smriti",
+        "url": "https://vedicheritage.gov.in/introduction/"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F52",
+      "claim": "NIOS lists Sindhu (Indus), Vitasta (Jhelum), Asikni (Chenab), Parushni (Ravi), Vipash (Beas), Shutudri (Sutlej) and Sarasvati for Sapta Sindhu. Later texts extend the horizon to Kosala in eastern Uttar Pradesh and Videha in north Bihar.",
+      "source": {
+        "ref": "NIOS History, The Vedic Age",
+        "locator": "§§4.2–4.3, pp. 49–51",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 39",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F53",
+      "claim": "Indo-Aryan denotes a linguistic grouping. NIOS discusses steppe migration through Central Asia and notes competing claims about origins. Related words such as Sanskrit matri and Latin mater support linguistic affinity, not a single birthplace or migration date.",
+      "source": {
+        "ref": "NIOS History, The Vedic Age",
+        "locator": "§§4.2–4.3, pp. 49–51",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NCERT VI, Our Pasts I (pre-2024 edition)",
+        "locator": "ch. 4 p. 36, Sanskrit and other languages"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F54",
+      "claim": "Sudas of the Bharatas won the Battle of Ten Kings on the Parushni (Ravi). Vasishtha supported the Bharata leadership. Vasishtha and Vishvamitra are prominent priests; the river-crossing hymn features Vishvamitra.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 7",
+        "locator": "Tribal Conflicts and Tribal Polity, pp. 46–48; NCERT VI, Our Pasts I (pre-2024 edition), ch. 4, pp. 36-37 for the river dialogue",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 39",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F55",
+      "claim": "Bharatas and Purus combined in the formation of the Kurus. The Kurus and Panchalas are associated with the upper Gangetic basin.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 7",
+        "locator": "Tribal Conflicts and Tribal Polity, pp. 46–48",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 39, 42",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F56",
+      "claim": "The rajan protected people and herds. The purohita was the priest, the senani the military leader. Sabha, samiti and vidatha were collective gatherings with overlapping functions. Voluntary bali and distribution of spoils differed from later regularised tribute.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 7",
+        "locator": "Tribal Conflicts and Tribal Polity, pp. 46–48",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 57-59",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F57",
+      "claim": "Gavishti, literally a search for cattle, could denote a conflict. Cattle figured in gifts, wealth and raiding. Crafts included weaving, leatherwork, carpentry and chariot making. Early ayas usually denotes copper or bronze.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 7",
+        "locator": "Tribal Conflicts and Tribal Polity, pp. 46–48; Telugu Akademi, Intermediate History I, p. 40 for gavishti",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 51-53",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F58",
+      "claim": "Yava is conventionally rendered barley though it could denote grain more broadly. Small-scale cultivation supplemented herding. Cows served as a measure or medium in barter, and gomat describes a cattle-rich person.",
+      "source": {
+        "ref": "NIOS History, The Vedic Age",
+        "locator": "§§4.4–4.6, pp. 51–54",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F59",
+      "claim": "A Rigvedic verse presents a poet, a father who heals and a mother grinding grain. Birth did not fix a single occupation for everyone in that family. Herd products included milk and hides, and weaving and tanning supplied materials.",
+      "source": {
+        "ref": "NIOS History, The Vedic Age",
+        "locator": "§§4.4–4.6, pp. 51–54",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F60",
+      "claim": "Early households were generally patriarchal, but women could participate in assemblies and sacrifices. The sources describe unequal booty shares and a preference for sons. Participation and equality are separate claims.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 7 and NIOS History",
+        "locator": "Sharma pp. 48–50; NIOS §§4.6, 4.8, pp. 54, 56",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 40-41",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F61",
+      "claim": "Indra is associated with the thunderbolt, victory and rain, Agni with sacrificial fire and mediation, Varuna with rita or cosmic order, and Soma with a plant, pressed juice and deity. Ushas personifies dawn, and Pushan protects herds and paths.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 7 and NIOS History",
+        "locator": "Sharma pp. 48–50; NIOS §§4.6, 4.8, pp. 54, 56",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 56",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F62",
+      "claim": "The Shatapatha Brahmana describes ploughing rituals. Later texts use vrihi for rice and shyama or krishna ayas for iron. Rice remains at Hastinapura and objects in PGW layers at Atranjikhera complement literary evidence.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 8",
+        "locator": "pp. 51–56",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 53",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F63",
+      "claim": "PGW sites include Hastinapura, Atranjikhera and Noh. Structures, hearths, cereals, pottery and craft objects reveal settled activity. Sharma notes sparse early iron agricultural implements compared with weapons and continued use of wooden ploughshares.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 8",
+        "locator": "pp. 51–56",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 53-55",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F64",
+      "claim": "Rajasuya consecration asserted royal standing. Vajapeya included a chariot race arranged for royal victory. In ashvamedha the horse's passage tested claims to supremacy. By the Later Vedic phase tribute became more regular and assemblies lost influence.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 8",
+        "locator": "pp. 51–56",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 43",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F65",
+      "claim": "Panchala changed from the name of a people into the name of a territory. A modest surplus supported princes and priests. Later Vedic rulers still mustered tribal units for war.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 8",
+        "locator": "pp. 51–56",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 55, 58-59",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F66",
+      "claim": "Gotra came to signify descent from a common ancestor and spouses were sought outside the gotra. The first three ashramas are clearer in Later Vedic texts; full renunciation or samnyasa became established later.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 8",
+        "locator": "pp. 56–58",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 55",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F67",
+      "claim": "Later ritual specialists received dakshina from patrons called yajamanas. Prajapati the creator gained prominence, as did Rudra and Vishnu. Public and domestic offerings continued. Some Upanishadic thinkers sought knowledge of atman and brahman rather than relying on sacrifice.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 8",
+        "locator": "pp. 56–58",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 56-57",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F68",
+      "claim": "The three higher varnas were entitled to initiation or upanayana; Shudras were generally excluded. Textual prescriptions coexisted with exceptions in ritual participation. Some queens participated in consecrations and some women debated philosophy.",
+      "source": {
+        "ref": "Sharma, Ancient India, ch. 8",
+        "locator": "pp. 56–58",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "NIOS History, Lesson 4, The Vedic Age",
+        "locator": "printed pp. 55",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F69",
+      "claim": "Karma links deeds with rebirth, and moksha means release from the cycle of birth and rebirth. Later Vedic agriculture included rice, wheat, pulses and sesame. Cooked rice was given as a gift, and sesame, a source of edible oil, was used in rituals.",
+      "source": {
+        "ref": "NIOS History, The Vedic Age",
+        "locator": "§§4.5, 4.9, pp. 53, 57",
+        "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+      },
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F70",
+      "claim": "Ratnins or jewels of kingship were people whose participation mattered to royal consecration. They included figures such as the priest, military leader and principal queen. The term is not a synonym for the assemblies.",
+      "source": {
+        "ref": "Gauhati University, Agriculture, Trade and Urbanization in Early India",
+        "locator": "The Ratnins according to the Satapatha Brahmana, PDF p. 47",
+        "url": "https://gucdoe.gauhati.ac.in/sites/default/files/208%28A%29%20AGRICULTURE%2CTRADE%20AND%20URBANIZATION%20IN%20EARLY%20INDIA.pdf#page=47"
+      },
+      "verified": true,
+      "secondSource": {
+        "ref": "Romila Thapar, The Penguin History of Early India",
+        "locator": "chapter on Vedic society, rajasuya and offerings to the ratnins, PDF p. 152",
+        "url": "https://tehattagovtcollege.ac.in/Pdf/Resources/History/Online-learning/PDF-Book/INDIAN%20HISTORY%20ANCIENT%20TIME/History%20of%20Early%20India%20From%20the%20Origins%20to%20AD%201300_Thapar.pdf#page=152"
+      },
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "risk": "medium"
+    },
+    {
+      "id": "F71",
+      "claim": "Telugu Akademi names Apala, Viswavara, Ghosa and Lopamudra as women poets of the Rigvedic period.",
+      "source": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 40",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "risk": "medium",
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F72",
+      "claim": "Recreations included horse and chariot racing, dice, music and dancing.",
+      "source": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 41",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "risk": "medium",
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08",
+      "revisionNote": "Clothing claim removed on 2026-12-09: local text sources did not substantiate cotton or wool-and-skins."
+    },
+    {
+      "id": "F73",
+      "claim": "The Andhra Pradesh textbook lists wheat, barley, milk, curd, ghee, vegetables and fruits among early Vedic foods.",
+      "source": {
+        "ref": "Telugu Akademi, Intermediate First Year History, Ancient Civilisations and Cultures",
+        "locator": "printed pp. 41",
+        "url": "https://bieap.apcfss.in/Uploads/Materials/HISTORY-I.pdf"
+      },
+      "risk": "medium",
+      "verified": true,
+      "verifiedBy": "codex-factcheck-2026-12-08"
+    },
+    {
+      "id": "F74",
+      "claim": "Vrajapati held authority over pasture grounds and led family or fighting-group heads to battle. Kulapa headed a family. Gramani first headed a small tribal fighting unit and later became a village head when the unit settled.",
+      "value": "vrajapati, kulapa, gramani",
+      "risk": "high",
+      "source": {
+        "ref": "R. S. Sharma, Ancient India, chapters 7–8",
+        "locator": "printed p. 48; local sharma-59.txt lines 14–23"
+      },
+      "verified": true,
+      "verifiedBy": "author-local-text-check-2026-12-09"
+    },
+    {
+      "id": "F75",
+      "claim": "The samiti is associated with traces of selection of the chief. Sabha and samiti were politically important assemblies. In the later phase the sabha became dominated by nobles and Brahmanas.",
+      "value": "sabha and samiti",
+      "risk": "high",
+      "source": {
+        "ref": "R. S. Sharma, Ancient India, chapters 7–8",
+        "locator": "printed pp. 47, 55; local sharma-58.txt lines 61–75 and sharma-66.txt lines 75–83"
+      },
+      "verified": true,
+      "verifiedBy": "author-local-text-check-2026-12-09"
+    }
+  ],
+  "allowedNumbers": [
+    "1500",
+    "1000",
+    "600",
+    "1",
+    "2",
+    "7",
+    "10",
+    "90",
+    "12",
+    "1028"
+  ],
+  "misconceptions": [
+    {
+      "id": "M01",
+      "wrong": "The Vedas are a single book written at one time.",
+      "right": "They are collections preserved through oral traditions and layered over time.",
+      "whyTempting": "The word Veda sounds like one fixed volume."
+    },
+    {
+      "id": "M02",
+      "wrong": "Samaveda is a separate non-Rigvedic subject with no connection to chanting.",
+      "right": "It is associated with verses arranged for chanting, many drawn from Rigveda.",
+      "whyTempting": "Names of the four Vedas are easily memorised without functions."
+    },
+    {
+      "id": "M03",
+      "wrong": "The Later Vedic period began with an overnight social revolution.",
+      "right": "Change was gradual and older practices continued.",
+      "whyTempting": "A boundary date looks like a sharp break."
+    },
+    {
+      "id": "M04",
+      "wrong": "Iron alone created Later Vedic states.",
+      "right": "Agriculture, surplus, settlement, labour and political claims interacted.",
+      "whyTempting": "One material cause is easier to remember."
+    },
+    {
+      "id": "M05",
+      "wrong": "The four-varna model describes every person's actual life.",
+      "right": "It is a social classification and does not capture every community or lived practice.",
+      "whyTempting": "The list looks complete and rigid."
+    },
+    {
+      "id": "M06",
+      "wrong": "Gargi's participation in a court debate proves that every woman had equal access to learning.",
+      "right": "Gargi is an attested example. NCERT describes most Upanishadic thinkers as men.",
+      "whyTempting": "A famous example is mistaken for a general rule."
+    },
+    {
+      "id": "M07",
+      "wrong": "Boghazkoi proves that Vedic people migrated along one certain route.",
+      "right": "It provides an external divine-name association, not a complete migration map.",
+      "whyTempting": "A foreign inscription feels like a direct narrative."
+    },
+    {
+      "id": "M08",
+      "wrong": "Painted Grey Ware proves that every Later Vedic site had identical culture.",
+      "right": "It is archaeological evidence associated with some settlements, not a universal identity.",
+      "whyTempting": "A diagnostic pottery tradition can be overgeneralised."
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Family",
+      "te": "కుటుంబం"
+    },
+    {
+      "en": "Marriage",
+      "te": "వివాహం"
+    },
+    {
+      "en": "Kinship",
+      "te": "బంధుత్వం"
+    }
+  ],
+  "pyqLinks": [
+    {
+      "factId": "F08",
+      "exam": "APPSC Group II Screening Test 2024, Series A",
+      "questionNumber": 18,
+      "source": {
+        "ref": "APPSC Group II Screening Test 2024, Series A, official final key",
+        "locator": "Series A, final key, Q18, printed p. 8, option 3"
+      },
+      "tests": "Identifying Boghazkoi from the names of Vedic gods in the inscription."
+    }
+  ],
+  "examDNA": {
+    "formats": [
+      "statement",
+      "match",
+      "assertion-reason",
+      "chronology",
+      "case"
+    ],
+    "commonDistractors": [
+      "near-date",
+      "swapped-pair",
+      "over-generalisation",
+      "source-function"
+    ]
+  },
+  "review": {
+    "factCheck": "PENDING",
+    "checkedBy": "codex-factcheck-2026-12-08",
+    "checkedAt": "2026-12-08",
+    "factsChecked": 73,
+    "corrections": [
+      "Author source audit added F26–F47 from opened NCERT pages.",
+      "F01–F02 were wrongly attributed to NCERT XII; exact chronology is in NIOS p49.",
+      "F20 narrowed to Gargi; Maitreyi awaits an opened standard reference.",
+      "F23 marked unverified; no independent review or lesson clearance is claimed.",
+      {
+        "id": "F12",
+        "was": "The early political unit was the jana, with smaller kin and settlement units including kula, grama and vis.",
+        "now": "The jana was a tribe and the vis a clan. Kula meant family. Sharma interprets grama in an early Rigvedic context as a smaller fighting group and describes its later association with a village.",
+        "source": {
+          "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+          "locator": "printed pp. 47-49",
+          "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+        }
+      },
+      {
+        "id": "F17",
+        "was": "Later Vedic agriculture became more settled and surplus supported specialists and stronger political claims.",
+        "now": "Settled cultivation supported a modest surplus from which producers could maintain princes and priests. Crafts diversified, while the surplus remained too small to sustain extensive urban growth.",
+        "source": {
+          "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+          "locator": "printed pp. 54-56",
+          "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+        }
+      },
+      {
+        "id": "F23",
+        "was": "The Purusha Sukta is Rigveda 10.90 and presents a social-category formulation; it is not proof that every person lived according to one fixed scheme.",
+        "now": "In the Purusha Sukta, Rigveda 10.90, the Brahmana is linked to the mouth, the Rajanya to the arms, the Vaishya to the thighs and the Shudra to the feet. The hymn expresses a social ideal.",
+        "source": {
+          "ref": "IGNCA, Vedic Heritage Portal, Rigveda, Shakala Samhita",
+          "locator": "Mandala 10, hymn 90, verse 12",
+          "url": "https://vedicheritage.gov.in/hi/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-10-sukta-090/"
+        }
+      },
+      {
+        "id": "F24",
+        "was": "The Rigveda preserves older and later linguistic layers through oral transmission.",
+        "now": "The Rigveda contains hymns composed at different times. Its oral tradition preserved them through careful recitation.",
+        "source": {
+          "ref": "R. S. Sharma, Ancient India, NCERT, chapters 7-8",
+          "locator": "printed pp. 45",
+          "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+        }
+      },
+      {
+        "id": "F65",
+        "was": "From a people’s name Panchala became a territorial name. Larger settlements and agricultural surplus supported chiefs, priests and craftspeople. Later kings still lacked the fully developed standing army of a mature territorial state.",
+        "now": "Panchala changed from the name of a people into the name of a territory. A modest surplus supported princes and priests. Later Vedic rulers still mustered tribal units for war.",
+        "source": {
+          "ref": "Sharma, Ancient India, ch. 8",
+          "locator": "pp. 51–56",
+          "url": "https://cdn1.byjus.com/wp-content/uploads/2020/03/Ancient-India-RS-Sharma.pdf"
+        }
+      },
+      {
+        "id": "F69",
+        "was": "Karma connects actions with consequences including rebirth. Moksha means release from the cycle. Rice, wheat, pulses and sesame accompanied later agriculture. Sesame oil and cooked rice entered ritual use.",
+        "now": "Karma links deeds with rebirth, and moksha means release from the cycle of birth and rebirth. Later Vedic agriculture included rice, wheat, pulses and sesame. Cooked rice was given as a gift, and sesame, a source of edible oil, was used in rituals.",
+        "source": {
+          "ref": "NIOS History, The Vedic Age",
+          "locator": "§§4.5, 4.9, pp. 53, 57",
+          "url": "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf"
+        }
+      }
+    ],
+    "pendingReason": "F74–F75 added from local text; F72 clothing claim removed. Fresh independent review required."
+  }
+}

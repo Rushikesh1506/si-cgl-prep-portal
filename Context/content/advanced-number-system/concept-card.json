@@ -1,0 +1,432 @@
+{
+  "chapterId": "advanced-number-system",
+  "subject": "mental-ability",
+  "review": {
+    "factCheck": "PENDING",
+    "note": "Rewritten from opened NCERT chapters; numerical examples checked in scratch Python. Fresh-session verification remains pending."
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "claim": "Natural numbers start at 1 here; whole numbers include 0; integers also include negatives. Rational numbers are p/q with integer p,q and q nonzero; irrational numbers cannot have that form. Their union is the real numbers.",
+      "source": {
+        "ref": "AP SCERT X Mathematics, Real Numbers; NCERT X Real Numbers",
+        "locator": "AP p1; NCERT 2019-20 pp11-17"
+      },
+      "verified": false
+    },
+    {
+      "id": "F02",
+      "claim": "An integer is even if divisible by 2, otherwise odd. Even plus even and odd plus odd are even; even plus odd is odd. A product is odd exactly when every integer factor is odd.",
+      "source": {
+        "ref": "NCERT VI Playing with Numbers",
+        "locator": "pp52-53; parity rules derived by writing integers as 2k or 2k+1"
+      },
+      "verified": false
+    },
+    {
+      "id": "F03",
+      "claim": "A prime is an integer greater than 1 with exactly two positive factors. A composite has more than two. Neither 0 nor 1 is prime or composite; 2 is the only even prime. Co-prime positive integers have HCF 1 and need not individually be prime.",
+      "source": {
+        "ref": "NCERT VI Playing with Numbers",
+        "locator": "pp51-53,58; zero excluded by the definition"
+      },
+      "verified": false
+    },
+    {
+      "id": "F04",
+      "claim": "Divisibility by 2 uses the final digit 0,2,4,6,8; by 5 uses 0 or 5; by 10 uses 0. For 4 inspect the last two digits; for 8 inspect the last three. These follow from place-value multiples of 10,100,1000.",
+      "source": {
+        "ref": "NCERT VI Knowing Our Numbers; Playing with Numbers",
+        "locator": "pp6-7; pp54-56"
+      },
+      "verified": false
+    },
+    {
+      "id": "F05",
+      "claim": "Divisibility by 3 or 9 is equivalent to divisibility of the digit sum. For 11 the alternating digit sum must be a multiple of 11, including zero. Powers of 10 leave remainder 1 modulo 3 or 9 and alternate 1,-1 modulo 11.",
+      "source": {
+        "ref": "NCERT VI Playing with Numbers; place-value derivation",
+        "locator": "pp55-57; derivation from decimal expansion"
+      },
+      "verified": false
+    },
+    {
+      "id": "F06",
+      "claim": "Divisibility by two co-prime integers implies divisibility by their product. Hence 6 requires 2 and 3; 12 requires 3 and 4. For non-coprime tests the guaranteed divisor is their LCM, not necessarily their product.",
+      "source": {
+        "ref": "NCERT VI Playing with Numbers",
+        "locator": "pp59-62"
+      },
+      "verified": false
+    },
+    {
+      "id": "F07",
+      "claim": "Every integer greater than 1 has a prime factorisation unique apart from order. Exponents count repeated prime factors.",
+      "source": {
+        "ref": "NCERT X Real Numbers",
+        "locator": "2019-20 pp7-10, Fundamental Theorem of Arithmetic"
+      },
+      "verified": false
+    },
+    {
+      "id": "F08",
+      "claim": "If N=p^a q^b for distinct primes, its positive divisors choose exponents independently from 0..a and 0..b. Therefore divisor count=(a+1)(b+1), and divisor sum=(1+p+...+p^a)(1+q+...+q^b). Extend by multiplying one factor for each prime.",
+      "source": {
+        "ref": "Derivation from NCERT X Fundamental Theorem of Arithmetic",
+        "locator": "pp8-9; independent exponent choices and distributive multiplication, shown explicitly"
+      },
+      "verified": false
+    },
+    {
+      "id": "F09",
+      "claim": "For positive integers, HCF takes each common prime to its minimum exponent. HCF(a,b)=HCF(b,r) when a=bq+r. Euclid repeats division until the remainder is zero; the final nonzero divisor is the HCF.",
+      "source": {
+        "ref": "NCERT X Real Numbers",
+        "locator": "pp3-5,10"
+      },
+      "verified": false
+    },
+    {
+      "id": "F10",
+      "claim": "For positive integers, LCM takes every occurring prime to its maximum exponent. HCF(a,b)*LCM(a,b)=a*b for two positive integers. This identity does not generally extend to three.",
+      "source": {
+        "ref": "NCERT X Real Numbers",
+        "locator": "pp10-11"
+      },
+      "verified": false
+    },
+    {
+      "id": "F11",
+      "claim": "Largest equal pieces with no waste use HCF. Earliest positive repetition of simultaneous periodic events uses LCM, when their initial phases agree. Square tile side uses HCF of rectangular dimensions expressed in the same measurement.",
+      "source": {
+        "ref": "NCERT VI Playing with Numbers",
+        "locator": "pp65-67; tiling derived from exact divisibility of both dimensions"
+      },
+      "verified": false
+    },
+    {
+      "id": "F12",
+      "claim": "For integer a and positive d, a=dq+r with integer q and 0<=r<d. Negative a may require negative q. Remainders of sums, differences and products can be computed from reduced operands, then reduced again.",
+      "source": {
+        "ref": "NCERT X Real Numbers; NCERT VI Playing with Numbers",
+        "locator": "X pp3-5; VI p60; sum and product extension by expanding a=dq+r"
+      },
+      "verified": false
+    },
+    {
+      "id": "F13",
+      "claim": "The same remainder r on division by several positive divisors means N-r is a common multiple. Bounds matter: N=r may be allowed unless a larger N or positive quotients are required. One less than multiples is handled by N+1.",
+      "source": {
+        "ref": "NCERT VI Playing with Numbers, corrected bound made explicit",
+        "locator": "pp66-67; consequence of division identity"
+      },
+      "verified": false
+    },
+    {
+      "id": "F14",
+      "claim": "Power remainders follow repeated multiplication modulo d. If a^k leaves 1, split n=kq+r to reduce the exponent. Do not assume cycle length d or d-1. Non-coprime bases can have an initial part before a repeating tail.",
+      "source": {
+        "ref": "Derivation from NCERT X division lemma and VI divisibility",
+        "locator": "X p3; VI p60; finite remainder multiplication shown in examples"
+      },
+      "verified": false
+    },
+    {
+      "id": "F15",
+      "claim": "For positive integer exponents, final-digit cycles are 2:2,4,8,6; 3:3,9,7,1; 7:7,9,3,1; 8:8,4,2,6. Digits 4 and 9 have period 2; 0,1,5,6 are fixed. Exponent remainder zero selects the last cycle position. Nonzero base to exponent zero equals 1.",
+      "source": {
+        "ref": "Derivation from decimal place value and repeated multiplication",
+        "locator": "NCERT VI Knowing Our Numbers pp6-7; NCERT VIII Squares and Square Roots pp90-92"
+      },
+      "verified": false
+    },
+    {
+      "id": "F16",
+      "claim": "A trailing decimal zero corresponds to a factor 10=2*5. A positive integer product has min(total exponent of 2,total exponent of 5) trailing zeros.",
+      "source": {
+        "ref": "NCERT X Real Numbers, prime factorisation application",
+        "locator": "pp9-10; matched-pair derivation"
+      },
+      "verified": false
+    },
+    {
+      "id": "F17",
+      "claim": "n! means the product 1 through n, with 0!=1. The exponent of prime p in n! is floor(n/p)+floor(n/p^2)+... . For decimal factorial zeros, powers of 5 suffice because factors 2 are more abundant. A factorial quotient subtracts prime exponents.",
+      "source": {
+        "ref": "Derivation from NCERT X Fundamental Theorem of Arithmetic",
+        "locator": "pp8-10; counting multiples of each prime power; factorial notation defined here"
+      },
+      "verified": false
+    },
+    {
+      "id": "F18",
+      "claim": "Reduce p/q first. Its decimal terminates exactly when positive q has no prime factors except 2 and 5. If q=2^a*5^b in lowest terms, at most max(a,b) decimal places are needed. Other denominators give a recurring decimal.",
+      "source": {
+        "ref": "NCERT X Real Numbers",
+        "locator": "2019-20 pp15-17, Theorems 1.5-1.7"
+      },
+      "verified": false
+    },
+    {
+      "id": "F19",
+      "claim": "A repeating block can be converted by multiplying by powers of 10 so identical recurring tails align, then subtracting. Pure k-digit recurring block B gives B/(10^k-1). A nonrepeating prefix needs an additional shift.",
+      "source": {
+        "ref": "Derivation using NCERT X rational-decimal discussion",
+        "locator": "pp15-17; decimal place-value subtraction"
+      },
+      "verified": false
+    },
+    {
+      "id": "F20",
+      "claim": "A nonnegative integer square has even prime exponents; an integer cube has exponents divisible by 3. Square endings are 0,1,4,5,6,9, but an allowed ending does not prove squareness. Nonzero square trailing zeros occur in even counts.",
+      "source": {
+        "ref": "NCERT VIII Squares and Square Roots; Cubes and Cube Roots",
+        "locator": "pp90-92,100-102; pp111-115"
+      },
+      "verified": false
+    },
+    {
+      "id": "F21",
+      "claim": "The principal square root is nonnegative; x^2=N for positive N has two real roots. Negative numbers have real cube roots, but no real square roots. Pair prime factors for square roots and group triples for cube roots.",
+      "source": {
+        "ref": "NCERT VIII Squares and Square Roots; Cubes and Cube Roots",
+        "locator": "pp99-101; pp114-116; negative-cube extension by multiplication"
+      },
+      "verified": false
+    },
+    {
+      "id": "F22",
+      "claim": "To obtain the smallest positive multiplier making a square, complete odd prime exponents to even ones; for a cube complete exponents to multiples of 3. Division instead removes incomplete exponent groups.",
+      "source": {
+        "ref": "NCERT VIII Squares and Square Roots; Cubes and Cube Roots",
+        "locator": "pp101-102; pp112-113"
+      },
+      "verified": false
+    },
+    {
+      "id": "F23",
+      "claim": "Square-root long division groups digits in pairs from the decimal point. Double the current root and choose the next digit by trial multiplication. Cube-root end-digit estimation requires a known perfect cube and a suitable size range.",
+      "source": {
+        "ref": "NCERT VIII Squares and Square Roots; Cubes and Cube Roots",
+        "locator": "pp103-106; pp115-116"
+      },
+      "verified": false
+    },
+    {
+      "id": "F24",
+      "claim": "To test primality of an integer greater than one, test prime divisors no larger than its square root. In any composite factor pair at least one factor is at most that root.",
+      "source": {
+        "ref": "NCERT VI Playing with Numbers",
+        "locator": "pp50-53; factor-pair derivation from prime and composite definitions"
+      },
+      "verified": false
+    }
+  ],
+  "allowedNumbers": [
+    "0",
+    "00",
+    "0.005",
+    "0.1666",
+    "0.175",
+    "0.233333",
+    "0.24",
+    "0.272727",
+    "0.36",
+    "0.363636",
+    "0.375",
+    "0.75",
+    "0.81",
+    "0.9",
+    "01",
+    "1",
+    "1.6666",
+    "02",
+    "2",
+    "03",
+    "3",
+    "04",
+    "4",
+    "05",
+    "5",
+    "06",
+    "6",
+    "07",
+    "7",
+    "08",
+    "8",
+    "09",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "16.6666",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "27.272727",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "70",
+    "72",
+    "75",
+    "77",
+    "81",
+    "84",
+    "90",
+    "91",
+    "92",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "103",
+    "106",
+    "108",
+    "111",
+    "114",
+    "116",
+    "120",
+    "121",
+    "123",
+    "125",
+    "126",
+    "140",
+    "143",
+    "144",
+    "150",
+    "151",
+    "168",
+    "175",
+    "180",
+    "195",
+    "198",
+    "200",
+    "210",
+    "216",
+    "224",
+    "240",
+    "243",
+    "252",
+    "270",
+    "289",
+    "294",
+    "299",
+    "323",
+    "342",
+    "347",
+    "350",
+    "360",
+    "375",
+    "391",
+    "392",
+    "420",
+    "432",
+    "437",
+    "477",
+    "540",
+    "583",
+    "675",
+    "720",
+    "810",
+    "840",
+    "900",
+    "901",
+    "960",
+    "990",
+    "999",
+    "1000",
+    "1001",
+    "1080",
+    "1170",
+    "1234",
+    "1296",
+    "1764",
+    "1800",
+    "2025",
+    "2026",
+    "3375",
+    "3600",
+    "5436",
+    "5678",
+    "5724",
+    "6480",
+    "7200",
+    "7392",
+    "21600",
+    "625000",
+    "648000",
+    "3628800"
+  ],
+  "misconceptions": [
+    {
+      "id": "M01",
+      "wrong": "Co-prime numbers must both be prime.",
+      "right": "Only their common factors matter."
+    },
+    {
+      "id": "M02",
+      "wrong": "HCF times LCM always equals a three-number product.",
+      "right": "The simple product identity is for two positive integers."
+    },
+    {
+      "id": "M03",
+      "wrong": "An allowed final digit proves a perfect square.",
+      "right": "It is only a necessary test."
+    }
+  ],
+  "glossary": []
+}

@@ -1,209 +1,586 @@
 [
   {
-    "title": "Understanding Indian Society",
-    "body": "\n<h3 id=\"s1-1\">1.1 Society: more than people in one place</h3><p>Imagine a railway platform. Hundreds of strangers stand together for ten minutes. Compare them with a neighbourhood whose members repeatedly cooperate, exchange services, disagree and follow shared rules. <strong>Society</strong> concerns an organised network of social relationships, not merely the number of bodies in a place.</p><ol><li>Social relationships involve expectations and meaningful interaction: a parent cares for a child, a teacher teaches, neighbours cooperate.</li><li>Relationships persist and form patterns even while individual members change.</li><li>Society includes cooperation and conflict. Shared membership does not mean everyone has equal power or identical beliefs.</li></ol>\n<h3 id=\"s1-2\">1.2 Social structure, status and role</h3><p>At a school, “teacher” and “student” are positions; teaching and learning are associated expectations. A <strong>status</strong> is a socially recognised position; a <strong>role</strong> is its expected behaviour. Social structure is the relatively patterned arrangement of relationships, positions and institutions.</p><ol><li>One person occupies several statuses: sibling, worker, neighbour and parent.</li><li>Roles can conflict: paid work and caregiving may demand the same hours.</li><li>Relatively stable does not mean permanently frozen. Education, migration and changing law can alter patterns.</li></ol>\n<h3 id=\"s1-3\">1.3 Group versus institution</h3><p>A particular family consists of people who recognise relationships to one another: it is a social group. <strong>Family as an institution</strong> means the socially organised norms, roles and practices surrounding kinship, care and related responsibilities. An institution is not simply a building.</p><table><caption>Ask whether the stem identifies people or an organised pattern</caption><thead><tr><th>Case</th><th>Classification</th><th>Reason</th></tr></thead><tbody><tr><td>A named family of four</td><td>Group</td><td>Particular related people</td></tr><tr><td>Social expectations about family care</td><td>Institutional pattern</td><td>Norms and roles that organise relationships</td></tr><tr><td>A school’s students and staff</td><td>Groups/organisation</td><td>Members can be identified</td></tr><tr><td>Education as a system of norms and roles</td><td>Institution</td><td>Persists beyond one batch of people</td></tr></tbody></table>\n<h3 id=\"s1-4\">1.4 Diversity and common institutions</h3><p>People across India organise family, marriage, education and economic life, but their forms differ. The presence of a common institution does not imply one uniform custom. Treat a description of a particular community, period or household as a bounded example.</p><ol><li>A family may live together or maintain obligations across homes.</li><li>A residence pattern does not reveal every person's beliefs or every legal rule.</li><li>Caste, tribe, gender and economy intersect with family, but their complete syllabuses remain separate topics. This chapter teaches the canonical family–marriage–kinship concept only.</li></ol>\n",
-    "te": "ఒక బస్‌స్టాప్‌లో చాలామంది ఉన్నంత మాత్రాన వాళ్లందరూ ఒక family group కారు. ఎవరి మధ్య ఏ సంబంధం ఉంది, దానికి ఏ బాధ్యతలు ఉన్నాయి అనేది చూడాలి. Institution అంటే భవనం కాదు. ఉదాహరణకు ఒక కుటుంబంలోని వ్యక్తులు group; కుటుంబం ఎలా పనిచేయాలనే సామాజిక నియమాలు institution లో భాగం. ఒకే వ్యవస్థ ఉన్నా ప్రతి ఇంట్లో ఒకే పద్ధతి ఉండాల్సిన అవసరం లేదు.",
-    "worked": "A question contrasts “Ravi’s household members” with “the recognised responsibilities of parents and children”. The first names a particular set of people; the second names patterned roles. Eliminate an option saying an institution exists only when it owns a building: the classification is about social organisation.",
-    "repair": "Classify “these six named students” versus “socially organised education”. Check: a group versus an institution; the same people can participate in an institution.",
-    "trap": "Society is not a crowd; an institution is not merely a building; diversity does not mean absence of organised relationships.",
-    "recall": "Give one example each of a status, role, group and institution without using the school example.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-NCERT"
-    ],
     "id": "family-b01",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Family, marriage and kinship as social institutions",
+    "subtitle": "What makes a practice an institution?",
+    "mustAnswer": [
+      "What makes a practice an institution?",
+      "Which responsibilities enter the definition of family?",
+      "How does marriage create new kin ties?",
+      "Whose viewpoint distinguishes orientation from procreation?",
+      "Why can care and conflict coexist?"
+    ],
+    "rows": [
+      [
+        "Institution",
+        "Rules recognise particular duties and expectations."
+      ],
+      [
+        "Kinship",
+        "Marriage connects relatives beyond the spouses themselves."
+      ],
+      [
+        "Orientation",
+        "The person's family of birth supplies the reference point."
+      ]
+    ],
+    "trap": "“Anyone who cares for a child becomes kin” sounds plausible because care appears in the definition. Check whether the carer already has a socially recognised family connection.",
+    "worked": "Question: Consider two statements. 1. A newly married person's spouse becomes kin. 2. Their marriage can also connect relatives who live apart. Which is correct? (a) 1 only (b) 2 only (c) Both (d) Neither. Step 1: Identify the adults whose union receives social recognition. Step 2: Consider the spouse's sister, who now has a connection through that marriage. Step 3: Changing the sister's address would leave this connection intact. Answer (c). Why the others fail: (a) misses the sister's link. (b) accepts the wider connection while overlooking the spouses. (d) denies both relationships created by the marriage.",
+    "tryq": "A daughter marries and moves next door. What happens to her family of orientation?",
+    "answer": "Her parents and siblings remain her family of orientation because the term identifies her position by birth.",
+    "revision": "Follow the recognised relationship first. Family, marriage and kinship answer different questions about the same people.",
+    "te": "బడి నుంచి వచ్చేసరికి అమ్మ పనిలో ఉంది. మేనత్త భోజనం పెట్టిందనుకో. ఇది బంధం వల్ల తీసుకున్న బాధ్యత. ప్రతిరోజూ ఆమె భోజనం పెట్టకపోయినా మేనత్త అనే బంధం ఉంటుంది. కుటుంబం (family) అంటే ఇలాంటి బంధాలూ బాధ్యతలూ కలిసిన వ్యవస్థ. స్నేహితుడు ఒక్కరోజు భోజనం పెట్టితే ఆ సహాయం మాత్రమే అతన్ని బంధువుగా చేయదు. అక్కకు పెళ్లయితే ఆమె భర్త బిడ్డకు బావ అవుతాడు. ఆ పెళ్లితో రెండు వైపుల బంధాలు కలుస్తాయి. అమ్మానాన్నలు, అక్క ఉన్న పుట్టిన కుటుంబం బిడ్డకు జన్మతో వచ్చింది. పెళ్లి తర్వాత అక్కకు ఏర్పడిన కుటుంబాన్ని ఆమె వైపు నుంచి చూడాలి. ఎవరు పని మానుకుని సంరక్షణ చేస్తున్నారో అడిగితే కుటుంబ బాధ్యత ఎలా పంచుకున్నారో తెలుస్తుంది. ప్రేమ ఉన్న ఇంట్లో కూడా పనిభారం ఒక్కరి మీదే పడవచ్చు.",
+    "sources": [
+      "F01",
+      "F11",
+      "F18",
+      "F24",
+      "F25",
+      "F26",
+      "F27",
+      "F28",
+      "F29",
+      "F41"
+    ],
+    "summary": [
+      "Social institutions organise conduct through expectations recognised by custom or law.",
+      "Marriage creates kin ties between spouses and between their relatives.",
+      "The family of orientation is the family of birth."
+    ],
+    "body": "<h3>Who looks after a child when school closes early?</h3>\n<p>Picture a girl waiting outside her school in Vijayawada. Her aunt comes because the parents expect relatives to share care. The school guard also waits with her. Both adults help, yet only one already has a kin relationship with her. Helping once does not make the guard her relative. The aunt remains a relative even on days when somebody else collects the girl.</p>\n<h3>From people to an institution</h3>\n<p>A social institution is an established arrangement of rules and expectations recognised through custom or law. A particular family consists of people. Family as an institution includes expectations about who raises children and which relationships bring lasting responsibilities. Such expectations can enable action. The girl can ask her aunt for help because their relationship carries recognised obligations. Expectations can also constrain action. An adult expected to collect her may have to turn down paid work that afternoon.</p>\n<h3>How three definitions fit together</h3>\n<p>A family connects close relatives, including adults who take responsibility for children. This definition draws attention to relationships and care. It supplies no compulsory address and assigns no particular adult the work of collecting children. Marriage is a socially recognised sexual union between adults. Recognition distinguishes a marriage from two adults simply sharing a room. Marriage also connects their relatives. A woman's brother becomes a brother-in-law to her spouse even if the new relatives have never met.</p>\n<p>Kinship names this wider network of recognised relationships, including ties established by adoption. Begin with the child and follow a parent to that parent's sister. The path explains exactly why the aunt belongs to her kin. Begin instead with an adult entering marriage. A person's family of birth is the family of orientation. The family formed through marriage is called the family of procreation. These labels identify a person's position and do not require the couple already to have children.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Family of orientation</td><td>పుట్టిన కుటుంబం</td><td>అమ్మానాన్నలు, అక్క</td></tr><tr><td>Affinal kin</td><td>పెళ్లితో వచ్చిన బంధువు</td><td>అక్కకు పెళ్లయితే ఆమె భర్త బిడ్డకు బావ</td></tr></tbody></table>\n{{V01}}\n<h3>Do not confuse a function with a fair distribution</h3>\n<p>Socialisation means learning the expectations and habits of one's society. A child learns how relatives address each other by hearing them speak. A functionalist asks how such learning and care keep family life going. A conflict approach asks who supplies the labour and who gets the benefits. One relative may provide care willingly while another repeatedly loses wages. Calling childcare a family function settles neither question about fairness.</p>\n<h3>How to answer this in the exam when people share an address</h3>\n<p>1. Identify which people have a recognised connection by descent, marriage or adoption. 2. Underline the expectation attached to that connection. 3. For orientation or procreation, name the person whose relationship you are describing.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XI, Introducing Sociology, Understanding Social Institutions, pages 40–42 and 46–47, explains institutions, family and kinship. NCERT XII, Indian Society, Social Institutions: Continuity and Change, pages 48–50, discusses inequality within families.</p>"
   },
   {
-    "title": "Family as a Social Institution",
-    "body": "\n<h3 id=\"s2-1\">2.1 Definition and characteristics</h3><p>A child lives with a parent and an adoptive sibling. Another person lives away for work but remains responsible for a parent. Both cases show why family cannot be reduced to one building or only biological ties. A <strong>family</strong> is a socially recognised network/group of relationships organised through birth/descent, marriage, adoption and associated care and obligations. Exact definitions vary across contexts; do not treat one historical model as every family's compulsory form.</p><ol><li>Family relationships usually involve recognised positions and expectations over time.</li><li>Kinship can persist when members do not share a home.</li><li>Emotional closeness varies: family may involve affection and support, but also disagreement, unequal burdens and conflict.</li></ol>\n<h3 id=\"s2-2\">2.2 Family versus household</h3><p>Four unrelated trainees rent a flat and share food and expenses. They form a domestic living unit—a <strong>household</strong> in the working sense used here. These facts do not establish family relationships. Conversely, a parent and adult children may belong to one family network while living in three households.</p><ol><li>Household identifies residence and domestic arrangements, commonly shared food/resources. Operational survey definitions can differ.</li><li>Family identifies recognised relationships and responsibilities. Co-residence alone does not prove kinship.</li><li>A person living alone can form a one-person household and still have relatives elsewhere.</li><li>One household can include family and non-family members. Do not assume the two categories are always identical or never overlap.</li></ol>\n<h3 id=\"s2-3\">2.3 Functions and responsibilities</h3><table><caption>Functions are patterns, not guarantees that every family performs them identically</caption><thead><tr><th>Function</th><th>Everyday example</th><th>Necessary caution</th></tr></thead><tbody><tr><td>Socialisation</td><td>Learning language, norms and ways of relating</td><td>Schools, peers and media also socialise</td></tr><tr><td>Care and emotional support</td><td>Helping a child or an older/ill person</td><td>Care can also come from non-kin; affection cannot be assumed</td></tr><tr><td>Economic cooperation</td><td>Pooling income, unpaid care, shared consumption</td><td>Sharing work does not ensure equal power</td></tr><tr><td>Social identity and continuity</td><td>Recognised relationships across generations</td><td>Not every family has children; adoption and other forms matter</td></tr></tbody></table>\n<h3 id=\"s2-4\">2.4 Economic and emotional roles can change</h3><p>A grandparent may care for a child while parents work; a daughter or son may send money from another city. These activities connect family with employment, education and public services.</p><ol><li>Paid income is not the only economic contribution; unpaid caregiving and domestic work also sustain living arrangements.</li><li>Sharing resources is not the same as deciding who controls them.</li><li>A family can support members and contain conflict at the same time. Study the described relations rather than declaring one form morally superior.</li></ol>\n<h3 id=\"s2-5\">2.5 Family of orientation versus family of procreation</h3><p>For a person describing the family in which they were born or brought up, use <strong>family of orientation</strong>. For the conjugal/parental family they form, use <strong>family of procreation</strong> in conventional textbook terminology. The latter name is not a claim that biological reproduction is compulsory or that adoptive/childless families lack legitimacy.</p><p>These are positions relative to a person, not rival house sizes. Asha can describe one family from her upbringing and another from her adult conjugal/parental position. Neither label alone specifies where spouses live or how many spouses are simultaneous.</p>\n",
-    "te": "Household అంటే ఇంట్లో కలిసి జీవించే ఏర్పాటును చూస్తాం. Family అంటే బంధం, గుర్తింపు, బాధ్యతలను చూస్తాం. నలుగురు స్నేహితులు kitchen పంచుకోవచ్చు; దాంతో వాళ్లు joint family అయిపోరు. మరోవైపు వేర్వేరు ఊళ్లలో ఉన్న తల్లిదండ్రులు, పిల్లల మధ్య family బంధం ఉండవచ్చు. ఇంట్లో డబ్బు సంపాదించడం ఒక్కటే పని కాదు; పిల్లల్ని, పెద్దవాళ్ల్ని చూసుకోవడం కూడా ఆర్థిక జీవితానికి అవసరమైన పని.",
-    "worked": "A survey records one woman living alone and receiving help from siblings in another town. “She has a one-person household” can be supported; “she has no family” cannot. The survey variable measures residential arrangement, while the assistance shows relationships beyond the home.",
-    "repair": "Two cousins share a home with an unrelated tenant. Must every household member be family? Check: no; the household contains kin and non-kin. Name the additional information needed to describe family ties: the actual relationships.",
-    "trap": "A shared kitchen is evidence about domestic arrangements, not proof of descent or a joint family. Family functions are not exclusive to family.",
-    "recall": "Draw two homes linked by a care/payment arrow. Explain why a household count can differ from a family-network description.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-NCERT"
-    ],
     "id": "family-b02",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Types of family: nuclear, joint and extended",
+    "subtitle": "What relationships identify a nuclear family?",
+    "mustAnswer": [
+      "What relationships identify a nuclear family?",
+      "Can a large family be nuclear?",
+      "When do brothers form an extended family?",
+      "Why did Desai question the label joint?",
+      "What evidence would establish a historical trend?"
+    ],
+    "rows": [
+      [
+        "Nuclear",
+        "One parental couple lives with its children."
+      ],
+      [
+        "Extended",
+        "Married siblings and their children can live together."
+      ],
+      [
+        "Historical claim",
+        "Present household size cannot establish past prevalence."
+      ]
+    ],
+    "trap": "“Three generations are essential” borrows a familiar picture of grandparents with grandchildren. Replace that picture with two married brothers sharing a home and count the couples again.",
+    "worked": "Question: Consider the following claims. 1. Two married brothers living with their families may form an extended family. 2. A third generation must live there. 3. Headcount alone identifies the structure. Which hold? (a) 2 only (b) 1 only (c) 1 and 3 (d) All three. Step 1: Mark the two couples formed by the brothers and their spouses. Step 2: Add their children beneath them without adding grandparents. Step 3: Compare that household with one couple raising several children. Answer (b). Why the others fail: (a) requires absent grandparents. (c) treats equal totals as equal structures. (d) accepts both of those mistakes.",
+    "tryq": "What evidence would distinguish two large households with exactly the same number of residents?",
+    "answer": "A roster showing the couples, their children and other related residents reveals the family structure hidden by the common total.",
+    "revision": "Count relationships before counting heads. Joint living has varied across Indian regions, social groups and historical periods.",
+    "te": "ఒక బిడ్డ, అక్క, అమ్మానాన్నలు ఒక ఇంట్లో ఉంటే దంపతుల జత ఒక్కటే. మరో ముగ్గురు పిల్లలు పుట్టినా జత ఒక్కటే ఉంటుంది. ఇదే కేంద్రక కుటుంబం (nuclear family) గుర్తించే ఉదాహరణ. చిన్నాన్న, పిన్ని తమ పిల్లలతో వచ్చి అక్కడే ఉంటే అదనపు దంపతుల జత చేరింది. ఇప్పుడు బంధాల నిర్మాణం మారింది. తాతయ్య తప్పనిసరిగా ఉండాలనే షరతు లేదు. పెళ్లయిన అన్నదమ్ముల కుటుంబాలు కలిసుంటే రెండే తరాలు కూడా ఉండవచ్చు. పెదనాన్న ఆదివారం వచ్చి భోజనం చేసి వెళ్లిపోతే మాత్రం కలిసున్న కుటుంబమని తేలదు. కలిసి నివసిస్తున్నారా అనే వివరమూ కావాలి. మన చుట్టూ చూసిన రెండు ఇళ్లతో దేశమంతా ఒకే పద్ధతి అనుకోవద్దు. పెద్దమ్మ ఇంట్లో సభ్యుల సంఖ్య సమానంగా ఉన్నా వాళ్ల మధ్య బంధాలు వేరుగా ఉండవచ్చు.",
+    "sources": [
+      "F02",
+      "F03",
+      "F04",
+      "F23",
+      "F35",
+      "F39",
+      "F40"
+    ],
+    "summary": [
+      "A nuclear family includes one parental couple and their children.",
+      "An extended family can include married siblings living together with their children.",
+      "The prevalence of joint living in India varied by region and social group."
+    ],
+    "body": "<h3>Can a family of seven be nuclear?</h3>\n<p>Imagine parents in Guntur raising five children together. A neighbour describes them as a large family. A sociologist could still describe the arrangement as nuclear. Large tells us how many people live together. Nuclear tells us how they are related. The five children belong to the same parental couple. Another household with fewer people could contain more couples and a different pattern of relationships.</p>\n<h3>Look for the additional couple</h3>\n<p>A nuclear family consists of one set of parents and their children. An extended family includes relatives beyond this arrangement. Its examples include married brothers living together with their families. Now imagine two brothers in adjoining houses. They share lunch every Sunday, then return home. The lunches show continuing contact. Shared meals show contact; a shared household requires living together.</p>\n<p>Three generations often appear in accounts of extended families. Picture parents, their married daughter, her spouse and their child living together. Count the older parents as the first generation. Their daughter and her spouse belong to the second. The grandchild belongs to the third. Now remove the grandparents from a different example involving two married brothers and their children. Two related couples still live together, although only two generations remain. This is why a third generation cannot serve as a compulsory test.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Nuclear family</td><td>తల్లిదండ్రులూ పిల్లలూ</td><td>నలుగురూ ఒకే ఇంట్లో ఉంటారు</td></tr><tr><td>Extended family</td><td>విస్తృత కుటుంబం</td><td>పెళ్లయిన అన్నదమ్ముల కుటుంబాలు కలిసి ఉంటాయి</td></tr></tbody></table>\n{{V02}}\n<h3>Why the Indian joint family became a debate</h3>\n<p>People sometimes imagine a past when every Indian lived in a joint family. They then read a small flat in a city as evidence that industrialisation destroyed that older arrangement. This argument requires proof about both time periods. Extended living arrangements predominated only in certain sections and regions. A survey of one city today cannot show how all families lived in the past.</p>\n<p>I. P. Desai drew attention to how most Indian languages translated the English expression joint family. A translated expression can conceal differences among the arrangements people describe in their own languages. Before comparing two surveys, find out whom each investigator counted together. Even an unchanged set of households can yield different classifications when investigators use different criteria.</p>\n<h3>Do not confuse a tendency with a necessary outcome</h3>\n<p>Consider parents working long hours in software jobs. Grandparents may join them to look after the children. Paid work in a city can therefore bring additional relatives into one home. This example challenges the claim that industrial employment always separates generations. It cannot establish that grandparents join every working couple.</p>\n<h3>How to answer this in the exam when sizes differ</h3>\n<p>1. Draw a bracket around each couple. 2. Place children beneath their parents. 3. Check which relatives actually live together before assigning a structural label.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XII, Indian Society, chapter 3, section 3.3, pages 48–50, discusses Desai and extended families. NCERT XI, Introducing Sociology, chapter 3, pages 42–43, examines industrialisation.</p>"
   },
   {
-    "title": "Types of Family",
-    "body": "\n<h3 id=\"s3-1\">3.1 Nuclear family: look at composition</h3><p>In an introductory classification, a <strong>nuclear family</strong> is a relatively small immediate conjugal/parent–child unit, commonly a couple with or without children or a parent with dependent children. Textbooks differ in their precise treatment of variants; use any explicit definition supplied in a question.</p><ol><li>The defining clue is composition, not love, wealth, city life or complete independence from relatives.</li><li>An adoptive parent–child unit is not excluded merely because the tie is not biological.</li><li>Living in a separate nuclear household does not mean a person has no wider kin.</li></ol>\n<h3 id=\"s3-2\">3.2 Extended family: beyond the immediate unit</h3><p>A parent, children and a grandparent living in one domestic arrangement illustrate vertical extension across generations. Two adult siblings with their respective families illustrate horizontal/collateral extension. <strong>Extended family</strong> incorporates relatives beyond the immediate conjugal/parent–child unit.</p><p>Size alone is unreliable: a couple with five children is not automatically extended, while a parent, one child and a grandparent can be an extended arrangement despite only three residents.</p>\n<h3 id=\"s3-3\">3.3 Joint family: composition plus organisation</h3><p>In Indian sociology, a <strong>joint family</strong> commonly involves related family units connected through joint responsibilities/resources, often common property, domestic arrangements and obligations. Textbook usage overlaps with extended family, so the chapter states the criterion rather than inventing a rigid universally accepted boundary.</p><ol><li>Co-residence/shared kitchen is common in many descriptions but cannot by itself establish joint kin organisation.</li><li>“Extended” highlights inclusion of additional kin; “joint” often highlights shared organisation/property/responsibility.</li><li>A legal joint-family category and a sociological household description are not interchangeable without checking their definitions.</li></ol>\n{{F01}}\n<h3 id=\"s3-4\">3.4 Four independent classification axes</h3><table><caption>Learn the questions before the fuller explanations in Sections9–10</caption><thead><tr><th>Axis</th><th>Question</th><th>Basic terms</th></tr></thead><tbody><tr><td>Composition/structure</td><td>Who makes up the unit?</td><td>Nuclear, extended, joint organisation</td></tr><tr><td>Descent</td><td>Through which parental line is membership traced?</td><td>Patrilineal: father-line; matrilineal: mother-line; bilateral: both sides recognised</td></tr><tr><td>Residence</td><td>Where do spouses live?</td><td>Patrilocal: with/near husband's family; matrilocal: with/near wife's family; neolocal: new home apart from both</td></tr><tr><td>Authority</td><td>Who has recognised decision-making power?</td><td>Patriarchal: male dominance; matriarchal: female dominance as an analytical category; shared authority also possible</td></tr></tbody></table>\n<h3 id=\"s3-5\">3.5 Realistic examples and exceptions</h3><p>A fictional couple lives in a city with one child but consults relatives about shared ancestral property. The domestic household may be nuclear, while wider joint obligations continue. Do not force one label to answer every question.</p><ol><li>Ask which unit the stem describes: residents, a kin network or a property-sharing group.</li><li>State the classification criterion; acknowledge overlap where the facts warrant it.</li><li>Do not infer region, personality or moral value from a structural label.</li></ol>\n",
-    "te": "Nuclear, joint, extended అన్నవి ముందు ఎవరు కలిసి ఉన్నారో చూడటానికి ఉపయోగపడతాయి. కానీ సంఖ్య ఒక్కటే సరిపోదు. ఇద్దరు parents, ఐదుగురు పిల్లలు ఉన్నా immediate unit కావచ్చు. ముగ్గురే ఉన్న ఇంట్లో grandparent కూడా ఉంటే extended arrangement కావచ్చు. “ఎవరు ఉన్నారు?”, “వంశం ఎవరి ద్వారా?”, “ఎక్కడ ఉంటారు?”, “నిర్ణయం ఎవరిది?” అని నాలుగు వేర్వేరు ప్రశ్నలు అడగండి.",
-    "worked": "Case A has two parents and four children. Case B has one parent, a child and a grandparent. Under the composition criterion, A can be nuclear despite being larger; B extends beyond the immediate parent–child unit. Reject an option using only the number of residents as a family-type test.",
-    "repair": "A couple and child live apart from grandparents but share specified obligations/property with relatives. Check: separate residence does not by itself prove that all wider joint organisation has ended.",
-    "trap": "Large does not automatically mean joint; small does not automatically mean nuclear. Descent, residence and authority are not synonyms for composition.",
-    "recall": "Classify the same fictional case on four axes, writing unknown when the case supplies no clue.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-NCERT"
-    ],
     "id": "family-b03",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Residence, descent and authority: patrilocal, matrilocal and neolocal families",
+    "subtitle": "What information establishes postmarital residence?",
+    "mustAnswer": [
+      "What information establishes postmarital residence?",
+      "How does neolocal residence differ from matrilocal residence?",
+      "Which parent transmits descent group membership?",
+      "What evidence concerns authority within a household?",
+      "Why can residence change without changing descent?"
+    ],
+    "rows": [
+      [
+        "Residence",
+        "Trace the married couple to its home."
+      ],
+      [
+        "Descent",
+        "Trace group membership through the relevant parent."
+      ],
+      [
+        "Authority",
+        "Identify who controls decisions and resources."
+      ]
+    ],
+    "trap": "A distractor may call a mother's household matriarchal simply because a married daughter lives there. Identify the residential clue and look separately for evidence about decision making.",
+    "worked": "Question: Match the clues. A. Couple lives with the husband's parents. B. Children belong to their mother's line. C. Couple establishes an independent home. Codes use i matrilineal, ii neolocal, iii patrilocal. (a) A-i, B-ii, C-iii (b) A-ii, B-iii, C-i (c) A-iii, B-ii, C-i (d) A-iii, B-i, C-ii. Step 1: A mentions the husband's parents as hosts, so assign iii. Step 2: B follows children to an ancestral group, giving i. Step 3: C describes a new residential arrangement, giving ii. Answer (d). Why the others fail: (a) assigns ancestry to an address. (b) makes the parental home independent. (c) exchanges the child membership and independent household clues.",
+    "tryq": "A couple leaves the husband's parental home. Why might the children's descent classification stay the same?",
+    "answer": "A move changes the family's residence while group membership can still pass through the same parent as before.",
+    "revision": "Ask three separate questions. Where do the spouses live? Through whom does descent run? Who exercises authority?",
+    "te": "అక్క పెళ్లయ్యాక భర్త తల్లిదండ్రుల ఇంట్లో ఉంటుందనుకో. ఇది నివాసం (residence) గురించి సమాచారం. పిల్లలు ఎవరి వంశంలో చేరతారో ఇంకా చెప్పలేదు. అదే అక్క తన అమ్మానాన్నల ఇంట్లో భర్తతో ఉంటే నివాసం భార్య వైపు ఉంది. ఇద్దరూ పెద్దల ఇళ్లకు వేరుగా అద్దె ఇంట్లో ఉంటే కొత్త స్వతంత్ర కాపురం. ఇల్లు కొత్తగా కట్టారా పాతదా అన్నది ఇక్కడ అవసరం లేదు. ఇప్పుడు అమ్మమ్మ భూమిని ఎవరికి ఇస్తుందో అడుగు. అది వారసత్వం గురించిన ప్రశ్న. భూమిని అమ్మడానికి చివరి నిర్ణయం ఎవరు తీసుకుంటారో అడిగితే అధికారం గురించి అడుగుతున్నాం. చిరునామా, వంశం, ఆస్తి, నిర్ణయం అన్నీ ఒకటిగా కలపకూడదు. అమ్మ పేరు కనిపించిందని ప్రతి జవాబూ అమ్మే అవుతుందని ఊహించలేం.",
+    "sources": [
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F15",
+      "F20",
+      "F21",
+      "F22",
+      "F37"
+    ],
+    "summary": [
+      "Patrilocal and matrilocal residence place spouses with the husband's or wife's parental family respectively.",
+      "Neolocal couples establish a household apart from both parental households.",
+      "Patrilineal and matrilineal descent transmit group membership through fathers and mothers respectively.",
+      "Patriarchy and matriarchy describe patterns of authority."
+    ],
+    "body": "<h3>What can a wedding invitation's new address tell you?</h3>\n<p>A couple moves into the bride's parental home in Visakhapatnam. Someone describes their children as members of the mother's descent group. Ask what evidence supports that second claim. The address tells you where the couple lives after marriage. It says nothing about the rule assigning children to an ancestral group. A rule organising one part of family life need not organise every other part.</p>\n<h3>Residence follows the couple to a place</h3>\n<p>Patrilocal residence places the couple with or near the husband's parental family. Matrilocal residence places them with or near the wife's parental family. Neolocal residence means setting up a separate home away from both parental households. A new building occupied by the husband's parents and the couple is still his parental home. Conversely, a couple can establish an independent home in an old rented flat. The age of the building cannot decide the residence label. Avunculocal residence places spouses with or near the husband’s maternal uncle. Here the host is his mother’s brother.</p>\n<h3>Descent follows a child to a line</h3>\n<p>A descent rule tells people which ancestral line connects them to their group. Under patrilineal descent, membership runs through fathers. Under matrilineal descent, membership runs through mothers. Both sons and daughters can belong to a maternal group. The difference appears when its members have children. A daughter's children continue her maternal line. A son's children take their own mother's line under the same rule. This does not erase the son's relationship with his children.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Patrilocal</td><td>భర్త తల్లిదండ్రుల వద్ద కాపురం</td><td>అక్క కొత్త నివాసం గురించి తెలిసింది</td></tr><tr><td>Matrilineal</td><td>తల్లి వైపు వంశం</td><td>బిడ్డకూ అక్కకీ అమ్మ ద్వారా సభ్యత్వం వస్తుంది</td></tr></tbody></table>\n{{V03}}\n<h3>Authority follows a decision</h3>\n<p>Who decides whether family land can be leased? Who has the recognised power to settle a disagreement? These are questions about authority. Patriarchy describes a pattern of male authority. Matriarchy refers to a pattern of female authority. Authority and descent through women describe different relationships. A woman may manage a Himalayan household while her husband works elsewhere. Daily responsibility in his absence does not establish female authority throughout her society.</p>\n<h3>Do not confuse inheriting with controlling</h3>\n<p>Imagine a daughter receiving family property through her mother's line. A maternal uncle manages it on behalf of relatives. The first detail concerns the route by which property passes. The second identifies a management role. To determine who can actually authorise a sale, ask about that decision specifically. The word mother in an account of succession cannot answer a question about control.</p>\n<h3>How to answer this in the exam with three different clues</h3>\n<p>1. Put the couple's home beside the word residence. 2. Put the child's membership beside descent. 3. Reserve authority for evidence about who exercises power. If a question supplies only one clue, leave the other two classifications open.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XII, Indian Society, chapter 3, pages 48–50, separates residence, inheritance and authority. IGNOU, Marriage, section 1.4, pages 15–16, explains postmarital residence.</p>"
   },
   {
-    "title": "Joint and Nuclear Families in India",
-    "body": "\n<h3 id=\"s4-1\">4.1 Compare arrangements without ranking them</h3><p>Two working adults and a child live alone; another household includes grandparents and two siblings’ families. Either arrangement may offer support and either may experience stress. Compare how resources, responsibilities and space are organised, not which family is morally better.</p><table><caption>Possible differences, not compulsory personality traits</caption><thead><tr><th>Dimension</th><th>Nuclear domestic unit</th><th>Extended/joint arrangement</th></tr></thead><tbody><tr><td>Immediate resident composition</td><td>Relatively small conjugal/parent–child unit</td><td>Additional kin or related family units</td></tr><tr><td>Care and resources</td><td>May receive help from non-resident relatives or services</td><td>May pool care, labour and resources among resident/wider kin</td></tr><tr><td>Decisions and tensions</td><td>Privacy/independence can coexist with burdens and conflicts</td><td>Support can coexist with negotiation, unequal burdens or conflict</td></tr><tr><td>Descent or legal status</td><td>Not established by small size alone</td><td>Not established by shared residence alone</td></tr></tbody></table>\n<h3 id=\"s4-2\">4.2 Household composition versus support network</h3><p>A nurse lives with a spouse and child; a non-resident grandmother provides regular childcare, while the nurse pays some of her medical bills.</p><ol><li>A household schedule may record only three residents.</li><li>A support-network study would also record the grandmother and two-way transfers.</li><li>The two studies answer different questions and can both be correct.</li></ol>\n<h3 id=\"s4-3\">4.3 Urbanisation and migration</h3><p>A worker moves to a city for employment and rents a small flat. Housing costs, job location and work schedules may favour smaller resident units. Yet remittances, visits, shared property and care can sustain wider relations.</p><ol><li>Migration can split residence without ending kinship.</li><li>Grandparents may move in to provide childcare; some households become larger rather than smaller.</li><li>Household forms can change across a life course: marriage, births, work moves, ageing and bereavement alter composition.</li><li>These mechanisms explain possible changes, not a claim that every Indian household follows one inevitable joint-to-nuclear sequence.</li></ol>\n<h3 id=\"s4-4\">4.4 Read evidence at the level measured</h3><p>A survey finds fewer residents per sampled urban household. The observation supports a statement about that sample's household size. It does not alone show that family affection, joint property or kin support vanished across India.</p><ol><li>Check the sample, date and variable.</li><li>Distinguish resident count from functions and authority.</li><li>Avoid converting an association into a single proven cause. Education, employment and housing can interact.</li></ol>\n<h3 id=\"s4-5\">4.5 Common misconceptions</h3><p>“Nuclear families never help relatives” confuses residence with support. “Joint families always have harmonious relations” substitutes an ideal for evidence. “Rural means joint, urban means nuclear” converts a possible pattern into a universal rule. Instead, describe the actual household and its wider relationships.</p>\n",
-    "te": "ఉద్యోగం కోసం వేరే ఊరికి వెళ్లినంత మాత్రాన బంధాలు పోవు. ఇంటికి డబ్బు పంపడం, పిల్లల్ని చూసుకోవడం, అనారోగ్యంలో సహాయం చేయడం కొనసాగవచ్చు. Survey లో ఇంట్లో ముగ్గురే ఉన్నారని నమోదైతే, వాళ్లకు బయట support లేదని చెప్పలేం. మరోసారి grandparents వచ్చి ఉంటే అదే household పెద్దదవుతుంది. మార్పు ఎందుకు జరిగిందో చూడాలి; ప్రతి ఇంటికీ ఒకే కథ పెట్టకూడదు.",
-    "worked": "A city sample shows average resident size declining. Option A concludes that all kinship obligations ended; option B says the sample has smaller resident units while wider ties need separate study. Choose B. Its wording stays within the measured variable and leaves unsupported inferences open.",
-    "repair": "A migrant household sends money to parents elsewhere. Does that prove common residence? Check: no. Does separate residence prove absence of family cooperation? Also no.",
-    "trap": "A measured household pattern is not proof of every relationship or a nationwide inevitable trend.",
-    "recall": "Name two mechanisms that can reduce resident size and one that can increase it, without asserting any is universal.",
-    "sourceIds": [
-      "S-NCERT",
-      "S-IGNOU"
-    ],
     "id": "family-b04",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Matrilineal descent: Khasi clans and the Nayar taravad",
+    "subtitle": "Whose clan do Khasi children enter?",
+    "mustAnswer": [
+      "Whose clan do Khasi children enter?",
+      "Why can a Khasi man belong to a maternal clan?",
+      "What was a Nayar taravad?",
+      "What did the karanavan manage?",
+      "Why must historical examples be dated?"
+    ],
+    "rows": [
+      [
+        "Khasi clan",
+        "Children enter their mother's descent group."
+      ],
+      [
+        "Taravad",
+        "Related members held property as a group."
+      ],
+      [
+        "Karanavan",
+        "A senior man managed historical taravad affairs."
+      ]
+    ],
+    "trap": "“Senior male manager means paternal descent” makes the manager's sex the test of membership. Follow a brother's children to their mother's group before deciding how membership passes.",
+    "worked": "Question: Consider these statements about a historical Nayar taravad. 1. A woman and her brother could belong together. 2. Her brother's children entered his group through him. 3. A senior man could manage economic affairs. Which hold? (a) 1 and 3 (b) 1 and 2 (c) 2 only (d) 3 only. Step 1: Place the siblings below their common mother. Step 2: Trace the brother's children through their own mother. Step 3: Identify the karanavan's management responsibility independently. Answer (a). Why the others fail: (b) transfers membership through the father. (c) keeps only the mistaken paternal link. (d) overlooks the siblings' common maternal membership.",
+    "tryq": "Can the Khasi youngest daughter's inheritance position establish who governs an entire village?",
+    "answer": "It identifies a place in property succession, while village authority requires evidence about the people exercising particular public powers.",
+    "revision": "Khasi and historical Nayar examples share maternal descent. The Khasi clan rule and the Nayar karanavan answer different questions.",
+    "te": "అమ్మమ్మను వంశవృక్షం మొదట పెట్టు. ఆమె కూతురు అమ్మ, కొడుకు మేనమామ. తల్లి ద్వారా వంశం వచ్చే పద్ధతి (matrilineal descent). అమ్మా మేనమామా ఇద్దరూ అమ్మమ్మ వంశంలోనే ఉంటారు. మేనమామ కూడా తన అమ్మ (అమ్మమ్మ) ద్వారానే ఆ వంశంలో చేరాడు. మేనమామ పిల్లల సభ్యత్వం మాత్రం వాళ్ల తల్లి ద్వారా చూడాలి. రవి ఈ పద్ధతిలో అమ్మ ద్వారా అమ్మమ్మ వంశంలో చేరతాడు. మేనమామ అదే వంశంలో ఉన్నా, ఆయన పిల్లలు రవి వంశంలోనే ఉంటారని అనుకోకూడదు. వాళ్ల అమ్మ ఏ వంశంలో ఉందో చూడాలి. ఇక్కడ పిల్లలకు వంశ సభ్యత్వం ఇచ్చేది తల్లి వైపు బంధం. ఖాసీలు మేఘాలయలో ఉంటారు; పూర్వపు నాయర్ తరవాడు కేరళలో ఉండేది. తరవాడులో పెద్ద పురుషుడు ఆస్తి వ్యవహారాలు చూసినా వంశ నియమం తల్లి వైపే ఉండవచ్చు. నిర్వహించేవాడు మగవాడు కనుక వంశం తండ్రి వైపు మారిందని రాయకూడదు.",
+    "sources": [
+      "F06",
+      "F08",
+      "F22",
+      "F48",
+      "F49",
+      "F50"
+    ],
+    "summary": [
+      "Khasi children enter their mother's clan in Meghalaya.",
+      "The historical Nayar taravad in Kerala grouped maternal relatives around shared property.",
+      "The karanavan was the senior man responsible for economic management."
+    ],
+    "body": "<h3>Where would a brother and sister appear on a maternal family tree?</h3>\n<p>Start with a grandmother and draw two branches for her daughter and son. Both children belong to her maternal descent group. Continue the daughter's branch to her children. They belong to that group because they enter through their mother. Now follow the son's branch to his children. Their mother supplies their maternal group membership. Being a father remains a recognised relationship even when children belong to another descent group.</p>\n<h3>The Khasi example in Meghalaya</h3>\n<p>Among the Khasi, descent follows the mother. Members of these clans claim a shared female ancestor. A clan here is a named group claiming common descent. Its marriage rule is exogamy, which requires a spouse from outside the specified group. Put these rules together. A woman marries outside her clan and her children enter her own clan. Her husband's different membership does not prevent him from being their father.</p>\n<p>Residence adds another detail. The account describes the husband living with his wife's family after marriage. Inheritance introduces a further distinction. The youngest daughter receives a special share in this Khasi property arrangement. The words youngest daughter identify a recipient in that setting. They cannot tell you who holds every office or who makes every political decision in Meghalaya.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Maternal descent</td><td>అమ్మ ద్వారా సభ్యత్వం</td><td>అక్కాతమ్ముళ్లిద్దరికీ ఒకే తల్లి</td></tr><tr><td>Taravad</td><td>పూర్వపు నాయర్ ఆస్తి సమూహం</td><td>తల్లి, ఆమె అన్నదమ్ములు ఒకే తరవాడులో ఉండేవారు</td></tr></tbody></table>\n{{V04}}\n<h3>The historical Nayar taravad in Kerala</h3>\n<p>In accounts of the Nayar, a taravad was a group of relatives connected through women and associated with common property. A sister, her brothers and her children could belong to the same group. Her brother's children belonged to their mother's group. This explains why a brother could have responsibilities towards his sister's children as well as ties to his own.</p>\n<p>The karanavan was the senior male responsible for economic management in the historical account. Follow the property manager back through the family tree. He belonged to the maternal group he managed. There is no contradiction between his sex and that rule of membership. Economic management by a senior man also does not turn the group into a paternal lineage.</p>\n<h3>Do not confuse a historical account with a permanent rule</h3>\n<p>Studies in central Kerala recorded changes in residence and recognition of connections on both parental sides. An account of an earlier taravad answers a question about that arrangement. It cannot supply every detail of a contemporary Nayar home. Likewise, the Khasi example cannot establish that every matrilineal group gives its youngest daughter the same share.</p>\n<h3>How to answer this in the exam with two regional accounts</h3>\n<p>1. Locate the Khasi example in Meghalaya and the Nayar example in Kerala. 2. Trace the children through their mother. 3. Match a named management office only to the account that describes it.</p>\n<h3>Where these facts come from</h3>\n<p>IGNOU, Kinship, sections 10.6.1 and 10.6.2, pages 139–141, describes both settings. NCERT XII, Indian Society, chapter 3, pages 49–50, distinguishes maternal inheritance from power.</p>"
   },
   {
-    "title": "Marriage as a Social Institution",
-    "body": "\n<h3 id=\"s5-1\">5.1 Meaning: an organised social relationship</h3><p>Two adults describe themselves as spouses and their relationship carries recognised rights, responsibilities and expectations. <strong>Marriage</strong> is a socially recognised union/institution organising spousal relationships. Its forms, rituals and legal requirements vary. A sociological description and a legal determination are different tasks.</p><ol><li>Recognition is socially organised, not merely an individual's private label.</li><li>Marriage may connect kin groups as well as spouses.</li><li>The applicable legal framework matters when the question asks legal validity. A ceremony alone is not a universal complete legal test.</li></ol>\n<h3 id=\"s5-2\">5.2 Functions and social significance</h3><p>Marriage can organise companionship, sexual expectations, care, parenthood, resource-sharing and alliances between kin groups. The functions vary, and no single outcome must occur in every marriage.</p><ol><li>Parenthood and reproduction are significant in many institutional accounts, but a marriage is not automatically absent because the couple has no children.</li><li>Families may negotiate rituals, residence and obligations around a union.</li><li>Social expectations can support people or create unequal constraints. Description is not approval.</li></ol>\n<h3 id=\"s5-3\">5.3 Social and cultural dimensions</h3><p>A wedding ritual, partner preference and rule of residence describe different aspects of marriage. A public celebration may express community recognition; it does not by itself identify the descent rule or decide every legal condition. The same form of marriage can occur with different residence patterns.</p><p>Normative means what people say ought to happen; descriptive means what is reported to happen. A legal rule is what the relevant legal system requires. Do not merge the three: a custom may be followed socially yet need separate legal examination.</p>\n<h3 id=\"s5-4\">5.4 Marriage versus family</h3><table><caption>Related institutions, different objects of classification</caption><thead><tr><th>Marriage</th><th>Family/kinship</th></tr></thead><tbody><tr><td>Centres on recognised spousal union and associated obligations</td><td>Includes parent–child, sibling, adoptive and other recognised ties</td></tr><tr><td>Can help establish affinal relationships</td><td>Not every family tie is produced by marriage</td></tr><tr><td>A specific union can dissolve through applicable processes</td><td>Not every related tie or parental obligation necessarily vanishes with that union</td></tr></tbody></table><p>A parent and adopted child illustrate a family relationship without a marital tie between those two people. A spouse pair illustrates a marital/affinal link. Do not confuse the relationship connecting the particular pair with every relationship in their wider network.</p>\n",
-    "te": "Marriage అంటే spouses మధ్య సామాజికంగా గుర్తించిన సంబంధం. Family లో ఆ సంబంధంతో పాటు parent–child, siblings, adoption వంటి బంధాలు కూడా ఉంటాయి. తల్లి–బిడ్డ మధ్య marriage లేదు, కానీ family సంబంధం ఉంది. పెళ్లి పద్ధతి, ఎక్కడ ఉండాలి, వంశం ఎవరి ద్వారా గుర్తిస్తారు అనేవి వేర్వేరు విషయాలు. సమాజంలో ఆచారం ఉందని చెప్పడం, చట్టం అనుమతిస్తుంది అని చెప్పడం ఒకటే కాదు.",
-    "worked": "A case describes a parent caring for an adopted child. “No marriage exists between them, therefore no family tie exists” is invalid: it treats marriage as the source of every family relationship. Identify the pair first, then classify its connecting relationship.",
-    "repair": "A union has a ceremony and the spouses set up a new home. Does this establish the descent system? Check: no; ceremony, residence and descent are separate dimensions.",
-    "trap": "Marriage is not synonymous with the entire family; a social category does not settle applicable law.",
-    "recall": "Give one family relation created through marriage and one that is not a marriage between the people named.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-NCERT",
-      "S-HMA"
-    ],
     "id": "family-b05",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Forms of marriage: monogamy, polygyny and polyandry",
+    "subtitle": "What does one spouse at a time mean?",
+    "mustAnswer": [
+      "What does one spouse at a time mean?",
+      "Can remarriage be consistent with monogamy?",
+      "What distinguishes polygyny from polyandry?",
+      "Which husbands make a polyandrous marriage fraternal?",
+      "Why can permission differ from prevalence?"
+    ],
+    "rows": [
+      [
+        "Serial monogamy",
+        "Successive marriages have no overlapping spouses."
+      ],
+      [
+        "Polygyny",
+        "Several wives share the same husband simultaneously."
+      ],
+      [
+        "Fraternal polyandry",
+        "The husbands of one woman are brothers."
+      ]
+    ],
+    "trap": "“Two brothers in a joint home means fraternal polyandry” uses the word brothers correctly but ignores their spouses. Establish whether both men share a wife before accepting it.",
+    "worked": "Question: Consider the following. 1. Remarriage after widowhood can fit serial monogamy. 2. Simultaneous husbands need not be brothers for a marriage to be polyandrous. Which is correct? (a) Neither (b) 1 only (c) 2 only (d) Both. Step 1: End the first marriage at the spouse's death before counting the next. Step 2: Identify the woman with more than one current husband. Step 3: Brotherhood distinguishes a narrower form of the second arrangement. Answer (d). Why the others fail: (a) rejects two valid classifications. (b) incorrectly requires all co-husbands to be brothers. (c) treats successive spouses as simultaneous ones.",
+    "tryq": "A survey documents two husbands but gives no information about their relationship. What can you classify?",
+    "answer": "If they are simultaneously married to the same woman, polyandry is established, while the fraternal subtype remains undetermined.",
+    "revision": "Look for overlap, then the shared spouse, then any relationship among that person's spouses.",
+    "te": "బంధువుకు మొదటి భాగస్వామి మరణించిన తర్వాత మరో పెళ్లి జరిగిందనుకో. రెండు పెళ్లిళ్లు జీవితంలో జరిగినా ఒకేసారి ఇద్దరు భాగస్వాములు లేరు. వరుస ఏకవివాహం (serial monogamy) అర్థం ఇదే. చిన్నాన్న, పెదనాన్న ఇద్దరూ ఒకే ఇంట్లో ఉన్నారంటే మాత్రం వాళ్ల వివాహ పద్ధతి తేలదు. ఇద్దరికీ వేర్వేరు భార్యలు ఉంటే అన్నదమ్ముల కుటుంబాలు కలిసున్నాయని మాత్రమే తెలుస్తుంది. ఒకే స్త్రీకి ఇద్దరూ ఒకేసారి భర్తలని చెప్పినప్పుడే సోదర బహుభర్తృత్వం గురించి ఆలోచించాలి. ఒక పురుషునికి ఒకేసారి పలువురు భార్యలుంటే బహుభార్యత్వం. తేడా తెలుసుకోవడానికి ముందు ఎవరికి పలువురు భాగస్వాములు ఉన్నారో చూడు. ఆ తర్వాత ఒకే కాలంలో ఉన్నారా అని అడుగు. వివాహానికి అనుమతి ఉండటం, ఎక్కువమంది దాన్నే పాటించడం కూడా వేరు.",
+    "sources": [
+      "F27",
+      "F30",
+      "F31",
+      "F32",
+      "F44"
+    ],
+    "summary": [
+      "Serial monogamy allows successive spouses after each earlier marriage ends.",
+      "Polygyny involves multiple current wives, while polyandry involves multiple current husbands.",
+      "In fraternal polyandry the husbands are brothers."
+    ],
+    "body": "<h3>Does a second wedding always mean two spouses?</h3>\n<p>Consider a man whose first wife died before he married again. Draw one horizontal line for each marriage. The first line ends before the second begins. His life history contains two marriages, yet there was no moment when he had two wives. Now imagine that both marriages existed during the same period. Overlap changes the sociological classification even though the number of weddings remains exactly the same.</p>\n<h3>One spouse now or several at once</h3>\n<p>Monogamy permits one spouse at a time. Serial monogamy allows successive marriages after earlier marriages end, without overlapping spouses. A person who remarries after divorce supplies another example. Divorce must end the earlier marriage for this particular illustration to work. Simply living in separate homes would tell us too little about whether that marriage ended.</p>\n<p>Polygamy is the broad category for having more than one spouse at once. It leaves a further question open. Does one husband have several wives, or does one wife have several husbands? In polygyny, the husband is the person with multiple wives. In polyandry, the wife is the person with multiple husbands. Count from the shared spouse each time. Looking at all married people in one extended family would answer a different question entirely.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Serial monogamy</td><td>ఒక్కో సమయంలో ఒక భాగస్వామి</td><td>రెండు పెళ్లిళ్ల కాలాలు కలవవు</td></tr><tr><td>Fraternal polyandry</td><td>అన్నదమ్ములు ఒకే స్త్రీకి భర్తలు</td><td>ఇద్దరు అన్నదమ్ములకు ఒకేసారి ఒకే భార్య</td></tr></tbody></table>\n{{V05}}\n<h3>Why brothers matter in one particular form</h3>\n<p>Fraternal polyandry means that a woman's husbands are brothers. Two brothers with separate wives can share farm work, a kitchen and land. Those details describe cooperation and shared residence. They supply no common wife and therefore cannot establish fraternal polyandry. Conversely, a woman with several husbands has a polyandrous marriage even if the husbands are unrelated. Add the word fraternal only when the relationship between the husbands is given.</p>\n<p>Historical accounts describe fraternal polyandry in Central Travancore and Jaunsar-Bawar in the Himalayas. A report from a particular locality shows that the arrangement occurred there. It cannot tell you that every household there practised it. Neither a mountain setting nor a shared farm is enough to identify the form of marriage.</p>\n<h3>Do not confuse what a custom permits with what families practise</h3>\n<p>Many people have one spouse even where multiple spouses are permitted. Permission answers whether a community recognises the arrangement. Prevalence answers how frequently people actually enter it. A question asking which practice predominates needs evidence about marriages themselves. A rule permitting another arrangement cannot supply that evidence.</p>\n<h3>How to answer this in the exam with a marriage timeline</h3>\n<p>1. Mark when each marriage starts and ends. 2. Circle any period of overlap. 3. Identify the shared spouse and then check whether the husbands are brothers.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XI, Introducing Sociology, chapter 3, pages 45–46, explains monogamy and plural marriages. IGNOU, Family, Marriage and Kinship, section 6.4.4, page 107, discusses Central Travancore. IGNOU’s discussion of Himalayan marriage in section 3.5 gives the Jaunsar-Bawar example.</p>"
   },
   {
-    "title": "Forms of Marriage",
-    "body": "\n<h3 id=\"s6-1\">6.1 Monogamy: count simultaneous spouses</h3><p>In the comparative classification used here, <strong>monogamy</strong> means one spouse at a time. A person has one spouse, the marriage ends, and later they marry another person: this is <strong>serial monogamy</strong>, successive one-spouse unions.</p><ol><li>Count the marriages existing at the same time, not lifetime ceremonies.</li><li>A past spouse is not automatically a simultaneous spouse.</li><li>This classification assumes the stated sequence; actual dissolution and validity depend on the relevant law.</li></ol>\n<h3 id=\"s6-2\">6.2 Polygyny and polyandry</h3><p><strong>Polygamy</strong> is an umbrella category for multiple simultaneous spouses. <strong>Polygyny</strong> describes one man with multiple wives simultaneously. <strong>Polyandry</strong> describes one woman with multiple husbands simultaneously in this conventional comparative terminology.</p><table><caption>Fictional examples classify a stated arrangement; they do not report current prevalence or legality</caption><thead><tr><th>Case</th><th>Category</th><th>Decisive clue</th></tr></thead><tbody><tr><td>A has one spouse at a time</td><td>Monogamy</td><td>Simultaneous count one</td></tr><tr><td>A man has two wives at the same time</td><td>Polygyny</td><td>One man, multiple simultaneous wives</td></tr><tr><td>A woman has two husbands at the same time</td><td>Polyandry</td><td>One woman, multiple simultaneous husbands</td></tr><tr><td>One marriage ends before the next begins</td><td>Serial monogamy</td><td>Sequence, not simultaneous multiplicity</td></tr></tbody></table>\n<h3 id=\"s6-3\">6.3 Do not answer a different axis</h3><p>A wife has one husband and the couple lives near her parents. “Monogamous” classifies spouse number; “matrilocal” classifies residence. Both can describe the case. “Matrilineal” would require a descent-transmission clue that the case does not supply.</p><ol><li>Identify the person and reference time.</li><li>List simultaneous spouses from the stated facts.</li><li>Apply the form name; then leave descent/residence/law undecided unless separately supplied.</li></ol>\n<h3 id=\"s6-4\">6.4 Descriptive form versus current prevalence</h3><p>A textbook may describe a form in a historical or ethnographic setting. That proves neither that all members of the named community followed it nor that it remains common or legally permitted today. The chapter uses clearly fictional cases for classification; named historical examples appear with context in Section11.</p>\n",
-    "te": "పెళ్లిళ్ల మొత్తం సంఖ్య కాకుండా ఒకే సమయంలో ఎంతమంది spouses ఉన్నారో చూడండి. ఒక వివాహం ముగిసిన తర్వాత మరో వివాహం అయితే serial monogamy. ఒకే సమయంలో ఒక పురుషునికి అనేక భార్యలు ఉంటే polygyny; ఒక మహిళకు అనేక భర్తలు ఉంటే polyandry. ఇవి arrangement పేర్లు మాత్రమే. ఆ సంబంధం చట్టబద్ధమా అని అడిగితే ఏ చట్టం వర్తిస్తుందో మరోసారి చూడాలి.",
-    "worked": "A fictional man marries B, that marriage legally ends, and he later marries C. There are two lifetime marriages but only one spouse at each time. Choose serial monogamy; reject polygyny because its defining simultaneous condition is absent. Neither the sequence nor the spouse count identifies a maternal descent rule.",
-    "repair": "A comparative case describes two simultaneous husbands and residence near the wife’s parents. Check: polyandry plus matrilocal residence; no automatic claim about descent or legality.",
-    "trap": "Multiple lifetime marriages ≠ simultaneous polygamy. Residence near a wife’s parents ≠ polyandry or matriliny.",
-    "recall": "Rebuild the four-row table from the criterion simultaneous versus successive.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-MARRIAGE",
-      "S-HMA"
-    ],
     "id": "family-b06",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Marriage rules: endogamy, exogamy, hypergamy, hypogamy, levirate and sororate",
+    "subtitle": "How can two opposite boundary rules coexist?",
+    "mustAnswer": [
+      "How can two opposite boundary rules coexist?",
+      "What does village exogamy actually exclude?",
+      "Whose starting rank is used for hypergamy?",
+      "Which relative links a levirate marriage?",
+      "How does sororate differ from sororal polygyny?"
+    ],
+    "rows": [
+      [
+        "Village exogamy",
+        "The relevant spouse must come from outside the village."
+      ],
+      [
+        "Hypergamy",
+        "Trace upward from the woman's own ranked group."
+      ],
+      [
+        "Sororate",
+        "A widower marries his late wife's sister."
+      ]
+    ],
+    "trap": "“Outside the village means outside the caste” borrows the direction of the rule and silently changes its boundary. Read the group named after the word outside before eliminating options.",
+    "worked": "Question: Consider a widow who marries her late husband's brother from her own caste. 1. The relationship fits levirate. 2. Their common caste makes this sororate. 3. The match lies within their caste boundary. Which hold? (a) 1 only (b) 2 and 3 (c) 1 and 3 (d) All three. Step 1: The husband died and his brother is the new groom. Step 2: Sororate would require a widower and his late wife's sister. Step 3: Check the caste boundary independently of bereavement. Answer (c). Why the others fail: (a) loses the within-caste observation. (b) reverses the surviving spouse. (d) includes the unsupported sororate label.",
+    "tryq": "A woman marries outside her village into a lower-ranked group. Which two details determine the labels?",
+    "answer": "The village boundary establishes an outside-village match, while movement downward from the woman's group identifies hypogamy in the stated ranking.",
+    "revision": "Boundary, direction of rank and the deceased spouse's sibling are three different clues for classifying marriage.",
+    "te": "అక్కకు మరో ఊరిలోని వ్యక్తితో పెళ్లి జరిగిందనుకో. వాళ్లది ఒకే కులం కావచ్చు. ఊరు హద్దు దాటారు కానీ కులం హద్దు దాటలేదు. బాహ్యవివాహం (exogamy) అన్నప్పుడు ఏ సమూహం బయటో చెప్పాలి. ఇప్పుడు మరణం తర్వాత జరిగే పెళ్లి ఉదాహరణను విడిగా చూద్దాం. బంధువైన విధవరాలు తన దివంగత భర్త తమ్ముడిని పెళ్లాడితే లెవిరేట్. ఆమెకు ఆ వ్యక్తి మరిది. భర్త అన్నతో (బావతో) జరిగే పద్ధతీ లెవిరేట్ నిర్వచనంలోకి వస్తుంది. కాబట్టి మరిది అనే గుర్తు తమ్ముడి ఉదాహరణకే తోడ్పడుతుంది. బంధువైన విధురుడు దివంగత భార్య చెల్లెలిని పెళ్లాడితే సొరొరేట్. పెళ్లి చేసుకునే వ్యక్తి వైపు నుంచి కొత్త భాగస్వామి బంధం లెక్కించాలి. కేవలం మళ్లీ పెళ్లి అయిందన్న సమాచారంతో పేరు తేలదు.",
+    "sources": [
+      "F16",
+      "F33",
+      "F34",
+      "F45",
+      "F46",
+      "F47",
+      "F60"
+    ],
+    "summary": [
+      "Endogamy requires marriage inside a specified group, while exogamy requires marriage outside one.",
+      "Hypergamy and hypogamy describe upward and downward marriage respectively from the woman's group.",
+      "In levirate a widow marries her deceased husband's brother.",
+      "In sororate a widower marries his deceased wife's sister."
+    ],
+    "body": "<h3>Can one marriage cross a village boundary and stay within a caste?</h3>\n<p>Imagine a bridegroom from the bride's caste but from another village. Suppose the applicable customs require marriage inside that caste and outside that village. The same match meets both requirements. There is no contradiction because the boundaries surround different sets of people. Draw a circle around caste members and a separate outline around residents of the village. The groom is inside the first and outside the second.</p>\n<h3>Boundary rules name the group</h3>\n<p>Endogamy requires selection within a specified group. Exogamy requires selection outside a specified group. Some northern Indian communities practise village exogamy. A daughter leaves her village at marriage and may live far from her natal relatives. Wedding songs express the separation she experiences. A song expressing sadness tells us about that experience. It cannot establish an identical marriage rule for every Indian village.</p>\n<p>Gotra exogamy concerns a descent group that claims common ancestry. Two people from different villages may still share a gotra. Changing the address in the question therefore cannot establish that the gotra rule has been satisfied. Look for the actual boundary in the wording.</p>\n<h3>Rank rules require a direction</h3>\n<p>Hypergamy describes a woman marrying into a group ranked above her own in the hierarchy under discussion. Hypogamy describes marriage into a group ranked below hers. Start both comparisons at the woman's group. Calling a groom older, better paid or more educated establishes none of these rank relationships by itself. The question must describe the groups and their relative standing. These terms report a social ranking and do not endorse it.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Levirate</td><td>మరణించిన భర్త సోదరుడితో వివాహం</td><td>తన దివంగత భర్త అన్నను (బావ) లేదా తమ్ముడిని (మరిది) పెళ్లాడింది</td></tr><tr><td>Sororate</td><td>మరణించిన భార్య సోదరితో వివాహం</td><td>దివంగత భార్య చెల్లెలిని పెళ్లాడాడు</td></tr></tbody></table>\n{{V06}}\n<h3>After a spouse dies, find that person’s sibling</h3>\n<p>In levirate, a widow marries her deceased husband's brother. In sororate, a widower marries his deceased wife's sister. In both examples the new spouse is a sibling of the deceased partner. Suppose a widow marries a man from her own village who has no such connection. That marriage is remarriage, but the village detail cannot make it levirate.</p>\n<h3>Do not confuse sisters married successively with simultaneous wives</h3>\n<p>A widower marrying his late wife's sister illustrates sororate. A man simultaneously married to sisters illustrates sororal polygyny. Both descriptions mention sisters. Only the second has multiple living wives at the same time. Decide which relationship the question asks you to classify before using the similarity between the words.</p>\n<h3>How to answer this in the exam when marriage rules overlap</h3>\n<p>1. Write down the boundary if the options say within or outside. 2. Draw an arrow from the woman's group for a rank question. 3. For remarriage, identify the deceased spouse and that person's sibling.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XI, Introducing Sociology, chapter 3, pages 45–47, describes group boundaries and village exogamy. IGNOU, Family, Marriage and Kinship, section 6.4.3, pages 105–106, explains rank and preferred marital relatives. IGNOU, Family and Marriage, section 9.2.2, page 128, describes sororal polygyny.</p>"
   },
   {
-    "title": "Marriage Rules and Partner Selection",
-    "body": "\n<h3 id=\"s7-1\">7.1 Endogamy: within which group?</h3><p>A fictional community R requires a partner from within R. That is <strong>endogamy at the community level</strong>: marriage within a specified social group. Always name the boundary. A group-membership boundary is not automatically a village or street-address boundary. The term alone does not tell you which groups a society uses or whether a specific marriage satisfies law.</p><h3 id=\"s7-2\">7.2 Exogamy: outside which group?</h3><p>The same community R contains clans A and B. It requires a person from clan A to marry outside A. That is <strong>clan exogamy</strong>. A person marrying someone from B while both belong to R follows community endogamy and clan exogamy simultaneously.</p><ol><li>Draw the larger group first, then its subgroups.</li><li>Check whether the partner remains inside or crosses each boundary.</li><li>The two rules contradict only if imposed on the same boundary in incompatible ways. Different levels can coexist.</li></ol>\n{{F06}}\n<h3 id=\"s7-3\">7.3 Gotra, community and kinship restrictions</h3><p>A <strong>gotra</strong> is a named descent-related grouping in relevant traditions. Some communities prescribe avoidance of a partner from the same gotra; practices vary by community and region. Gotra is not a universal substitute for every person's surname, caste, genetic relationship or legal test. Clan is a broader comparative category of claimed common descent, explained in Section9.</p><p>A <strong>prescriptive</strong> rule requires a category of partner; a <strong>preferential</strong> pattern favours one without necessarily making it compulsory. A reported preference for a cross-cousin in a particular community is not proof that every such cousin marriage is legally permitted. First classify the relationship, then check custom and applicable law separately.</p>\n<h3 id=\"s7-4\">7.4 Custom versus legal rule: limited statutory bridge</h3><p><strong>Legal text checked4 November2026:</strong> the Hindu Marriage Act 1955 is one specific framework. Section2 governs its applicability; its terms include Hindus, Buddhists, Jains and Sikhs, with the Section2(2)Scheduled-Tribe qualification unless the Central Government otherwise directs by notification. A kinship pattern merely occurring in India does not establish that HMA governs it.</p><table><caption>Two different HMA conditions: neither may be skipped</caption><thead><tr><th>Provision</th><th>General condition</th><th>Stated exception/check</th></tr></thead><tbody><tr><td>Section5(iv)</td><td>Not within prohibited degrees</td><td>Custom/usage governing each party permits the marriage</td></tr><tr><td>Section5(v)</td><td>Not sapindas of each other</td><td>Custom/usage governing each party permits the marriage</td></tr><tr><td>Section3(a)</td><td>Custom must satisfy the statutory requirements</td><td>Long, continuous and uniform observance, certainty and other prescribed qualifications; recent family approval alone is insufficient</td></tr></tbody></table><p>A prohibition is a restriction; an exception specifies when its ordinary result changes. An exception does not erase the general rule for everyone. This table is a learning boundary, not an exhaustive marriage-validity checklist. Other conditions/laws and facts remain relevant.</p>\n<h3 id=\"s7-5\">7.5 Sapinda counting: self starts at1</h3><p>Under Section3(f), the line of ascent extends to the third generation inclusive through the mother and fifth inclusive through the father, counting the person concerned as generation1. “Inclusive” means the stated boundary generation counts.</p><ol><li>Maternal example: self 1 → mother 2 → maternal grandmother 3.</li><li>Paternal example: self 1 → father 2 → paternal grandparent 3 → great-grandparent 4 → great-great-grandparent 5.</li><li>Two people can be sapindas where one is a qualifying lineal ascendant of the other or a common lineal ascendant is within the limits for each.</li><li>The statutory explanation includes specified half/uterine and adoptive relationships, not only full biological ties. This legal definition is not identical to the simplified social-science label “blood kin”.</li><li>Passing the sapinda condition alone does not establish that prohibited-degree and every other condition are satisfied.</li></ol><p>Worked count: a learner begins mother=1 and concludes maternal grandmother=2. Reset the reference: the person concerned is1, so grandmother is3. This is statutory generation counting, not the primary/secondary kinship classification of Section8.</p>\n",
-    "te": "“లోపల పెళ్లి”, “బయట పెళ్లి” అంటే ఏ group గురించి అంటున్నామో ముందు అడగాలి. Community లోపలే, తన clan బయట పెళ్లి చేసుకోవచ్చు. అప్పుడు endogamy, exogamy రెండూ సరైనవే. ఒక ఆచారం ఉందని చెప్పడం చట్టపరమైన exception నిరూపించడం కాదు. Sapinda లెక్కలో self ను1గా తీసుకోండి. Mother2, maternal grandmother3. కుటుంబంలోని వాళ్లు ఈరోజు ఒప్పుకున్నారని మాత్రమే దీర్ఘకాలంగా చట్టబద్ధమైన custom ఉందని చెప్పలేం.",
-    "worked": "Fictional R contains clans A and B. A partner from B is outside A but inside R: community endogamy plus clan exogamy. In a separate HMA question, recent relatives’ approval is offered as the entire custom exception. Reject that inference: the statute requires a qualifying custom governing each party, not mere personal agreement.",
-    "repair": "Count self, father, paternal grandfather and great-grandfather under the stated HMA rule. Check:1,2,3,4. Does clan exogamy automatically satisfy every HMA condition? No; different tests and governing law must be checked.",
-    "trap": "Name the group level. Gotra/surname ≠ complete legal-validity test. Statutory self=1; descent and legal generation limits are different classification systems.",
-    "recall": "Explain how two opposite-looking partner rules coexist, then reconstruct the two statutory counting limits.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-MARRIAGE",
-      "S-HMA",
-      "S-PATTERN"
-    ],
     "id": "family-b07",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Kinship: consanguineal and affinal ties, primary, secondary and tertiary kin",
+    "subtitle": "What makes a connection affinal?",
+    "mustAnswer": [
+      "What makes a connection affinal?",
+      "How do siblings count as primary kin?",
+      "Which person links a niece to her aunt?",
+      "When is a spouse's brother's child tertiary kin?",
+      "How do cross-cousins differ from parallel cousins?"
+    ],
+    "rows": [
+      [
+        "Affinal",
+        "A marriage link connects the relatives described."
+      ],
+      [
+        "Secondary",
+        "Two primary connections separate the people concerned."
+      ],
+      [
+        "Tertiary",
+        "Three direct relationships make the shortest available path."
+      ]
+    ],
+    "trap": "Counting people instead of connections makes a man's wife's brother tertiary because three people appear. Draw just the two lines between those people and classify him from the husband's position.",
+    "worked": "Question: Match a woman's relatives with their degrees. A. Her sister. B. Her sister's son. C. Her husband's brother's son. Use i primary, ii secondary, iii tertiary. Assume no additional links. (a) A-i, B-ii, C-iii (b) A-ii, B-i, C-iii (c) A-i, B-iii, C-ii (d) A-iii, B-ii, C-i. Step 1: A sibling is already a direct relative. Step 2: Reach the nephew through the sister and then her child. Step 3: For C, cross the marriage before following a sibling and child connection. Answer (a). Why the others fail: (b) reverses sister and nephew. (c) omits the extra marriage link for C. (d) places the direct sibling furthest away.",
+    "tryq": "How does a woman's sister's daughter relate to her by kind and degree, assuming no additional links?",
+    "answer": "She is consanguineal through the shared family line and secondary because the shortest path follows the sister to her daughter.",
+    "revision": "Name the starting person, mark marriage links and count direct relationships. Cousin classifications depend on the parents' sibling relationship.",
+    "te": "మేనమామ అంటే అమ్మ అన్న లేదా తమ్ముడు. మేనత్త అంటే నాన్న అక్క లేదా చెల్లి. వీళ్ల పిల్లలు బిడ్డకు క్రాస్ కజిన్లు (cross-cousins). ఎందుకంటే మేనమామ అమ్మకు, మేనత్త నాన్నకు భిన్న లింగపు తోబుట్టువులు. పెదనాన్న, చిన్నాన్న పిల్లలు, అమ్మ అక్క అయిన పెద్దమ్మ లేదా అమ్మ చెల్లి అయిన చిన్నమ్మ పిల్లలు సమాంతర బంధువులు. వీళ్లను అన్న, అక్క, తమ్ముడు, చెల్లి అని పిలుస్తాం. దక్షిణ భారత బంధుత్వ వివరణలో క్రాస్ కజిన్లను కొన్ని ఆచారాల్లో సాధ్యమైన వివాహ భాగస్వాములుగా చూస్తారు. బావ, మరదలు వంటి వివాహ బంధపు పిలుపుల నేపథ్యం ఇదే. తనకంటే చిన్న మేనమామ కూతురిని మరదలు అనవచ్చు. పెద్దవారికి, వేర్వేరు ప్రాంతాల్లో పిలుపు మారవచ్చు. ప్రతి జంట పెళ్లి చేసుకోవచ్చనే తీర్పు ఈ పేరుతో రాదు. సంబంధిత ఆచారమూ చట్టమూ చూడాలి. ",
+    "sources": [
+      "F11",
+      "F12",
+      "F13",
+      "F17",
+      "F28",
+      "F29"
+    ],
+    "summary": [
+      "Consanguineal kin share descent, while affinal kin are linked through marriage.",
+      "Parents, children, siblings and spouses are primary kin.",
+      "Secondary and tertiary kin require two and three primary connections respectively, counted from the person named."
+    ],
+    "body": "<h3>How can two people both be called uncle?</h3>\n<p>One uncle is your mother's brother. Another is your mother's sister's husband. Both may attend the same family ceremonies. To explain the difference, start from yourself and name each connection along the way. The first path follows your mother to her brother. The second follows your mother to her sister and then crosses a marriage. An everyday term of address alone hides that difference.</p>\n<h3>Kind of tie and distance from a person</h3>\n<p>Consanguineal kin are relatives connected through descent, including siblings who share a parent. Affinal kin are relatives connected through marriage, such as a spouse's sister. Social recognition matters when describing family ties. Adoption, for example, can establish a recognised parent and child relationship. A biological test alone cannot identify everybody a society recognises as family. In a diagram, distinguish the stated relationship from any guesses about how the relationship arose.</p>\n<p>The degree of kinship answers another question. From a specified person's position, how many direct family relationships connect the two people? Primary kin include a parent, child, sibling or spouse. Treat a sibling as one direct connection in this classification. Going up to a parent and down again would incorrectly add a step. Your spouse also stands one connection away although the connection arises through marriage.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Cross-cousin</td><td>మేనమామ లేదా మేనత్త బిడ్డ</td><td>అమ్మ తమ్ముడి కూతురి వరకు గీత గీయి</td></tr><tr><td>Parallel cousin</td><td>ఒకే లింగపు తోబుట్టువుల పిల్లలు</td><td>నాన్న అన్న పిల్లలు, అమ్మ అక్క పిల్లలు</td></tr></tbody></table>\n{{V07}}\n<h3>Secondary and tertiary paths</h3>\n<p>A secondary relative is reached through a primary relative's primary tie when there is no closer direct connection. Take a girl in Tirupati and her mother's brother. Her mother is her primary relative. Her mother and that brother are siblings, also a primary relationship. Two connections make the uncle secondary to the girl. The very same man is primary to her mother.</p>\n<p>A tertiary relative can be reached through three primary connections when no shorter route applies. Suppose a man asks about his wife's brother's daughter. Draw the path from him to his wife, then her brother, then his daughter. There are three connections although four people appear on the page. Start instead at his wife and only two connections remain.</p>\n<h3>Do not confuse cousins with their parents</h3>\n<p>Children of a brother and sister are cross-cousins. Children of two sisters or of two brothers are parallel cousins. Look at the siblings in the parental generation. The cousins' own sexes cannot distinguish the categories. Naming the cousin type also cannot establish that the pair may marry under a particular custom or law.</p>\n<h3>How to answer this in the exam from a named starting person</h3>\n<p>1. Mark the person whose relative is being classified. 2. Draw the shortest chain of primary connections given. 3. Count the connecting lines and mark any marriage link.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XI, Introducing Sociology, chapter 3, page 47, explains descent and marriage ties. IGNOU, Kinship, section 8.1, pages 108–109, distinguishes degrees. IGNOU, Family, Marriage and Kinship, section 6.4.3, page 106, explains cousin types. IGNOU, Kinship, sections 10.5.2–10.5.3, pages 137–138, supplies the southern kinship context.</p>"
   },
   {
-    "title": "Understanding Kinship",
-    "body": "\n<h3 id=\"s8-1\">8.1 Ego, kinship and diagram conventions</h3><p>When Tara asks “Who is that person to me?”, Tara is <strong>ego</strong>: the reference person from whose viewpoint we name the relationship. Ego means reference point, not selfishness. Kinship is the socially recognised organisation of relationships through descent, marriage, adoption and other culturally recognised ties.</p><ol><li>Read the legend before following a line. Our diagrams label parent/child, spouse and adoptive links explicitly.</li><li>Each parent–child level identifies a generation. Grandparents, their children and grandchildren give three represented generations.</li><li>A name or surname alone does not supply gender, parentage, residence or legal status. Use the stated labels only.</li></ol>\n{{F03}}\n<h3 id=\"s8-2\">8.2 Consanguineal and affinal relationships</h3><p>In ordinary introductory classification, <strong>consanguineal</strong> means relationships reckoned through birth/descent: biological parent–child, siblings and cousins are examples. <strong>Affinal</strong> means relationships established through marriage: spouses and in-laws are examples.</p><table><caption>Name the connecting relationship, not the shared address</caption><thead><tr><th>Pair</th><th>Category here</th><th>Connecting path</th></tr></thead><tbody><tr><td>Tara and her biological brother</td><td>Consanguineal</td><td>Recognised birth/descent sibling tie</td></tr><tr><td>Tara and spouse Dev</td><td>Affinal</td><td>Marriage</td></tr><tr><td>Tara and Dev’s mother</td><td>Affinal</td><td>Spouse → spouse’s mother</td></tr></tbody></table>\n<h3 id=\"s8-3\">8.3 Adoptive and socially recognised kinship</h3><p>Adoption can establish a recognised parent–child relationship without biological descent between those people. It is a real family relationship; a blood-only definition of all kinship would exclude it incorrectly. Some communities also recognise ritual or fictive kin, such as a specifically acknowledged ritual sibling.</p><ol><li>“Fictive” is a technical label for socially constructed kinship, not a claim that affection or obligations are fake.</li><li>Friendship or calling someone “uncle” informally does not automatically establish adoption, inheritance or a statutory kinship status.</li><li>State the classification context. The HMA explanation expressly includes adoption for its relevant definitions; an introductory biological contrast must not overwrite the legal wording.</li></ol>\n{{F02}}\n<h3 id=\"s8-4\">8.4 Primary and secondary kin: a different kind of degree</h3><p><strong>Primary kin</strong> are directly related in the conventional relational classification: parents, children, siblings and spouses. <strong>Secondary kin</strong> are primary kin of one's primary kin, such as a mother's brother or a spouse's parent, when not already in the primary category. Further connections may be classified as tertiary.</p><p>Do not count drawn parent-edge segments as if they were automatically these degrees. Siblings are primary kin even though a pedigree may draw their connection through a common parent. Statutory prohibited degrees and the HMA generation counts are separate systems. The question must specify which convention it uses.</p><p>Worked path: ego → mother (primary) → mother's brother (mother's primary sibling) gives a secondary kin relative to ego. Ego → spouse → spouse's mother also gives secondary kin, but the relationship is affinal. Kin degree and consanguineal/affinal category answer different questions.</p>\n<h3 id=\"s8-5\">8.5 Cross-cousins versus parallel cousins</h3><p>Cousins are related through their parents' sibling connection. Look at the <strong>connecting parents</strong>, not the cousins' own genders.</p><table><caption>Follow each path from ego</caption><thead><tr><th>Connecting parents</th><th>Examples</th><th>Category</th></tr></thead><tbody><tr><td>Two brothers or two sisters</td><td>Father’s brother’s child; mother’s sister’s child</td><td>Parallel cousins</td></tr><tr><td>A brother and sister</td><td>Father’s sister’s child; mother’s brother’s child</td><td>Cross-cousins</td></tr></tbody></table><p>In F03, Tara's father Neel and Rohan's mother Leela are brother and sister; Tara and Rohan are cross-cousins. This describes their kin relation, not permission to marry. Cousin classification by itself does not establish residence or descent rules either.</p>\n",
-    "te": "Relation ప్రశ్నలో ముందుగా “ఎవరికి సంబంధం?” అని ego ని గుర్తించండి. తర్వాత ఒక్క బంధం చొప్పున వెళ్లండి. Mother’s brother అంటే ముందు mother, తర్వాత ఆమె brother. Consanguineal, affinal అనేవి సంబంధం ఎలా ఏర్పడిందో చెబుతాయి. Primary, secondary అనేవి మరో వర్గీకరణ. Siblings ని primary అంటాం; diagram లో parent ద్వారా రెండు గీతలు కనిపించాయని secondary అనకండి. Cross లేదా parallel cousin తెలుసుకోవడానికి parents అన్నదమ్ములా, అక్కచెల్లెళ్లా, అన్నాచెల్లెళ్లా చూడాలి. Cousins అబ్బాయా అమ్మాయా అనేది నిర్ణయించే clue కాదు.",
-    "worked": "Tara → father Neel → Neel’s sister Leela → her son Rohan. Their connecting parents are brother/sister, so Tara and Rohan are cross-cousins. “Parallel because both share grandparents” uses an insufficient clue: parallel cousins also share grandparents. An option declaring legal marriage permission adds a conclusion the kinship path cannot supply.",
-    "repair": "Ego’s mother and another child’s mother are sisters. Check:parallel cousins regardless of the children’s genders. Separately classify ego’s spouse’s father:affinal; secondary under the stated primary/secondary convention.",
-    "trap": "Kinship need not be biological; an adoptive link is not a biological claim. Sociological kin degree ≠ diagram-edge count ≠ statutory generation count.",
-    "recall": "Trace one affinal and one consanguineal path aloud; then change the connecting parents and reclassify the cousins.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-KINSHIP",
-      "S-MARRIAGE",
-      "S-HMA",
-      "S-DEGREES"
-    ],
     "id": "family-b08",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Descent groups: lineage, clan, phratry, moiety and gotra",
+    "subtitle": "Which evidence identifies a traceable lineage?",
+    "mustAnswer": [
+      "Which evidence identifies a traceable lineage?",
+      "Why can a clan claim an unnamed ancestor?",
+      "What makes a grouping a phratry?",
+      "Why must moieties be complementary halves?",
+      "How can gotra exogamy coexist with caste endogamy?"
+    ],
+    "rows": [
+      [
+        "Lineage",
+        "Members can trace the intermediate descent connections."
+      ],
+      [
+        "Phratry",
+        "Several related clans belong to a grouping."
+      ],
+      [
+        "Moiety",
+        "One of two divisions covers part of the whole."
+      ]
+    ],
+    "trap": "“Two clans named, therefore two moieties” is tempting because moiety means half. Establish whether every member belongs to one of two complementary divisions before choosing that label.",
+    "worked": "Question: Consider an account of ancestry. 1. Membership follows one maternal line, with every link traced to a grandmother. 2. The account therefore supports calling the group a lineage. 3. It also proves their society has moieties. Which conclusions follow from statement 1? (a) 3 only (b) 2 and 3 (c) Neither (d) 2 only. Step 1: Identify the continuous genealogical chain to one ancestor. Step 2: That evidence satisfies the test for a lineage. Step 3: Look for a division covering the whole society and find none. Answer (d). Why the others fail: (a) asserts an unexplained division. (b) adds that same unsupported conclusion. (c) discards the demonstrated ancestry.",
+    "tryq": "Two villages contain members of one gotra. Does moving between the villages satisfy gotra exogamy for them?",
+    "answer": "Their place of residence changes, but the shared descent group still puts them inside the boundary excluded by gotra exogamy.",
+    "revision": "Traceable links identify a lineage. Claimed ancestry identifies a clan. Grouped clans suggest a phratry. Two complementary divisions identify moieties.",
+    "te": "ఒక వ్యక్తి నుంచి నాన్నకు, నాన్న నుంచి తాతకు, అక్కడి నుంచి మరో పూర్వీకుడికి గీతలు గీయగలిగితే మధ్య వ్యక్తులు తెలుసు. ఒక వైపు నుంచి సభ్యత్వం వచ్చే వంశరేఖ (lineage) గుర్తించడానికి ఇది ఉపయోగపడుతుంది. అదే పూర్వీకుడి నుంచి వచ్చామని పెదనాన్న చెప్పినా మధ్య తరాల పేర్లన్నీ తెలియకపోవచ్చు. అయినా ఆ ఉమ్మడి మూలాన్ని కుటుంబాలు అంగీకరిస్తాయి. అది క్లాన్ భావనకు దగ్గరైన ఉదాహరణ. సంబంధిత క్లాన్లు కలిసి పెద్ద సమూహమైతే ఫ్రాట్రీ. రెండు సమూహాల పేర్లు వినిపిస్తే అవే సమాజపు రెండు సగభాగాలని తేలదు. అందరూ వాటిలో ఏదో ఒక దానిలో చేరతారని కూడా తెలియాలి. గోత్రం పెళ్లికి హద్దుగా ఉంటే కుటుంబం ఊరు మారినంత మాత్రాన ఆ హద్దు మారదు. చిరునామాకీ పూర్వీకుల సంబంధానికీ తేడా ఉంచాలి.",
+    "sources": [
+      "F14",
+      "F43",
+      "F47",
+      "F48"
+    ],
+    "summary": [
+      "A lineage traces genealogical links to an ancestor, while a clan may claim ancestry without tracing every link.",
+      "A phratry groups related clans within a larger association.",
+      "A moiety is one of two complementary divisions covering the whole society.",
+      "Gotra exogamy excludes a spouse from one's own gotra."
+    ],
+    "body": "<h3>What is missing from a claim about a common ancestor?</h3>\n<p>Imagine two relatives unfolding a family tree. They can name the parents linking each living person to a particular grandmother. Now imagine a much larger group claiming descent from a founding ancestor. Members accept the connection but cannot supply every intermediate name. Both groups speak about ancestry. They differ in what people can demonstrate about the links connecting members to that ancestor.</p>\n<h3>Lineage and clan</h3>\n<p>A lineage traces group membership along a descent line through known genealogical connections to a common ancestor. Genealogical connections are parent and child links across generations. The remembered ancestor may be a woman or a man. The decisive clue is the traceable chain. Writing a family surname across the top of a diagram cannot fill in missing links.</p>\n<p>A clan claims common descent, even when members cannot trace all the intermediate connections. A founding figure may belong to tradition rather than documented history. The clan remains socially meaningful because people recognise membership and may follow rules based on it. Khasi clans claim descent from a woman ancestor. A marriage rule excluding members of the same clan can operate without each couple constructing a complete family tree.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Lineage</td><td>తెలిసిన వంశరేఖ</td><td>ప్రతి తరంలో కలిపే వ్యక్తిని చూపవచ్చు</td></tr><tr><td>Clan</td><td>ఉమ్మడి పూర్వీకుడిని అంగీకరించే సమూహం</td><td>మధ్యలో అందరి పేర్లు తెలియకపోవచ్చు</td></tr></tbody></table>\n{{V08}}\n<h3>How clans can be grouped</h3>\n<p>A phratry brings several related clans together in a larger grouping. Suppose an account names four clans, then identifies two of them as related members of a named association. You have evidence for grouping those clans. You still lack evidence that this association forms half of the entire society. The word phratry identifies the relationship between a grouping and its component clans.</p>\n<p>A moiety is one of two complementary divisions of a society. Complementary means that the two divisions together cover the membership being described. A village with two well-known clans could also contain people belonging to other clans. The presence of those two named groups would therefore establish very little about moieties. Look for an explicit division of the whole into halves.</p>\n<h3>Do not confuse a descent group with a residence group</h3>\n<p>Gotra can identify a descent group in a marriage rule. Gotra exogamy requires a spouse outside one's own gotra. A family moving to a different town does not thereby acquire a different ancestor. Similarly, different gotras within a caste allow a marriage to cross the gotra boundary while remaining within the caste. Neither the town's name nor the size of the wedding tells you whether these conditions are met.</p>\n<h3>How to answer this in the exam with nested groups</h3>\n<p>1. Ask whether each ancestral link can be traced. 2. For a larger grouping, identify what its members are. 3. Accept moiety only when the text divides the whole society into two complementary parts.</p>\n<h3>Where these facts come from</h3>\n<p>IGNOU, Kinship, sections 3.2.1–3.2.2, page 31, distinguishes moiety, phratry, clan and lineage. IGNOU, Family, Marriage and Kinship, section 6.4.3, page 105, discusses gotra restrictions in spouse selection.</p>"
   },
   {
-    "title": "Descent and Lineage",
-    "body": "\n<h3 id=\"s9-1\">9.1 Descent asks how membership is traced</h3><p>A fictional group recognises both sons and daughters as members but continues the group line through fathers. <strong>Descent</strong> is the socially recognised tracing of ancestry/group membership through specified parental links. It is not simply a list of every relative a person knows.</p><ol><li>A person has relatives on more than one side even where one line organises a particular descent group.</li><li>Group membership and which members transmit it to the next generation are distinct.</li><li>Do not infer a descent rule from residence or the person who chairs a meeting.</li></ol>\n<h3 id=\"s9-2\">9.2 Patrilineal versus matrilineal</h3><p><strong>Patrilineal</strong> tracing follows the father/male line; <strong>matrilineal</strong> tracing follows the mother/female line. These are forms of unilineal reckoning, using one parental line for the relevant descent membership.</p><ol><li>In a patrilineal group, daughters can belong to their father's group even if they do not transmit that membership to their children.</li><li>In a matrilineal group, sons can belong to their mother's group even if their children belong to those children's mother's group.</li><li>Therefore “male line” does not mean only men are members, and “female line” does not mean only women are members.</li></ol>\n{{F04}}\n<h3 id=\"s9-3\">9.3 Bilateral kinship</h3><p><strong>Bilateral</strong> reckoning recognises kin through both parental sides. A child recognises relatives of both mother and father without the case stating exclusive membership transmission through one side. School terminology may call this bilateral descent, but it should not be confused with a single exclusively paternal or maternal corporate lineage.</p><p>Knowing both sets of grandparents does not by itself prove an exclusive descent-group rule has disappeared; ask what membership rule is actually being described.</p>\n<h3 id=\"s9-4\">9.4 Lineage versus clan</h3><p>A <strong>lineage</strong> is a descent group whose members can trace genealogical links to a common ancestor. A <strong>clan</strong> generally claims common descent without necessarily demonstrating every intermediate genealogical link; it may comprise several lineages. Definitions vary across traditions, so retain the demonstrated-versus-claimed ancestry distinction supplied here.</p><ol><li>A shared surname alone does not prove a demonstrated lineage or legal kin relationship.</li><li>A clan boundary can matter in exogamy rules even without a complete pedigree.</li><li>A general term is not a licence to infer that every community uses identical groups.</li></ol>\n<h3 id=\"s9-5\">9.5 Descent versus inheritance and succession</h3><p><strong>Inheritance</strong> concerns transmission of property; <strong>succession</strong> can concern transfer of property, rights or an office according to the specified context. Descent concerns kin-group membership. They can be associated historically, but one does not mechanically settle all the others.</p><p>Case A follows maternal descent while a maternal uncle exercises authority. Case B follows paternal descent but a daughter inherits a particular property under the governing rule. Neither combination is logically impossible. Check the particular property/right, period and applicable rule before making a legal inference. Do not say matriliny means every item of property always passes only mother-to-daughter.</p>\n",
-    "te": "Patrilineal అంటే వంశసభ్యత్వం father line ద్వారా గుర్తించడం. దాంతో daughters సభ్యులు కారని కాదు. Matrilineal లో sons కూడా mother group కి చెందవచ్చు; కానీ వాళ్ల పిల్లల సభ్యత్వం ఆ పిల్లల mother ద్వారా నిర్ణయించవచ్చు. వంశం ఎవరి ద్వారా అంటే descent. ఆస్తి ఎవరికి వెళ్తుంది అంటే inheritance. ఇంట్లో నిర్ణయాలు ఎవరు తీసుకుంటారు అంటే authority. ఈ మూడు సమాధానాలు ఒకటే కావాలని అనుకోకండి.",
-    "worked": "Children enter their mother’s lineage, while a maternal uncle makes key decisions. The descent clue is explicitly maternal; male authority does not change it to patrilineal. Conversely, maternal membership does not prove women control all decisions or that spouses live with the wife’s parents. Leave residence unknown.",
-    "repair": "A son belongs to his mother’s lineage but his child belongs to the child’s mother’s lineage. Is the son’s membership a contradiction? Check:no; membership and transmission differ.",
-    "trap": "Matrilineal ≠ women-only membership ≠ matriarchy ≠ automatic property rule. Claimed ancestry and a demonstrated genealogical chain differ.",
-    "recall": "Trace membership for a son and daughter under both rules, then explain why an authority clue cannot replace that tracing.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-KINSHIP",
-      "S-NCERT"
-    ],
     "id": "family-b09",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Kinship usages: avoidance, joking relationships, teknonymy, avunculate, amitate and couvade",
+    "subtitle": "How does kin avoidance differ from hostility?",
+    "mustAnswer": [
+      "How does kin avoidance differ from hostility?",
+      "When does teasing identify a joking relationship?",
+      "Who is named through whom in teknonymy?",
+      "Which relatives distinguish avunculate and amitate?",
+      "What evidence identifies couvade at childbirth?"
+    ],
+    "rows": [
+      [
+        "Teknonymy",
+        "A child's name identifies the parent being addressed."
+      ],
+      [
+        "Avunculate",
+        "The mother's brother has a recognised special role."
+      ],
+      [
+        "Amitate",
+        "The father's sister holds a special position."
+      ],
+      [
+        "Couvade",
+        "The father follows prescribed observances around childbirth."
+      ]
+    ],
+    "trap": "“The aunt visited, so this is amitate” fails twice. Identify the father's sister specifically and establish that her role follows from custom rather than a single friendly visit.",
+    "worked": "Question: Match the clues to usages. A. A child's name identifies her father. B. A maternal uncle has recognised duties to his sister's son. C. A father observes birth restrictions. Use i couvade, ii teknonymy, iii avunculate. (a) A-ii, B-i, C-iii (b) A-ii, B-iii, C-i (c) A-iii, B-ii, C-i (d) A-i, B-iii, C-ii. Step 1: A uses the daughter's name as a way of addressing the parent. Step 2: B follows the mother's brother to his nephew. Step 3: C turns on the father's prescribed behaviour around birth. Answer (b). Why the others fail: (a) exchanges duties and birth restrictions. (c) misidentifies the naming practice. (d) applies couvade to a form of address.",
+    "tryq": "A father stays home to prepare meals after a birth. What further evidence would support couvade?",
+    "answer": "A recognised observance or restriction attached to fatherhood at childbirth would distinguish couvade from his practical choice to help.",
+    "revision": "For a kinship usage, identify the relative, the recognised behaviour and the occasion that calls for it.",
+    "te": "ఒక పిల్లవాడి పేరుకు నాన్న అనే మాట చేర్చి తండ్రిని పిలిస్తే, పిల్లవాడి పేరుతో తండ్రిని గుర్తిస్తున్నారు. ఈ పిలుపు పద్ధతిని టెక్నానిమీ (teknonymy) అంటారు. మేనమామ బహుమతి ఇచ్చినంత మాత్రాన అవంక్యులేట్ ఉందని చెప్పలేం. అమ్మ సోదరుడనే స్థానం వల్ల మేనల్లుడికి ప్రత్యేక బాధ్యత ఉందని తెలిస్తే ఆ ఆచారం తెలుస్తుంది. నాన్న సోదరి అయిన మేనత్తకు ప్రత్యేక ఆచార స్థానం ఉంటే అమిటేట్. ఇద్దరు బంధువులు గొడవపడి మాట్లాడుకోకపోవడం ఆచారబద్ధ దూరం కంటే వేరైన కారణంతో జరిగి ఉండవచ్చు. ఆ బంధంలో ఉన్నవాళ్లందరికీ పాటించాల్సిన నియమం ఉందా చూడు. పుట్టినప్పుడు నాన్న వంట చేయడం సహాయం. పుట్టుక సమయంలో తండ్రి పాటించాల్సిన ప్రత్యేక నియమం ఉంటేనే కువాడ్‌కు ఆధారం అవుతుంది.",
+    "sources": [
+      "F51",
+      "F52",
+      "F53"
+    ],
+    "summary": [
+      "Avoidance prescribes restraint, while a joking relationship permits customary teasing between specified relatives.",
+      "Teknonymy identifies a parent through a child's name.",
+      "Avunculate gives the mother's brother special responsibilities, while amitate concerns the father's sister.",
+      "Couvade involves a father's customary observances around childbirth."
+    ],
+    "body": "<h3>Why might someone call a neighbour Ravi's mother?</h3>\n<p>Imagine visiting an Andhra household where neighbours call a woman Ravi’s mother. They use her son’s name even when they know her personal name. The identifying link runs from the named child to the adult being addressed. The term for this practice is teknonymy. Calling the boy by his own name supplies no evidence of teknonymy. Neither does referring to his father's occupation.</p>\n<h3>When closeness allows distance or teasing</h3>\n<p>A kinship usage is a socially recognised way of behaving towards particular relatives. In avoidance, the relationship calls for restraint. Imagine a family custom restricting direct conversation between two specified relatives by marriage. They might respect one another and still observe that restraint. Silence after a private quarrel supplies a different explanation for the same outward behaviour.</p>\n<p>In a joking relationship, custom permits particular relatives to tease one another in ways ordinarily considered improper. Suppose two relatives exchange jokes at several weddings because their relationship gives them that freedom. The permission attached to their relationship is the decisive clue. A stranger who happens to tell the same joke has shown no such entitlement. Neither avoidance nor joking tells you whether the people secretly like or dislike one another.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Avunculate</td><td>మేనమామకు ప్రత్యేక స్థానం</td><td>మేనల్లుడి పట్ల ఆచారం ఇచ్చిన ప్రత్యేక బాధ్యత</td></tr><tr><td>Amitate</td><td>మేనత్తకు ప్రత్యేక స్థానం</td><td>సోదరుడి బిడ్డ పట్ల ఆచారం ఇచ్చిన ప్రత్యేక పాత్ర</td></tr></tbody></table>\n{{V09}}\n<h3>Which side supplies the specially recognised relative?</h3>\n<p>Avunculate gives the mother's brother a special role towards his sister's children. Start with a child and draw a line to the mother, then to her brother. Reverse the viewpoint and the children become his sister's children. Merely having a maternal uncle establishes ordinary kinship. The case must describe a recognised duty, privilege or authority attached to his position.</p>\n<p>Amitate gives the father's sister a special position towards her brother's children. Draw the father first, then his sister. In an illustrative family she could have a recognised ceremonial role specifically as the paternal aunt. One aunt buying a birthday present out of affection would provide too little information. The social expectation distinguishes the usage from an individual act of generosity.</p>\n<h3>Do not confuse couvade with any help after birth</h3>\n<p>Couvade refers to observances or restrictions followed by a father around childbirth. Picture a custom requiring the father to avoid specified work during this period. The restriction on him is part of the observance. A father may instead take time away simply to cook or care for his child. Practical help by itself cannot establish the customary restriction.</p>\n<h3>How to answer this in the exam from an action</h3>\n<p>1. Identify the people acting and the relevant kin connection. 2. Underline what custom permits, requires or restricts. 3. For naming, check whether the child's name identifies the parent.</p>\n<h3>Where these facts come from</h3>\n<p>IGNOU, Kinship, section 3.5, pages 36–37, describes kinship usages. Its subsections on avunculate, amitate, couvade and teknonymy distinguish the relevant relative, occasion and action.</p>"
   },
   {
-    "title": "Residence and Family Authority",
-    "body": "\n<h3 id=\"s10-1\">10.1 Patrilocal, matrilocal and neolocal residence</h3><p>After marriage, where do the spouses live relative to their families? <strong>Patrilocal</strong> means with/near the husband's family; <strong>matrilocal</strong> means with/near the wife's family; <strong>neolocal</strong> means establishing a new separate home apart from both. Residence terms describe a specified arrangement, not an unchangeable lifetime identity.</p><ol><li>Identify whose relatives form the residential reference.</li><li>With/near the wife’s parents is not a mother-line membership rule by itself.</li><li>Temporary work travel may differ from the stated normative or established post-marital residence. Read whether the case asks actual present residence or a customary rule.</li></ol>\n{{F05}}\n<h3 id=\"s10-2\">10.2 Patriarchy, matriarchy and shared authority</h3><p><strong>Patriarchy</strong> describes institutionalised male dominance/authority; <strong>matriarchy</strong> is the contrasting analytical category of female dominance/authority. Matriarchy is not a synonym for matriliny, and identifying a woman managing one household does not establish female domination of an entire society.</p><ol><li>Distinguish who performs a task from who has recognised power to decide.</li><li>Distinguish a particular household from wider institutional arrangements.</li><li>Authority may be negotiated/shared or differ by decision; do not force every case into absolute male-only/female-only control.</li></ol>\n<h3 id=\"s10-3\">10.3 Descent, residence and authority are separate</h3><table><caption>Only the stated clue supplies a classification</caption><thead><tr><th>Fact supplied</th><th>Supports</th><th>Does not establish alone</th></tr></thead><tbody><tr><td>Membership through mothers</td><td>Matrilineal descent</td><td>Wife-side residence or female dominance</td></tr><tr><td>Home near husband’s parents</td><td>Patrilocal residence</td><td>Father-line descent or every property rule</td></tr><tr><td>A senior man controls decisions</td><td>Male authority in the stated setting</td><td>Patrilineal descent or where spouses live</td></tr><tr><td>New separate home</td><td>Neolocal residence</td><td>No wider kin support</td></tr></tbody></table>\n{{F07}}\n<h3 id=\"s10-4\">10.4 Missing information is an answer, not a defect</h3><p>A fictional family traces membership through fathers and lives near the wife’s parents; property rules are not given. Classify it as patrilineal and matrilocal, leaving inheritance unknown. Do not repair the case by imagining a more familiar combination. Cases can deliberately mix axes to test whether the reader understands each one.</p><p>Method: <strong>Axis → Clue → Counterexample</strong>. Name what is asked, underline its relevant fact, then test the nearest alternative. If the alternative answers another axis, reject it even if it contains a true word about the family.</p>\n",
-    "te": "భార్య తల్లిదండ్రుల దగ్గర ఉంటే matrilocal. వంశం mother ద్వారా అయితే matrilineal. వినడానికి దగ్గరగా ఉన్నా రెండు వేర్వేరు సమాధానాలు. ఇంట్లో ఒక మహిళ ఖర్చుల లెక్క చూసుకుంటుందని మాత్రమే మొత్తం సమాజం matriarchal అని చెప్పలేం. నిర్ణయం తీసుకునే హక్కు ఎవరికి ఉంది? ఏ నిర్ణయం గురించి మాట్లాడుతున్నాం? అని చూడాలి. ప్రశ్నలో inheritance చెప్పకపోతే “తెలియదు” అని వదిలేయడం సరైన reasoning.",
-    "worked": "Membership follows fathers, residence is near the wife’s parents, and both spouses decide spending. The valid combination is patrilineal + matrilocal + shared decision-making in the stated domain. “Matrilineal because matrilocal” uses a residence clue to answer a descent question.",
-    "repair": "A couple moves from a parent-side home into a new independent home while the membership rule stays maternal. Check:residence changes to neolocal; descent remains matrilineal.",
-    "trap": "Sound-alike terms can classify different axes. Female household headship is not automatic societal matriarchy; task performance is not necessarily authority.",
-    "recall": "Give a logically possible mixed-axis example and explicitly mark one unknown dimension.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-KINSHIP",
-      "S-NCERT"
-    ],
     "id": "family-b10",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Marriage law: sapinda, prohibited degrees, dowry and child marriage",
+    "subtitle": "Where does the sapinda count start?",
+    "mustAnswer": [
+      "Where does the sapinda count start?",
+      "How far does each parental route extend?",
+      "Which relatives fall within prohibited degrees?",
+      "How do the two marriage Acts word custom?",
+      "When can a transfer qualify as dowry?",
+      "Does every child marriage have the same consequence?"
+    ],
+    "rows": [
+      [
+        "Maternal sapinda route",
+        "Count the individual first and include generation three."
+      ],
+      [
+        "Paternal sapinda route",
+        "The inclusive boundary reaches the fifth generation."
+      ],
+      [
+        "Voidable",
+        "The eligible party may seek annulment in court."
+      ]
+    ],
+    "trap": "“Both spouses must be children” mistakes the definition of a child marriage for a requirement applying simultaneously to both. Compare each person's completed age with the relevant threshold separately.",
+    "worked": "Question: Consider the central child marriage law. 1. A male aged twenty is a child under this Act. 2. His marriage to a woman aged nineteen falls within the child marriage definition. 3. Every such marriage is automatically void. Which hold? (a) 3 only (b) 1 only (c) 1 and 2 (d) All three. Step 1: Compare twenty with the male threshold of twenty-one. Step 2: One child party suffices despite the woman's age. Step 3: Distinguish the ordinary voidable rule from specific void cases. Answer (c). Why the others fail: (a) reverses the usual consequence. (b) misses the either-party test. (d) wrongly treats automatic nullity as universal.",
+    "tryq": "Two proposed spouses have a common ancestor. Why does that fact alone fail to settle the sapinda question?",
+    "answer": "The shared ancestor must fall within the relevant statutory limit measured independently along the route from each person.",
+    "revision": "Count self first. For dowry examine the marriage connection. Under the child marriage law examine each age before considering the legal consequence.",
+    "te": "సపిండ బంధం (sapinda relationship) లెక్కను పెళ్లి చేసుకునే వ్యక్తి దగ్గరే మొదలుపెడదాం. ఆ వ్యక్తి మొదటి గడి, అమ్మ రెండో గడి, అమ్మమ్మ మూడో గడి. తల్లి ద్వారా వెళ్లే దారిలో మూడో తరం కూడా హద్దులో ఉంటుంది. నాన్న ద్వారా మొదలయ్యే దారికి ఐదో తరం వరకు హద్దు. తాత మగవాడు కాబట్టి దారిని మార్చకూడదు. మొదటి అడుగు అమ్మ వైపా నాన్న వైపా అన్నది చూడాలి. ఇద్దరు పెళ్లి చేసుకోవాలనుకున్నప్పుడు ఉమ్మడి పూర్వీకుడి వరకు ఇద్దరి నుంచి విడివిడిగా లెక్కించాలి. అక్క పెళ్లి గురించి కుటుంబం చర్చిస్తే వయసు, నిషిద్ధ బంధాలు వంటి షరతులూ విడిగా వస్తాయి. సామాజికంగా బావ అని పిలుస్తున్నారు కాబట్టి చట్టపరమైన అనుమతి ఉందని తేల్చకూడదు. ఒక చట్టంలోని మినహాయింపును మరో చట్టానికి అలాగే మార్చకూడదు.",
+    "sources": [
+      "F54",
+      "F55",
+      "F56",
+      "F57",
+      "F58",
+      "F59"
+    ],
+    "summary": [
+      "Sapinda counting includes oneself, extending to three generations through the mother and five through the father.",
+      "The Special Marriage Act provides a civil route with its own marriage conditions.",
+      "Dowry under the central definition requires a connection with marriage.",
+      "Under the central child marriage law, the thresholds are twenty-one for males and eighteen for females."
+    ],
+    "body": "<h3>Whom do you count first on a legal family tree?</h3>\n<p>Begin with the person whose proposed marriage you are considering. Under the Hindu Marriage Act 1955, section 3(f), that person counts as generation one. On the route through the mother, the limit is generation three inclusive. On the route through the father, the limit is generation five inclusive. Thus the mother is second and her father is third on that maternal route. Counting the mother first would carry the boundary one generation too far.</p>\n<h3>Two relatedness tests under the Hindu Marriage Act</h3>\n<p>Sapindas include two people when one is the other's lineal ancestor within the relevant limit. They also include people sharing a lineal ancestor within the respective limits for both. Lineal means directly up or down the parent-child chain. When a common ancestor is involved, draw the route separately from each proposed spouse. A shared surname does not establish either route.</p>\n<p>Section 3(g) separately defines prohibited relationships. Examples include siblings, uncle and niece, aunt and nephew, and children of two sisters. Children of two brothers and children of a brother and sister also appear. The definition includes specified relationships through marriage. The Act includes adoption and half-blood relationships in applying these definitions. A question about prohibited degrees may therefore be answerable without calculating a sapinda limit.</p>\n<p>Section 5 sets marriage conditions, including mental capacity conditions and neither party having a living spouse. The bridegroom must have completed 21 years and the bride 18. Its prohibited-degree and sapinda restrictions allow a qualifying custom governing each party. An assertion that the couple personally agrees to the marriage supplies no evidence of such a custom.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Sapinda through mother</td><td>అమ్మ వైపు సపిండ లెక్క</td><td>అమ్మమ్మ మూడో గడిలో ఉంటుంది</td></tr><tr><td>Sapinda through father</td><td>నాన్న వైపు సపిండ లెక్క</td><td>తాత మూడో గడిలో ఉన్నా ఈ దారిలో హద్దు ఐదో తరం</td></tr></tbody></table>\n{{V10}}\n<h3>The civil marriage route and the dowry law</h3>\n<p>Section 4 of the Special Marriage Act 1954 provides a civil route with its own conditions. They include capacity, no living spouse, the specified ages and a prohibited-relationship test. Its custom proviso refers to a qualifying custom governing at least one party. Keep that wording attached to the correct Act.</p>\n<p>The central Dowry Prohibition Act 1961 connects dowry to marriage. Section 2 covers property or valuable security given or promised before, at or after marriage in connection with it. The definition excludes dower or mahr where Muslim personal law applies. Section 3 addresses giving or taking, while section 4 addresses demanding dowry. A later transfer cannot be classified from its date alone.</p>\n<h3>Do not confuse the age test with the legal consequence</h3>\n<p>Under the central Prohibition of Child Marriage Act 2006, a male under 21 or female under 18 is a child. Either party being a child suffices. Section 3 generally makes the marriage voidable at the child party's option through court. Voidable means the party can seek annulment. Section 12 specifies circumstances making a marriage void, including specified cases involving force or trafficking of a minor.</p>\n<h3>How to answer this in the exam under the central Acts</h3>\n<p>1. Identify the statute and the legal question. 2. Apply its definition to both parties where required. 3. Distinguish the condition for marriage from the consequence of a breach.</p>\n<h3>Where these facts come from</h3>\n<p>See Hindu Marriage Act sections 3 and 5 and Special Marriage Act section 4 for marriage conditions. Dowry Prohibition Act sections 2–4 cover marriage-linked transfers and demands. Prohibition of Child Marriage Act sections 2, 3 and 12 explain age and consequences.</p>"
   },
   {
-    "title": "Regional Diversity and Social Change",
-    "body": "\n<h3 id=\"s11-1\">11.1 Regional patterns need community and time</h3><p>A textbook describes a kinship pattern in a particular region. Use it as a situated account, not a prediction about every individual now living there. Language, religion, caste/community, class, migration and personal histories can produce variation within a region.</p><ol><li>Specify the community, period and practice actually supported.</li><li>A regional tendency admits exceptions.</li><li>Do not use a stereotype as an exam-elimination rule.</li></ol>\n<h3 id=\"s11-2\">11.2 South Indian examples and historical contexts</h3><p>IGNOU's kinship account discusses cross-cousin marriage preferences in some South Indian kinship settings; it does not justify “all South Indians marry cross-cousins”. The same source describes historical Nayar matrilineal organisation and <strong>sambandham</strong> relationships in Kerala. These are historical/ethnographic descriptions, not a current universal Nayar practice or a declaration of present legal validity.</p><p>Cross-cousin and parallel-cousin are relationship categories; whether a community prefers, requires, permits or avoids a marriage is another question. “Preferred” is not automatically “compulsory”, and custom does not replace the applicable legal test.</p>\n<h3 id=\"s11-3\">11.3 Gender, education and migration</h3><p>Education and employment may alter marriage timing, bargaining, care arrangements and residential choices. Migration can create separated households, remittances and new caregiving roles. These processes need not move all families in one direction.</p><ol><li>A daughter with paid employment may provide care or support previously expected from someone else.</li><li>A woman-headed household created by male labour migration does not alone establish a matriarchal society.</li><li>Smaller households can retain extended support; some working parents invite grandparents to live with them.</li><li>Ask who benefits, whose workload changes and which decision rights actually change. Avoid treating education as proof that every inequality automatically disappears.</li></ol>\n<h3 id=\"s11-4\">11.4 Historical marriage/procreation terminology</h3><table><caption>Recognition of a historical term does not endorse it or confer modern legal permission</caption><thead><tr><th>Term</th><th>Meaning in this comparative account</th><th>Important distinction</th></tr></thead><tbody><tr><td>Levirate</td><td>A widow’s union with her deceased husband’s brother in the relevant custom</td><td>Not simply any joint household</td></tr><tr><td>Sororate</td><td>A widower’s union with his deceased wife’s sister</td><td>Not a universal descent rule</td></tr><tr><td>Niyoga</td><td>Historical procreation arrangement discussed in relation to continuing a line where ordinary marital circumstances did not provide offspring</td><td>Not a contemporary universal legal permission</td></tr><tr><td>Sambandham</td><td>Historically situated relationship in Nayar ethnographic accounts</td><td>Matrilineal setting does not establish universal female rule</td></tr></tbody></table>\n<h3 id=\"s11-5\">11.5 Divorce, desertion and a dated court record</h3><p>Divorce dissolves a marriage through the relevant legal process. Judicial separation is a distinct status and does not itself dissolve the marriage. Living apart for a mutually agreed job is not automatically desertion.</p><p>In the HMA text checked4 November2026, Section13(1)(ib)provides a divorce ground of continuous desertion for at least two years immediately preceding the petition, with the statutory explanation addressing absence of reasonable cause and lack of consent/acting against the other spouse's wish, including wilful neglect. Two years alone does not automatically end a marriage. Section 13B concerns mutual-consent divorce under its prescribed process; do not transfer these clauses to every legal regime.</p><p>A dated Supreme Court office report relating to WP(C)348/2022 records procedural/mediation material in a historical talaq-e-hasan challenge. A mediation direction is neither final universal approval nor final universal invalidation. “Recently challenged” in a2024 paper is relative to that paper, not a claim of the latest outcome today. This chapter makes no latest-litigation disposition claim; primary final orders would need a separate current check.</p>\n",
-    "te": "“దక్షిణ భారతదేశంలో కొన్ని kinship settings లో ఈ preference కనిపిస్తుంది” అనేది పరిమితమైన వివరణ. దాన్ని “ఇక్కడి అందరూ ఇలాగే చేస్తారు”గా మార్చవద్దు. పాత Nayar ఆచారాన్ని చదివితే కాలం, community, సందర్భం గుర్తుంచుకోండి. అలాగే ఉద్యోగం కోసం spouses వేర్వేరుగా ఉండటం desertion అని వెంటనే చెప్పలేం. వాళ్ల consent, కారణం, వర్తించే చట్టం చూడాలి. Court mediation కి పంపిందంటే చివరి తీర్పు వచ్చేసిందని కాదు.",
-    "worked": "A report describes a woman managing a household while her spouse works elsewhere with her agreement. It supports a present caregiving/residential description. It does not by itself prove matriliny, societal matriarchy or HMA desertion. Separate the social observations from each legal or institutional inference.",
-    "repair": "A historical source describes sambandham; a later court record mentions mediation. Check:neither source by itself establishes current universal legal permission for the historical practice or a final court holding.",
-    "trap": "Historical ≠ present universal. A preference ≠ compulsory rule. Agreed separation ≠ automatic desertion. Procedural court material ≠ final general holding.",
-    "recall": "Read a new claim in three columns: reported practice, its time/community limits, and what remains legally or empirically unproved.",
-    "sourceIds": [
-      "S-NCERT",
-      "S-KINSHIP",
-      "S-MARRIAGE",
-      "S-HMA",
-      "S-HEENA",
-      "S-PATTERN"
-    ],
     "id": "family-b11",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Family change: migration, female headship, paid work and intergenerational care",
+    "subtitle": "Why can migration change household headship?",
+    "mustAnswer": [
+      "Why can migration change household headship?",
+      "How can paid work bring generations together?",
+      "Which Kolam example challenges a universal claim?",
+      "Why might domestic work increase despite employment?",
+      "What evidence shows continuity across separate homes?"
+    ],
+    "rows": [
+      [
+        "Remittances",
+        "Migrants send earnings to relatives at home."
+      ],
+      [
+        "Female headship",
+        "A woman carries responsibility for running the household."
+      ],
+      [
+        "Continuity",
+        "Kin can share obligations across different addresses."
+      ]
+    ],
+    "trap": "“The grandparent is a dependant because of age” overlooks what the person actually does. Identify the direction of care before drawing conclusions about obligations in the household.",
+    "worked": "Question: Consider the following changes. 1. A grandparent joins a household previously comprising only a working couple and their child. 2. Their household gains a generation. 3. Their existing kin relationship disappears. Which inference follows from the first statement? (a) 2 only (b) 3 only (c) Both (d) Neither. Step 1: Picture the parents and child before the move. Step 2: Add the parent of one spouse to their home. Step 3: The childcare arrangement depends on a continuing kin relationship. Answer (a). Why the others fail: (b) treats help as loss of kinship. (c) adds that contradiction to a valid inference. (d) overlooks the extra generation.",
+    "tryq": "A woman heads a household while her spouse works away. Which further evidence would support a claim about inheritance?",
+    "answer": "You would need evidence identifying who inherits which property under the succession rule because daily management cannot establish inheritance.",
+    "revision": "Follow people, earnings and care separately. The same move can alter household composition while preserving kin obligations.",
+    "te": "నాన్న పని కోసం దూరంగా వెళ్లాడు. అమ్మ రోజువారీ వ్యవహారాలు చేపట్టింది. నాన్న డబ్బు పంపితే అది వలస సంపాదన పంపకం (remittance). కానీ పిల్లను బడికి ఎవరు తీసుకెళ్లారు, అనారోగ్యంతో ఉన్న అమ్మమ్మను ఎవరు చూసుకున్నారు అనేది డబ్బు లెక్కలో కనిపించదు. పెద్దమ్మ దగ్గర ఉండి ఆ పని చేయవచ్చు. అమ్మానాన్నలకు పని ఆలస్యమైతే అమ్మమ్మ వాళ్ల ఇంటికి వచ్చి పిల్లల్ని చూసుకోవచ్చు. అప్పుడు ఉద్యోగం వల్ల తరాలు ఒక ఇంట్లో చేరాయి. అమ్మమ్మ వయసు ఎక్కువ కనుక ఆమె సాయం తీసుకునే వ్యక్తే అని అనుకోకు. ఆమె సాయం అందిస్తూ ఉండవచ్చు. వేరు చిరునామాల్లో ఉన్నా చిన్నాన్న, పెదనాన్న కుటుంబ బాధ్యత పంచుకోవచ్చు. నివాసం మారింది అంటే బంధాలన్నీ పోయాయని కాదు.",
+    "sources": [
+      "F09",
+      "F10",
+      "F19",
+      "F20",
+      "F24",
+      "F35",
+      "F36",
+      "F37",
+      "F38",
+      "F39",
+      "F40",
+      "F41",
+      "F42"
+    ],
+    "summary": [
+      "Migration can leave women responsible for everyday household management.",
+      "Paid employment can bring grandparents into the household to provide childcare.",
+      "Kin obligations can continue through remittances and care across separate homes."
+    ],
+    "body": "<h3>Who makes dinner when the working day moves?</h3>\n<p>Imagine two parents whose software shifts now finish after their child returns from school. One grandparent comes to live with them and takes over the afternoon meal. The parents' place of work has changed the timetable inside their home. The extra resident changes the household's structure. Yet the decision also draws on an existing expectation that relatives can care for children.</p>\n<h3>Migration changes the distribution of work</h3>\n<p>In some Himalayan villages, men leave in search of employment. Women who stay behind may run households and take decisions previously shared with absent relatives. Migration can therefore change who carries everyday responsibility without changing the local rule of descent. It can also leave relatives dependent on earnings sent home. Such earnings are called remittances. Their presence or absence changes the resources available to the people doing the daily work.</p>\n<p>A female-headed household has a woman carrying the position of household head. Possible situations include migration and widowhood. Female-headed households are accepted among the Kolams. These examples have different histories. One label for household leadership cannot tell us why a particular woman holds that role.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Remittance</td><td>వలస వెళ్లినవారు పంపే డబ్బు</td><td>ఇంటికి పంపిన సంపాదన</td></tr><tr><td>Care across households</td><td>వేరిళ్ల మధ్య సంరక్షణ</td><td>దగ్గరుండి వైద్యుని వద్దకు తీసుకెళ్తుంది</td></tr></tbody></table>\n{{V11}}\n<h3>Paid work and care can move in different directions</h3>\n<p>The picture of a male breadwinner and a female homemaker treats their tasks as separated. Examine actual arrangements, including women's paid work. A woman earning wages may continue to cook and care for dependants. Counting only paid hours would conceal some of the work sustaining her family. Conversely, knowing that an older person lives with a couple does not identify who needs help. A grandparent may supply childcare, receive help with daily tasks, or do both.</p>\n<h3>Do not confuse separate homes with severed relationships</h3>\n<p>Consider siblings who live in different cities but arrange care for an ageing parent together. They occupy different homes while sharing a family responsibility. Now suppose one sibling pays expenses and the other makes daily visits. Both contribute, though their contributions take different forms. Asking only who sends money would obscure time spent accompanying the parent. Family obligations can continue even when their practical expression changes.</p>\n<p>Changes can be intentional, as when adults choose a spouse against family preferences. Others follow events such as war or the unexpected loss of employment. Family members can disagree over either kind of change. Evidence of conflict belongs in an account of family life alongside evidence of affection.</p>\n<h3>How to answer this in the exam with a changing household</h3>\n<p>1. Name the event that changed the arrangement. 2. Identify the person taking on work or moving home. 3. Look for obligations that continue across the change.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XI, Introducing Sociology, chapter 3, pages 42–45, discusses work and female headship. NCERT XII, Indian Society, chapter 3, pages 48–50, connects migration, childcare and family change.</p>"
   },
   {
-    "title": "Master Comparison, Exam Traps and Assessment",
-    "body": "\n<h3 id=\"s12-1\">12.1 Master terminology matrix</h3><table><caption>Use the defining question, not a familiar prefix</caption><thead><tr><th>Question</th><th>Relevant terms</th><th>Tempting wrong inference</th></tr></thead><tbody><tr><td>Who lives and shares domestic arrangements?</td><td>Household</td><td>Every resident must be a relative</td></tr><tr><td>Who belongs to the family unit?</td><td>Nuclear/extended/joint, orientation/procreation</td><td>Resident count proves every family function</td></tr><tr><td>How many spouses simultaneously?</td><td>Monogamy/polygyny/polyandry; serial monogamy is successive</td><td>Lifetime marriage count proves simultaneous multiplicity</td></tr><tr><td>Which group boundary?</td><td>Endogamy/exogamy</td><td>Two different levels cannot coexist</td></tr><tr><td>How are these people related?</td><td>Consanguineal/affinal/adoptive/socially recognised; primary/secondary; cousins</td><td>Every relationship system uses one identical counting rule</td></tr><tr><td>Through which line is membership traced?</td><td>Patrilineal/matrilineal/bilateral reckoning</td><td>A male authority figure changes a stated maternal rule</td></tr><tr><td>Where do spouses live; who decides?</td><td>Patrilocal/matrilocal/neolocal; authority categories</td><td>Residence establishes inheritance and legal validity</td></tr></tbody></table>\n<h3 id=\"s12-2\">12.2 Case-classification decision tree</h3><p>Use <strong>Axis → Clue → Counterexample</strong>. Identify the question, isolate the relevant evidence and test the nearest alternative. Write unknown for unsupplied facts. A true term about another dimension can still be a wrong answer to the actual question.</p>{{F08}}\n<h3 id=\"s12-3\">12.3 Worked MCQ: combined axes</h3><p><strong>Fictional case:</strong> membership passes through mothers; spouses live near the husband’s parents; a maternal uncle controls specified lineage decisions. Which classification follows?</p><ol type=\"A\"><li>Matrilineal + patrilocal; matriarchy does not follow.</li><li>Patrilineal + patrilocal because a man makes decisions.</li><li>Matrilineal + matrilocal because all maternal clues imply one system.</li><li>Exclusive mother-to-daughter inheritance of every asset and complete marriage validity.</li></ol><p><strong>Worked answer:A.</strong> Membership supplies maternal descent; the husband's-family location supplies patrilocal residence. B substitutes authority for descent; C substitutes descent for residence; D invents property and legal facts. This is a guided demonstration, not one of the reserved unseen questions.</p>\n<h3 id=\"s12-4\">12.4 Worked MCQ: relation versus counting system</h3><p>A mother’s brother is classified as secondary kin under the stated sociological convention. The mother is ego’s primary kin; her brother is her primary sibling. This does not mean the uncle is the third HMA generation or that the drawing's every line counts as one sociological degree. Siblings remain primary in that convention. Always identify the counting system before computing.</p>\n<h3 id=\"s12-5\">12.5 Independent application, correction and delayed recall</h3><ol><li>Attempt the independent questions only after completing all teaching. They can combine earlier sections.</li><li>After an error or guess, explain the exact wrong step: boundary level, cousin-parent path, descent/residence mix-up, time/sample overclaim or law/custom confusion.</li><li>Return to the linked subheading; solve the item's changed repair without options. A memorised answer letter is not correction.</li><li>Tomorrow, reconstruct the four-axis board and three-generation tree. After several days, redraw partner-group boundaries and apply them to a new case. These are suggested retrieval opportunities, not a stored tracking feature or guaranteed retention schedule.</li></ol>\n<h3 id=\"s12-6\">12.6 Evidence, scope and a thirty-second recall</h3><p>Say: household is a living unit; family is a recognised relationship network; marriage is a spousal institution; kinship classifies ties; descent traces membership; residence locates spouses; authority concerns decisions. These can combine differently. No form is automatically morally superior.</p><p>All45assessed questions are original practice. Retained research includes17selected Group2Screening2024society questions, with7direct and2related observations, not a complete-topic frequency census. The source paper's final marks are observed evidence, not proof that every old item has been independently academically adjudicated here. The canonical placement is Group2Screening only. Named-custom and legal-history gaps are disclosed in the evidence report; this chapter does not claim complete coverage of the larger caste/tribe/inequality syllabus.</p>\n",
-    "te": "ప్రశ్నలో ఏ axis అడిగిందో ముందుగా గుర్తించండి. తర్వాత దానికి సరిపోయే clue మాత్రమే తీసుకోండి. “మహిళ పేరు ఉంది కాబట్టి matrilineal”, “భర్త దగ్గర ఉంటున్నారు కాబట్టి patrilineal” అని ఊహించకండి. ఇచ్చిన విషయం ఏదో, మనం అదనంగా ఊహిస్తున్నది ఏదో వేరు చేయాలి. సమాధానం సరైనదైనా మిగతా options ఎందుకు తప్పో చెప్పగలిగితేనే concept స్పష్టంగా వచ్చినట్టు. తప్పు వచ్చిన తర్వాత కొత్త example తో మళ్లీ ప్రయత్నించండి.",
-    "worked": "A fictional group requires a spouse inside community L but outside the person’s clan; members trace descent through fathers and the couple establishes a new home. Classify each supplied dimension: community endogamy, clan exogamy, patrilineal descent and neolocal residence. Authority and specific inheritance remain unknown. Each conclusion has its own clue.",
-    "repair": "Change only the home to the wife’s parents while leaving the membership rule unchanged. Check:residence becomes matrilocal; descent remains patrilineal. The changed fact does not alter every axis.",
-    "trap": "Do not answer the wrong dimension. Unknown is better than an invented inference. Social recognition, historical description and legal validity require separate evidence.",
-    "recall": "Without the table, ask seven classification questions and explain one counterexample to a tempting universal claim.",
-    "sourceIds": [
-      "S-IGNOU",
-      "S-NCERT",
-      "S-HMA",
-      "S-PATTERN"
-    ],
     "id": "family-b12",
-    "scope": "All explicitly numbered subheadings",
-    "minutes": null
+    "title": "Exam comparisons: family structure, descent, marriage rules and kinship usages",
+    "subtitle": "How does a match code preserve the order of clues?",
+    "mustAnswer": [
+      "How does a match code preserve the order of clues?",
+      "What distinguishes a structural label from a headcount?",
+      "Which comparison uses the woman's starting rank?",
+      "Which clues decide descent groups and kinship usages?",
+      "How do you evaluate a partly true statement?"
+    ],
+    "rows": [
+      [
+        "Home or line",
+        "Place spouses first and trace children separately."
+      ],
+      [
+        "Rank or boundary",
+        "Rank needs direction while a boundary needs membership."
+      ],
+      [
+        "Uncle or aunt",
+        "Identify both parental side and recognised role."
+      ]
+    ],
+    "trap": "A code may match the first and last terms perfectly while reversing the middle terms. Compare the surviving codes precisely where their assignments differ before selecting an answer.",
+    "worked": "Question: Match each clue. A. A widow marries the late husband's brother. B. A father's sister holds special ceremonial responsibilities. C. A couple lives with the husband's parents. Use i patrilocal, ii levirate, iii amitate. (a) A-ii, B-i, C-iii (b) A-iii, B-ii, C-i (c) A-ii, B-iii, C-i (d) A-i, B-iii, C-ii. Step 1: Bereavement and the husband's brother identify A as ii. Step 2: The paternal aunt's position fixes B as iii. Step 3: The parental home identifies C as i. Answer (c). Why the others fail: (a) exchanges a relative's position with residence. (b) gives the widow the aunt's usage. (d) assigns a marriage rule to the couple's address.",
+    "tryq": "A code matches exogamy to a higher-ranked groom. What would you need to establish each description?",
+    "answer": "Exogamy requires a match outside a specified group, while hypergamy requires upward movement from the woman's group in an identified hierarchy.",
+    "revision": "Read the relationship aloud before selecting a code. Words about place, ancestry, authority, rank and conduct answer separate questions.",
+    "te": "బంధాలను తెలుగు పిలుపులతో గుర్తించి జతపరిచే ప్రశ్నను చదువు. మేనమామ అంటే అమ్మ సోదరుడు. మేనత్త అంటే నాన్న సోదరి. ప్రత్యేక పాత్ర ఎవరికుందో ఇచ్చినప్పుడు ఈ రెండు దారుల్ని తారుమారు చేయకు. వంశం (descent) గురించి ప్రశ్నకు అక్క పెళ్లి తర్వాత ఉన్న చిరునామా ఒక్కటే జవాబు ఇవ్వదు. చిన్నాన్న పిల్లలు, మేనమామ పిల్లలు ఇద్దరూ బంధువులే కానీ వారి దగ్గరకు వెళ్లే దారి వేరు. వితంతువు తన భర్త తమ్ముడిని పెళ్లాడిందా, విధురుడు భార్య చెల్లెలిని పెళ్లాడాడా అని బంధపు మాటలతో చదువు. సమాధాన పట్టికలో తెలిసిన జతను ముందుగా గుర్తించి మిగిలిన జతలు చెక్ చేయి. వాక్యంలో మొదటి విషయం నిజమైనా దాని తర్వాత ఇచ్చిన తీర్మానానికి ఆధారం లేకపోవచ్చు. ఒక్క నిజమైన పదం కనిపించిందని మొత్తం ఎంపికను అంగీకరించవద్దు.",
+    "sources": [
+      "F02",
+      "F03",
+      "F05",
+      "F08",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F16",
+      "F21",
+      "F22",
+      "F30",
+      "F31",
+      "F43",
+      "F45",
+      "F46",
+      "F48",
+      "F52"
+    ],
+    "summary": [
+      "Patrilocal residence describes a couple's home, while patrilineal descent describes the child's line of membership.",
+      "Caste endogamy can coexist with gotra exogamy in the same marriage.",
+      "Amitate identifies the paternal aunt's position, while avunculate identifies the maternal uncle's position."
+    ],
+    "body": "<h3>Which single word would make a true statement false?</h3>\n<p>Suppose a question says that a daughter's maternal inheritance proves matriarchy. The first two words identify a route for property. The last word makes a claim about power. A statement can begin with an accurate observation and end with an unsupported inference. In a matching question the same mistake can hide inside a code whose other pairs look plausible.</p>\n<h3>First and second pairs: people and structure</h3>\n<p>Family and kinship differ in reach. Imagine a child's household and the mother's brother living elsewhere. He belongs to the wider network even if he has never shared their home. Nuclear and extended distinguish structures within families. Count the related couples in the example of married brothers living together. Counting the brothers alone hides the spouses who make the example informative.</p>\n<h3>Third and fourth pairs: address and power</h3>\n<p>Patrilocal and patrilineal sound similar because both refer to a paternal side. Only the first puts a married couple in a particular place. Only the second follows group membership through fathers. Matrilineal and matriarchal separate transmission through mothers from authority exercised by women. A Khasi example about inheritance can support the former without settling the latter.</p>\n<h3>Fifth and sixth pairs: number and boundary</h3>\n<p>Polygyny and polyandry describe simultaneous spouses. Underline who has those spouses before counting anyone else in the house. Endogamy and exogamy concern a boundary around possible partners. Write the group beside the label. A person may cross a clan boundary while staying inside a caste boundary. The same event can therefore support both descriptions.</p>\n<table><thead><tr><th>English term</th><th>తెలుగు పదం</th><th>ఉదాహరణ</th></tr></thead><tbody><tr><td>Descent</td><td>వంశ సభ్యత్వం</td><td>తల్లి వంశంలో చేరే నియమం</td></tr><tr><td>Residence</td><td>కాపురం ఉండే చోటు</td><td>దంపతులకు స్వతంత్రంగా మరో ఇల్లు</td></tr></tbody></table>\n{{V12}}\n<h3>Seventh and eighth pairs: rank and bereavement</h3>\n<p>Hypergamy and hypogamy compare the woman's group with her partner's ranked group. Start your arrow at her group even when the groom appears first in the sentence. Levirate and sororate turn on the surviving spouse and the relationship to the new partner. For a widower, look for his late wife's sister. For a widow, look for her late husband's brother.</p>\n<h3>Ninth and tenth pairs: ancestry and a special relative</h3>\n<p>Lineage and clan both invoke a shared ancestor. Ask whether the intermediate links are known or the descent is claimed without demonstrating them. Avunculate and amitate both give a relative a special role. Spell out mother's brother or father's sister before considering the list of codes. The words aunt and uncle alone leave the relevant parental side open.</p>\n<h3>Do not confuse a true clue with a complete answer</h3>\n<p>In an assertion and reason question, decide whether each proposition is true. If both are true, ask whether the reason actually explains the assertion. A reference to residence cannot explain a conclusion about descent without evidence connecting the two.</p>\n<h3>How to answer this in the exam under time pressure</h3>\n<p>1. Resolve the most definite pair first. 2. Cross out codes that place it incorrectly. 3. Test the remaining pair that differs between the surviving codes.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT XI, chapter 3, pages 40–47, and NCERT XII, section 3.3, pages 48–50, supply the family distinctions. See IGNOU, Family, Marriage and Kinship, pages 105–107, for spouse selection. IGNOU, Kinship, pages 31 and 36–37, covers descent groups and usages.</p>"
   }
 ]

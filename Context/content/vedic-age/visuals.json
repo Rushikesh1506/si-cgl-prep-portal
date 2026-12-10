@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "Three witnesses to the Vedic past",
+    "desc": "Different evidence answers different historical questions. Hymn — Oral composition — What did poets value?. PGW — Excavated vessels — What did people make?. Boghazkoi — Treaty names — Where else do names occur?",
+    "caption": "Different evidence answers different historical questions.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "Kinds of Vedic literature",
+    "desc": "Collections, explanations and reflection serve different purposes. ",
+    "caption": "Collections, explanations and reflection serve different purposes.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "The geographical horizon shifts east",
+    "desc": "The sequence represents broad regions, without marking a single migration route. Sapta Sindhu. Upper doab. Farther east",
+    "caption": "The sequence represents broad regions, without marking a single migration route.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "Who acts in early political life?",
+    "desc": "The jana, its chief and supporting offices have distinct roles. Jana — People linked by kinship. Rajan — Protector of people and herds. Purohita — Priestly support. Senani — Military leadership",
+    "caption": "The jana, its chief and supporting offices have distinct roles.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "Reading the Rigveda by textual layer",
+    "desc": "The collection preserves social evidence from different stages. Family books. Purusha Sukta",
+    "caption": "The collection preserves social evidence from different stages.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "One herd, several uses",
+    "desc": "A herd could support food, exchange and ritual gifts. Cattle. Milk and ghee. Gifts and barter",
+    "caption": "A herd could support food, exchange and ritual gifts.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "The action identifies the deity",
+    "desc": "Match the divine function to the specific clue in a hymn. Indra — Thunderbolt, rain and victory. Agni — Fire carries offerings. Varuna — Guards rita. Soma — Pressed juice and deity",
+    "caption": "Match the divine function to the specific clue in a hymn.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "Royal rites at a glance",
+    "desc": "Consecration, a race and a roaming horse express different claims. Rajasuya — Consecration. Vajapeya — Royal chariot victory. Ashvamedha — Guarded horse passes or is challenged",
+    "caption": "Consecration, a race and a roaming horse express different claims.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "Three social classifications",
+    "desc": "Rank, descent and stage of life answer separate questions. Varna — Assigned duty — Vaishya production. Gotra — Common descent — Marriage outside the group. Ashrama — Stage of life — Grihastha householder",
+    "caption": "Rank, descent and stage of life answer separate questions.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "Words and finds in the doab",
+    "desc": "Literary references and archaeological finds illuminate agriculture in different ways. Vrihi — Rice remains at Hastinapura. Dark ayas — Iron objects from settlement layers. Ploughing rites — Tools and crop remains",
+    "caption": "Literary references and archaeological finds illuminate agriculture in different ways.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "Ritual and philosophical questions",
+    "desc": "A ritual gift, a sponsoring person and a philosophical aim require different answers. Who sponsors? — Yajamana. What do priests receive? — Dakshina. What is the self? — Atman. What is release called? — Moksha",
+    "caption": "A ritual gift, a sponsoring person and a philosophical aim require different answers.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "Early and Later Vedic phases",
+    "desc": "The conventional ranges organise gradual changes in livelihood and kingship. Rigvedic phase. Later Vedic phase",
+    "caption": "The conventional ranges organise gradual changes in livelihood and kingship.",
+    "generatedFrom": "visual-specs.json"
+  }
+]

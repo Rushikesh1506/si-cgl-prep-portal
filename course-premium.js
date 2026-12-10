@@ -126,9 +126,10 @@ window.CoursePremium = (function () {
         tryq: sec.tryq || "",
         answer: sec.answer || "",
         revision: sec.revision || sec.recall || "",
+        summary: Array.isArray(sec.summary) ? sec.summary.slice() : [],
         repair: sec.repair || "",
         sources: Array.isArray(sec.sources) ? sec.sources.slice() : (sec.sourceIds || []).slice(),
-        extraFields: Object.keys(sec).filter((k) => ["title", "subtitle", "body", "te", "rows", "trap", "worked", "tryq", "answer", "revision", "sources", "id", "recall", "repair", "scope", "sourceIds", "minutes"].indexOf(k) === -1),
+        extraFields: Object.keys(sec).filter((k) => ["title", "subtitle", "body", "te", "rows", "trap", "worked", "tryq", "answer", "revision", "summary", "sources", "id", "recall", "repair", "scope", "sourceIds", "minutes"].indexOf(k) === -1),
       }));
     }
     if (schema === "lesson-sections" && lesson && Array.isArray(lesson.sections)) {
@@ -264,8 +265,9 @@ window.CoursePremium = (function () {
   function mnemonicSectionIndex(m, sections) {
     if (typeof m.sec === "number") return m.sec;
     if (typeof m.sectionIndex === "number") return m.sectionIndex;
-    if (m.sectionId) {
-      const i = sections.findIndex((s) => s.id === m.sectionId || s.anchorId === m.sectionId);
+    const unitRef = m.sectionId || m.unitId;
+    if (unitRef) {
+      const i = sections.findIndex((s) => s.id === unitRef || s.anchorId === unitRef);
       if (i >= 0) return i;
     }
     const hint = parseSectionHint((m.limitation || "") + " " + (m.title || "") + " " + (m.note || ""));
@@ -544,6 +546,7 @@ window.CoursePremium = (function () {
         tryq: sec.tryq,
         answer: sec.answer,
         revision: sec.revision,
+        summary: sec.summary,
         repair: sec.repair,
         sources: sec.sources,
         hash: fnv1a(JSON.stringify({ title: sec.title, body: sec.body, te: sec.te })),

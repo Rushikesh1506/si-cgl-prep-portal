@@ -1,0 +1,339 @@
+[
+  {
+    "id": "V01",
+    "sectionIndex": 0,
+    "type": "compare",
+    "title": "Three witnesses to the Vedic past",
+    "caption": "Different evidence answers different historical questions.",
+    "desc": "Different evidence answers different historical questions. Hymn — Oral composition — What did poets value?. PGW — Excavated vessels — What did people make?. Boghazkoi — Treaty names — Where else do names occur?",
+    "columns": [
+      "Witness",
+      "What survives",
+      "Question"
+    ],
+    "rows": [
+      [
+        "Hymn",
+        "Oral composition",
+        "What did poets value?"
+      ],
+      [
+        "PGW",
+        "Excavated vessels",
+        "What did people make?"
+      ],
+      [
+        "Boghazkoi",
+        "Treaty names",
+        "Where else do names occur?"
+      ]
+    ]
+  },
+  {
+    "id": "V02",
+    "sectionIndex": 1,
+    "type": "hierarchy",
+    "title": "Kinds of Vedic literature",
+    "caption": "Collections, explanations and reflection serve different purposes.",
+    "desc": "Collections, explanations and reflection serve different purposes. ",
+    "root": {
+      "label": "Vedic literature",
+      "te": "వేద సాహిత్యం",
+      "children": [
+        {
+          "label": "Samhitas",
+          "children": [
+            {
+              "label": "Hymns and melodies"
+            },
+            {
+              "label": "Formulae and charms"
+            }
+          ]
+        },
+        {
+          "label": "Brahmanas",
+          "children": [
+            {
+              "label": "Ritual explanation"
+            }
+          ]
+        },
+        {
+          "label": "Aranyakas and Upanishads",
+          "children": [
+            {
+              "label": "Reflection and enquiry"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V03",
+    "sectionIndex": 2,
+    "type": "flow",
+    "title": "The geographical horizon shifts east",
+    "caption": "The sequence represents broad regions, without marking a single migration route.",
+    "desc": "The sequence represents broad regions, without marking a single migration route. Sapta Sindhu. Upper doab. Farther east",
+    "items": [
+      {
+        "label": "Sapta Sindhu",
+        "te": "సప్తసింధు",
+        "note": "Northwestern river region"
+      },
+      {
+        "label": "Upper doab",
+        "te": "ఎగువ దోయాబ్",
+        "note": "Kuru and Panchala"
+      },
+      {
+        "label": "Farther east",
+        "te": "తూర్పు",
+        "note": "Kosala and Videha"
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "sectionIndex": 3,
+    "type": "compare",
+    "title": "Who acts in early political life?",
+    "caption": "The jana, its chief and supporting offices have distinct roles.",
+    "desc": "The jana, its chief and supporting offices have distinct roles. Jana — People linked by kinship. Rajan — Protector of people and herds. Purohita — Priestly support. Senani — Military leadership",
+    "columns": [
+      "Name",
+      "Role"
+    ],
+    "rows": [
+      [
+        "Jana",
+        "People linked by kinship"
+      ],
+      [
+        "Rajan",
+        "Protector of people and herds"
+      ],
+      [
+        "Purohita",
+        "Priestly support"
+      ],
+      [
+        "Senani",
+        "Military leadership"
+      ]
+    ]
+  },
+  {
+    "id": "V05",
+    "sectionIndex": 4,
+    "type": "timeline",
+    "title": "Reading the Rigveda by textual layer",
+    "caption": "The collection preserves social evidence from different stages.",
+    "desc": "The collection preserves social evidence from different stages. Family books. Purusha Sukta",
+    "items": [
+      {
+        "when": "Older layer",
+        "label": "Family books",
+        "te": "కుటుంబ మండలాలు",
+        "note": "Mandalas two through seven"
+      },
+      {
+        "when": "Later layer",
+        "label": "Purusha Sukta",
+        "te": "పురుషసూక్తం",
+        "note": "Mandala ten names four orders"
+      }
+    ]
+  },
+  {
+    "id": "V06",
+    "sectionIndex": 5,
+    "type": "flow",
+    "title": "One herd, several uses",
+    "caption": "A herd could support food, exchange and ritual gifts.",
+    "desc": "A herd could support food, exchange and ritual gifts. Cattle. Milk and ghee. Gifts and barter",
+    "items": [
+      {
+        "label": "Cattle",
+        "te": "పశువులు",
+        "note": "Movable wealth"
+      },
+      {
+        "label": "Milk and ghee",
+        "te": "పాలు నెయ్యి",
+        "note": "Food and offerings"
+      },
+      {
+        "label": "Gifts and barter",
+        "te": "కానుకలు మార్పిడి",
+        "note": "Transfer of value"
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "sectionIndex": 6,
+    "type": "compare",
+    "title": "The action identifies the deity",
+    "caption": "Match the divine function to the specific clue in a hymn.",
+    "desc": "Match the divine function to the specific clue in a hymn. Indra — Thunderbolt, rain and victory. Agni — Fire carries offerings. Varuna — Guards rita. Soma — Pressed juice and deity",
+    "columns": [
+      "Divine name",
+      "Association"
+    ],
+    "rows": [
+      [
+        "Indra",
+        "Thunderbolt, rain and victory"
+      ],
+      [
+        "Agni",
+        "Fire carries offerings"
+      ],
+      [
+        "Varuna",
+        "Guards rita"
+      ],
+      [
+        "Soma",
+        "Pressed juice and deity"
+      ]
+    ]
+  },
+  {
+    "id": "V08",
+    "sectionIndex": 7,
+    "type": "compare",
+    "title": "Royal rites at a glance",
+    "caption": "Consecration, a race and a roaming horse express different claims.",
+    "desc": "Consecration, a race and a roaming horse express different claims. Rajasuya — Consecration. Vajapeya — Royal chariot victory. Ashvamedha — Guarded horse passes or is challenged",
+    "columns": [
+      "Rite",
+      "Defining action"
+    ],
+    "rows": [
+      [
+        "Rajasuya",
+        "Consecration"
+      ],
+      [
+        "Vajapeya",
+        "Royal chariot victory"
+      ],
+      [
+        "Ashvamedha",
+        "Guarded horse passes or is challenged"
+      ]
+    ]
+  },
+  {
+    "id": "V09",
+    "sectionIndex": 8,
+    "type": "compare",
+    "title": "Three social classifications",
+    "caption": "Rank, descent and stage of life answer separate questions.",
+    "desc": "Rank, descent and stage of life answer separate questions. Varna — Assigned duty — Vaishya production. Gotra — Common descent — Marriage outside the group. Ashrama — Stage of life — Grihastha householder",
+    "columns": [
+      "Term",
+      "Evidence",
+      "Example"
+    ],
+    "rows": [
+      [
+        "Varna",
+        "Assigned duty",
+        "Vaishya production"
+      ],
+      [
+        "Gotra",
+        "Common descent",
+        "Marriage outside the group"
+      ],
+      [
+        "Ashrama",
+        "Stage of life",
+        "Grihastha householder"
+      ]
+    ]
+  },
+  {
+    "id": "V10",
+    "sectionIndex": 9,
+    "type": "compare",
+    "title": "Words and finds in the doab",
+    "caption": "Literary references and archaeological finds illuminate agriculture in different ways.",
+    "desc": "Literary references and archaeological finds illuminate agriculture in different ways. Vrihi — Rice remains at Hastinapura. Dark ayas — Iron objects from settlement layers. Ploughing rites — Tools and crop remains",
+    "columns": [
+      "Textual clue",
+      "Material comparison"
+    ],
+    "rows": [
+      [
+        "Vrihi",
+        "Rice remains at Hastinapura"
+      ],
+      [
+        "Dark ayas",
+        "Iron objects from settlement layers"
+      ],
+      [
+        "Ploughing rites",
+        "Tools and crop remains"
+      ]
+    ]
+  },
+  {
+    "id": "V11",
+    "sectionIndex": 10,
+    "type": "compare",
+    "title": "Ritual and philosophical questions",
+    "caption": "A ritual gift, a sponsoring person and a philosophical aim require different answers.",
+    "desc": "A ritual gift, a sponsoring person and a philosophical aim require different answers. Who sponsors? — Yajamana. What do priests receive? — Dakshina. What is the self? — Atman. What is release called? — Moksha",
+    "columns": [
+      "Question",
+      "Answer"
+    ],
+    "rows": [
+      [
+        "Who sponsors?",
+        "Yajamana"
+      ],
+      [
+        "What do priests receive?",
+        "Dakshina"
+      ],
+      [
+        "What is the self?",
+        "Atman"
+      ],
+      [
+        "What is release called?",
+        "Moksha"
+      ]
+    ]
+  },
+  {
+    "id": "V12",
+    "sectionIndex": 11,
+    "type": "timeline",
+    "title": "Early and Later Vedic phases",
+    "caption": "The conventional ranges organise gradual changes in livelihood and kingship.",
+    "desc": "The conventional ranges organise gradual changes in livelihood and kingship. Rigvedic phase. Later Vedic phase",
+    "items": [
+      {
+        "when": "c. 1500–1000 BCE",
+        "label": "Rigvedic phase",
+        "te": "తొలి వేద కాలం",
+        "note": "Jana, cattle and hymns"
+      },
+      {
+        "when": "c. 1000–600 BCE",
+        "label": "Later Vedic phase",
+        "te": "తరువాతి వేద కాలం",
+        "note": "Janapada, farming and royal rites"
+      }
+    ]
+  }
+]

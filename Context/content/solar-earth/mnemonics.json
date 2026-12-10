@@ -1,0 +1,105 @@
+[
+  {
+    "id": "M01",
+    "unitId": "u01-universe",
+    "title": "Address grows outward",
+    "hook": "Earth → Sun's family → Milky Way → universe",
+    "parts": [
+      "Earth → the planet where we live",
+      "Sun's family → the solar system containing Earth",
+      "Milky Way → the galaxy containing our solar system"
+    ],
+    "use": "Reject an option that makes the Milky Way a planet inside the solar system.",
+    "limit": "An address analogy does not create physical walls around astronomical systems.",
+    "te": "భూమి నుంచి సౌర కుటుంబం, అక్కడి నుంచి పాలపుంత అని పెద్ద పరిధికి వెళ్లు.",
+    "sources": [
+      "F02"
+    ]
+  },
+  {
+    "id": "M02",
+    "unitId": "u03-evolution",
+    "title": "Lost, released, changed",
+    "hook": "Loss → interior release → living change",
+    "parts": [
+      "Loss → primordial hydrogen and helium were stripped away",
+      "Release → hot interior supplied gases through degassing",
+      "Change → photosynthesis later modified oxygen availability"
+    ],
+    "use": "Order atmospheric statements by their process before comparing the geological dates.",
+    "limit": "The hook gives sequence, not exact durations of overlapping processes.",
+    "te": "మొదట పోయాయి, తరువాత లోపలి నుంచి వచ్చాయి, చివర జీవుల వల్ల మారాయి.",
+    "sources": [
+      "F07",
+      "F08"
+    ]
+  },
+  {
+    "id": "M03",
+    "unitId": "u06-small-bodies",
+    "title": "Space, streak, survivor",
+    "hook": "Meteoroid → meteor → meteorite",
+    "parts": [
+      "Space → meteoroid names the small travelling rock",
+      "Streak → meteor names the visible atmospheric phenomenon",
+      "Survivor → meteorite names material reaching the ground"
+    ],
+    "use": "Follow the object's location to eliminate swapped meteor terms in matching questions.",
+    "limit": "Many meteoroids do not leave a surviving ground specimen.",
+    "te": "అంతరిక్షంలో రాయి, గాలిలో వెలుగు గీత, నేలపై మిగిలిన ముక్క అని క్రమం పట్టుకో.",
+    "sources": [
+      "F15"
+    ]
+  },
+  {
+    "id": "M04",
+    "unitId": "u07-globe-axis",
+    "title": "Name the reference first",
+    "hook": "Perpendicular: 23.5; plane: 66.5",
+    "parts": [
+      "Perpendicular → the smaller angle measures departure from upright",
+      "Plane → the larger angle completes the right angle"
+    ],
+    "use": "Circle the word plane or perpendicular before choosing an inclination value.",
+    "limit": "The values are rounded angles, not permanent exact measurements.",
+    "te": "కోణం ముందు ఏ రేఖతో పోలికో చూడు; తలం, నిటారు రేఖ ఒకటి కావు.",
+    "sources": [
+      "F17"
+    ]
+  },
+  {
+    "id": "M05",
+    "unitId": "u10-time",
+    "title": "Difference, four, direction",
+    "hook": "Find difference → multiply by four → east adds",
+    "parts": [
+      "Difference → compare destination longitude with the stated source",
+      "Four → each degree corresponds to four minutes",
+      "Direction → eastward local time is ahead of the source"
+    ],
+    "use": "Use the destination's position relative to the given reference to choose the sign.",
+    "limit": "Civil clock zones and date-line crossings need their own stated conventions.",
+    "te": "తేడా తీసి నాలుగుతో గుణించు; తరువాత తూర్పా పడమరా చూసి కలుపు లేదా తీసివేయి.",
+    "sources": [
+      "F21",
+      "F22"
+    ]
+  },
+  {
+    "id": "M06",
+    "unitId": "u12-seasons",
+    "title": "Cancer north, Capricorn south",
+    "hook": "June favours north; December favours south",
+    "parts": [
+      "June → overhead sunlight reaches Cancer in the northern half",
+      "December → overhead sunlight reaches Capricorn in the southern half",
+      "Equinox → overhead sunlight returns to the equator"
+    ],
+    "use": "Pair the overhead parallel with its hemisphere before naming the season.",
+    "limit": "The stated dates are conventional and actual astronomical dates can vary.",
+    "te": "జూన్‌లో ఉత్తర భాగం సూర్యునివైపు; డిసెంబరులో దక్షిణ భాగం సూర్యునివైపు.",
+    "sources": [
+      "F25"
+    ]
+  }
+]

@@ -1,0 +1,250 @@
+[
+ {
+  "id": "M01",
+  "unitId": "u01-sources",
+  "title": "The ten sources in one breath",
+  "hook": "Seals, Pots, Bricks; Grains, Bones; Graves, Hoards; Texts, Reports, DNA",
+  "parts": [
+   "Seals, Pots, Bricks → objects that show trade, crafts and shared standards",
+   "Grains, Bones → food and animals, read by archaeo-botanists and archaeo-zoologists",
+   "Graves, Hoards → beliefs and wealth: grave goods, and gold hidden in pots",
+   "Texts, Reports, DNA → Mesopotamian texts (Meluhha), excavators' reports, Rakhigarhi genes"
+  ],
+  "use": "In a 'which is a source' question, any option that relies on reading Harappan script is the false one.",
+  "limit": "It lists kinds of evidence only; it does not say which find came from which site.",
+  "te": "మూడు జంటలు, మూడు గుంపులుగా గుర్తుపెట్టుకోండి: వస్తువులు (ముద్రలు, కుండలు, ఇటుకలు), ఆహారం (గింజలు, ఎముకలు), సమాధులు-నిధులు, చివరగా రాతలు, నివేదికలు, డీఎన్ఏ. లిపి ఈ జాబితాలో లేదు, ఎందుకంటే దాన్ని ఇంకా చదవలేదు.",
+  "sources": [
+   "F23",
+   "F40",
+   "F49",
+   "F60",
+   "F21"
+  ]
+ },
+ {
+  "id": "M02",
+  "unitId": "u02-discovery",
+  "title": "Found, told, fixed",
+  "hook": "21-22 found, 24 told, 44 fixed",
+  "parts": [
+   "21 → Daya Ram Sahni begins digging at Harappa (1921)",
+   "22 → R.D. Banerji finds similar seals at Mohenjodaro (1922)",
+   "24 → John Marshall tells the world about a new civilisation (1924)",
+   "44 → R.E.M. Wheeler fixes the digging method with stratigraphy (1944)"
+  ],
+  "use": "When an option gives Marshall a find or Wheeler an announcement, the verb does not match the year: reject it.",
+  "limit": "It leaves out Cunningham's undated seal of 1875, which comes before all four.",
+  "te": "'ఇరవై ఒకటి, ఇరవై రెండు కనుగొన్నారు; ఇరవై నాలుగు చెప్పారు; నలభై నాలుగు సరిదిద్దారు'. సాహ్ని, బెనర్జీ కనుగొన్నారు; మార్షల్ ప్రకటించాడు; వీలర్ తవ్వే పద్ధతి సరిదిద్దాడు.",
+  "sources": [
+   "F03",
+   "F04",
+   "F05"
+  ]
+ },
+ {
+  "id": "M03",
+  "unitId": "u03-time-place",
+  "title": "The phase ladder",
+  "hook": "60-26-19-13: start, peak, fall, end",
+  "parts": [
+   "60 → 6000 BCE, the Early Harappan formative phase begins",
+   "26 → 2600 BCE, the Mature urban phase begins",
+   "19 → 1900 BCE, decline begins: the Late Harappan phase",
+   "13 → 1300 BCE, the end of the whole span"
+  ],
+  "use": "Read the first two digits of any BCE date in an option and place it on this ladder before choosing.",
+  "limit": "These are broad phase dates; individual sites rose and fell at different times.",
+  "te": "అరవై, ఇరవై ఆరు, పంతొమ్మిది, పదమూడు: మొదలు, ఉచ్ఛస్థితి, పతనం, ముగింపు. అంటే క్రీ.పూ. 6000, 2600, 1900, 1300. నగరాలు, ముద్రలు, లిపి అన్నీ ఇరవై ఆరు నుంచి పంతొమ్మిది మధ్యలోనే.",
+  "sources": [
+   "F02"
+  ]
+ },
+ {
+  "id": "M04",
+  "unitId": "u04-town-planning",
+  "title": "High-small, low-large; one-two-four",
+  "hook": "High-small, low-large; bricks 1-2-4",
+  "parts": [
+   "High-small → the Citadel: higher, smaller, on mud-brick platforms",
+   "Low-large → the Lower Town: lower, much larger, most houses",
+   "1-2-4 → brick height : breadth : length, for sun-dried and baked bricks"
+  ],
+  "use": "If a statement pairs 'Citadel' with 'larger', or gives the ratio as 1:3:4, mark it false at once.",
+  "limit": "It describes Mohenjodaro; at Lothal the Citadel was not walled off, and Dholavira had three parts.",
+  "te": "'ఎత్తు-చిన్నది, తక్కువ-పెద్దది': దుర్గం ఎత్తైనది కానీ చిన్నది, దిగువ పట్టణం తక్కువ ఎత్తు కానీ పెద్దది. ఇటుక 'ఒకటి-రెండు-నాలుగు': ఎత్తు ఒకటైతే వెడల్పు రెండు, పొడవు నాలుగు.",
+  "sources": [
+   "F07",
+   "F08",
+   "F45"
+  ]
+ },
+ {
+  "id": "M12",
+  "unitId": "u05-drains-houses-bath",
+  "title": "Drains first, bath on top",
+  "hook": "Drain, Door, Well; Tank, Steps, Gypsum",
+  "parts": [
+   "Drain → streets with covered drains came first, so every house had a street wall",
+   "Door → the entrance gave no direct view inside; no ground-level windows (privacy)",
+   "Well → about 700 wells at Mohenjodaro, many reachable from outside",
+   "Tank, Steps, Gypsum → the Great Bath: rectangular tank, steps north and south, bricks on edge in gypsum"
+  ],
+  "use": "If an option says houses came before drains, or that the bath's steps ran east-west, reject it.",
+  "limit": "It does not settle the Great Bath's purpose; 'ritual bath' is only a suggestion.",
+  "te": "'కాలువ, ద్వారం, బావి; తొట్టి, మెట్లు, జిప్సం'. ముందు కాలువలు, తర్వాత ఇళ్లు; ద్వారం నుంచి లోపల కనిపించదు; సుమారు 700 బావులు; గొప్ప స్నానవాటికకు ఉత్తరం-దక్షిణం మెట్లు, జిప్సం గారతో నీరు కారదు.",
+  "sources": [
+   "F09",
+   "F10",
+   "F11",
+   "F44"
+  ]
+ },
+ {
+  "id": "M13",
+  "unitId": "u07-social",
+  "title": "Pits, not pyramids",
+  "hook": "Pits, not pyramids; luxuries live in the big cities",
+  "parts": [
+   "Pits → the dead were laid in pits, some lined with bricks",
+   "Not pyramids → unlike Egypt, Harappans did not bury great wealth with the dead",
+   "Luxuries → faience pots and gold (from hoards), rare and costly to make",
+   "Big cities → luxuries cluster in Mohenjodaro and Harappa, none of the faience pots at Kalibangan"
+  ],
+  "use": "For 'how do we see social differences', answer with where luxuries are found, not with rich graves.",
+  "limit": "It does not prove classes or rulers; nobody is sure what brick-lined pits mean.",
+  "te": "'గుంతలే, పిరమిడ్లు కావు': హరప్పా సమాధుల్లో సంపద లేదు. కానీ ఫయన్స్ కుండలు, బంగారం లాంటి విలాస వస్తువులు పెద్ద నగరాల్లోనే, అదే ధనిక-పేద తేడాకు ఆధారం.",
+  "sources": [
+   "F25",
+   "F48",
+   "F49"
+  ]
+ },
+ {
+  "id": "M05",
+  "unitId": "u06-political",
+  "title": "Zero, many or one",
+  "hook": "0 - many - 1 rulers",
+  "parts": [
+   "0 → no rulers at all; everybody enjoyed equal status",
+   "Many → several rulers, one for Mohenjodaro, one for Harappa, and others",
+   "1 → a single state, argued from uniform bricks, seals, weights and planned settlements"
+  ],
+  "use": "When a question asks for the views on Harappan rulers, check that the option lists all three, not one as proven.",
+  "limit": "It gives the three views only; a newer view also suggests some sort of democratic system.",
+  "te": "'సున్నా, చాలా, ఒకటి': పాలకులే లేరు, ప్రతి నగరానికి ఒక పాలకుడు, లేదా ఒకే రాజ్యం. ఏదీ నిరూపితం కాదు; ఒకే రాజ్యం అనే అభిప్రాయానికి ఏకరూప ఇటుకలు, ముద్రలు, తూనికలు ఆధారం.",
+  "sources": [
+   "F27",
+   "F57"
+  ]
+ },
+ {
+  "id": "M06",
+  "unitId": "u08-economic-farming",
+  "title": "Field, model, canal, tank",
+  "hook": "Kali-field, Bana-model, Shortu-canal, Dhola-tank",
+  "parts": [
+   "Kali-field → Kalibangan: the ploughed field with furrows at right angles",
+   "Bana-model → Banawali (and Cholistan): terracotta models of the plough",
+   "Shortu-canal → Shortughai: traces of irrigation canals",
+   "Dhola-tank → Dholavira: water reservoirs, perhaps for farming"
+  ],
+  "use": "In a site-evidence match, attach each farming clue to its site before looking at the option codes.",
+  "limit": "It covers farming evidence only; Kalibangan also has fire altars and Dholavira a signboard.",
+  "te": "'కాళీ-పొలం, బనా-బొమ్మ, షోర్టు-కాలువ, ధోలా-తొట్టి'. కాళీబంగన్‌లో దున్నిన పొలం, బనావలిలో నాగలి మట్టి బొమ్మ, షోర్టుగైలో కాలువలు, ధోలావీరాలో జలాశయాలు.",
+  "sources": [
+   "F14",
+   "F15"
+  ]
+ },
+ {
+  "id": "M07",
+  "unitId": "u09-economic-crafts",
+  "title": "Fire first",
+  "hook": "Fire, chip, flake, grind, polish, drill",
+  "parts": [
+   "Fire → heat the yellowish carnelian until it turns red",
+   "Chip, flake → knock the nodule into a rough shape, then the final form",
+   "Grind, polish → smooth and shine the bead's surface",
+   "Drill → bore the hole with specialised drills (Chanhudaro, Lothal, Dholavira)"
+  ],
+  "use": "If a statement says carnelian is naturally red, or skips firing, it is false.",
+  "limit": "It is the carnelian method only; steatite beads were moulded from paste instead.",
+  "te": "'ముందు నిప్పు': కార్నీలియన్ పసుపు రాయిని కాల్చితేనే ఎరుపు వస్తుంది. తర్వాత చెక్కడం, మలచడం, అరగదీయడం, మెరుగుపెట్టడం, రంధ్రం. స్టియటైట్ మాత్రం పొడి ముద్దతో అచ్చుపోశారు.",
+  "sources": [
+   "F17",
+   "F50"
+  ]
+ },
+ {
+  "id": "M08",
+  "unitId": "u10-economic-trade",
+  "title": "Three foreign names",
+  "hook": "MagAN = omAN, MEluhha = ME, Dilmun = the island",
+  "parts": [
+   "MagAN → omAN: both end in 'an'; Magan sent copper",
+   "MEluhha → 'me', the Harappans themselves: land of seafarers, carnelian and lapis",
+   "Dilmun → the island: probably Bahrain, whose weights followed the Harappan standard"
+  ],
+  "use": "In a match on Mesopotamian place names, fix Magan-Oman first; the other two then fall into place.",
+  "limit": "The identifications are probable, not certain; keep the words perhaps, possibly and probably.",
+  "te": "మగాన్-ఒమన్ రెండూ 'అన్' తో ముగుస్తాయి, అక్కడి నుంచి రాగి. మెలూహా అంటే 'మనమే', హరప్పా ప్రాంతం. దిల్మున్ అంటే ద్వీపం, బహ్రెయిన్. ఇవి 'బహుశా' గుర్తింపులే.",
+  "sources": [
+   "F21",
+   "F54"
+  ]
+ },
+ {
+  "id": "M09",
+  "unitId": "u10-economic-trade",
+  "title": "Small doubles, big tens",
+  "hook": "Small weights double, big weights go decimal",
+  "parts": [
+   "Small weights double → 1, 2, 4, 8, 16, 32 (binary), probably for jewellery and beads",
+   "Big weights go decimal → 160, 200, 320, 640",
+   "Body of the weight → chert stone, cubical, with no markings"
+  ],
+  "use": "Reject any option that says 'only decimal' or 'only binary', or that weights carried marks.",
+  "limit": "It does not tell you how heavy one unit was; only the pattern is known.",
+  "te": "'చిన్నవి రెట్టింపు, పెద్దవి పదుల లెక్క': 1, 2, 4, 8, 16, 32 ద్విగుణ పద్ధతి; 160, 200, 320, 640 దశాంశ పద్ధతి. చెర్ట్ రాయి, ఘనాకారం, గుర్తులు లేవు.",
+  "sources": [
+   "F24"
+  ]
+ },
+ {
+  "id": "M10",
+  "unitId": "u11-religious-cultural",
+  "title": "Too many signs to be letters",
+  "hook": "400 signs, right to left, 26 long, still unread",
+  "parts": [
+   "400 signs → between 375 and 400 signs, too many for an alphabet",
+   "Right to left → seals are spaced on the right and cramped on the left",
+   "26 long → the longest inscription has about 26 signs",
+   "Still unread → no bilingual inscription yet; the script is undeciphered"
+  ],
+  "use": "Any statement that the script is alphabetic, left to right, or deciphered is false.",
+  "limit": "It covers the script only; religious labels such as proto-Shiva need separate care.",
+  "te": "నాలుగు వందల దాకా గుర్తులు, అందుకే అక్షరమాల కాదు; కుడి నుంచి ఎడమకు; పొడవైన శాసనం సుమారు 26 గుర్తులు; ఇంకా ఎవరూ చదవలేదు.",
+  "sources": [
+   "F23"
+  ]
+ },
+ {
+  "id": "M11",
+  "unitId": "u12-decline",
+  "title": "Three S gone, the State gone",
+  "hook": "Seals, Script, Scales gone = State gone",
+  "parts": [
+   "Seals → seals and sealings disappear after about 1900 BCE",
+   "Script → writing disappears with long-distance trade",
+   "Scales → standard weights give way to local weights",
+   "State gone → a strong unifying element, perhaps the state, ended"
+  ],
+  "use": "For 'most likely cause of the whole collapse', choose the end of a unifying authority over floods or invasion.",
+  "limit": "Local causes such as floods or drying rivers may still explain particular settlements.",
+  "te": "'మూడు స పోయాయి, రాజ్యం పోయింది': ముద్రలు, లిపి, తూనికలు ఒక్కసారిగా మాయమయ్యాయి, అంటే అందరినీ కలిపిన శక్తి, బహుశా రాజ్యం, అంతమైంది.",
+  "sources": [
+   "F58",
+   "F30"
+  ]
+ }
+]

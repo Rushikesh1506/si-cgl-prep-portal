@@ -1,0 +1,321 @@
+[
+  {
+    "id": "V01",
+    "sectionIndex": 0,
+    "type": "flow",
+    "title": "Classify by the definition",
+    "desc": "Move from counting numbers to whole numbers, integers and rational numbers; irrational numbers join rationals to make real numbers.",
+    "caption": "A number can belong to several nested sets.",
+    "items": [
+      {
+        "label": "Counting: 1,2,3",
+        "te": "సహజసంఖ్యలు"
+      },
+      {
+        "label": "Include zero",
+        "te": "పూర్ణాంకాలు"
+      },
+      {
+        "label": "Include negatives",
+        "te": "పూర్ణసంఖ్యలు"
+      },
+      {
+        "label": "Include integer fractions",
+        "te": "అకరణీయ సంఖ్యలు"
+      },
+      {
+        "label": "Add irrational numbers: real numbers",
+        "te": "వాస్తవ సంఖ్యలు"
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "sectionIndex": 1,
+    "type": "compare",
+    "title": "Which digits should you inspect?",
+    "desc": "Divisibility tests grouped by the part of the number needed.",
+    "caption": "For composite divisors combine co-prime tests.",
+    "columns": [
+      "Divisor",
+      "Test"
+    ],
+    "rows": [
+      [
+        "2,5,10",
+        "Final digit"
+      ],
+      [
+        "4",
+        "Last two digits"
+      ],
+      [
+        "8",
+        "Last three digits"
+      ],
+      [
+        "3,9",
+        "Digit sum"
+      ],
+      [
+        "11",
+        "Alternating digit sum"
+      ],
+      [
+        "12",
+        "Both 3 and 4"
+      ]
+    ]
+  },
+  {
+    "id": "V03",
+    "sectionIndex": 2,
+    "type": "flow",
+    "title": "Count factors without listing them",
+    "desc": "For 72 choose exponents of two and three independently.",
+    "caption": "Each exponent choice produces one distinct positive factor.",
+    "items": [
+      {
+        "label": "72 = 2³ × 3²"
+      },
+      {
+        "label": "Two exponent: 0,1,2,3"
+      },
+      {
+        "label": "Three exponent: 0,1,2"
+      },
+      {
+        "label": "4 × 3 = 12 factors"
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "sectionIndex": 3,
+    "type": "flow",
+    "title": "Euclid: keep the remainder",
+    "desc": "Successive division of 391 and 299 ends at the last nonzero remainder 23.",
+    "caption": "Stop when the remainder becomes zero.",
+    "items": [
+      {
+        "label": "391 = 299 + 92"
+      },
+      {
+        "label": "299 = 3 × 92 + 23"
+      },
+      {
+        "label": "92 = 4 × 23 + 0"
+      },
+      {
+        "label": "HCF = 23",
+        "te": "గరిష్ఠ సామాన్య కారణాంకం"
+      }
+    ]
+  },
+  {
+    "id": "V05",
+    "sectionIndex": 4,
+    "type": "compare",
+    "title": "Pieces or repeated events?",
+    "desc": "Distinguish greatest common measures from least common event times.",
+    "caption": "The wording decides whether you need HCF or LCM.",
+    "columns": [
+      "Situation",
+      "Operation",
+      "Example"
+    ],
+    "rows": [
+      [
+        "Greatest square tile",
+        "HCF of lengths",
+        "180,252 → 36"
+      ],
+      [
+        "First common ringing",
+        "LCM of intervals",
+        "18,24,30 → 360 seconds"
+      ],
+      [
+        "Two positive integers",
+        "HCF × LCM",
+        "12,18 → 6 × 36 = 216"
+      ]
+    ]
+  },
+  {
+    "id": "V06",
+    "sectionIndex": 5,
+    "type": "flow",
+    "title": "Turn a negative representative into a remainder",
+    "desc": "Negative seventeen divided by five has quotient negative four and remainder three.",
+    "caption": "The ordinary remainder must be at least zero and below the divisor.",
+    "items": [
+      {
+        "label": "−17 divided by 5"
+      },
+      {
+        "label": "−17 = 5 × (−4) + 3"
+      },
+      {
+        "label": "0 ≤ 3 < 5"
+      },
+      {
+        "label": "Ordinary remainder: 3"
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "sectionIndex": 6,
+    "type": "cycle",
+    "title": "Powers of three, remainders by seven",
+    "desc": "Positive powers cycle through 3,2,6,4,5,1 modulo seven.",
+    "caption": "Exponent 47 selects position five because 47 = 6 × 7 + 5.",
+    "items": [
+      {
+        "label": "3"
+      },
+      {
+        "label": "2"
+      },
+      {
+        "label": "6"
+      },
+      {
+        "label": "4"
+      },
+      {
+        "label": "5"
+      },
+      {
+        "label": "1"
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "sectionIndex": 7,
+    "type": "cycle",
+    "title": "Final digits of powers of seven",
+    "desc": "The four last digits repeat as seven, nine, three, one.",
+    "caption": "Exponent remainder zero selects the fourth entry.",
+    "items": [
+      {
+        "label": "1st: 7"
+      },
+      {
+        "label": "2nd: 9"
+      },
+      {
+        "label": "3rd: 3"
+      },
+      {
+        "label": "4th: 1"
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "sectionIndex": 8,
+    "type": "flow",
+    "title": "Zeros of 125 factorial",
+    "desc": "Count one layer for each power of five within 125.",
+    "caption": "The extra layers count extra fives inside repeated multiples.",
+    "items": [
+      {
+        "label": "Multiples of 5: 25"
+      },
+      {
+        "label": "Extra fives from 25: 5"
+      },
+      {
+        "label": "Extra fives from 125: 1"
+      },
+      {
+        "label": "25 + 5 + 1 = 31"
+      }
+    ]
+  },
+  {
+    "id": "V10",
+    "sectionIndex": 9,
+    "type": "flow",
+    "title": "Will the decimal stop?",
+    "desc": "Cancel common factors before examining the denominator.",
+    "caption": "Only two and five may remain for a terminating decimal.",
+    "items": [
+      {
+        "label": "18/48"
+      },
+      {
+        "label": "Reduce to 3/8"
+      },
+      {
+        "label": "8 = 2³"
+      },
+      {
+        "label": "3/8 = 0.375"
+      }
+    ]
+  },
+  {
+    "id": "V11",
+    "sectionIndex": 10,
+    "type": "compare",
+    "title": "Complete groups of prime factors",
+    "desc": "Squares require even exponents; cubes require exponents divisible by three.",
+    "caption": "A permitted last digit alone cannot prove a perfect power.",
+    "columns": [
+      "Target",
+      "Exponent condition",
+      "Example"
+    ],
+    "rows": [
+      [
+        "Square",
+        "Every exponent even",
+        "720 × 5 = 3600"
+      ],
+      [
+        "Cube",
+        "Every exponent multiple of three",
+        "72 × 3 = 216"
+      ],
+      [
+        "Principal square root",
+        "Nonnegative value",
+        "√144 = 12"
+      ],
+      [
+        "Real cube root",
+        "May be negative",
+        "∛(−64) = −4"
+      ]
+    ]
+  },
+  {
+    "id": "V12",
+    "sectionIndex": 11,
+    "type": "flow",
+    "title": "Choose before calculating",
+    "desc": "Identify the requested quantity, select its rule, enforce conditions and check the result.",
+    "caption": "A fast calculation is useful only after selecting the correct target.",
+    "items": [
+      {
+        "label": "What is requested?"
+      },
+      {
+        "label": "Factors, multiples, remainder or root?"
+      },
+      {
+        "label": "Apply the matching method"
+      },
+      {
+        "label": "Check bounds and units"
+      },
+      {
+        "label": "Compare with every option"
+      }
+    ]
+  }
+]

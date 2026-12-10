@@ -1,818 +1,457 @@
 [
-  {
-    "id": "advanced-series-s01",
-    "title": "Pattern checklist",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "coreMeaning": "Pattern recognition is ordered testing: direction, difference, ratio, powers, alternation, then strands.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Pattern recognition is ordered testing: direction, difference, ratio, powers, alternation, then strands.",
-    "telugu": "seriesలో direction, difference, ratio, powers, alternation, strands క్రమంగా పరీక్షించాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 4, 9, 16, 25, 36, ? Compute: 2²=4, 3²=9, 4²=16, 5²=25, 6²=36; next is 7²=49.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 4, 9, 16, 25, 36, ? Write each transition and verify the same rule; answer next is 7²=49.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 4, 9, 16, 25, 36, ? Reject a competing rule at the first failed transition; the intended pattern is square anchors.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Core meaning:</strong> Pattern recognition is ordered testing: direction, difference, ratio, powers, alternation, then strands.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Pattern recognition is ordered testing: direction, difference, ratio, powers, alternation, then strands.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 4, 9, 16, 25, 36, ? Compute: 2²=4, 3²=9, 4²=16, 5²=25, 6²=36; next is 7²=49. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 4, 9, 16, 25, 36, ? Write each transition and verify the same rule; answer next is 7²=49. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 4, 9, 16, 25, 36, ? Reject a competing rule at the first failed transition; the intended pattern is square anchors. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">seriesలో direction, difference, ratio, powers, alternation, strands క్రమంగా పరీక్షించాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "seriesలో direction, difference, ratio, powers, alternation, strands క్రమంగా పరీక్షించాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Pattern recognition is ordered testing: direction, difference, ratio, powers, alternation, then strands.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49."
-  },
-  {
-    "id": "advanced-series-s02",
-    "title": "First differences",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.",
-    "coreMeaning": "Differences expose additive structure; second differences test quadratic growth.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "3, 12, 48, 192: ratio 4, so next is 768.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Differences expose additive structure; second differences test quadratic growth.",
-    "telugu": "first differences additive structureను బయటపెడతాయి; second differences quadratic clue ఇస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 2, 5, 10, 17, ? Compute: Differences are 3, 5, 7; next difference is 9, so 17+9=26.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 2, 5, 10, 17, ? Write each transition and verify the same rule; answer next difference is 9, so 17+9=26.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 2, 5, 10, 17, ? Reject a competing rule at the first failed transition; the intended pattern is odd difference growth.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Core meaning:</strong> Differences expose additive structure; second differences test quadratic growth.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Differences expose additive structure; second differences test quadratic growth.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 2, 5, 10, 17, ? Compute: Differences are 3, 5, 7; next difference is 9, so 17+9=26. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 2, 5, 10, 17, ? Write each transition and verify the same rule; answer next difference is 9, so 17+9=26. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 2, 5, 10, 17, ? Reject a competing rule at the first failed transition; the intended pattern is odd difference growth. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">first differences additive structureను బయటపెడతాయి; second differences quadratic clue ఇస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "first differences additive structureను బయటపెడతాయి; second differences quadratic clue ఇస్తాయి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Differences expose additive structure; second differences test quadratic growth.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "3, 12, 48, 192: ratio 4, so next is 768."
-  },
-  {
-    "id": "advanced-series-s03",
-    "title": "Ratios and affine rules",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "coreMeaning": "Ratios expose scaling; residuals test multiply-plus-offset without changing the rule each step.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Ratios expose scaling; residuals test multiply-plus-offset without changing the rule each step.",
-    "telugu": "ratio scalingను చూపుతుంది; residual fixed offset ఉందో పరీక్షిస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 3, 12, 48, 192, ? Compute: Each term is ×4: 192×4=768.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 3, 12, 48, 192, ? Write each transition and verify the same rule; answer Each term is ×4: 192×4=768.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 3, 12, 48, 192, ? Reject a competing rule at the first failed transition; the intended pattern is constant ratio.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Core meaning:</strong> Ratios expose scaling; residuals test multiply-plus-offset without changing the rule each step.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Ratios expose scaling; residuals test multiply-plus-offset without changing the rule each step.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 3, 12, 48, 192, ? Compute: Each term is ×4: 192×4=768. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 3, 12, 48, 192, ? Write each transition and verify the same rule; answer Each term is ×4: 192×4=768. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 3, 12, 48, 192, ? Reject a competing rule at the first failed transition; the intended pattern is constant ratio. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">ratio scalingను చూపుతుంది; residual fixed offset ఉందో పరీక్షిస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "ratio scalingను చూపుతుంది; residual fixed offset ఉందో పరీక్షిస్తుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Ratios expose scaling; residuals test multiply-plus-offset without changing the rule each step.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "5, 100, 8, 90, 13, 80: odd and even strands are separate."
-  },
-  {
-    "id": "advanced-series-s04",
-    "title": "Squares, cubes and powers",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.",
-    "coreMeaning": "A power pattern needs one base, exponent and index convention across all terms.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "For a blank in the middle, calculate both adjacent differences before selecting.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "A power pattern needs one base, exponent and index convention across all terms.",
-    "telugu": "power ruleలో base, exponent, index ఒకే విధంగా కొనసాగాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 1, 8, 27, 64, ? Compute: These are 1³, 2³, 3³, 4³; next is 5³=125.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 1, 8, 27, 64, ? Write each transition and verify the same rule; answer next is 5³=125.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 1, 8, 27, 64, ? Reject a competing rule at the first failed transition; the intended pattern is cubic powers.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Core meaning:</strong> A power pattern needs one base, exponent and index convention across all terms.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A power pattern needs one base, exponent and index convention across all terms.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 1, 8, 27, 64, ? Compute: These are 1³, 2³, 3³, 4³; next is 5³=125. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 1, 8, 27, 64, ? Write each transition and verify the same rule; answer next is 5³=125. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 1, 8, 27, 64, ? Reject a competing rule at the first failed transition; the intended pattern is cubic powers. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">power ruleలో base, exponent, index ఒకే విధంగా కొనసాగాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "power ruleలో base, exponent, index ఒకే విధంగా కొనసాగాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "A power pattern needs one base, exponent and index convention across all terms.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "For a blank in the middle, calculate both adjacent differences before selecting."
-  },
-  {
-    "id": "advanced-series-s05",
-    "title": "Alternating strands",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "coreMeaning": "Alternation must preserve phase; do not merge two independent strands into one invented rule.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Alternation must preserve phase; do not merge two independent strands into one invented rule.",
-    "telugu": "alternating patternకు phase స్థిరంగా ఉండాలి; ప్రతి స్థానంలో అదే cycle రావాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 2, 5, 4, 10, 6, 15, ? Compute: Odd positions are 2, 4, 6, 8; even positions are 5, 10, 15; next is 8.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 2, 5, 4, 10, 6, 15, ? Write each transition and verify the same rule; answer next is 8.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 2, 5, 4, 10, 6, 15, ? Reject a competing rule at the first failed transition; the intended pattern is odd/even strands.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Core meaning:</strong> Alternation must preserve phase; do not merge two independent strands into one invented rule.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Alternation must preserve phase; do not merge two independent strands into one invented rule.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 2, 5, 4, 10, 6, 15, ? Compute: Odd positions are 2, 4, 6, 8; even positions are 5, 10, 15; next is 8. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 2, 5, 4, 10, 6, 15, ? Write each transition and verify the same rule; answer next is 8. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 2, 5, 4, 10, 6, 15, ? Reject a competing rule at the first failed transition; the intended pattern is odd/even strands. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">alternating patternకు phase స్థిరంగా ఉండాలి; ప్రతి స్థానంలో అదే cycle రావాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "alternating patternకు phase స్థిరంగా ఉండాలి; ప్రతి స్థానంలో అదే cycle రావాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Alternation must preserve phase; do not merge two independent strands into one invented rule.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49."
-  },
-  {
-    "id": "advanced-series-s06",
-    "title": "Letter series",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.",
-    "coreMeaning": "Letter series use alphabet positions, skips, reversals or alternating rules with explicit indexing.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "3, 12, 48, 192: ratio 4, so next is 768.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Letter series use alphabet positions, skips, reversals or alternating rules with explicit indexing.",
-    "telugu": "letter seriesలో alphabet position, skip, reverse, alternate ruleను indexతో రాయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem A, C, F, J, ? Compute: Alphabet jumps are +2, +3, +4; next jump +5 gives O.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: A, C, F, J, ? Write each transition and verify the same rule; answer next jump +5 gives O.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: A, C, F, J, ? Reject a competing rule at the first failed transition; the intended pattern is letter gaps.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Core meaning:</strong> Letter series use alphabet positions, skips, reversals or alternating rules with explicit indexing.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Letter series use alphabet positions, skips, reversals or alternating rules with explicit indexing.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem A, C, F, J, ? Compute: Alphabet jumps are +2, +3, +4; next jump +5 gives O. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: A, C, F, J, ? Write each transition and verify the same rule; answer next jump +5 gives O. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: A, C, F, J, ? Reject a competing rule at the first failed transition; the intended pattern is letter gaps. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">letter seriesలో alphabet position, skip, reverse, alternate ruleను indexతో రాయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "letter seriesలో alphabet position, skip, reverse, alternate ruleను indexతో రాయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Letter series use alphabet positions, skips, reversals or alternating rules with explicit indexing.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "3, 12, 48, 192: ratio 4, so next is 768."
-  },
-  {
-    "id": "advanced-series-s07",
-    "title": "Odd-even interleaving",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "coreMeaning": "Split odd and even positions only when the raw sequence shows evidence for two strands.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Split odd and even positions only when the raw sequence shows evidence for two strands.",
-    "telugu": "odd-even splitకు raw sequenceలో రెండు strandsకు ఆధారం ఉండాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 2, 100, 4, 90, 6, 80, ? Compute: Odd positions rise 2, 4, 6, 8; next is 8.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 2, 100, 4, 90, 6, 80, ? Write each transition and verify the same rule; answer next is 8.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 2, 100, 4, 90, 6, 80, ? Reject a competing rule at the first failed transition; the intended pattern is interleaving.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Core meaning:</strong> Split odd and even positions only when the raw sequence shows evidence for two strands.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Split odd and even positions only when the raw sequence shows evidence for two strands.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 2, 100, 4, 90, 6, 80, ? Compute: Odd positions rise 2, 4, 6, 8; next is 8. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 2, 100, 4, 90, 6, 80, ? Write each transition and verify the same rule; answer next is 8. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 2, 100, 4, 90, 6, 80, ? Reject a competing rule at the first failed transition; the intended pattern is interleaving. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">odd-even splitకు raw sequenceలో రెండు strandsకు ఆధారం ఉండాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "odd-even splitకు raw sequenceలో రెండు strandsకు ఆధారం ఉండాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Split odd and even positions only when the raw sequence shows evidence for two strands.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "5, 100, 8, 90, 13, 80: odd and even strands are separate."
-  },
-  {
-    "id": "advanced-series-s08",
-    "title": "Two-tier patterns",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.",
-    "coreMeaning": "Two-tier patterns apply one rule to terms and another to the changes; verify both tiers.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "For a blank in the middle, calculate both adjacent differences before selecting.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Two-tier patterns apply one rule to terms and another to the changes; verify both tiers.",
-    "telugu": "two-tier patternలో original termsతో పాటు difference tierను కూడా verify చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 3, 5, 10, 12, 24, 26, ? Compute: +2, ×2 repeats: 26+2=28, 28×2=56; if the next position follows the cycle, answer is 28.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 3, 5, 10, 12, 24, 26, ? Write each transition and verify the same rule; answer if the next position follows the cycle, answer is 28.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 3, 5, 10, 12, 24, 26, ? Reject a competing rule at the first failed transition; the intended pattern is operation cycle.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Core meaning:</strong> Two-tier patterns apply one rule to terms and another to the changes; verify both tiers.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Two-tier patterns apply one rule to terms and another to the changes; verify both tiers.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 3, 5, 10, 12, 24, 26, ? Compute: +2, ×2 repeats: 26+2=28, 28×2=56; if the next position follows the cycle, answer is 28. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 3, 5, 10, 12, 24, 26, ? Write each transition and verify the same rule; answer if the next position follows the cycle, answer is 28. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 3, 5, 10, 12, 24, 26, ? Reject a competing rule at the first failed transition; the intended pattern is operation cycle. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">two-tier patternలో original termsతో పాటు difference tierను కూడా verify చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "two-tier patternలో original termsతో పాటు difference tierను కూడా verify చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Two-tier patterns apply one rule to terms and another to the changes; verify both tiers.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "For a blank in the middle, calculate both adjacent differences before selecting."
-  },
-  {
-    "id": "advanced-series-s09",
-    "title": "Missing terms",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "coreMeaning": "A missing internal term is constrained by both neighbours, not just by the left side.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "A missing internal term is constrained by both neighbours, not just by the left side.",
-    "telugu": "internal blankకు ఎడమ మరియు కుడి రెండువైపుల constraints అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 2, 5, 10, 17, ? Compute: Add successive odd numbers 3, 5, 7, 9: 17+9=26.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 2, 5, 10, 17, ? Write each transition and verify the same rule; answer Add successive odd numbers 3, 5, 7, 9: 17+9=26.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 2, 5, 10, 17, ? Reject a competing rule at the first failed transition; the intended pattern is quadratic sequence.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Core meaning:</strong> A missing internal term is constrained by both neighbours, not just by the left side.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A missing internal term is constrained by both neighbours, not just by the left side.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 2, 5, 10, 17, ? Compute: Add successive odd numbers 3, 5, 7, 9: 17+9=26. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 2, 5, 10, 17, ? Write each transition and verify the same rule; answer Add successive odd numbers 3, 5, 7, 9: 17+9=26. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 2, 5, 10, 17, ? Reject a competing rule at the first failed transition; the intended pattern is quadratic sequence. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">internal blankకు ఎడమ మరియు కుడి రెండువైపుల constraints అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "internal blankకు ఎడమ మరియు కుడి రెండువైపుల constraints అవసరం. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "A missing internal term is constrained by both neighbours, not just by the left side.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49."
-  },
-  {
-    "id": "advanced-series-s10",
-    "title": "Ambiguity and proof",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.",
-    "coreMeaning": "Finite data can have many continuations; choose the simplest rule supported by every term.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "3, 12, 48, 192: ratio 4, so next is 768.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Finite data can have many continuations; choose the simplest rule supported by every term.",
-    "telugu": "finite termsకు అనేక continuationలు ఉండవచ్చు; simplest verified ruleను ఎంచుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 1, 2, 4, 8, ? Compute: Multiply by 2 each time: 8×2=16.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 1, 2, 4, 8, ? Write each transition and verify the same rule; answer Multiply by 2 each time: 8×2=16.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 1, 2, 4, 8, ? Reject a competing rule at the first failed transition; the intended pattern is powers of two.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Core meaning:</strong> Finite data can have many continuations; choose the simplest rule supported by every term.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Finite data can have many continuations; choose the simplest rule supported by every term.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 1, 2, 4, 8, ? Compute: Multiply by 2 each time: 8×2=16. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 1, 2, 4, 8, ? Write each transition and verify the same rule; answer Multiply by 2 each time: 8×2=16. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 1, 2, 4, 8, ? Reject a competing rule at the first failed transition; the intended pattern is powers of two. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">finite termsకు అనేక continuationలు ఉండవచ్చు; simplest verified ruleను ఎంచుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "finite termsకు అనేక continuationలు ఉండవచ్చు; simplest verified ruleను ఎంచుకోవాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Finite data can have many continuations; choose the simplest rule supported by every term.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "3, 12, 48, 192: ratio 4, so next is 768."
-  },
-  {
-    "id": "advanced-series-s11",
-    "title": "APPSC worked set",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "coreMeaning": "A graded solution shows observation, rule, all checks and the next term.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "A graded solution shows observation, rule, all checks and the next term.",
-    "telugu": "worked solutionలో observation, rule, check, next term నాలుగు దశలు ఉండాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 10, 13, 18, 25, ? Compute: +3, +5, +7, +9; 25+9=34.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 10, 13, 18, 25, ? Write each transition and verify the same rule; answer 25+9=34.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 10, 13, 18, 25, ? Reject a competing rule at the first failed transition; the intended pattern is second differences.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Core meaning:</strong> A graded solution shows observation, rule, all checks and the next term.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> A graded solution shows observation, rule, all checks and the next term.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 10, 13, 18, 25, ? Compute: +3, +5, +7, +9; 25+9=34. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 10, 13, 18, 25, ? Write each transition and verify the same rule; answer 25+9=34. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 10, 13, 18, 25, ? Reject a competing rule at the first failed transition; the intended pattern is second differences. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">worked solutionలో observation, rule, check, next term నాలుగు దశలు ఉండాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "worked solutionలో observation, rule, check, next term నాలుగు దశలు ఉండాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "A graded solution shows observation, rule, all checks and the next term.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "5, 100, 8, 90, 13, 80: odd and even strands are separate."
-  },
-  {
-    "id": "advanced-series-s12",
-    "title": "Speed strategy",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.",
-    "coreMeaning": "Do cheap tests in 30 seconds; skip when no single rule survives all terms.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "For a blank in the middle, calculate both adjacent differences before selecting.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Do cheap tests in 30 seconds; skip when no single rule survives all terms.",
-    "telugu": "30 secondsలో cheap test చేయాలి; రెండు rules నిలిస్తే ప్రశ్నను skip చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 5, 10, 20, 40, ? Compute: Multiply by 2: 40×2=80.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 5, 10, 20, 40, ? Write each transition and verify the same rule; answer Multiply by 2: 40×2=80.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 5, 10, 20, 40, ? Reject a competing rule at the first failed transition; the intended pattern is scaling.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Core meaning:</strong> Do cheap tests in 30 seconds; skip when no single rule survives all terms.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Do cheap tests in 30 seconds; skip when no single rule survives all terms.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 5, 10, 20, 40, ? Compute: Multiply by 2: 40×2=80. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 5, 10, 20, 40, ? Write each transition and verify the same rule; answer Multiply by 2: 40×2=80. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 5, 10, 20, 40, ? Reject a competing rule at the first failed transition; the intended pattern is scaling. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">30 secondsలో cheap test చేయాలి; రెండు rules నిలిస్తే ప్రశ్నను skip చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "30 secondsలో cheap test చేయాలి; రెండు rules నిలిస్తే ప్రశ్నను skip చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Do cheap tests in 30 seconds; skip when no single rule survives all terms.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "For a blank in the middle, calculate both adjacent differences before selecting."
-  },
-  {
-    "id": "advanced-series-s13",
-    "title": "Error diagnosis",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "coreMeaning": "Every wrong answer usually records a failed difference, offset, phase or indexing choice.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Every wrong answer usually records a failed difference, offset, phase or indexing choice.",
-    "telugu": "తప్పు option సాధారణంగా difference, offset, phase లేదా index పొరపాటును చూపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 7, 11, 19, 35, ? Compute: Apply ×2−3: 35×2−3=67.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 7, 11, 19, 35, ? Write each transition and verify the same rule; answer Apply ×2−3: 35×2−3=67.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 7, 11, 19, 35, ? Reject a competing rule at the first failed transition; the intended pattern is affine recurrence.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Core meaning:</strong> Every wrong answer usually records a failed difference, offset, phase or indexing choice.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Every wrong answer usually records a failed difference, offset, phase or indexing choice.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 7, 11, 19, 35, ? Compute: Apply ×2−3: 35×2−3=67. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 7, 11, 19, 35, ? Write each transition and verify the same rule; answer Apply ×2−3: 35×2−3=67. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 7, 11, 19, 35, ? Reject a competing rule at the first failed transition; the intended pattern is affine recurrence. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">తప్పు option సాధారణంగా difference, offset, phase లేదా index పొరపాటును చూపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "తప్పు option సాధారణంగా difference, offset, phase లేదా index పొరపాటును చూపుతుంది. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Every wrong answer usually records a failed difference, offset, phase or indexing choice.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "4, 9, 16, 25, 36: these are 2², 3², 4², 5², 6², so the next term is 7²=49."
-  },
-  {
-    "id": "advanced-series-s14",
-    "title": "Transfer set",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.",
-    "coreMeaning": "Transfer means solve a new sequence with the same diagnostic, not copy the numerical output.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "3, 12, 48, 192: ratio 4, so next is 768.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Transfer means solve a new sequence with the same diagnostic, not copy the numerical output.",
-    "telugu": "కొత్త sequenceపై diagnosticను మళ్లీ చేయాలి; సంఖ్యల ఫలితాన్ని మాత్రం కాపీ చేయకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 5, 100, 8, 90, 13, 80, ? Compute: Odd positions add 3, 5, 7; next odd term is 20.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 5, 100, 8, 90, 13, 80, ? Write each transition and verify the same rule; answer next odd term is 20.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 5, 100, 8, 90, 13, 80, ? Reject a competing rule at the first failed transition; the intended pattern is two-tier strands.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Core meaning:</strong> Transfer means solve a new sequence with the same diagnostic, not copy the numerical output.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 3, 12, 48, 192: ratio 4, so next is 768.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Transfer means solve a new sequence with the same diagnostic, not copy the numerical output.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 5, 100, 8, 90, 13, 80, ? Compute: Odd positions add 3, 5, 7; next odd term is 20. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 5, 100, 8, 90, 13, 80, ? Write each transition and verify the same rule; answer next odd term is 20. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 5, 100, 8, 90, 13, 80, ? Reject a competing rule at the first failed transition; the intended pattern is two-tier strands. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">కొత్త sequenceపై diagnosticను మళ్లీ చేయాలి; సంఖ్యల ఫలితాన్ని మాత్రం కాపీ చేయకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "కొత్త sequenceపై diagnosticను మళ్లీ చేయాలి; సంఖ్యల ఫలితాన్ని మాత్రం కాపీ చేయకండి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Transfer means solve a new sequence with the same diagnostic, not copy the numerical output.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "3, 12, 48, 192: ratio 4, so next is 768."
-  },
-  {
-    "id": "advanced-series-s15",
-    "title": "Revision map",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "coreMeaning": "Revision is a checklist plus one worked example from each family.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "5, 100, 8, 90, 13, 80: odd and even strands are separate.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Revision is a checklist plus one worked example from each family.",
-    "telugu": "ప్రతి familyకు ఒక ఉదాహరణతో checklist పునశ్చరణ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 2, 6, 12, 20, ? Compute: Terms are n(n+1): 1×2, 2×3, 3×4, 4×5; next 5×6=30.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 2, 6, 12, 20, ? Write each transition and verify the same rule; answer next 5×6=30.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 2, 6, 12, 20, ? Reject a competing rule at the first failed transition; the intended pattern is product pattern.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Core meaning:</strong> Revision is a checklist plus one worked example from each family.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> 5, 100, 8, 90, 13, 80: odd and even strands are separate.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Revision is a checklist plus one worked example from each family.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 2, 6, 12, 20, ? Compute: Terms are n(n+1): 1×2, 2×3, 3×4, 4×5; next 5×6=30. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 2, 6, 12, 20, ? Write each transition and verify the same rule; answer next 5×6=30. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 2, 6, 12, 20, ? Reject a competing rule at the first failed transition; the intended pattern is product pattern. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">ప్రతి familyకు ఒక ఉదాహరణతో checklist పునశ్చరణ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "ప్రతి familyకు ఒక ఉదాహరణతో checklist పునశ్చరణ చేయాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Revision is a checklist plus one worked example from each family.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "5, 100, 8, 90, 13, 80: odd and even strands are separate."
-  },
-  {
-    "id": "advanced-series-s16",
-    "title": "Final audit",
-    "hook": "If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.",
-    "coreMeaning": "Final audit asks whether the proposed rule is uniform, economical and fully verified.",
-    "examWording": "State the definition or operation first; then apply it to every supplied condition.",
-    "whyChain": "Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.",
-    "example": "For a blank in the middle, calculate both adjacent differences before selecting.",
-    "compare": [
-      [
-        "A plausible clue",
-        "A rule verified on every supplied term"
-      ],
-      [
-        "A memorised label",
-        "The mechanism or calculation that justifies it"
-      ]
-    ],
-    "misconception": "A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.",
-    "examTrap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "inOneLine": "Final audit asks whether the proposed rule is uniform, economical and fully verified.",
-    "telugu": "చివరి auditలో uniform, economical, fully verified అనే మూడు ప్రమాణాలు చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "sources": [
-      "OWNER-REDO-W01",
-      "COURSE-SOURCE-REGISTER"
-    ],
-    "workedExamples": [
-      {
-        "level": "Foundation",
-        "steps": "Problem 1, 4, 9, 16, ? Compute: Consecutive squares: 1², 2², 3², 4²; next is 5²=25.",
-        "spot": "సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి."
-      },
-      {
-        "level": "APPSC",
-        "steps": "APPSC check: 1, 4, 9, 16, ? Write each transition and verify the same rule; answer next is 5²=25.",
-        "spot": "ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి."
-      },
-      {
-        "level": "Hard",
-        "steps": "Hard check: 1, 4, 9, 16, ? Reject a competing rule at the first failed transition; the intended pattern is final verification.",
-        "spot": "ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి."
-      }
-    ],
-    "patternChecklist": "direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.",
-    "timeGuidance": "30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.",
-    "body": "<p><strong>Hook:</strong> If an APPSC question changed one number here, could you still explain the method? For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Core meaning:</strong> Final audit asks whether the proposed rule is uniform, economical and fully verified.</p><p><strong>Exam wording:</strong> State the definition or operation first; then apply it to every supplied condition.</p><p><strong>Why chain:</strong> Observation gives a candidate rule → the rule predicts the next step → verification removes attractive but false options.</p><p><strong>Example:</strong> For a blank in the middle, calculate both adjacent differences before selecting.</p><p><strong>Misconception corrected:</strong> A familiar-looking answer is not enough; the ignored condition is usually what the distractor tests.</p><p><strong>Exam trap:</strong> Do not stop after the first matching transition; test the full sequence and the requested wording.</p><p><strong>In one line:</strong> Final audit asks whether the proposed rule is uniform, economical and fully verified.</p><table><thead><tr><th>Often confused</th><th>Separate test</th></tr></thead><tbody><tr><td>A plausible clue</td><td>A rule verified on every supplied term</td></tr><tr><td>A memorised label</td><td>The mechanism or calculation that justifies it</td></tr></tbody></table><h3>Graded worked examples</h3><ol><li><strong>Foundation:</strong> Problem 1, 4, 9, 16, ? Compute: Consecutive squares: 1², 2², 3², 4²; next is 5²=25. <em>Spot it:</em> సమస్యలో కనిపించే చిన్న సంకేతాన్ని ముందుగా చూడండి.</li><li><strong>APPSC:</strong> APPSC check: 1, 4, 9, 16, ? Write each transition and verify the same rule; answer next is 5²=25. <em>Spot it:</em> ఎంపికలు రెండు మాత్రమే మిగిలేలా invariant ను వాడండి.</li><li><strong>Hard:</strong> Hard check: 1, 4, 9, 16, ? Reject a competing rule at the first failed transition; the intended pattern is final verification. <em>Spot it:</em> ఒకే నియమం అన్ని స్థానాల్లో కొనసాగుతోందా చూడండి.</li></ol><p><strong>Pattern checklist:</strong> direction/magnitude → differences → ratios/residuals → powers/primes → odd-even split → complete verification.</p><p><strong>Time guidance:</strong> 30 seconds: identify the family and reject impossible options. Skip if two equally simple rules survive or if the calculation is longer than the mark value.</p><p lang=\"te\">చివరి auditలో uniform, economical, fully verified అనే మూడు ప్రమాణాలు చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.</p>",
-    "te": "చివరి auditలో uniform, economical, fully verified అనే మూడు ప్రమాణాలు చూడాలి. కొత్త ఉదాహరణపై కూడా ఈ విధానాన్ని స్వయంగా ఉపయోగించండి.",
-    "revision": "Final audit asks whether the proposed rule is uniform, economical and fully verified.",
-    "trap": "Do not stop after the first matching transition; test the full sequence and the requested wording.",
-    "worked": "For a blank in the middle, calculate both adjacent differences before selecting."
-  }
+ {
+  "id": "u01-reading-patterns",
+  "title": "Read the pattern before calculating",
+  "mustAnswer": [
+   "What does a term position mean?",
+   "How does a sequence differ from its sum?",
+   "Which checks should be tried first?",
+   "Why must every transition be tested?",
+   "When can a short list be ambiguous?"
+  ],
+  "summary": [
+   "Read whether the question requests a term, position, correction or sum.",
+   "Check differences before ratios, then powers, alternating positions and mixed operations.",
+   "An answer is justified by the stated rule across every supplied term."
+  ],
+  "body": "<p>What should come after a list of numbers? Before doing arithmetic, ask what the question actually requests. A term is one entry in an ordered list. Its position tells you where it sits, not how large it is. The first entry occupies the first position even when its value is negative. Moving entries around can destroy the pattern although the same numbers remain.</p><p>School mathematics calls an ordered list a sequence and calls an indicated addition of its terms a series. Reasoning questions often use series to mean the ordered list itself. Follow the operation requested: next term, missing term, incorrect term, position or total. A next-term answer cannot replace a sum.</p><h3>Begin with the cheapest comparison</h3><p>Step 1: subtract each term from the following term, keeping its sign. Step 2: if differences are constant, test an arithmetic progression. Step 3: if that fails and the denominators are nonzero, divide consecutive terms to test a common ratio. Step 4: compare with nearby squares, cubes or primes. Step 5: separate alternate positions if large and small entries keep switching. Finally inspect a repeated multiplication followed by an addition or a changing increment.</p><p>This order saves work because subtraction is usually easier than inventing a complicated expression. It is a search order, not a guarantee that the first plausible idea is correct. Once a candidate emerges, test it against the entire printed list. One unexplained transition rejects it unless the question explicitly allows a wrong term.</p><h3>Easy example: equal gaps</h3><p>Take 4, 7, 10, 13. Subtraction gives 3 at every step. Add another 3 to obtain 16. Notice that the number of jumps is smaller than the number of entries: reaching the fourth entry from the first uses three jumps. That distinction prevents many position errors.</p><h3>A different mechanism</h3><p>Now consider 3, 6, 12, 24. Differences are 3, 6 and 12, so they do not stay equal. Ratios are all 2. Multiplying the last term by 2 gives 48. Adding the last observed difference again would give the wrong continuation because the gaps themselves are growing.</p><p>A decreasing list deserves the same checks. In 81, 27, 9, 3, each term is one third of the preceding term, so the next is 1. Do not restrict ratios to whole numbers or assume all patterns increase. Preserve fractions exactly when they arise instead of rounding them into a false pattern.</p><p>Changing gaps can have their own pattern. In 1, 3, 7, 15, the gaps 2, 4, 8 double. The next gap is 16, giving 31. Doubling the previous term and adding one gives the same result.</p><h3>Shortcut and its limit</h3><p>Recognising a familiar sequence suggests a method quickly, but familiarity is not evidence for the later entries. A finite list can fit more than one rule. Exam questions usually give the series without naming its rule. Find the rule by comparing differences, ratios and familiar number patterns. Test it against every printed term before selecting the answer. When an unrestricted exam item has competing simple rules, compare all supplied terms and options before committing.</p>{{V01}}<h3>How to answer this in the exam</h3><p>Underline the requested output and mark the blank's position. Write a small row of differences. Switch methods only when a concrete check fails, and stop searching once a discovered rule fits all entries and singles out an option.</p><h3>Where these facts come from</h3><p>NCERT XI, Sequences and Series, pages 135-138, explains order, terms, indices and recurrence. NCERT X, Arithmetic Progressions, pages 51-54, establishes the constant-difference test. The checking order is a practical reasoning method built from those definitions.</p>",
+  "rows": [
+   [
+    "Position",
+    "The fourth entry follows three jumps from the first."
+   ],
+   [
+    "Changing gap",
+    "Test a ratio before guessing another addition."
+   ]
+  ],
+  "trap": "A rule that explains only the first pair has not explained the list. Check later transitions before selecting an option, especially when the question asks for an incorrect entry.",
+  "worked": "Question: What follows 5, 11, 17, 23? (a) 28 (b) 29 (c) 30 (d) 35. Step 1: subtract each earlier term from the following term. The differences are 11 − 5 = 6, 17 − 11 = 6, and 23 − 17 = 6. Every supplied transition therefore adds six. Step 2: continue this constant difference for exactly one more position. Calculate 23 + 6 = 29, so answer (b) is correct. Step 3: compare the other options with the same rule. Option (a) fails because 28 − 23 = 5, which is too small. Option (c) fails because 30 − 23 = 7, which is too large. Option (d) fails because 35 − 23 = 12, representing two jumps of six. The question requests the next term, so only one jump is allowed. Check: 5, 11, 17, 23, 29 rises by six at every step, so the pattern holds all the way.",
+  "tryq": "A constant-ratio list is 81, 27, 9, 3. What comes next?",
+  "answer": "The common ratio is one third, so divide the final term by three to obtain the next term, one.",
+  "revision": "Read the target, compare all gaps, then ratios; use the stated rule to justify the selected option.",
+  "te": "సంఖ్యలు కనిపించగానే కూడిక మొదలుపెట్టకండి. ప్రశ్న తర్వాతి పదం అడిగిందా, మొత్తం అడిగిందా చూడండి. ప్రతి సంఖ్య నుంచి తర్వాతిదానికి ఎంత మార్పు వచ్చిందో రాయండి. తేడా ఒకేలా ఉంటే అదే కలపాలి. అలా లేకపోతే భాగించి చూడాలి. మొదటి జంటకు సరిపోయిందని నిర్ణయించకుండా చివరి జంటకూ నియమం సరిపోతుందో పరీక్షించాలి. తగ్గే సంఖ్యలకూ ఇదే పద్ధతి ఉపయోగపడుతుంది.",
+  "sources": [
+   "F01",
+   "F02",
+   "F05",
+   "F15",
+   "F07"
+  ]
+ },
+ {
+  "id": "u02-arithmetic",
+  "title": "Arithmetic progressions: term and sum",
+  "mustAnswer": [
+   "How is the common difference calculated?",
+   "Why does the term formula use one fewer jump?",
+   "How can two distant terms determine the progression?",
+   "How is the sum obtained by pairing?",
+   "When is a proposed position invalid?"
+  ],
+  "summary": [
+   "An arithmetic progression repeats the same signed difference between consecutive terms.",
+   "The nth term uses the first term plus one fewer jumps.",
+   "Pairing the endpoints gives the sum without listing every intermediate term."
+  ],
+  "body": "<p>If a row gains the same number of seats each time, how can you find a distant row without drawing them all? An arithmetic progression, abbreviated AP, models a constant addition. Write the first term as a and the common difference as d. Subtract earlier from later to obtain d; never discard a minus sign because the list decreases.</p><h3>Count the jumps</h3><p>The first term requires no movement. The second requires one addition of d, and the third requires two additions. Therefore the nth term is a + (n − 1)d. The letter n represents a positive whole-number position, while a and d can be negative, zero or fractional. A constant list is still an AP with zero difference.</p><p>Step 1: identify a, d and the requested position. Step 2: calculate the number of jumps, n − 1. Step 3: multiply the jumps by d and add a. Step 4: compare the result with the direction of the sequence. If the list decreases, a later term should not increase merely because a sign disappeared.</p><h3>Easy example and a longer total</h3><p>In 7, 11, 15, the difference is 4. The twentieth term is 7 + 19 × 4 = 83. To add the first twenty terms, pair the first with the last. Each matching pair totals 90 because one endpoint rises by exactly what the other falls. There are ten pairs, so the total is 900.</p><p>The general sum is S_n = n(a + l)/2, where l is the nth term. Substituting l gives S_n = n[2a + (n − 1)d]/2. The pairing formula also works when n is odd: writing the sum forward and backward produces n equal pairs for twice the sum. You therefore divide by two only after counting both copies.</p><h3>Find the rule from distant positions</h3><p>Suppose the fifth term is 23 and the twelfth is 58. Their values differ by 35 across seven jumps, so d = 5. The first term lies four jumps before the fifth: a = 23 − 4 × 5 = 3. Hence the twentieth term is 3 + 19 × 5 = 98. Dividing by twelve or by five would confuse term labels with the distance between them.</p><p>To ask whether a given value belongs, solve value = a + (n − 1)d. The resulting n must be a positive integer. A fractional answer is not a position. If d is zero, every term equals a; do not divide by d. A different target value then never occurs.</p><h3>Shortcut: subtract two term equations</h3><p>Subtracting cancels the unknown first term immediately. If a total is given instead, write the sum equation carefully. A decreasing AP may reach the same total at two different positive positions because later negative terms can undo earlier gains. Test every admissible solution rather than discarding one automatically.</p><p>Also remember that the nth term equals S_n − S_(n−1). A sum is cumulative; subtracting the previous cumulative sum leaves only the newly added entry. This is useful when a question supplies a formula for totals instead of a list.</p>{{V02}}<h3>How to answer this in the exam</h3><p>Write “term” or “sum” beside the question. Use distant-term subtraction to find d before expanding equations. For a total, pair first and last as soon as both endpoints are known.</p><h3>Where these facts come from</h3><p>NCERT X, Arithmetic Progressions, pages 51-59 and 63-67, derives the term and sum formulas and discusses valid positions and repeated totals.</p>",
+  "rows": [
+   [
+    "Term",
+    "First value plus the required number of jumps."
+   ],
+   [
+    "Sum",
+    "Count times the average of the two endpoints."
+   ]
+  ],
+  "trap": "The twentieth term is not the sum of twenty terms. Count nineteen jumps for that term, but count all twenty entries when calculating their total; these are different quantities.",
+  "worked": "Question: Ten rows have twelve seats in the first row, with three more seats in every succeeding row. Find the total. (a) 120 (b) 390 (c) 255 (d) 270. Step 1: the last row is twelve plus nine increases of three, giving thirty-nine. Step 2: the average of the endpoint rows is twenty-five and a half. Multiply by ten rows to get two hundred fifty-five seats. Answer (c). Why the others fail: (a) assumes every row has twelve seats; (b) assumes every row has the final count; (d) uses ten increases rather than nine. Pairing corresponding rows confirms the total without counting each seat separately.",
+  "tryq": "An AP has fourth term 17 and ninth term 37. Find its first term.",
+  "answer": "The five jumps total twenty, giving common difference four; subtract three such jumps from seventeen to obtain first term five.",
+  "revision": "AP: t_n = a + (n−1)d; S_n = n(a+l)/2; positions must be positive integers.",
+  "te": "అంకశ్రేఢిలో ప్రతి అడుగుకూ ఒకే సామాన్య భేదం కలుస్తుంది. మొదటి పదం నుంచి ఇరవయ్యో పదానికి పందొమ్మిది అడుగులే ఉంటాయి. పదం విలువ, అన్ని పదాల మొత్తం వేర్వేరు. దూరంగా ఉన్న రెండు పదాలు ఇచ్చినప్పుడు వాటి తేడాను స్థానాల తేడాతో భాగించాలి. మొత్తం అడిగితే మొదటి చివరి పదాలను జతచేస్తే లెక్క సులభం. తగ్గే శ్రేఢిలో రుణ చిహ్నాన్ని వదిలేయకండి.",
+  "sources": [
+   "F02",
+   "F03"
+  ]
+ },
+ {
+  "id": "u03-differences",
+  "title": "Second and third differences",
+  "mustAnswer": [
+   "What is a first difference row?",
+   "How do second differences reveal changing gaps?",
+   "How is a third difference used?",
+   "In what order are rows extended?",
+   "Why must the difference rule be stated?"
+  ],
+  "summary": [
+   "A difference row records later term minus earlier term, preserving signs.",
+   "Constant second differences describe regularly increasing or decreasing first gaps.",
+   "Extend the lowest established row first, then add upward to recover the answer."
+  ],
+  "body": "<p>What if the gaps change, but change regularly? You do not need to abandon subtraction. Subtract the gaps themselves. The first difference row describes changes in the original entries; the second describes changes in those changes. A third row repeats the same operation once more. Keep each row aligned so that a gap sits between the entries that produced it.</p><h3>Why this reveals a pattern</h3><p>For a square, the difference between successive values is (n + 1)² − n² = 2n + 1. Those odd-number gaps increase by a constant amount. Thus square expressions have constant second differences. Expanding successive cubes produces a quadratic gap, whose own differences eventually become constant in the third row. This explains why repeated subtraction works; it is not a magic table.</p><h3>Build and extend</h3><p>Step 1: calculate all adjacent differences in the original list. Step 2: repeat until the stated constant-difference level is reached. Step 3: continue that bottom row by its established value. Step 4: add upward, using each new lower entry to obtain the next entry above. Step 5: check the reconstructed original sequence. Do not jump directly from the bottom row to the answer.</p><h3>An easy second-difference example</h3><p>For 3, 7, 13, 21, 31, the first gaps are 4, 6, 8, 10. Their differences are all 2. Under a constant-second-difference rule, the next gap is 12 and the next term is 43. The final answer is not 12: that belongs to the gap row. The equivalent position formula n² + n + 1 gives the same values when n starts at one.</p><h3>A third-difference example</h3><p>Consider 2, 9, 28, 65, 126 with a constant third difference. First gaps are 7, 19, 37, 61. Second differences are 12, 18, 24; third differences are 6, 6. Extend upward: next second difference 30, next first difference 91, next original term 217. These are also consecutive cubes plus one. Two different descriptions can agree on the same continuation, which is not an ambiguity.</p><h3>A useful shortcut</h3><p>If the gap row is an AP, find its next term with one addition instead of drawing another large table. For a third-difference question, write only the short rows below the supplied entries. Exact subtraction is usually faster than solving for every coefficient in a cubic formula.</p><p>The shortcut fails when you assume a constant row from too little evidence. A single number in the bottom row cannot demonstrate repeated behaviour. If the question names a degree or difference rule, use that condition. Otherwise compare alternative simple patterns and the remaining printed entries before deciding.</p><p>Negative gaps are valid. A decreasing sequence can have increasing gaps because they become less negative. Always subtract the earlier gap from the later gap; taking absolute values changes the mathematical question. Fractions also remain fractions through every row, so avoid premature decimal rounding.</p>{{V03}}<h3>How to answer this in the exam</h3><p>Write the next gap before the next term and label them separately. When choices include both, this simple habit prevents an immediate distractor. Use a square or cube recognition only after confirming the correct starting index.</p><h3>Where these facts come from</h3><p>NCERT XI, Sequences and Series, pages 137-138, introduces position formulas. The higher-difference method here is derived by subtracting consecutive polynomial values, using the square and cube identities familiar from NCERT school mathematics.</p>",
+  "rows": [
+   [
+    "Second differences",
+    "Extend the changing gap before finding the term."
+   ],
+   [
+    "Third differences",
+    "Rebuild the second row, first row, then original row."
+   ]
+  ],
+  "trap": "The last difference is not automatically the next difference. First continue the rule governing the gaps, then add the new gap to the final original entry to obtain the answer.",
+  "worked": "Question: Find the next term: 4, 9, 18, 31, 48. (a) 65 (b) 69 (c) 72 (d) 21. Step 1: Gaps 5, 9, 13, 17 rise by 4 each time. Step 2: each gap rises by four, so the next gap is twenty-one. Step 3: add twenty-one to forty-eight, giving sixty-nine. Answer (b). Why the others fail: (a) repeats the previous gap instead of increasing it; (c) adds twenty-four without following the gap progression; (d) reports the new difference rather than the requested term. The same second difference holds across every supplied transition, so the rule fits all printed terms. Rechecking the final two gaps confirms that the constant second difference is preserved after extension.",
+  "tryq": "Find the next term: 1, 5, 14, 30, 55.",
+  "answer": "Subtract consecutive terms: 5 − 1 = 4, 14 − 5 = 9, 30 − 14 = 16, and 55 − 30 = 25. These gaps are consecutive squares: 2 × 2, 3 × 3, 4 × 4, and 5 × 5. The next gap is 6 × 6 = 36. Add that gap to the last term: 55 + 36 = 91. The answer is 91 because the squares describe the increases, not the terms themselves.",
+  "revision": "For higher differences, extend from the bottom upward; never report a gap when the question requests a term.",
+  "te": "తేడాలు ఒకేలా లేకపోతే ఆ తేడాల మధ్య తేడాలు చూడాలి. మూడు, ఏడు, పదమూడు వంటి సంఖ్యలకు ముందు ఖాళీల్లో తేడాలు రాస్తే గందరగోళం తగ్గుతుంది. కింది వరుసను ముందుగా పొడిగించి పైకి కూడాలి. కొత్త తేడా దొరికిందంటే అదే జవాబు కాదు; చివరి అసలు సంఖ్యకు దాన్ని కలపాలి. రుణ తేడాలు ఉన్నా చిహ్నం మార్చకుండా లెక్కించాలి.",
+  "sources": [
+   "F04",
+   "F09",
+   "F15"
+  ]
+ },
+ {
+  "id": "u04-geometric",
+  "title": "Geometric progressions: multiply and add",
+  "mustAnswer": [
+   "How is the common ratio found?",
+   "Why is the exponent one less than position?",
+   "How is a finite geometric sum derived?",
+   "What changes when the ratio is one?",
+   "How do negative and fractional ratios behave?"
+  ],
+  "summary": [
+   "A geometric progression repeats a fixed ratio between consecutive nonzero terms.",
+   "The nth term is the first value multiplied by the ratio one fewer times.",
+   "For ratio one use repeated addition; otherwise use the finite geometric-sum formula."
+  ],
+  "body": "<p>If a quantity doubles at each step, adding the same number will not describe it. The amount added becomes larger as the quantity grows. A geometric progression, or GP, repeats multiplication by the same ratio. Divide a later term by the preceding nonzero term to find that ratio. A GP has nonzero terms, so dividing each term by the previous term gives a meaningful ratio.</p><h3>Understand the exponent</h3><p>Starting with a, the next entries are ar, ar² and ar³. The first entry uses no multiplication by r, giving the general term t_n = ar^(n − 1). The exponent counts jumps, just as the multiplier of d did for an AP. A term position is positive even when the resulting value is negative.</p><p>Step 1: verify the common ratio across every supplied pair. Step 2: count the jumps to the requested position. Step 3: raise the ratio to that power and multiply by the first term. Step 4: check sign and size against the rule. If only a nearby term is needed, repeated multiplication may be quicker than writing the full formula.</p><h3>Easy example: doubling</h3><p>The list 3, 6, 12, 24 has ratio 2. The eighth term is 3 × 2^7 = 384. The intermediate entries are 48, 96 and 192 before reaching 384. Writing these once helps you see why using exponent eight would move one position too far.</p><h3>Adding a geometric progression</h3><p>Let S be a + ar + ... + ar^(n − 1). Multiply the entire sum by r, then subtract the original sum. The middle entries cancel, leaving (r − 1)S = a(r^n − 1). Hence S_n = a(r^n − 1)/(r − 1), provided r is not one. The sum of the first eight doubling terms above is 3(256 − 1) = 765.</p><p>When r equals one, every term equals a and the sum is na. Substituting into the fraction formula would divide by zero, so use the separate case. A zero starting value also prevents the ratio test; do not treat an undefined quotient as evidence of a GP under this definition.</p><h3>Fractions and negative ratios</h3><p>For 81, 27, 9, 3, the ratio is one third and the four-term total is 120. The equivalent formula a(1 − r^n)/(1 − r) often looks cleaner when the positive ratio is less than one. Both finite formulas agree when applicable.</p><p>A negative ratio alternates signs. Starting at 2 with ratio −3 gives 2, −6, 18, −54, 162. Their five-term total is 122, not the sum of their magnitudes. A growing absolute value does not imply that every term is positive.</p><h3>Shortcut and caution</h3><p>Divide equations for two distant terms to cancel a, but count their position difference correctly. If an even power determines the ratio, both positive and negative possibilities may fit. Use supplied signs or an explicit positive-ratio condition to choose; do not silently discard a real solution.</p>{{V04}}<h3>How to answer this in the exam</h3><p>Decide whether the target is a term or a total. Write the ratio with its sign, and check the special value one before using the sum formula. Cancel small factors before expanding large powers.</p><h3>Where these facts come from</h3><p>NCERT XI, Sequences and Series, pages 139-144, defines the GP, derives its term and finite-sum formulas, and demonstrates sign alternatives for a ratio.</p>",
+  "rows": [
+   [
+    "Ratio below one",
+    "Positive terms become smaller at each multiplication."
+   ],
+   [
+    "Negative ratio",
+    "The sign changes at every successive step."
+   ]
+  ],
+  "trap": "The common ratio includes its sign. Replacing a negative ratio by its magnitude preserves sizes but changes every alternate term and usually changes the sum, so the resulting answer is invalid.",
+  "worked": "Question: Find the sum of the first five terms of the GP 2, −6, 18, −54, ... . (a) 242 (b) 162 (c) 122 (d) −40. Step 1: divide consecutive terms to obtain negative three. Step 2: the fifth term is positive one hundred sixty-two because the sign changes once more. Step 3: adding the five signed terms gives one hundred twenty-two. Answer (c). Why the others fail: (a) adds magnitudes and ignores negative entries; (b) gives only the last term; (d) stops after four terms. Direct addition is short here and provides a useful check on the geometric-sum formula. Keeping negative signs throughout addition prevents a magnitude total from replacing the signed total.",
+  "tryq": "A positive-ratio GP has third term 20 and sixth term 160. Find its first term.",
+  "answer": "Three multiplications increase the value eightfold, giving ratio two; divide the third term by two squared to obtain first term five.",
+  "revision": "GP: t_n = ar^(n−1); finite sum a(r^n−1)/(r−1), except r=1 where the sum is na.",
+  "te": "గుణశ్రేఢిలో ప్రతి పదాన్ని ఒకే నిష్పత్తితో గుణిస్తాం. రెండింతలు అవుతుంటే కలిసే మొత్తం మాత్రం మారుతూ ఉంటుంది. మొదటి పదం నుంచి ఎనిమిదో పదానికి ఏడు గుణకారాలే కావాలి. నిష్పత్తి రుణమైతే ధన, రుణ చిహ్నాలు మారతాయి. మొత్తం తీసేటప్పుడు ఆ చిహ్నాలు ఉంచాలి. నిష్పత్తి ఒకటి అయితే అన్ని పదాలూ సమానమే కనుక సూత్రంలో భాగించకుండా నేరుగా గుణించాలి.",
+  "sources": [
+   "F05",
+   "F06"
+  ]
+ },
+ {
+  "id": "u05-mixed",
+  "title": "Multiply, then adjust",
+  "mustAnswer": [
+   "How is a multiply-add rule recognised?",
+   "Why does operation order change the answer?",
+   "How can differences expose a repeated multiplier?",
+   "How do indexed additions differ from fixed additions?",
+   "How can the rule be reversed?"
+  ],
+  "summary": [
+   "A fixed multiply-add rule applies the same operations in the same order.",
+   "Geometric growth of differences can reveal the multiplier in an affine recurrence.",
+   "When additions depend on position, record which increment belongs to each transition."
+  ],
+  "body": "<p>Why does a list almost double without doubling exactly? A repeated operation can multiply the previous term and then make a fixed adjustment. This differs from a GP because the adjustment happens after every multiplication. Write the instruction in words before using symbols: multiply first, then add or subtract.</p><h3>One rule for every transition</h3><p>Suppose t means the present term. A rule mt + c gives the next term, where m and c stay fixed. Subtracting c from the next term and dividing by m reverses the step when m is nonzero. Reversing operations requires reversing their order; dividing first and subtracting afterward generally fails.</p><p>Step 1: estimate a small multiplier from the size of the changes. Step 2: multiply the earlier term and calculate the adjustment required to reach the next. Step 3: repeat across every printed pair. Step 4: keep the rule only if both multiplier and adjustment agree throughout. Step 5: apply it once more or reverse it according to the blank's location.</p><h3>Easy example</h3><p>Take 2, 5, 11, 23, 47 under a fixed multiply-add rule. Doubling and adding one works each time: 2 becomes 5, 5 becomes 11, and the later transitions agree. The next term is 2 × 47 + 1 = 95. Adding one before doubling would produce 96, so the written operation order matters.</p><h3>A second fixed rule</h3><p>For 4, 10, 28, 82, try tripling. The excess over the target is always two, so the rule is three times the previous term minus two. The continuation is 3 × 82 − 2 = 244. The rule is not ordinary tripling, and its ratios need not be constant.</p><p>There is a useful reason to inspect differences. If successive terms follow mt + c, subtracting two successive recurrence equations cancels c. Therefore the new difference is m times the previous difference. In the first example the gaps are 3, 6, 12 and 24, revealing multiplier two. Recover c from any original transition, then verify the complete rule. Zero differences can prevent this ratio shortcut, so do not divide by them.</p><h3>Changing additions</h3><p>A different instruction might say to add consecutive squares, starting with one squared. Beginning at 2 then gives 2, 3, 7, 16, 32, 57. The additions are 1, 4, 9, 16 and 25. These terms are cumulative totals, not the square numbers themselves. Write the increment index beside each arrow so that the next square is neither repeated nor skipped.</p><p>Another recurrence may add the preceding two terms. Such a rule requires two starting values, unlike a rule that uses only the previous term. Never switch between these mechanisms simply because a final pair happens to fit both. The given instruction and all earlier entries decide.</p><h3>Shortcut and its boundary</h3><p>Small multiplication tables make trial multipliers quick, but an unsupported exception destroys a fixed rule. If one transition requires plus one and another plus three, either the adjustment changes by a stated pattern or your candidate is wrong. Do not hide the mismatch.</p>{{V05}}<h3>How to answer this in the exam</h3><p>Write the operation above an arrow and test the largest printed pair first as a quick rejection check. Then verify the other pairs and preserve the operation order in the final calculation.</p><h3>Where these facts come from</h3><p>NCERT XI, Sequences and Series, pages 136 and 138-139, introduces recurrences. The difference-ratio shortcut follows by subtracting two equations for the same multiply-add rule.</p>",
+  "rows": [
+   [
+    "Fixed adjustment",
+    "Double then add one differs from adding before doubling."
+   ],
+   [
+    "Indexed adjustment",
+    "Write the next square above the correct arrow."
+   ]
+  ],
+  "trap": "A multiplication followed by addition cannot usually be reversed by division followed by subtraction. Undo the final addition first, then undo multiplication; otherwise even a plausible small number may fail substitution.",
+  "worked": "Question: Find the next term: 3, 8, 18, 38, 78. (a) 156 (b) 160 (c) 80 (d) 158. Step 1: calculate differences: 8 − 3 = 5, 18 − 8 = 10, 38 − 18 = 20, and 78 − 38 = 40. Each gap doubles, so the next gap is 40 × 2 = 80. Step 2: add this new gap to the last term: 78 + 80 = 158. Answer (d) is correct. Step 3: verify the equivalent multiply-then-add rule: 3 × 2 + 2 = 8; 8 × 2 + 2 = 18; 18 × 2 + 2 = 38; 38 × 2 + 2 = 78. Continuing gives 78 × 2 + 2 = 158. Option (a) gives 78 × 2 = 156 and omits the addition. Option (b) gives (78 + 2) × 2 = 160 and reverses the operation order. Option (c) gives 78 + 2 = 80 and omits multiplication. Check: the gaps 5, 10, 20, 40 and 80 double every time, and both methods give the same next term, so 158 is safe. In the exam, try the differences first, because they reveal a doubling pattern quickly; then confirm it with the multiply-then-add rule.",
+  "tryq": "Find the next term: 5, 16, 49, 148, ?",
+  "answer": "The differences are 16 − 5 = 11, 49 − 16 = 33, and 148 − 49 = 99. Their ratios are 33 ÷ 11 = 3 and 99 ÷ 33 = 3. The next gap is therefore 99 × 3 = 297, giving 148 + 297 = 445. Check by multiplying each term by three, then adding one: 5 × 3 + 1 = 16; 16 × 3 + 1 = 49; 49 × 3 + 1 = 148. Applying the same order again gives 148 × 3 + 1 = 445, confirming the answer.",
+  "revision": "For mt+c, preserve multiplication then adjustment; reverse with (next−c)/m when m is nonzero.",
+  "te": "సంఖ్య దాదాపు రెండింతలు అయినా కచ్చితంగా కాకపోతే తర్వాత చిన్న సంఖ్య కలిపారా చూడాలి. ముందుగా గుణించి తర్వాత కలపడం, ముందుగా కలిపి తర్వాత గుణించడం ఒకటి కాదు. ప్రతి జంటకూ అదే నియమం సరిపోవాలి. ఖాళీ ముందుంటే చివర చేసిన కూడికను ముందుగా తీసివేసి తర్వాత భాగించాలి. చదరపు సంఖ్యలు కలుపుతున్నప్పుడు ఏ అడుగుకు ఏ వర్గం వచ్చిందో గుర్తు పెట్టుకోవాలి.",
+  "sources": [
+   "F07",
+   "F08"
+  ]
+ },
+ {
+  "id": "u06-powers-primes",
+  "title": "Squares, cubes and prime neighbours",
+  "mustAnswer": [
+   "How do square neighbours create a sequence?",
+   "How can the starting index be identified?",
+   "What distinguishes cubes plus n from cubes plus one?",
+   "Why are prime gaps not a fixed rule?",
+   "How should every candidate formula be verified?"
+  ],
+  "summary": [
+   "Compare entries with nearby squares and cubes before inventing complicated operations.",
+   "A shifted-power rule needs both its formula and its starting index.",
+   "Prime neighbours use consecutive primes, whose gaps do not stay constant."
+  ],
+  "body": "<p>Why might a sequence look familiar but miss every perfect square by a little? Its entries may be neighbours of squares or cubes. Instead of calculating several layers of differences, compare the entries with known powers. The same adjustment must work at every position; closeness alone is not enough.</p><h3>Connect values with positions</h3><p>For a position formula, n labels the position under the stated starting convention. If n begins at one, n² + 1 gives 2, 5, 10, 17, 26. If the same formula starts at two, the first entry changes. Always identify the starting base as well as the operation. A sequence of consecutive even squares has different jumps from consecutive integer squares.</p><p>Step 1: write the nearest likely square or cube beside each entry. Step 2: calculate the adjustment. Step 3: ask whether that adjustment is fixed, depends on n, or alternates by a stated rule. Step 4: verify the formula from the first entry through the last. Step 5: advance the base or position once, then perform the entire formula again.</p><h3>Easy example: squares plus one</h3><p>In 2, 5, 10, 17, 26, subtracting one gives 1, 4, 9, 16, 25. These are squares with bases from one through five. The next base is six, giving 6² + 1 = 37. Reusing the last gap would miss the increasing spacing between consecutive squares.</p><h3>A cube with a changing adjustment</h3><p>For the rule n³ − n, beginning at one, the entries are 0, 6, 24, 60, 120. The next is 6³ − 6 = 210. Notice that the subtraction is the current base, not a fixed one. You must update both pieces of the expression. Replacing it with n³ − 1 would explain neither the early values nor the requested continuation.</p><p>The related rule n³ + n produces 2, 10, 30, 68, 130 and then 222. Both the cube and the added position increase. These examples show why recognising “something near a cube” is only the beginning of a solution.</p><h3>Prime numbers and their neighbours</h3><p>A prime has exactly two positive factors and exceeds one. Consecutive primes begin 2, 3, 5, 7, 11, 13, 17, 19. Adding one gives 3, 4, 6, 8, 12, 14, 18, 20. The prime gaps are irregular, so do not extend the last gap mechanically. If a question specifies consecutive primes, find the next prime by excluding composite candidates.</p><p>One is not a prime, and not every odd number is prime. An even-looking result can still be a prime neighbour: the operation applies to the base prime before producing the entry. Test the underlying bases rather than demanding that every final term itself be prime.</p><h3>Shortcut and limit</h3><p>Known small powers speed recognition, but a final digit does not establish an entire perfect power. Confirm the multiplication or cube. Likewise, a few increasing numbers can fit many position formulas; use the family stated in the question and reject any formula that requires changing its constant halfway through.</p>{{V06}}<h3>How to answer this in the exam</h3><p>Separate base, power and adjustment on the page. Advance the base first and then calculate the new value. For prime-based lists, test the next candidate rather than guessing from recent gaps.</p><h3>Where these facts come from</h3><p>NCERT VIII, Squares and Square Roots, pages 89-93, and Cubes and Cube Roots, pages 109-112, supply the power meanings. NCERT VI, Playing with Numbers, pages 51-53, defines primes. The neighbour formulas are direct applications.</p>",
+  "rows": [
+   [
+    "Square neighbour",
+    "Remove the constant adjustment to expose square bases."
+   ],
+   [
+    "Prime neighbour",
+    "Check the underlying prime before adding the offset."
+   ]
+  ],
+  "trap": "In a formula involving n twice, both occurrences refer to the new position. Advancing the cube but keeping the old added or subtracted base produces a near answer that still violates the rule.",
+  "worked": "Question: Find the next term: 2, 10, 30, 68, 130, ? (a) 216 (b) 222 (c) 221 (d) 217. Step 1: compare each term with the cube of its position. Calculate 1 × 1 × 1 = 1, 2 × 2 × 2 = 8, and 3 × 3 × 3 = 27. The next cubes are 4 × 4 × 4 = 64 and 5 × 5 × 5 = 125. Step 2: subtract these cubes from the corresponding terms. The differences are 2 − 1 = 1, 10 − 8 = 2, 30 − 27 = 3, 68 − 64 = 4, and 130 − 125 = 5. Each adjustment equals its position, giving the rule n³ + n. Step 3: the next position is six, so calculate 6 × 6 × 6 = 216. Add the new position: 216 + 6 = 222. Answer (b) is correct. Option (a) omits the adjustment entirely. Option (c) uses 216 + 5 = 221, retaining the previous adjustment. Option (d) uses 216 + 1 = 217, incorrectly fixing the adjustment at one. Check: the gaps of the series are 8, 20, 38, 62, and 222 − 130 = 92 continues them, because the second gaps 12, 18, 24, 30 rise by six.",
+  "tryq": "Continue the consecutive-prime list 11, 13, 17, 19.",
+  "answer": "The next prime is twenty-three: the intervening candidates are composite, so simply repeating the previous gap would not give the required prime.",
+  "revision": "Identify the base sequence, then apply the power and adjustment consistently at the new position.",
+  "te": "సంఖ్య వర్గానికి దగ్గరగా ఉందని చూసి ఆగకండి. ప్రతి సంఖ్య నుంచి ఒకటే తీసేస్తే వర్గాలు వస్తున్నాయా చూడండి. ఘనానికి స్థానం కలిపితే తర్వాతి పదంలో ఘనం మాత్రమే కాదు, కలిపే స్థానం కూడా పెరుగుతుంది. ప్రధాన సంఖ్యల మధ్య తేడాలు ఒకేలా ఉండవు. ఒకటి ప్రధాన సంఖ్య కాదు. తర్వాతి ప్రధాన సంఖ్య కోసం మధ్యలోని సంఖ్యలు సంయుక్తమా అని పరీక్షించాలి.",
+  "sources": [
+   "F09",
+   "F15"
+  ]
+ },
+ {
+  "id": "u07-interleaving",
+  "title": "Two patterns in alternate places",
+  "mustAnswer": [
+   "When should alternate positions be separated?",
+   "How are odd and even position lists formed?",
+   "How does an original position map to a shorter list?",
+   "What differs between alternating signs and interleaving?",
+   "Which shorter list supplies the requested blank?"
+  ],
+  "summary": [
+   "Separate odd and even positions when two different behaviours alternate.",
+   "Original position two k belongs to position k of the even list.",
+   "Solve the relevant shorter sequence and return its answer to the correct place."
+  ],
+  "body": "<p>What if every second entry behaves neatly, while neighbouring entries seem unrelated? The printed sequence may combine two shorter sequences. Odd positions carry one rule and even positions another. The size of a number does not decide its group: position does. An even value can sit in the odd-position sequence.</p><h3>Separate before calculating</h3><p>Step 1: number the original positions. Step 2: copy positions one, three, five and later odd positions into one row. Step 3: copy positions two, four, six and later even positions into another. Step 4: find and verify each rule independently. Step 5: determine which row owns the requested blank, extend that row and place its result back in the original list.</p><p>The position relation gives a quick check. Position 2k − 1 is the kth odd-position entry; position 2k is the kth even-position entry. Counting every printed number as a jump within the shorter row doubles the number of steps incorrectly.</p><h3>Easy example: two different rules</h3><p>Consider 3, 20, 6, 25, 12, 30, ?, 35. The odd-position row is 3, 6, 12, ?, which doubles. The even-position row is 20, 25, 30, 35, which adds five. The missing seventh entry is the fourth odd-position entry, so it equals 24. Comparing the adjacent numbers 30 and 35 would mix two unrelated mechanisms.</p><h3>A position-based example</h3><p>In 4, 50, 9, 45, 16, 40, 25, ?, the odd-position values are consecutive squares with bases two through five. The even-position values fall by five. The blank is eighth overall but only fourth in its own row, so it is 35. The square pattern confirms the arrangement, but it does not supply this particular blank.</p><h3>Alternating signs are a separate possibility</h3><p>The list 2, −4, 6, −8, 10, −12 can be described by increasing even magnitudes and alternating signs. You can also split its odd and even positions, but sometimes tracking magnitude and sign is quicker. A negative-ratio GP likewise alternates signs while multiplying magnitudes; do not assume all sign changes require two independent arithmetic progressions.</p><p>If the question says two interleaved APs, verify constant differences within both rows. If it says two GPs, verify ratios within each row. One clean row cannot excuse a broken second row. A wrong-term question may deliberately place the error in the row you initially ignored.</p><h3>Shortcut and its limit</h3><p>Marking alternating entries with two small symbols is faster than copying a long list. Still write the short position count near a distant target. If the target is the ninth entry, it belongs to the fifth odd-position term, not the ninth term of that smaller sequence.</p><p>There must be enough information to identify each claimed rule. Two isolated values can suggest many continuations, so an explicit AP, GP or power-family condition is especially useful. Do not invent a complicated hidden relation between the two rows when the stated independent rules already explain them.</p>{{V07}}<h3>How to answer this in the exam</h3><p>Look for repeated large-small switching, then separate positions. Circle the row containing the blank and compute only its needed extension after confirming the other row. Finally restore the result to its original position.</p><h3>Where these facts come from</h3><p>NCERT XI, Sequences and Series, pages 136-138, defines indexed ordered terms. Interleaving is an application of that indexing: the formulas for odd and even positions follow directly by counting.</p>",
+  "rows": [
+   [
+    "Odd positions",
+    "The seventh overall entry is fourth in its row."
+   ],
+   [
+    "Even positions",
+    "The eighth overall entry is fourth in its row."
+   ]
+  ],
+  "trap": "Odd position does not mean odd value. Assign entries by where they occur, then count jumps within that shorter row; mixing adjacent entries from different rows destroys the intended pattern.",
+  "worked": "Question: Find the missing term: 4, 50, 9, 45, 16, 40, 25, ? (a) 30 (b) 36 (c) 35 (d) 20. Step 1: separate alternate positions. Odd positions contain 4, 9, 16, 25, consecutive squares; even positions contain 50, 45, 40, decreasing by five. Step 2: the blank is in the even row, so subtract five from forty to obtain thirty-five. Answer (c). Why the others fail: (a) advances the even row twice; (b) continues the square row although the blank is even-positioned; (d) subtracts five from the adjacent square instead of the previous even-position entry. Both shorter rules must be checked, but only one supplies this blank. The alternate square entries establish the arrangement without changing which row owns the requested position.",
+  "tryq": "Find the missing term: 1, 100, 8, 90, 27, 80, ?, 70.",
+  "answer": "Odd positions contain 1, 8, 27, consecutive cubes; even positions contain 100, 90, 80, 70, decreasing by ten. The blank is the fourth odd-position term, so four cubed gives 64.",
+  "revision": "Label positions, split odd and even rows, extend the correct row, then restore the answer.",
+  "te": "పక్కపక్క సంఖ్యలు సరిపోకపోతే ఒకటి విడిచి ఒకటి చూడండి. బేసి స్థానాలు ఒక వరుస, సరి స్థానాలు ఇంకో వరుస. సంఖ్య బేసిదా సరిదా అన్నది ఇక్కడ సంబంధం లేదు; దాని స్థానమే ముఖ్యం. ఏడో స్థానం మొదటి వరుసలో నాలుగో పదం అవుతుంది. ఖాళీ ఏ వరుసలో ఉందో చూసి దానినే పొడిగించాలి. మరో వరుసలో నియమం సరిపోతుందో కూడా నిర్ధారించాలి.",
+  "sources": [
+   "F10",
+   "F02",
+   "F05",
+   "F09"
+  ]
+ },
+ {
+  "id": "u08-missing-wrong",
+  "title": "Fill a blank or repair a wrong term",
+  "mustAnswer": [
+   "How does a blank differ from a wrong entry?",
+   "Why must both sides of a blank agree?",
+   "How can one wrong entry spoil two gaps?",
+   "When can the average shortcut be used?",
+   "How should proposed corrections be tested?"
+  ],
+  "summary": [
+   "A missing entry must satisfy the stated rule on both sides.",
+   "One wrong term can cause two bad adjacent gaps or ratios.",
+   "Replace the suspect value and test the entire corrected list before answering."
+  ],
+  "body": "<p>Does the question ask what belongs in an empty place, or which printed value is incorrect? These require different outputs. A missing-term question asks for the absent value. A wrong-term question may ask for the faulty printed number, its replacement or its position. Underline that request before calculating so you do not return the right correction in the wrong form.</p><h3>A blank has neighbours</h3><p>Step 1: identify the rule from unaffected parts of the list or from the stated family. Step 2: calculate the blank forward from its left neighbour. Step 3: calculate it backward from its right neighbour when the operation is reversible. Step 4: keep the candidate only if both calculations agree. Step 5: test all printed transitions after inserting it.</p><h3>Easy missing-term example</h3><p>For the AP 7, 13, ?, 25, 31, the known outer gaps establish difference six. Forward calculation gives 13 + 6 = 19. Backward calculation gives 25 − 6 = 19. The match confirms the blank. Equivalently, the middle of three consecutive AP terms is the average of its neighbours, so (13 + 25)/2 also gives 19.</p><p>That average shortcut belongs to equally spaced AP positions. It fails for a GP, an uneven position gap or a mixed-operation rule. The neighbours of a blank are not automatically an arithmetic pair merely because there is a space between them.</p><h3>Repairing a wrong entry</h3><p>Suppose a list is intended to double but is printed 3, 6, 12, 25, 48, 96. The intended fourth term is 24, making 25 the wrong printed entry. Both transitions touching 25 look bad: it is not twice 12, and 48 is not twice 25. Those two failures can arise from one incorrect value, not necessarily two separate mistakes.</p><p>Replace 25 with 24 and retest. Now every ratio is two. If the question asks “which term is wrong?”, answer 25. If it asks “what should replace it?”, answer 24. Position four is a third possible output and is correct only when the position was requested.</p><h3>A power-family correction</h3><p>For a list specified as n² + 2 from n equal to one, the correct entries are 3, 6, 11, 18, 27, 38. If the printed fourth entry is 19, its correct replacement is 18. The index formula provides a direct check without guessing a different increment on each side of the error.</p><h3>Shortcut: inspect the disturbance</h3><p>In an AP, two neighbouring incorrect differences often point to their shared central term. That observation narrows the search, but it is not a proof. An error at an endpoint affects only one visible transition, and more than one erroneous entry changes the situation. Use the question's stated number of errors.</p><p>Trying options is efficient when there are few candidates. Insert each candidate and check the complete rule. Do not choose an option merely because it repairs one gap. A valid correction restores every required transition and leaves no unexplained exception elsewhere.</p>{{V08}}<h3>How to answer this in the exam</h3><p>Write “missing value”, “wrong value” or “replacement” beside the stem. Work from undamaged portions, test the candidate from both sides, and reread the requested output before marking the answer.</p><h3>Where these facts come from</h3><p>NCERT X, Arithmetic Progressions, page 62, includes missing-term exercises; page 72 states the arithmetic-mean relation. Wrong-term repair applies these definitions and NCERT XI recurrence rules to a list with a stated error.</p>",
+  "rows": [
+   [
+    "Missing term",
+    "Both neighbours must lead to the same inserted value."
+   ],
+   [
+    "Wrong term",
+    "Report the printed error only when that is requested."
+   ]
+  ],
+  "trap": "Two incorrect neighbouring gaps do not necessarily mean two wrong entries. They may share one faulty central value; replace that value and retest every transition before deciding how many errors exist.",
+  "worked": "Question: One term is wrong in 3, 6, 11, 19, 27, 38. What should replace it? (a) 16 (b) 18 (c) 19 (d) 20. Step 1: Subtract 2: 1, 4, 9, 17, 25, 36 are squares except 17. So the fourth term should be 4²+2=18. Step 2: sixteen plus two gives eighteen. Step 3: every other printed entry agrees with its position formula. Answer (b). Why the others fail: (a) omits the fixed addition; (c) repeats the erroneous printed value; (d) adds the position instead of the constant two. The stem requests a replacement, so naming the wrong value itself would not answer the question. Substituting the proposed correction into its position formula provides a direct final check.",
+  "tryq": "Find the missing term: 2, 5, 10, ?, 26, 37.",
+  "answer": "Subtract one from each known term: 1, 4, 9, ?, 25, 36 are consecutive squares. The missing square is 16, so the missing term is 16+1=17.",
+  "revision": "Find the rule from reliable entries, verify both sides, and distinguish the wrong value from its replacement.",
+  "te": "ఖాళీ సంఖ్య అడిగారా, తప్పుగా ముద్రించిన సంఖ్య అడిగారా ముందుగా చూడాలి. ఖాళీకి ఎడమ నుంచి వచ్చిన విలువ కుడి నుంచి వచ్చిన విలువతో సరిపోవాలి. మధ్యలో ఒక్క సంఖ్య తప్పినా రెండు తేడాలు తప్పుగా కనిపిస్తాయి. ఆ సంఖ్యను మార్చి మొత్తం వరుస మళ్లీ పరీక్షించాలి. తప్పు సంఖ్యకు బదులుగా రావాల్సిన విలువ అడిగితే పాత తప్పు సంఖ్యనే జవాబుగా ఇవ్వకండి.",
+  "sources": [
+   "F11",
+   "F07",
+   "F09"
+  ]
+ },
+ {
+  "id": "u09-letters",
+  "title": "Letter series: positions and steps",
+  "mustAnswer": [
+   "How are letters converted to positions?",
+   "What does the EJOTY memory aid encode?",
+   "How are backward steps calculated?",
+   "What is a letter's reverse position?",
+   "When may counting continue beyond Z?"
+  ],
+  "summary": [
+   "Use A equals one through Z equals twenty-six to convert letters into numbers.",
+   "EJOTY gives five anchors for finding nearby positions quickly.",
+   "Wrap around the alphabet only when the question explicitly permits it."
+  ],
+  "body": "<p>How can you subtract one letter from another? Convert letters into their positions in the English alphabet first. In the convention used here, A is one and Z is twenty-six. A letter pattern then becomes an ordinary number pattern, and the answer is converted back to a letter only at the end.</p><h3>Build reliable anchors</h3><p>The memory aid EJOTY marks E at 5, J at 10, O at 15, T at 20 and Y at 25. Each anchor is five positions after the previous one. Locate a nearby anchor and move a small number of places instead of reciting the entire alphabet for every term. Z follows Y and therefore occupies position 26.</p><p>Step 1: translate all letters with the same coding convention. Step 2: record signed differences or the stated numeric rule. Step 3: find the next numeric position. Step 4: check whether that position lies inside the alphabet. Step 5: translate it back carefully, using an anchor to verify the count.</p><h3>Easy forward and backward patterns</h3><p>B, E, H, K have positions 2, 5, 8, 11. With constant forward steps of three, the next position is 14, giving N. Counting the number of letters skipped gives two, but the positional difference is three. That off-by-one distinction matters in stems that use the word skip.</p><p>For Z, W, T, Q, the positions are 26, 23, 20, 17. The step is negative three, so the next position is 14, again N. A backward pattern still uses subtraction of earlier position from later position. Do not force the difference to be positive merely because alphabet positions themselves are positive.</p><h3>Increasing steps</h3><p>Consider A, C, F, J, O under increasing forward steps of 2, 3, 4 and 5. The positions are 1, 3, 6, 10, 15. The next step is 6, giving position 21 and letter U. Repeating the previous step would incorrectly give T. Write the step row separately just as you would in a number-difference question.</p><h3>Reverse position and wrap-around</h3><p>A letter's position counted from the end is 27 minus its forward position, because the first and last positions sum to 27. This is a different operation from moving backward by a fixed number of places. State which operation is being used rather than mixing them.</p><p>Some questions explicitly treat the alphabet as a circle. Then stepping three places from X passes Y and Z and reaches A. The sequence X, A, D, G follows that circular step. In position arithmetic, use 1 + ((p − 1) modulo 26) to bring an out-of-range position back into the one-to-twenty-six convention. Without permission to wrap, an out-of-range result signals that the proposed rule is unsuitable.</p><h3>Shortcut and its limit</h3><p>EJOTY speeds conversion, but it does not decide the pattern. You must still verify every gap and preserve its direction. For letter groups, handle each character column separately unless a relationship between columns is specified.</p>{{V09}}<h3>How to answer this in the exam</h3><p>Write only the required numeric positions beneath the letters, mark the signed step, and check the last conversion with a nearby anchor. Read any instruction about circular counting before crossing the alphabet boundary.</p><h3>Where these facts come from</h3><p>The APPSC 2024 Screening question-paper scan, PDF page 43, uses letter patterns and alphabet-number coding. The positional table is counted directly; the arithmetic follows the sequence methods in NCERT XI, pages 136-138.</p>",
+  "rows": [
+   [
+    "EJOTY anchors",
+    "Five, ten, fifteen, twenty and twenty-five locate nearby letters."
+   ],
+   [
+    "Circular counting",
+    "Cross the alphabet boundary only with explicit permission."
+   ]
+  ],
+  "trap": "Skipping two letters means moving three positions, because the destination also takes a step. Distinguish skipped letters from positional difference, and never introduce wrap-around unless the question allows a circular alphabet.",
+  "worked": "Question: Find the next letter: A, C, F, J, O, ? (a) T (b) V (c) U (d) P. Step 1: convert the letters to alphabet positions: A = 1, C = 3, F = 6, J = 10, and O = 15. Step 2: subtract consecutive positions: 3 − 1 = 2, 6 − 3 = 3, 10 − 6 = 4, and 15 − 10 = 5. The forward steps increase by one each time, so the next step must be six. Step 3: calculate 15 + 6 = 21. Since T occupies position twenty, the following letter U occupies position twenty-one. Answer (c) is correct. Option (a), T, uses 20 − 15 = 5 and repeats the previous step. Option (b), V, uses 22 − 15 = 7 and advances too far. Option (d), P, uses 16 − 15 = 1 and ignores the increasing steps. Check both the numerical step and its letter conversion before selecting an option.",
+  "tryq": "Find the next letter: D, H, L, P, ?",
+  "answer": "Their positions rise by four each time, so the next position is twenty and the required letter is T.",
+  "revision": "Convert letters to positions, solve the signed numeric pattern, then convert back; EJOTY anchors every fifth place.",
+  "te": "అక్షరాలను నేరుగా ఊహించకుండా వాటి స్థానాలు రాయండి. Aకు ఒకటి, Zకు ఇరవై ఆరు. EJOTYలో ప్రతి అక్షరం ఐదు స్థానాల గుర్తు కాబట్టి దగ్గర అక్షరాన్ని త్వరగా కనుక్కోవచ్చు. వెనక్కి వెళ్తే తేడా రుణంగా రాయాలి. రెండు అక్షరాలు వదిలేయడం అంటే మూడు స్థానాలు కదలడం. Z తర్వాత మళ్లీ Aకు రావచ్చని ప్రశ్న చెప్పినప్పుడే అలా చేయాలి.",
+  "sources": [
+   "F12",
+   "F04"
+  ]
+ },
+ {
+  "id": "u10-combined",
+  "title": "Letters and numbers in the same term",
+  "mustAnswer": [
+   "How should a combined term be separated?",
+   "Must the letter and number use the same rule?",
+   "How is the shared index preserved?",
+   "How are two letter columns treated?",
+   "Why must every component of an option be checked?"
+  ],
+  "summary": [
+   "Split each combined entry into letter and numeric columns before searching.",
+   "Apply each stated component rule at the same requested position.",
+   "Recombine in the original order and reject options with even one incorrect component."
+  ],
+  "body": "<p>What should you do with a term such as A1 or B1Y? Treat it as a small bundle of components. A number beside a letter is not automatically that letter's alphabet position. The stem may prescribe independent rules for the letter and number, or a specific link between them. Read that condition before calculating.</p><h3>Separate the columns</h3><p>Step 1: draw one column for each character group or number. Step 2: convert each letter column into alphabet positions. Step 3: solve the stated pattern in each column independently. Step 4: advance every column to the same next index. Step 5: join the components in their original order and compare the complete token with the options.</p><p>Keep a multi-digit number together unless the question explicitly gives separate digit rules. For example, a number such as sixteen is one numeric value in a square sequence, not automatically two unrelated digits. Splitting it prematurely can produce a false pattern that fits only an early term.</p><h3>Easy example: letters and squares</h3><p>In A1, C4, E9, G16, the letter positions are 1, 3, 5, 7. They rise by two. The numbers are consecutive squares with bases one through four. Therefore the next letter is I at position nine, and the next number is 25. The combined answer is I25. Choosing I16 gets the letter right but fails to advance the square.</p><h3>Two letter columns</h3><p>Consider B1Y, D8W, F27U with the instruction that the left letters move forward by two, right letters move backward by two, and numbers are consecutive cubes from one. The next left letter is H, the next number is 64 and the next right letter is S. The answer is H64S. Moving both letters forward would violate the right-column instruction even if the number is correct.</p><p>There is also a useful cross-check in this example: the two letter positions sum to 27. Such a relationship can confirm an already established pattern, but it should not be assumed in every three-part token. Independent columns need not mirror each other.</p><h3>A shared position, different operations</h3><p>C2, F4, I8, L16 combines a letter step of three with doubling numbers. The fifth token is O32. The letter is fifth in its own progression even though O occupies the fifteenth alphabet position. Confusing token index with alphabet position would give an unnecessarily large numeric power.</p><p>Reverse tasks use the same separation. If one component is missing within a printed token, preserve the components that are already supplied. Verify that they fit the common index before using them to identify the absent part.</p><h3>Shortcut and its limit</h3><p>Options often share one component, so a quick column check can eliminate several immediately. However, you must inspect the remaining components of the surviving option. A correct letter paired with a wrong number is not a partly correct answer in a multiple-choice question.</p><p>If letters cross the alphabet boundary, apply circular counting only when authorised. If numeric columns use a changing increment, preserve the increment index rather than replacing it with the alphabet position. These are separate sources of information.</p>{{V10}}<h3>How to answer this in the exam</h3><p>Write the column rules above the sequence in a few words. Calculate the easiest component first to narrow options, then verify all other components and their order. Finally check that each one was advanced exactly once.</p><h3>Where these facts come from</h3><p>NCERT XI, Sequences and Series, pages 136-138, supplies indexed sequences. The combined-symbol exercises are original applications of those rules and alphabet coding, using the reasoning format visible in the APPSC 2024 Screening paper.</p>",
+  "rows": [
+   [
+    "Independent columns",
+    "A letter step need not equal the numeric multiplier."
+   ],
+   [
+    "Recombination",
+    "Every component must refer to the same token position."
+   ]
+  ],
+  "trap": "A correct letter does not rescue a wrong number in the same option. Solve all columns at the same index, preserve their order, and verify the entire combined entry before choosing it.",
+  "worked": "Question: Find the next term: C2, F4, I8, L16, ? (a) O32 (b) O19 (c) N32 (d) P64. Step 1: letter positions 3, 6, 9, 12 rise by three; numbers 2, 4, 8, 16 double. Step 2: the next letter position is fifteen, giving O; doubling sixteen gives thirty-two. Step 3: join the components as O32. Answer (a). Why the others fail: (b) adds the letter step to the number instead of doubling; (c) advances the letter by only two; (d) advances both components too far. The position of a letter in the alphabet must not be confused with the position of the whole token in the sequence.",
+  "tryq": "Find the next term: Z3, W9, T27, ?",
+  "answer": "Z, W, T move backward three positions each time, while 3, 9, 27 triple. The next letter is Q and 3×27=81, so the answer is Q81.",
+  "revision": "Separate columns, keep a common index, apply each rule, then recombine every component.",
+  "te": "అక్షరం పక్కన సంఖ్య ఉందని రెండూ ఒకే నియమంలో ఉన్నాయని అనుకోకండి. అక్షరాలను ఒక వరుసగా, సంఖ్యలను మరో వరుసగా చూడండి. రెండింటికీ తర్వాతి స్థానం ఒకటే ఉండాలి. అక్షరం రెండు స్థానాలు ముందుకెళ్లినా సంఖ్య వర్గం కావచ్చు. ఒక ఎంపికలో అక్షరం సరైనదని వెంటనే గుర్తించకండి; సంఖ్య కూడా సరిపోవాలి. చివర భాగాలను ఇచ్చిన క్రమంలోనే కలపాలి.",
+  "sources": [
+   "F13",
+   "F12",
+   "F05",
+   "F09"
+  ]
+ },
+ {
+  "id": "u11-analogy",
+  "title": "Number analogies and odd-one-out",
+  "mustAnswer": [
+   "What does an analogy ask you to preserve?",
+   "How is a mapping checked on several pairs?",
+   "How does odd-one-out differ from a wrong-term question?",
+   "Why must the comparison property be specified?",
+   "How can a near-square distractor be rejected?"
+  ],
+  "summary": [
+   "An analogy applies one mapping consistently to each supplied input.",
+   "Odd-one-out tests all candidates against the same stated property.",
+   "A numerical resemblance is insufficient unless the complete relation also agrees."
+  ],
+  "body": "<p>What does a pair such as 4 to 20 tell you? It may suggest several operations: add sixteen, multiply by five, or multiply the input by its successor. A second pair and an explicit family help decide which relation is intended. In an analogy, preserve the mapping from input to output rather than the gap between printed outputs.</p><h3>Define the relationship</h3><p>Step 1: identify the allowed rule or property in the stem. Step 2: write the operation that maps the first input to its output. Step 3: test the same operation on every additional pair. Step 4: apply it to the requested input. Step 5: check the result against all options without changing constants or operation order.</p><h3>Easy analogy</h3><p>Suppose the mapping is n to n(n + 1). Then 4 maps to 20 and 6 maps to 42. The image of 8 is 8 × 9 = 72. Adding the first pair's difference would give a different answer because the gap depends on the input. The same algebraic form, not the same numerical increment, is what remains fixed.</p><h3>Odd-one-out by a common property</h3><p>Suppose the required property is one more than the square of a positive integer. Values 2, 5, 10, 17 and 26 all satisfy it. To test a candidate, subtract one and check whether the result is a perfect square. A list containing 28 in place of 26 has an outsider because 27 is not a square. The fact that 28 is even does not explain the classification; other valid entries are also even.</p><p>An odd-one-out problem does not always claim that the values form consecutive positions of a sequence. A property question can permit missing bases. Conversely, a wrong-term sequence often requires consecutive bases or a fixed transition. Read which condition applies before rejecting a number merely because its base skips a value.</p><h3>A second mapping</h3><p>Under the rule n to n² − 1, the pairs 5 to 24 and 7 to 48 agree. The input 9 maps to 80. The output is one below a square, not the square itself and not one above it. Writing the operation as “square, then subtract one” protects its order.</p><p>In a structured expression with several inputs, keep their positions fixed. Addition is commutative, but subtraction and division are not. Test every supplied example before transferring a relation to the missing result. If two simple mappings survive and give different options, the evidence is insufficient without an additional constraint.</p><h3>Shortcut and its limit</h3><p>Testing a stated property directly is faster than searching for connections among all candidates. For square neighbours, subtract the adjustment and inspect the root. For cube properties, multiply the proposed root three times. A matching last digit is only a preliminary clue, never proof of the complete power.</p><p>Do not choose an item merely because it is the largest, smallest or only even value when the requested property is different. A set can have many accidental distinctions. The question's common relationship supplies the relevant criterion.</p>{{V11}}<h3>How to answer this in the exam</h3><p>Write the mapping in words or symbols, verify all example pairs, and apply it unchanged. In odd-one-out, mark each option as satisfying or failing the named property; exactly one failure should remain.</p><h3>Where these facts come from</h3><p>The APPSC 2024 Screening paper scan, PDF pages 51-52, contains number-relation and odd-one-out formats. These original exercises use those formats with explicit constraints. The power calculations follow NCERT VIII square and cube definitions.</p>",
+  "rows": [
+   [
+    "Analogy",
+    "The same input-output operation must fit every example."
+   ],
+   [
+    "Odd-one-out",
+    "Compare every candidate with one explicitly named property."
+   ]
+  ],
+  "trap": "One example pair can support several mappings. Do not assume its numerical difference is the rule; test all pairs and retain the stated relationship before applying it to a new input.",
+  "worked": "Question: 5 : 24 :: 7 : 48 :: 9 : ? (a) 81 (b) 82 (c) 72 (d) 80. Step 1: square the first input: 5 × 5 = 25. Compare this square with its output: 25 − 24 = 1. This suggests squaring the input and subtracting one. Step 2: test the second pair before accepting that rule. Calculate 7 × 7 = 49, then 49 − 48 = 1. Both pairs use the same subtraction after squaring. Step 3: apply the complete operation to nine: 9 × 9 = 81, then 81 − 1 = 80. Answer (d) is correct. Option (a) stops at the square and omits subtraction. Option (b) calculates 81 + 1 = 82, changing subtraction into addition. Option (c) calculates 9 × 8 = 72, multiplying by the predecessor. That rule fails the supplied pairs: 5 × 4 = 20, not 24; 7 × 6 = 42, not 48. Check: 9 × 9 − 1 = 80 follows the same square-minus-one rule as both given pairs, so the answer is safe.",
+  "tryq": "Which value is not a positive integer cube: 8, 27, 64, 126?",
+  "answer": "The outsider is one hundred twenty-six, since five cubed is one hundred twenty-five and the other listed values are exact cubes.",
+  "revision": "Preserve the stated mapping; for odd-one-out test one property consistently across every candidate.",
+  "te": "నాలుగు నుంచి ఇరవై వచ్చిందంటే పదహారు కలపడం ఒక్కటే నియమం కాదు. ఇంకో జంటకూ అదే పద్ధతి సరిపోతుందో చూడాలి. భిన్నమైన సంఖ్య అడిగితే ప్రశ్న చెప్పిన లక్షణంతో అన్నింటినీ పరీక్షించాలి. పెద్దది, చిన్నది అని ఊరికే ఎంచుకోకండి. వర్గానికి ఒకటి ఎక్కువ కావాలంటే ఒకటి తీసివేసి మిగిలింది వర్గమా చూడాలి. సంబంధం మారకుండా కొత్త సంఖ్యకు వర్తింపజేయాలి.",
+  "sources": [
+   "F14",
+   "F09",
+   "F15"
+  ]
+ },
+ {
+  "id": "u12-exam-routine",
+  "title": "A sixty-second method for series questions",
+  "mustAnswer": [
+   "How should the first seconds be spent?",
+   "Which pattern checks deserve priority?",
+   "How can competing rules expose ambiguity?",
+   "Why do equivalent rules not create different answers?",
+   "What final checks prevent avoidable errors?"
+  ],
+  "summary": [
+   "Spend the opening seconds identifying the requested output and stated restrictions.",
+   "Use a short ordered search, then verify the selected rule against every entry.",
+   "Different continuations from plausible permitted rules mean more information is needed."
+  ],
+  "body": "<p>How can you work quickly without turning a guess into a confident mistake? A time budget helps only if it follows a reliable order. The sixty-second routine is a practice target, not a promise that every possible puzzle can be solved within it. Difficult or underspecified items may deserve a return visit after easier marks are secured.</p><h3>The first look</h3><p>During roughly the first ten seconds, identify the target: next term, missing entry, wrong value, replacement, position or total. Read restrictions such as constant second difference, positive ratio or circular alphabet. Those words can determine the answer more strongly than the visible numbers do.</p><p>Use the next portion of the minute for cheap tests. Compare signed differences, then nonzero ratios. Look for nearby squares, cubes or primes. If the entries swing between different sizes or signs, inspect alternate positions. Finally test a repeated multiply-adjust rule or the stated changing increments. This sequence is flexible; an explicit instruction should move its method to the front.</p><h3>Verify before choosing</h3><p>Once a rule fits, use the remaining time to check every supplied transition and compute the requested output. Inspect options for predictable slips: a gap instead of a term, a wrong value instead of its replacement, an extra jump, or a correct letter with the wrong numeric partner. A short backward substitution can catch an arithmetic error immediately.</p><h3>Easy example: an explicit condition resolves choice</h3><p>The list 1, 2, 4 by itself can continue by doubling to 8. It can also continue by adding successive gaps 1, 2, 3, giving 7. Neither description contradicts the three printed terms. A constant-ratio instruction selects 8; a consecutive-integer-gap instruction selects 7. The extra condition resolves the ambiguity.</p><p>More supplied terms can eliminate simple candidates, but no finite prefix proves a unique unrestricted mathematical continuation. You can construct a position formula that matches all given entries and changes later ones. In an examination, the practical aim is the intended simple rule within the stated conditions, not a claim that no imaginable formula exists.</p><h3>Agreement is different from ambiguity</h3><p>Some descriptions are equivalent. Consecutive squares can be generated by a position formula or by adding successive odd numbers. If both predict the same entries, they do not create competing answer options. The concern is two permitted, comparably simple rules that fit all evidence yet predict different answers.</p><h3>A longer multiply-adjust example</h3><p>With the fixed rule twice the previous term minus one, 6, 11, 21, 41, 81 continues to 161. The gaps are 5, 10, 20 and 40, then 80. That gap description agrees with the recurrence. Repeating the last gap would give 121 and fail the fixed rule. Checking two descriptions that agree is a useful verification, not needless extra searching.</p><h3>Ten traps to recognise</h3><p>Watch for an extra jump; reversed subtraction; a lost negative sign; confusing term and sum; freezing a changing gap; advancing the wrong interleaved row; ignoring the right neighbour of a blank; reporting an error instead of its replacement; wrapping letters without permission; and accepting a rule after only one pair. Each trap is prevented by naming the requested output and preserving the rule's conditions.</p>{{V12}}<h3>How to answer this in the exam</h3><p>Mark the target, choose the cheapest relevant method, test all evidence, calculate once and verify the option. If equally permitted simple rules disagree, identify the missing condition instead of inventing certainty.</p><h3>Where these facts come from</h3><p>NCERT X, Arithmetic Progressions, and NCERT XI, Sequences and Series, provide the rule-based foundations. The timing routine is a study strategy; the finite-list ambiguity example follows directly from two explicitly calculated recurrences.</p>",
+  "rows": [
+   [
+    "Rule agreement",
+    "Different descriptions can produce the same valid continuation."
+   ],
+   [
+    "Rule conflict",
+    "Different permitted answers require an additional condition."
+   ]
+  ],
+  "trap": "A familiar-looking prefix does not prove a unique answer. If two permitted simple rules fit every supplied entry but predict different options, look for a stated restriction instead of selecting whichever pattern you noticed first.",
+  "worked": "Question: A fixed rule doubles the previous term and subtracts one. Continue 6, 11, 21, 41, 81. (a) 162 (b) 161 (c) 121 (d) 160. Step 1: check that doubling and subtracting one reproduces each printed transition. Step 2: double eighty-one to get one hundred sixty-two, then subtract one. Answer (b). Why the others fail: (a) omits the subtraction; (c) repeats the old gap forty instead of doubling it; (d) subtracts one before doubling. The growing-gap description also yields one hundred sixty-one, so it confirms the recurrence rather than providing a competing answer. Preserve the operation order through the final step.",
+  "tryq": "Why does 2, 4, 8, 16 with an explicit constant-ratio condition have next term 32?",
+  "answer": "Every adjacent ratio equals two, and the stated condition requires that same multiplier next; multiplying sixteen by two therefore gives thirty-two.",
+  "revision": "Read restrictions, test a short list of methods, verify every entry, and recognise genuinely conflicting continuations.",
+  "te": "త్వరగా చేయాలంటే ముందుగా ఏది అడిగారో గుర్తించాలి. పదమా, మొత్తమా, తప్పు సంఖ్యా అనేది స్పష్టంగా ఉండాలి. ఒక నియమం కనిపించగానే చివరి జంటకూ సరిపోతుందో చూడండి. రెండు సులభమైన నియమాలు వేర్వేరు జవాబులు ఇస్తే ప్రశ్నలో అదనపు షరతు ఉందేమో చదవాలి. లేనప్పుడు ఖచ్చితమని ఊహించకండి. ఒకే జవాబు ఇచ్చే రెండు పద్ధతులు మాత్రం పరస్పర నిర్ధారణకు ఉపయోగపడతాయి.",
+  "sources": [
+   "F15",
+   "F01",
+   "F07"
+  ]
+ }
 ]

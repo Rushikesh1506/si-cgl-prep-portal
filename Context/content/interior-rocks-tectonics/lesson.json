@@ -13,7 +13,7 @@
     "unit.si.mains.gs4"
   ],
   "prerequisites": [
-    "Solid/fluid, stress/strain, density, depth/radius introduced insection1; no prior geology assumed.",
+    "Solid/fluid, stress/strain, density, depth/radius introduced in section 1; no prior geology assumed.",
     "Read arrows and central angles before wave/boundary applications; comparisons and subtraction taught before numeric tasks."
   ],
   "learning_objectives": [

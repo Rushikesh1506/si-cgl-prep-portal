@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "A short search order",
+    "desc": "Read the request, then inspect differences, ratios, powers, alternating positions and mixed operations.",
+    "caption": "A stated condition takes priority over the search order.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "Term versus total",
+    "desc": "The twentieth term and twenty-term sum of the AP starting seven with difference four are different outputs.",
+    "caption": "Count nineteen jumps but twenty entries.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "Rebuild from the bottom",
+    "desc": "The sequence three,seven,thirteen,twenty-one,thirty-one has constant second difference two.",
+    "caption": "Twelve is the next gap; forty-three is the next term.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "Choose the geometric formula",
+    "desc": "Use a different formula for one term, a finite sum with ratio not one, and a constant GP.",
+    "caption": "Preserve the ratio's sign and check the exceptional ratio one.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "The order matters",
+    "desc": "For double then add one, the next value after forty-seven is ninety-five.",
+    "caption": "Reverse by subtracting the adjustment before dividing.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "Square neighbour",
+    "desc": "Subtract one to expose consecutive square bases; then advance the base and restore the adjustment.",
+    "caption": "Update the base before applying the fixed offset.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "Which row owns the blank?",
+    "desc": "Odd positions double from three; even positions add five from twenty.",
+    "caption": "Seventh overall means fourth in the odd-position row.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "Test a blank from both sides",
+    "desc": "In the AP seven,thirteen,blank,twenty-five,thirty-one, both neighbours give nineteen.",
+    "caption": "Agreement of both transitions confirms the inserted value.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "EJOTY alphabet anchors",
+    "desc": "Five letters locate every fifth position in the English alphabet.",
+    "caption": "Count nearby positions instead of reciting the whole alphabet.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "Separate, solve, recombine",
+    "desc": "Letter positions increase by two while numeric entries are consecutive squares.",
+    "caption": "Both components must reach the same fifth token.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "Preserve the mapping",
+    "desc": "An analogy maps each input to itself times its successor.",
+    "caption": "The operation is fixed even though the numerical gaps change.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "One prefix, two possible rules",
+    "desc": "The prefix one,two,four can continue by doubling or by increasing integer additions.",
+    "caption": "A stated rule selects the answer; the prefix alone does not.",
+    "generatedFrom": "visual-specs.json"
+  }
+]

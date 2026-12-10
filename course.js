@@ -228,6 +228,74 @@
 
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const h = (strings, ...v) => strings.map((s, i) => s + (v[i] != null ? v[i] : "")).join("");
+  /* Worked example: split one long paragraph into Question / statements / options / steps / answer / why-not lines.
+     No regex lookbehind (Safari < 16.4). Falls back to one line per sentence when no markers are present. */
+  function workedHtml(text) {
+    const t = String(text || "").replace(/\s+/g, " ").trim();
+    if (!t) return "";
+    const MARK = /(Question:|Options:|Step \d+:|Answer\b|The answer is\b|Why [^:]{1,40}fails?:|Check:)/g;
+    const parts = [];
+    let last = 0, m, label = "";
+    while ((m = MARK.exec(t))) {
+      const before = t.slice(last, m.index).trim();
+      if (before || label) parts.push({ label, body: before });
+      label = m[1].replace(/:$/, "");
+      last = m.index + m[1].length;
+    }
+    parts.push({ label, body: t.slice(last).trim() });
+    const real = parts.filter((p) => p.label || p.body);
+    if (real.filter((p) => p.label).length < 2) {
+      const ls = t.replace(/([.;?])\s+(?=[A-Z(])/g, "$1\n").split("\n").map((s) => s.trim()).filter(Boolean);
+      return `<div class="c-wk">${ls.map((s) => `<p class="c-wk-line">${esc(s)}</p>`).join("")}</div>`;
+    }
+    /* Statements "1. … 2. …" (sequential, so "1, 2 and 3." in an option is left alone) and options "(a) … (d)". */
+    const splitSeq = (s, mk) => {
+      const out = [];
+      let pos = 0, n = 0, cut = [];
+      for (;;) {
+        const key = mk(n);
+        const at = s.indexOf(key, pos);
+        if (at < 0) break;
+        cut.push(at); pos = at + key.length; n += 1;
+      }
+      if (cut.length < 2) return [s];
+      out.push(s.slice(0, cut[0]).trim());
+      cut.forEach((c, i) => out.push(s.slice(c, i + 1 < cut.length ? cut[i + 1] : s.length).trim()));
+      return out.filter(Boolean);
+    };
+    const qLines = (s) => {
+      let opt = splitSeq(s, (i) => " (" + "abcd"[i] + ") ");
+      if (opt.length < 2) opt = splitSeq(s, (i) => " Option " + "ABCD"[i] + " ");
+      const stem = opt.length > 1 ? opt.shift() : s;
+      const ROMAN = ["i", "ii", "iii", "iv", "v", "vi"];
+      const st = [];
+      splitSeq(" " + stem, (i) => " " + (i + 1) + ". ").forEach((line) => {
+        splitSeq(" " + line, (i) => " " + "ABCDEF"[i] + ". ").forEach((l2) => {
+          splitSeq(" " + l2, (i) => " " + ROMAN[i] + ". ").forEach((l3) => st.push(l3));
+        });
+      });
+      return { stem: st, opts: opt.length > 1 ? opt : [] };
+    };
+    const html = real.map((p) => {
+      const lab = p.label;
+      if (lab === "Question" || (!lab && p.body)) {
+        const q = qLines(p.body);
+        return `<div class="c-wk-q">${lab ? `<b class="c-wk-lab">Question</b>` : ""}${q.stem.map((s) => `<p>${esc(s)}</p>`).join("")}${q.opts.length ? `<ul class="c-wk-opts">${q.opts.map((o) => `<li>${esc(o)}</li>`).join("")}</ul>` : ""}</div>`;
+      }
+      if (lab === "Options") {
+        const items = splitSeq(" " + p.body, (i) => " (" + "abcd"[i] + ") ").filter((o) => /^\(/.test(o));
+        return `<div class="c-wk-q"><b class="c-wk-lab">Options</b><ul class="c-wk-opts">${items.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div>`;
+      }
+      if (/^Step/.test(lab)) return `<div class="c-wk-step"><b class="c-wk-lab">${esc(lab)}</b><p>${esc(p.body)}</p></div>`;
+      if (lab === "Answer" || lab === "The answer is") return `<div class="c-wk-ans"><b class="c-wk-lab">Answer</b><p>${esc(p.body.replace(/^[:\s]+/, ""))}</p></div>`;
+      if (/^Why/.test(lab)) {
+        const ls = p.body.split(/;\s+/).map((s) => s.trim()).filter(Boolean);
+        return `<div class="c-wk-why"><b class="c-wk-lab">${esc(lab)}</b><ul>${ls.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>`;
+      }
+      return `<div class="c-wk-step"><b class="c-wk-lab">${esc(lab)}</b><p>${esc(p.body)}</p></div>`;
+    }).join("");
+    return `<div class="c-wk">${html}</div>`;
+  }
   const byId = (id) => document.getElementById(id);
 
   const ICON = {
@@ -393,6 +461,9 @@
     const raw = (location.hash || "#/home").replace(/^#\//, "").split("/")[0] || "home";
     const map = { dashboard: "home", home: "home", week: "home", plan: "plan", family: "family", courses: "courses", subject: "courses", chapter: "courses", learn: "courses", studio: "courses", pyq: "practice", practice: "practice", "practice-hub": "practice", "practice-results": "practice", test: "practice", revise: "revision", "revision-hub": "revision", progress: "progress", prefs: "progress" };
     const cur = map[raw] || "home";
+    /* Inside a subject or chapter the ORBIT sidebar folds away (desktop); the Menu button brings it back as an overlay. */
+    const inContent = ["subject", "chapter", "learn", "studio", "practice", "practice-results", "revise", "pyq", "test"].indexOf(raw) >= 0;
+    document.body.classList.toggle("in-content", inContent);
     document.querySelectorAll("#acSide [data-nav]").forEach((a) => {
       if (a.getAttribute("data-nav") === cur) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
@@ -619,6 +690,174 @@
       window.__planScrollKey = sKey;
     }
   }
+
+  /* ---- Weekly exams ----------------------------------------------------
+     Exam data is deliberately loaded independently of the chapter registry so
+     a paper can be checked in the real player before it is publishable. */
+  const EXAM_FIXTURE_IDS = { fixture: "Context/content-system/fixtures/exam-screen/" };
+  function examStoreKey(id) { return sk("exam::" + id); }
+  function examHistoryKey(id) { return sk("exam-history::" + id); }
+  function examPath(id) {
+    const key = String(id || "").toLowerCase();
+    if (EXAM_FIXTURE_IDS[key]) return EXAM_FIXTURE_IDS[key];
+    const safe = String(id || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
+    return "Context/content/exam-" + safe + "/";
+  }
+  function examRead(id) { return jget(examStoreKey(id), null) || jget("orbit_exam_state::" + id, null); }
+  function examWrite(id, state) { jset(examStoreKey(id), state); jset("orbit_exam_state::" + id, state); }
+  function examHistory(id) { return jget(examHistoryKey(id), []); }
+  function examWriteHistory(id, list) { jset(examHistoryKey(id), list.slice(0, 20)); }
+  function examQuestions(data) { return Array.isArray(data && data.questions) ? data.questions : []; }
+  function examSections(meta, qs) {
+    if (Array.isArray(meta && meta.sections) && meta.sections.length) return meta.sections;
+    const by = {};
+    qs.forEach((q, i) => {
+      const id = q.section || "A";
+      if (!by[id]) by[id] = { id, title: id, from: i + 1, to: i + 1 };
+      by[id].to = i + 1;
+    });
+    return Object.keys(by).map((k) => by[k]);
+  }
+  async function loadExam(id) {
+    const base = examPath(id);
+    const [mr, qr] = await Promise.all([fetch(base + "exam.json"), fetch(base + "questions.json")]);
+    if (!mr.ok || !qr.ok) throw new Error("This exam is not available yet.");
+    const meta = await mr.json(), raw = await qr.json();
+    const qs = Array.isArray(raw) ? raw : examQuestions(raw);
+    if (!qs.length) throw new Error("This exam has no questions yet.");
+    return { id: meta.id || id, meta, qs, sections: examSections(meta, qs) };
+  }
+  function examQuestionState(state, index) {
+    const a = state && state.answers ? state.answers[index] : null;
+    const marked = !!(state && state.marked && state.marked[index]);
+    const visited = !!(state && state.visited && state.visited[index]);
+    return { answered: a != null, marked, visited };
+  }
+  function examTimeLeft(state) {
+    return Math.max(0, Math.ceil(((state && state.endsAt) - Date.now()) / 1000));
+  }
+  function examTimeLabel(sec) {
+    const s = Math.max(0, sec | 0), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
+    return (h ? String(h).padStart(2, "0") + ":" : "") + String(m).padStart(2, "0") + ":" + String(x).padStart(2, "0");
+  }
+  function examAnswerCounts(qs, state) {
+    let answered = 0, marked = 0;
+    qs.forEach((q, i) => { const s = examQuestionState(state, i); answered += s.answered ? 1 : 0; marked += s.marked ? 1 : 0; });
+    return { answered, marked, skipped: qs.length - answered };
+  }
+  function examStart(id, data) {
+    const old = examRead(id);
+    if (old && old.status === "active") return old;
+    const minutes = Number(data.meta.minutes || 150);
+    const now = Date.now();
+    const state = { status: "active", startedAt: now, endsAt: now + minutes * 60000, current: 0, answers: {}, marked: {}, visited: {}, events: [] };
+    examWrite(id, state);
+    return state;
+  }
+  function examSubmit(id, data, state, reason) {
+    if (!state || state.status !== "active") return state;
+    const qs = data.qs, marks = data.meta.marks || { correct: 1, wrong: -1 / 3, skip: 0 };
+    let correct = 0, wrong = 0, skipped = 0;
+    const rows = [];
+    qs.forEach((q, i) => {
+      const picked = state.answers[i];
+      const answered = picked != null;
+      if (!answered) skipped++;
+      else if (Number(picked) === Number(q.correctOptionIndex)) correct++;
+      else wrong++;
+      rows.push({ q_index: i + 1, topic: q.chapterId || q.lessonBlockId || null, trapcat: q.explanation && q.explanation.commonTrap || null, picked: answered ? Number(picked) : null, correct: Number(q.correctOptionIndex), is_correct: answered && Number(picked) === Number(q.correctOptionIndex) });
+    });
+    const score = correct * Number(marks.correct == null ? 1 : marks.correct) + wrong * Number(marks.wrong == null ? -1 / 3 : marks.wrong);
+    const total = qs.length * Number(marks.correct == null ? 1 : marks.correct);
+    const completed = Object.assign({}, state, { status: "submitted", submittedAt: Date.now(), submitReason: reason || "manual", correct, wrong, skipped, score, total, rows });
+    examWrite(id, completed);
+    const hist = examHistory(id); hist.unshift(completed); examWriteHistory(id, hist);
+    const attemptNo = hist.length;
+    const orbitKey = "orbit:e:" + id + ":" + attemptNo + ":" + Math.round(score * 100);
+    if (window.Supa && data.id !== "FIXTURE-EXAM") {
+      if (Supa.saveOrbitRows) Supa.saveOrbitRows([{ key: orbitKey, done: true }]);
+      if (Supa.saveAttempt) Supa.saveAttempt(id, score, total, total ? score / total : 0, Math.round((completed.submittedAt - completed.startedAt) / 1000)).then((attemptId) => {
+        if (attemptId && Supa.saveQuestionAttempts) Supa.saveQuestionAttempts(id, attemptId, rows);
+      });
+    }
+    return completed;
+  }
+  function examStatusText(id) {
+    const hst = examHistory(id);
+    if (!hst.length) return "Not taken";
+    const best = hst.reduce((a, b) => (a.score > b.score ? a : b));
+    return "Best " + formatExamScore(best.score) + " · latest " + formatExamScore(hst[0].score);
+  }
+  function formatExamScore(n) { return (Math.round(Number(n) * 100) / 100).toFixed(2).replace(/\.00$/, ""); }
+  function legacyExamCard(id, title, subtitle) {
+    const exists = id === "W01-GT" || id === "W01-MGT" ? false : true;
+    const href = exists ? "#/exam/" + id : "#/exam/" + id;
+    return `<article class="c-exam-card ${exists ? "" : "coming-soon"}><div><span class="c-exam-kicker">${esc(title)}</span><h3>${esc(subtitle)}</h3><p>150 questions · 150 minutes · −1/3 per wrong answer</p><small>${exists ? examStatusText(id) : "Coming soon"}</small></div><a class="c-btn ${exists ? "gold" : "ghost"}" href="${href}"${exists ? "" : ' aria-disabled="true"'}>${exists ? "Open exam" : "Coming soon"}</a></article>`;
+  }
+  function examPlanBlock() {
+    return `<section class="c-exams-block" aria-labelledby="week-exams-title"><div class="c-sec-head"><h2 id="week-exams-title" class="c-sec">Exams</h2><span class="c-fine">Week 1 assessment</span></div><div class="c-exam-grid">${examCard("W01-GT", "Grand Test", "This week")}${examCard("W01-MGT", "Master Grand Test", "Weeks 1–1")}</div></section>`;
+  }
+  /* Override the first-pass card helper with a valid, non-linking soon state. */
+  function examCard(id, title, subtitle) {
+    const exists = id === "fixture";
+    const action = exists ? `<a class="c-btn gold" href="#/exam/${id}">Open exam</a>` : `<span class="c-btn ghost" aria-disabled="true">Coming soon</span>`;
+    return `<article class="c-exam-card${exists ? "" : " coming-soon"}"><div><span class="c-exam-kicker">${esc(title)}</span><h3>${esc(subtitle)}</h3><p>150 questions · 150 minutes · −1/3 per wrong answer</p><small>${exists ? examStatusText(id) : "Coming soon"}</small></div>${action}</article>`;
+  }
+  function examPalette(data, state) {
+    return `<div class="c-exam-palette" role="group" aria-label="Question palette">${data.qs.map((q, i) => { const s = examQuestionState(state, i); const cls = (s.answered ? " answered" : (s.visited ? "visited" : "")) + (s.marked ? " marked" : ""); return `<button type="button" class="c-exam-palette-btn${cls}" data-exam-go="${i}" aria-label="Question ${i + 1}${s.answered ? ', answered' : s.visited ? ', visited' : ', not visited'}${s.marked ? ', marked' : ''}">${i + 1}</button>`; }).join("")}</div>`;
+  }
+  function examInstructionScreen(data) {
+    const id = data.id;
+    app.innerHTML = h`${topbar(data.meta.type === "MGT" ? "Master Grand Test" : "Grand Test", "#/plan/P01")}<main id="stage" class="c-wrap narrow"><p class="c-eyebrow-plain">${esc(id)} · Week 1</p><h1 class="c-h1">${data.meta.type === "MGT" ? "Master Grand Test" : "Grand Test"}</h1><p class="c-lead">A timed, five-section paper. Your answers are saved on this device as you work.</p><section class="c-exam-instructions"><h2 class="c-sec">Before you start</h2><ul><li>${data.meta.questions || data.qs.length} questions · ${data.meta.minutes || 150} minutes · +1 for correct, −1/3 for wrong, 0 for skipped.</li><li>Section E is the Week 1 Mains section; there is no feedback until submission.</li><li>Choose English or Telugu, then use the palette to move directly to any question.</li><li>A refresh resumes an active attempt. The timer continues while the tab is closed.</li></ul><div class="c-exam-lang" role="group" aria-label="Exam language"><button type="button" class="c-page-btn active" data-exam-lang="en">English</button><button type="button" class="c-page-btn" data-exam-lang="te">తెలుగు</button></div><button type="button" class="c-btn gold" id="startExam">Start exam</button></section></main>`;
+    byId("startExam").onclick = () => { const s = examStart(id, data); renderExam(data, s); };
+    focusStage();
+  }
+  function renderExam(data, state) {
+    if (examTimeLeft(state) <= 0) { state = examSubmit(data.id, data, state, "timeout"); return renderExamResult(data, state); }
+    const i = Math.max(0, Math.min(data.qs.length - 1, Number(state.current) || 0)), q = data.qs[i];
+    state.current = i; state.visited[i] = true; examWrite(data.id, state);
+    const selected = state.answers[i];
+    app.innerHTML = h`${topbar(data.id + " · Exam", "#/plan/P01")}<main id="stage" class="c-wrap"><div class="c-exam-head"><div><p class="c-eyebrow-plain">Question ${i + 1} of ${data.qs.length} · ${esc(q.section || "")}</p><h1 class="c-h1">${esc(q.qtype || "Question")}</h1></div><div class="c-exam-clock" aria-live="polite"><span>Time left</span><b id="examClock">${examTimeLabel(examTimeLeft(state))}</b></div></div><div class="c-exam-layout"><section class="c-exam-main"><div class="c-exam-langbar" role="group" aria-label="Question language"><button type="button" class="c-page-btn active" data-exam-lang="en">English</button><button type="button" class="c-page-btn" data-exam-lang="te">తెలుగు</button></div><p class="c-exam-stem" data-exam-text="en">${esc(q.stem)}</p>${q.stemTelugu ? `<p class="c-exam-stem te" data-exam-text="te" hidden>${esc(q.stemTelugu)}</p>` : ""}<fieldset class="c-exam-options"><legend>Select one answer</legend>${(q.options || []).map((op, oi) => `<label class="c-exam-option"><input type="radio" name="exam-answer" value="${oi}"${Number(selected) === oi ? " checked" : ""}/><span><b>${optionLetter(oi)}</b>${esc(op)}</span></label>`).join("")}</fieldset><div class="c-exam-actions"><button type="button" class="c-page-btn ghost" id="examPrev"${i === 0 ? " disabled" : ""}>Previous</button><button type="button" class="c-page-btn ghost" id="examClear">Clear response</button><button type="button" class="c-page-btn" id="examMark">${state.marked[i] ? "Unmark" : "Mark for review"} & Next</button><button type="button" class="c-btn gold" id="examNext">${i === data.qs.length - 1 ? "Save & review" : "Save & Next"}</button></div></section><aside class="c-exam-side"><div class="c-exam-side-top"><b>Questions</b><span>${examAnswerCounts(data.qs, state).answered}/${data.qs.length} answered</span></div>${examPalette(data, state)}<button type="button" class="c-btn" id="examSubmit">Submit exam</button></aside></div></main>`;
+    let timer = null;
+    const saveChoice = () => { const picked = document.querySelector('input[name="exam-answer"]:checked'); if (picked) state.answers[i] = Number(picked.value); else delete state.answers[i]; state.events.push({ i, at: Date.now(), action: "save" }); examWrite(data.id, state); };
+    const go = (n) => { saveChoice(); state.current = Math.max(0, Math.min(data.qs.length - 1, n)); renderExam(data, state); };
+    byId("examPrev").onclick = () => go(i - 1);
+    byId("examNext").onclick = () => go(i + 1);
+    byId("examClear").onclick = () => { delete state.answers[i]; examWrite(data.id, state); renderExam(data, state); };
+    byId("examMark").onclick = () => { saveChoice(); state.marked[i] = !state.marked[i]; state.current = Math.min(data.qs.length - 1, i + 1); examWrite(data.id, state); renderExam(data, state); };
+    byId("examSubmit").onclick = () => { saveChoice(); renderExamConfirm(data, state); };
+    document.querySelectorAll("[data-exam-go]").forEach((b) => { b.onclick = () => go(Number(b.dataset.examGo)); });
+    document.querySelectorAll("[data-exam-lang]").forEach((b) => { b.onclick = () => { const te = b.dataset.examLang === "te"; document.querySelectorAll("[data-exam-text]").forEach((x) => { x.hidden = te ? x.dataset.examText !== "te" : x.dataset.examText !== "en"; }); document.querySelectorAll("[data-exam-lang]").forEach((x) => x.classList.toggle("active", x === b)); }; });
+    timer = window.setInterval(() => { const left = examTimeLeft(state), clock = byId("examClock"); if (clock) clock.textContent = examTimeLabel(left); if (left <= 0) { window.clearInterval(timer); renderExamResult(data, examSubmit(data.id, data, state, "timeout")); } }, 1000);
+    focusStage();
+  }
+  function renderExamConfirm(data, state) {
+    const c = examAnswerCounts(data.qs, state);
+    const side = document.querySelector(".c-exam-side");
+    if (!side) return;
+    const old = byId("examConfirm");
+    if (old) old.remove();
+    side.insertAdjacentHTML("beforeend", `<div id="examConfirm" class="c-exam-confirm" role="dialog" aria-labelledby="exam-confirm-title"><h2 id="exam-confirm-title">Submit exam?</h2><p>${c.answered} answered · ${c.skipped} skipped · ${c.marked} marked.</p><button type="button" class="c-btn gold" id="examConfirmYes">Submit now</button><button type="button" class="c-page-btn" id="examConfirmNo">Keep working</button></div>`);
+    byId("examConfirmYes").onclick = () => renderExamResult(data, examSubmit(data.id, data, state, "manual"));
+    byId("examConfirmNo").onclick = () => byId("examConfirm").remove();
+  }
+  function renderExamResult(data, state) {
+    const total = Number(state.total || data.qs.length), neg = Math.abs(Number(state.wrong || 0) * Number((data.meta.marks || {}).wrong == null ? -1 / 3 : (data.meta.marks || {}).wrong));
+    const accuracy = state.correct + state.wrong ? Math.round(state.correct / (state.correct + state.wrong) * 100) : 0;
+    const rows = data.qs.map((q, i) => ({ q, i, picked: state.answers[i] })).filter((x) => x.picked == null || Number(x.picked) !== Number(x.q.correctOptionIndex) || state.marked[x.i]);
+    app.innerHTML = h`${topbar(data.id + " · Result", "#/plan/P01")}<main id="stage" class="c-wrap"><p class="c-eyebrow-plain">${esc(data.id)} · submitted</p><h1 class="c-h1">Your result</h1><div class="c-result-hero"><div><span>Score out of ${total}</span><b>${formatExamScore(state.score)}</b></div><div><span>Correct / wrong / skipped</span><b>${state.correct} / ${state.wrong} / ${state.skipped}</b></div><div><span>Accuracy</span><b>${accuracy}%</b></div></div><p class="c-result-note">Negative marks: −${formatExamScore(neg)}. ${state.wrong ? "Wrong answers cost marks; compare your L4/L5 guesses before retaking." : "No negative marks were incurred."}</p><section class="c-result-section"><h2 class="c-sec">Review</h2><div class="c-review-filter" role="group" aria-label="Review filter"><button type="button" class="c-page-btn active" data-review-filter="all">All</button><button type="button" class="c-page-btn" data-review-filter="wrong">Wrong</button><button type="button" class="c-page-btn" data-review-filter="skipped">Skipped</button><button type="button" class="c-page-btn" data-review-filter="marked">Marked</button></div><div id="examReviewList">${examReviewRows(rows, state)}</div></section></main>`;
+    document.querySelectorAll("[data-review-filter]").forEach((b) => { b.onclick = () => { document.querySelectorAll("[data-review-filter]").forEach((x) => x.classList.toggle("active", x === b)); const f = b.dataset.reviewFilter; const filtered = data.qs.map((q, i) => ({ q, i, picked: state.answers[i] })).filter((x) => f === "wrong" ? x.picked != null && Number(x.picked) !== Number(x.q.correctOptionIndex) : f === "skipped" ? x.picked == null : f === "marked" ? state.marked[x.i] : x.picked == null || Number(x.picked) !== Number(x.q.correctOptionIndex) || state.marked[x.i]); byId("examReviewList").innerHTML = examReviewRows(filtered, state); }; });
+    focusStage();
+  }
+  function examReviewRows(rows, state) {
+    if (!rows.length) return '<p class="c-fine">Nothing in this filter.</p>';
+    return rows.map(({ q, i, picked }) => { const ex = q.explanation || {}; const link = q.lessonBlockId ? q.lessonBlockId.split("/") : []; const href = link.length > 1 ? "#/learn/" + encodeURIComponent(link[0]) + "/" + encodeURIComponent(link[1]) : ""; return `<article class="c-review-item"><h3>Q${i + 1} · ${esc(q.qtype || "Question")}</h3><p>${esc(q.stem)}</p><p><b>Your answer:</b> ${picked == null ? "Skipped" : esc((q.options || [])[picked] || "—")} · <b>Key:</b> ${esc((q.options || [])[q.correctOptionIndex] || "—")}</p><p><b>Why:</b> ${esc(ex.correct || "Explanation unavailable")}</p>${Array.isArray(ex.perOption) ? `<ul class="c-why">${ex.perOption.map((x, oi) => `<li><b>${optionLetter(oi)}</b> ${esc(x)}</li>`).join("")}</ul>` : ""}<p><b>Fastest valid method:</b> ${esc(ex.fastestValidMethod || "Use the lesson method and eliminate each option.")}</p><p><b>Common trap:</b> ${esc(ex.commonTrap || "Check the question's exact condition before choosing.")}</p>${ex.teluguReasoning ? `<p lang="te" class="c-review-te">${esc(ex.teluguReasoning)}</p>` : ""}${href ? `<a class="c-unit-link" href="${href}">Revise this unit →</a>` : ""}</article>`; }).join("");
+  }
+  function screenExam(id) {
+    if (!id) return notFound();
+    app.innerHTML = h`${topbar("Exam", "#/plan/P01")}<main id="stage" class="c-wrap narrow"><h1 class="c-h1">Loading exam…</h1><p class="c-lead">Preparing the paper and restoring any saved attempt.</p></main>`;
+    loadExam(id).then((data) => { const state = examRead(id); if (state && state.status === "submitted") renderExamResult(data, state); else if (state && state.status === "active") renderExam(data, state); else examInstructionScreen(data); }).catch((err) => { app.innerHTML = h`${topbar("Exam", "#/plan/P01")}<main id="stage" class="c-wrap narrow"><h1 class="c-h1">Exam not available</h1><p class="c-lead">${esc(err && err.message || "This exam is still being prepared.")}</p><p><a class="c-btn gold" href="#/plan/P01">Back to Week 1</a></p></main>`; focusStage(); });
+  }
   function streamList(items) {
     return `<ul class="c-stream">${items.map((s) => `<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span></li>`).join("")}</ul>`;
   }
@@ -668,6 +907,7 @@
       <p class="c-lead">${esc([w.dates, w.ratio ? "Time split prelims:mains " + w.ratio : "", w.kind === "MOCK" ? "No new lessons: mocks and error review" : ""].filter(Boolean).join(" · ") || "Mains week: dates are set after the screening test.")}</p>
       ${st.key === "later" ? `<div class="c-progress-card"><b>Opens later.</b> <span class="c-fine">Lessons for this week will appear here when they are ready and the week before is finished.</span></div>`
         : `<div class="c-progress-card"><div class="c-pc-top"><b>${st.key === "done" ? "Week finished" : st.done + " of " + st.total + " topics done"}</b><a class="c-see-all" href="#/home">Go to Today →</a></div><div class="c-bar"><span style="width:${st.total ? Math.round(st.done / st.total * 100) : 0}%"></span></div></div>`}
+      ${w.id === "P01" ? examPlanBlock() : ""}
       <div class="c-split">
         ${col("Prelims", "screening test", w.prelims, liveP)}
         ${col("Mains", w.phase === "PRELIMS" ? "foundation" : "four papers' streams", w.mains, liveM)}
@@ -1438,9 +1678,13 @@
         <div class="tb-tag">తెలుగులో</div>
         <p>${esc(sec.te)}</p>
       </aside>` : "";
-    const oneLine = sec.revision ? h`<div class="c-oneline"><b>In one line</b><p>${esc(sec.revision)}</p></div>` : "";
+    /* "In short": 3-4 plain bullets of what to know (field `summary`); older chapters fall back to the one-line revision. */
+    const sumList = Array.isArray(sec.summary) ? sec.summary.filter((x) => String(x || "").trim()) : [];
+    const oneLine = sumList.length
+      ? h`<div class="c-oneline c-insum"><b>In short</b><ul>${sumList.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`
+      : (sec.revision ? h`<div class="c-oneline"><b>In one line</b><p>${esc(sec.revision)}</p></div>` : "");
     const trap = sec.trap ? h`<section class="tb tb-trap"><div class="tb-tag">Exam trap</div><p>${esc(sec.trap)}</p></section>` : "";
-    const worked = sec.worked ? h`<section class="tb tb-worked"><div class="tb-tag">Worked example</div><p>${esc(sec.worked)}</p></section>` : "";
+    const worked = sec.worked ? h`<section class="tb tb-worked"><div class="tb-tag">Worked example</div>${workedHtml(sec.worked)}</section>` : "";
     /* "Check yourself": the unit's own question, answer hidden until the student has thought. */
     const tryq = sec.tryq ? h`
       <section class="tb tb-tryq">
@@ -1665,14 +1909,19 @@
   }
   function renderMnemonic(m) {
     if (!m) return "";
-    const bits = (m.breakdown || []).map((b) => `<li>${esc(b)}</li>`).join("");
+    /* Two schemas: legacy {code,title,phrase,breakdown,telugu,limitation} and the
+       student-bar one {id,unitId,title,hook,parts,use,te,limit}. */
+    const bits = (m.parts || m.breakdown || []).map((b) => `<li>${esc(b)}</li>`).join("");
+    const tel = m.te || m.telugu;
+    const lim = m.limit || m.limitation;
     return h`<section class="tb tb-mnemonic">
-      <div class="tb-tag">Memory aid · ${esc(m.code)}</div>
-      <h3>${esc(m.title)}</h3>
-      <p class="c-phrase">${esc(m.phrase)}</p>
+      <div class="tb-tag">Memory aid${m.code ? ` · ${esc(m.code)}` : ""}</div>
+      ${m.title ? `<h3>${esc(m.title)}</h3>` : ""}
+      <p class="c-phrase">${esc(m.hook || m.phrase)}</p>
       <ul>${bits}</ul>
-      ${m.telugu ? `<p lang="te">${esc(m.telugu)}</p>` : ""}
-      <p class="c-fine"><b>Limit:</b> ${esc(m.limitation)}</p>
+      ${m.use ? `<p><b>In the exam:</b> ${esc(m.use)}</p>` : ""}
+      ${tel ? `<p lang="te">${esc(tel)}</p>` : ""}
+      ${lim ? `<p class="c-fine"><b>Limit:</b> ${esc(lim)}</p>` : ""}
     </section>`;
   }
 
@@ -1718,7 +1967,8 @@
     if (stage >= finalStage && done.indexOf(i) < 0) { done.push(i); localStorage.setItem(doneKey, JSON.stringify(done)); }
 
     /* Break a long calculation into readable lines at sentence ends (not inside decimals). */
-    const lines = (t) => String(t || "").split(/(?<=[.;])\s+(?=[A-Z₹(ఀ-౿])/).map((s) => s.trim()).filter(Boolean);
+    /* No regex lookbehind: Safari before 16.4 cannot parse it and would drop this whole file. */
+    const lines = (t) => String(t || "").replace(/([.;])\s+(?=[A-Z₹(ఀ-౿])/g, "$1\n").split("\n").map((s) => s.trim()).filter(Boolean);
     const block = (title, body, cls) => body ? `<section class="c-studio-card ${cls || ""}"><h3>${title}</h3>${body}</section>` : "";
     const para = (t) => t ? `<p>${esc(t)}</p>` : "";
 
@@ -1772,7 +2022,7 @@
         : "";
       const reveal = stage >= 1
         ? (w.answerText ? block("Answer", para(w.answerText), "fast") : "") +
-          block("Worked example from this unit", para(w.worked)) +
+          block("Worked example from this unit", workedHtml(w.worked)) +
           block("Exam trap", para(w.commonError), "warnish") +
           unitLink
         : `<section class="c-studio-card c-we-try">
@@ -2240,7 +2490,7 @@
     const mistakes = reviewLog().filter((e) => e.chapterId === id);
     const prefs = prefsGet();
     const units = (ch.sections || []).filter((s) => s && s.id).map((s, i) => {
-      const mem = s.mnemonic ? `<p class="c-rs-mem"><b>Memory aid:</b> ${esc(s.mnemonic.phrase || s.mnemonic.title || "")}</p>` : "";
+      const mem = s.mnemonic ? `<p class="c-rs-mem"><b>Memory aid:</b> ${esc(s.mnemonic.hook || s.mnemonic.phrase || s.mnemonic.title || "")}</p>` : "";
       return h`
       <article class="c-rs-unit ${isUnderstood(s.id) ? "done" : ""}">
         <header><span class="c-dot ${isUnderstood(s.id) ? "done" : ""}" aria-hidden="true">${isUnderstood(s.id) ? "✓" : i + 1}</span><h2>${esc(s.title)}</h2><a class="c-see-all" href="#/learn/${ch.id}/${i}">Open unit →</a></header>
@@ -2354,6 +2604,7 @@
     else if (r === "week") screenWeek();
     else if (r === "family") screenFamily();
     else if (r === "plan") screenPlan(parts[1] || "");
+    else if (r === "exam") screenExam(parts[1]);
     else if (r === "redo") redoQuestion(parts[1], rest);
     else if (r === "courses") screenCourses();
     else if (r === "subject") screenSubject(parts[1]);

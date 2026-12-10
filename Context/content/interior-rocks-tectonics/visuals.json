@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "Sample or inferred signal?",
+    "desc": "Mine rocks and volcanic material are sampled directly; gravity, magnetism and waves support inference.",
+    "caption": "An actual sample still has limits of depth and origin.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "From locked fault to shaking",
+    "desc": "Friction holds blocks, strain accumulates, sudden slip releases energy and waves spread.",
+    "caption": "Focus is the underground source; epicentre is its surface projection.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "Two waves, different core evidence",
+    "desc": "P waves cross liquids but refract; direct S waves cannot cross liquid outer core.",
+    "caption": "A shadow needs a physical explanation, not just an absent arrival.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "From surface towards the core",
+    "desc": "Crust overlies mantle; the outer core is liquid and inner core solid.",
+    "caption": "Lithosphere combines crust and uppermost mantle; it is not crust alone.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "Process produces volcanic form",
+    "desc": "Flow, layering and collapse distinguish major volcanic forms.",
+    "caption": "A volcano need not be a steep cone.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "Name the shape and host relationship",
+    "desc": "Intrusions differ by geometry: mass, dome, saucer, fold position, layer-following sheet or cross-cutting wall.",
+    "caption": "Present exposure does not prove surface cooling.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "Evidence and mechanism are separate questions",
+    "desc": "Continental fit, related rocks and fossils support former connection; proposed forces require separate testing.",
+    "caption": "A weak mechanism does not erase observed geological matches.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "Create, move, recycle",
+    "desc": "New crust forms at the ridge, moves away and ages, and older material can descend at a trench.",
+    "caption": "Age and magnetic patterns test the movement history.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "Read the relative movement",
+    "desc": "Divergence opens space, convergence closes it, and transform motion slides laterally.",
+    "caption": "Boundary type follows motion rather than the outline of a continent.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "India's journey in NCERT's rounded chronology",
+    "desc": "India's southern position precedes equatorial Deccan outpourings and later collision with Asia.",
+    "caption": "These are textbook approximations, not exact event dates.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "Cooling setting leaves a texture",
+    "desc": "Slower underground cooling commonly allows larger crystals; faster surface cooling commonly gives finer grains.",
+    "caption": "Granite and basalt share igneous origin but differ in cooling setting.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "Three routes to three rock families",
+    "desc": "Melt cools to igneous rock, deposits lithify to sedimentary rock, and existing solid rock transforms to metamorphic rock.",
+    "caption": "These are alternative pathways, not a compulsory sequence.",
+    "generatedFrom": "visual-specs.json"
+  }
+]

@@ -1,0 +1,407 @@
+{
+  "chapterId": "solar-earth",
+  "subject": "Geography",
+  "review": {
+    "factCheck": "PENDING",
+    "factsChecked": 0,
+    "authorSourceRead": "2026-12-08"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "claim": "Stars emit light; planets reflect sunlight. Saptarishi is a seven-star pattern within Ursa Major; Pole Star indicates north.",
+      "source": {
+        "ref": "NCERT VI The Earth Our Habitat, chapter 1, 2023-24",
+        "locator": "pp1-2"
+      },
+      "verified": false
+    },
+    {
+      "id": "F02",
+      "claim": "Earth belongs to the solar system, within the Milky Way galaxy, within the universe. Galaxies contain stars, dust and gas.",
+      "source": {
+        "ref": "NCERT VI chapter 1",
+        "locator": "pp6-7"
+      },
+      "verified": false
+    },
+    {
+      "id": "F03",
+      "claim": "A light-year measures distance. NCERT quotes 9.461 trillion km, rounded light speed 300000 km/s and mean solar distance 149598000 km. Python: 365.25*24*60*60=31557600 seconds; times 300000 gives 9467280000000 km. Solar distance/speed=498.66 seconds=8.311 minutes. Rounded inputs explain the small discrepancy.",
+      "source": {
+        "ref": "NCERT XI Fundamentals of Physical Geography chapter 2, 2026-27",
+        "locator": "p14 light-year box; arithmetic checked in Python"
+      },
+      "verified": false
+    },
+    {
+      "id": "F04",
+      "claim": "Kant proposed a nebular explanation; Laplace revised it in 1796. Schmidt and Weizsacker revised nebular ideas in 1950. A rotating gas-dust disc forms planetesimals which accrete into planets.",
+      "source": {
+        "ref": "NCERT XI chapter 2",
+        "locator": "pp13-15"
+      },
+      "verified": false
+    },
+    {
+      "id": "F05",
+      "claim": "Big Bang describes expanding space and cooling; NCERT's approximate age is 13.7 billion years. The balloon analogy does not imply galaxies inflate. Hoyle proposed steady state.",
+      "source": {
+        "ref": "NCERT XI chapter 2",
+        "locator": "pp13-14"
+      },
+      "verified": false
+    },
+    {
+      "id": "F06",
+      "claim": "Gravity gathers unevenly distributed gas into denser clouds and stars. Earth formed about 4.6 billion years ago. Differentiation separates dense sinking material from lighter rising material, forming crust, mantle and core.",
+      "source": {
+        "ref": "NCERT XI chapter 2",
+        "locator": "pp14-15"
+      },
+      "verified": false
+    },
+    {
+      "id": "F07",
+      "claim": "Atmospheric stages: solar wind removes primordial hydrogen and helium; volcanic degassing supplies water vapour, nitrogen, carbon dioxide, methane and ammonia with little oxygen; photosynthesis later adds oxygen.",
+      "source": {
+        "ref": "NCERT XI chapter 2",
+        "locator": "p15"
+      },
+      "verified": false
+    },
+    {
+      "id": "F08",
+      "claim": "Cooling condenses water vapour and rain collects as oceans. NCERT approximations: oceans 4000 million years ago, life 3800 million, photosynthesis 2500-3000 million, atmospheric oxygen 2000 million. Fossils document past life.",
+      "source": {
+        "ref": "NCERT XI chapter 2",
+        "locator": "p16"
+      },
+      "verified": false
+    },
+    {
+      "id": "F09",
+      "claim": "Eight planets in order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. First four are rocky inner planets; outer planets are large and rich in gases and liquids. Solar gravity holds the system together.",
+      "source": {
+        "ref": "NCERT VI chapter 1",
+        "locator": "pp2-4"
+      },
+      "verified": false
+    },
+    {
+      "id": "F10",
+      "claim": "Mercury is nearest and orbits in about 88 days. Venus resembles Earth in size and shape. Earth is third in distance and fifth in size.",
+      "source": {
+        "ref": "NCERT VI chapter 1",
+        "locator": "p4"
+      },
+      "verified": false
+    },
+    {
+      "id": "F11",
+      "claim": "Venus orbits in about 225 Earth days and rotates in about 243 days; its atmosphere makes it the hottest planet. The VI chart's 255-day year is erroneous.",
+      "source": {
+        "ref": "NASA Venus Facts",
+        "locator": "Orbit and Rotation; Atmosphere",
+        "url": "https://science.nasa.gov/venus/venus-facts/"
+      },
+      "verified": false
+    },
+    {
+      "id": "F12",
+      "claim": "Earth has polar flattening and equatorial bulging, called geoid in NCERT. Suitable temperatures, water and air support known life. Moon distance approximately 384400 km and diameter approximately one quarter Earth's.",
+      "source": {
+        "ref": "NCERT VI chapter 1",
+        "locator": "pp4-5"
+      },
+      "verified": false
+    },
+    {
+      "id": "F13",
+      "claim": "Moon rotation and revolution take about 27 days, keeping broadly the same face towards Earth. Phases are changing views of its sunlit half, not Earth's shadow.",
+      "source": {
+        "ref": "NCERT VI chapter 1; NASA Moon Phases",
+        "locator": "pp1,5; Why does the Moon have phases?",
+        "url": "https://science.nasa.gov/moon/moon-phases/"
+      },
+      "verified": false
+    },
+    {
+      "id": "F14",
+      "claim": "Most asteroids occupy the Mars-Jupiter belt; they are rocky formation remnants, not proven debris of an exploded planet.",
+      "source": {
+        "ref": "NASA Asteroid Facts; NCERT VI chapter 1",
+        "locator": "Main Asteroid Belt; NCERT p6 location",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+      },
+      "verified": false
+    },
+    {
+      "id": "F15",
+      "claim": "Meteoroid: space rock; meteor: luminous atmospheric phenomenon; meteorite: surviving ground fragment. Comets contain ice, dust and rock; solar warming releases gas and dust, forming coma and tails generally directed away from the Sun.",
+      "source": {
+        "ref": "NASA Meteors and Meteorites Facts; Comet Facts",
+        "locator": "Definitions; Overview",
+        "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+      },
+      "verified": false
+    },
+    {
+      "id": "F16",
+      "claim": "IAU 2006: a planet orbits the Sun, is nearly round and clears its neighbourhood. Dwarf planets do not clear their neighbourhood and are not satellites; Pluto and Ceres are examples.",
+      "source": {
+        "ref": "IAU 2006 General Assembly",
+        "locator": "Resolutions B5/B6",
+        "url": "https://www.iau.org/IAU/Iau/News/PR2006/iau-2006-general-assembly-resolution-votes.aspx"
+      },
+      "verified": false
+    },
+    {
+      "id": "F17",
+      "claim": "Globe models Earth; axis joins poles; equator separates hemispheres. Axis is inclined 66.5 degrees to orbital plane, or 23.5 to its perpendicular; 90-23.5=66.5.",
+      "source": {
+        "ref": "NCERT VI chapters 2-3",
+        "locator": "pp10,18"
+      },
+      "verified": false
+    },
+    {
+      "id": "F18",
+      "claim": "Latitude runs from equator 0 to poles 90 N/S. Parallels shrink polewards. Cancer 23.5 N, Capricorn 23.5 S, Arctic Circle 66.5 N, Antarctic Circle 66.5 S.",
+      "source": {
+        "ref": "NCERT VI chapter 2",
+        "locator": "pp10-11"
+      },
+      "verified": false
+    },
+    {
+      "id": "F19",
+      "claim": "Torrid zone lies between tropics; noon Sun can be overhead. Temperate zones lie between tropics and polar circles; frigid zones between polar circles and poles. Slanting sunlight spreads over a larger area.",
+      "source": {
+        "ref": "NCERT VI chapter 2",
+        "locator": "p12"
+      },
+      "verified": false
+    },
+    {
+      "id": "F20",
+      "claim": "Equal-length meridian semicircles converge at poles. Greenwich 0 longitude; 180 E and W are the same meridian. Coordinates combine latitude and longitude.",
+      "source": {
+        "ref": "NCERT VI chapter 2",
+        "locator": "pp12-13"
+      },
+      "verified": false
+    },
+    {
+      "id": "F21",
+      "claim": "West-east rotation: 360 degrees/24 hours=15 degrees/hour; 1440 minutes/360=4 minutes/degree. East is ahead, west behind; same meridian shares local solar time.",
+      "source": {
+        "ref": "NCERT VI chapter 2",
+        "locator": "p15; Python arithmetic"
+      },
+      "verified": false
+    },
+    {
+      "id": "F22",
+      "claim": "IST uses 82.5 E: 82.5*4=330 minutes=5 hours 30 minutes ahead of Greenwich. Greenwich 12:00 gives IST 17:30. At 75 E, local time is 30 minutes behind IST. From 30 W to 45 E: 75 degrees*4=300 minutes=5 hours ahead. At 180 degrees offset is 12 hours.",
+      "source": {
+        "ref": "NCERT VI chapter 2",
+        "locator": "pp15-16; original examples checked in Python"
+      },
+      "verified": false
+    },
+    {
+      "id": "F23",
+      "claim": "Rotation alternates day and night across circle of illumination. Equal angular speed produces different surface speeds because parallels have different circumferences.",
+      "source": {
+        "ref": "NCERT VI chapters 2-3",
+        "locator": "pp11,18; geometric deduction"
+      },
+      "verified": false
+    },
+    {
+      "id": "F24",
+      "claim": "Approximate revolution 365.25 days; extra 6 hours over 4 years=24 hours, giving 366-day leap year and February 29 instead of 28. This is the elementary approximation, not the complete calendar rule.",
+      "source": {
+        "ref": "NCERT VI chapter 3",
+        "locator": "p19"
+      },
+      "verified": false
+    },
+    {
+      "id": "F25",
+      "claim": "Tilt maintained during revolution causes opposite hemispheric seasons. Textbook dates: June 21 overhead Cancer, December 22 overhead Capricorn, March 21 and September 23 overhead equator. Ideal equinox day/night each 12 hours. Six-month daylight applies approximately at the poles, not everywhere beyond polar circles.",
+      "source": {
+        "ref": "NCERT VI chapter 3",
+        "locator": "pp19-21, diagram and interpretation"
+      },
+      "verified": false
+    },
+    {
+      "id": "F26",
+      "claim": "Perihelion means nearest solar distance, in January; aphelion farthest, in July. Distance does not cause opposite hemispheric seasons.",
+      "source": {
+        "ref": "NOAA/NASA Why does Earth have Seasons?",
+        "locator": "Earth's distance from the Sun",
+        "url": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
+      },
+      "verified": false
+    },
+    {
+      "id": "F27",
+      "claim": "International Date Line broadly follows 180 degrees in the Pacific with civil deviations. Westward crossing adds a calendar day; eastward subtracts one.",
+      "source": {
+        "ref": "NOAA What is the international date line?",
+        "locator": "Definition and crossing direction",
+        "url": "https://oceanservice.noaa.gov/facts/international-date-line.html"
+      },
+      "verified": false,
+      "corroboration": {
+        "ref": "NIOS Fundamentals of Travel and Tourism Geography, sections 4.3-4.5",
+        "locator": "pp60-63; https://digital.nios.ac.in/content/337en/337_Tourism_Eng_L4.pdf",
+        "scope": "Longitude-time arithmetic and date-line convention; not its outdated country time-zone counts."
+      }
+    },
+    {
+      "id": "F28",
+      "claim": "NCERT identifies the 82.5 E standard meridian with Mirzapur in Uttar Pradesh. In the illustrative time calculation 82.5-75=7.5 degrees, 7.5*4=30 minutes, and 12:00 minus 30 minutes is 11:30.",
+      "source": {
+        "ref": "NCERT IX Contemporary India I chapter 1",
+        "locator": "p2, India Size and Location",
+        "url": "https://ncert.nic.in/textbook/pdf/iess101.pdf"
+      },
+      "verified": false,
+      "corroboration": {
+        "ref": "NIOS Fundamentals of Travel and Tourism Geography, sections 4.3-4.5",
+        "locator": "pp60-63; https://digital.nios.ac.in/content/337en/337_Tourism_Eng_L4.pdf",
+        "scope": "Longitude-time arithmetic and date-line convention; not its outdated country time-zone counts."
+      }
+    },
+    {
+      "id": "F29",
+      "claim": "More oblique solar rays spread energy over a larger surface area and traverse more atmosphere. Longer daylight increases the duration of incoming solar energy.",
+      "source": {
+        "ref": "NIOS Senior Secondary Geography, Insolation and Temperature",
+        "locator": "pp175-176; https://digital.nios.ac.in/content/316en/ch10.pdf"
+      },
+      "verified": false
+    }
+  ],
+  "allowedNumbers": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "45",
+    "60",
+    "66.5",
+    "75",
+    "82.5",
+    "88",
+    "90",
+    "150",
+    "180",
+    "225",
+    "243",
+    "255",
+    "300",
+    "330",
+    "360",
+    "365",
+    "365.25",
+    "366",
+    "23.5",
+    "1796",
+    "1950",
+    "2006",
+    "2023",
+    "2024",
+    "2026",
+    "2027",
+    "13.7",
+    "4.6",
+    "4000",
+    "3800",
+    "2500",
+    "3000",
+    "2000",
+    "300000",
+    "149598000",
+    "498.66",
+    "8.311",
+    "31557600",
+    "9467280000000",
+    "9.461",
+    "384400",
+    "1440",
+    "7.5",
+    "175",
+    "176"
+  ],
+  "misconceptions": [
+    {
+      "id": "M01",
+      "wrong": "Light-year is time.",
+      "right": "It measures distance.",
+      "whyTempting": "Year sounds temporal."
+    },
+    {
+      "id": "M02",
+      "wrong": "Big Bang directly formed Earth.",
+      "right": "Accretion formed Earth later.",
+      "whyTempting": "Both concern origins."
+    },
+    {
+      "id": "M03",
+      "wrong": "Venus has Earth's conditions.",
+      "right": "Twin means similar size.",
+      "whyTempting": "Twin sounds identical."
+    },
+    {
+      "id": "M04",
+      "wrong": "Moon never rotates.",
+      "right": "Rotation matches revolution.",
+      "whyTempting": "Same face remains visible."
+    },
+    {
+      "id": "M05",
+      "wrong": "Eastward time is behind.",
+      "right": "East is ahead.",
+      "whyTempting": "Apparent solar movement misleads."
+    },
+    {
+      "id": "M06",
+      "wrong": "Nearer Sun means northern summer.",
+      "right": "Tilt produces hemispheric opposition.",
+      "whyTempting": "Nearer heat feels warmer."
+    }
+  ],
+  "glossary": []
+}

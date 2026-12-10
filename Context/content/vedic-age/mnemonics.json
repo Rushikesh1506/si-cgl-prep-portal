@@ -1,0 +1,160 @@
+[
+  {
+    "id": "M01",
+    "unitId": "u01-sources",
+    "title": "Song, sherd, treaty",
+    "hook": "Imagine a voice, a broken bowl and a treaty tablet lying beside each other.",
+    "parts": [
+      "Voice → the Rigveda preserves orally transmitted words.",
+      "Sherd → painted pottery identifies a material tradition.",
+      "Tablet → Boghazkoi preserves divine names outside India."
+    ],
+    "use": "Choose the tablet when a question asks about external written testimony.",
+    "limit": "A divine name cannot date the entire Rigvedic collection.",
+    "te": "పాట మాటను నిలుపుతుంది. పెంకు పాత్ర తయారీని చూపుతుంది. ఒడంబడిక దేవతల పేర్లు చెబుతుంది.",
+    "sources": [
+      "F01",
+      "F02",
+      "F03",
+      "F08",
+      "F09",
+      "F24",
+      "F25",
+      "F26",
+      "F27",
+      "F40",
+      "F48"
+    ]
+  },
+  {
+    "id": "M02",
+    "unitId": "u03-geography",
+    "title": "Five Punjab pairs",
+    "hook": "Trace Jhelum, Chenab, Ravi, Beas and Sutlej while saying their older names.",
+    "parts": [
+      "Vitasta and Asikni → Jhelum and Chenab respectively.",
+      "Parushni → the Ravi of Sudas’s battle.",
+      "Vipash and Shutudri → Beas and Sutlej in the crossing hymn."
+    ],
+    "use": "Use the battle and crossing to anchor the middle and final pairs.",
+    "limit": "The Punjab pairs alone do not complete the seven-river list.",
+    "te": "యుద్ధానికి రావి, నదులను దాటే మంత్రానికి బియాస్ సట్లెజ్ గుర్తుంచుకో.",
+    "sources": [
+      "F01",
+      "F02",
+      "F10",
+      "F11",
+      "F26",
+      "F37",
+      "F52",
+      "F53",
+      "F54",
+      "F55",
+      "F63"
+    ]
+  },
+  {
+    "id": "M03",
+    "unitId": "u05-social",
+    "title": "Poet, healer, grinder",
+    "hook": "Picture one household performing three distinct kinds of work.",
+    "parts": [
+      "Poet → a speaker describes his own livelihood.",
+      "Healer and grinder → his parents perform different tasks."
+    ],
+    "use": "Use this household to reject universal hereditary occupation in the early phase.",
+    "limit": "One poem cannot establish the frequency of each occupation.",
+    "te": "ఒక ఇంట్లోనే కవి, వైద్యుడు, ధాన్యం విసిరేవారు ఉన్నారు.",
+    "sources": [
+      "F18",
+      "F19",
+      "F23",
+      "F28",
+      "F33",
+      "F48",
+      "F59",
+      "F60",
+      "F71",
+      "F72",
+      "F73"
+    ]
+  },
+  {
+    "id": "M04",
+    "unitId": "u08-later-political",
+    "title": "Crown, race, wandering horse",
+    "hook": "Imagine a ruler consecrated, riding a chariot, then watching a horse depart.",
+    "parts": [
+      "Consecration → rajasuya establishes the ruler’s standing.",
+      "Race → vajapeya arranges the ruler’s chariot victory.",
+      "Horse passage → ashvamedha tests the claim to supremacy."
+    ],
+    "use": "Identify the decisive action before choosing between similar royal sacrifices.",
+    "limit": "A prescribed rite alone does not prove permanent conquest.",
+    "te": "రాజసూయం హోదా, వాజపేయం రథపందెం, అశ్వమేధం గుర్రం వెళ్లే దారి.",
+    "sources": [
+      "F11",
+      "F14",
+      "F15",
+      "F17",
+      "F35",
+      "F36",
+      "F37",
+      "F55",
+      "F56",
+      "F64",
+      "F65",
+      "F70"
+    ]
+  },
+  {
+    "id": "M05",
+    "unitId": "u10-later-economic",
+    "title": "Grain and adjective",
+    "hook": "Keep two grain labels beside two metal labels.",
+    "parts": [
+      "Yava and vrihi → barley and rice respectively.",
+      "Early ayas → usually copper or bronze in context.",
+      "Dark ayas → krishna or shyama qualifies the metal as iron."
+    ],
+    "use": "Look for the adjective before assigning iron to an early passage.",
+    "limit": "Later cultivators continued growing barley alongside newer crops.",
+    "te": "యవ అంటే బార్లీ, వ్రీహి అంటే వరి. అయస్ ముందు విశేషణం గమనించు.",
+    "sources": [
+      "F09",
+      "F17",
+      "F38",
+      "F39",
+      "F40",
+      "F62",
+      "F63",
+      "F65",
+      "F69"
+    ]
+  },
+  {
+    "id": "M06",
+    "unitId": "u11-later-religion",
+    "title": "Sponsor, gift, question",
+    "hook": "Follow a gift from the sponsor to the priest, then listen to the philosopher.",
+    "parts": [
+      "Yajamana → the patron who sponsors a sacrifice.",
+      "Dakshina → a gift received by the officiating priest.",
+      "Atman → the self questioned in philosophical enquiry."
+    ],
+    "use": "Separate the person funding the rite from its payment and philosophical aim.",
+    "limit": "Philosophical questioning did not make sacrifice disappear immediately.",
+    "te": "యజ్ఞం చేయించేది యజమానుడు. దక్షిణ అందుకునేది పురోహితుడు. ఆత్మ గురించి ప్రశ్న వేరే.",
+    "sources": [
+      "F07",
+      "F20",
+      "F21",
+      "F22",
+      "F44",
+      "F45",
+      "F61",
+      "F67",
+      "F69"
+    ]
+  }
+]

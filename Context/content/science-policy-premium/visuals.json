@@ -106,5 +106,155 @@
     "title": "Frontier technologies compared by mechanism and application",
     "desc": "Frontier technologies compared by mechanism and application",
     "caption": "Frontier technologies compared by mechanism and application"
+  },
+  {
+    "id": "V13",
+    "kind": "svg",
+    "file": "assets/V13.svg",
+    "sectionIndex": 0,
+    "title": "From a problem to a measured benefit",
+    "desc": "Flow: public need, then science explains, technology makes a tool, a prototype is tested, the tool is adopted in use, and a benefit is measured.",
+    "caption": "Innovation needs the last two boxes: adoption and a measured benefit.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V14",
+    "kind": "svg",
+    "file": "assets/V14.svg",
+    "sectionIndex": 1,
+    "title": "India's science policy sequence",
+    "desc": "Timeline: 1958 Scientific Policy Resolution; 1983 Technology Policy Statement; 2003 Science and Technology Policy; 2013 Science, Technology and Innovation Policy; 2021 Draft 5th STIP released for consultation.",
+    "caption": "Four adopted policies; the fifth is a draft released on 1 January 2021.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V15",
+    "kind": "svg",
+    "file": "assets/V15.svg",
+    "sectionIndex": 2,
+    "title": "1958 Resolution versus 1983 Statement",
+    "desc": "Comparison of SPR 1958 and TPS 1983 by title word, object, key aim and typical wrong claim.",
+    "caption": "1958 grows science; 1983 builds technological competence and self-reliance.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V16",
+    "kind": "svg",
+    "file": "assets/V16.svg",
+    "sectionIndex": 3,
+    "title": "What the 2003 policy tried to connect",
+    "desc": "Flow: socio-economic sectors state problems, the national R&D system responds, results move through a national innovation system into use.",
+    "caption": "STP 2003 = integration of sector programmes with the national R&D system.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V17",
+    "kind": "svg",
+    "file": "assets/V17.svg",
+    "sectionIndex": 4,
+    "title": "The four-rung policy ladder",
+    "desc": "Table of the four adopted policies with year, title and the one phrase that identifies each.",
+    "caption": "Capacity, technology, linkage, inclusive innovation.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V18",
+    "kind": "svg",
+    "file": "assets/V18.svg",
+    "sectionIndex": 5,
+    "title": "Draft is not adoption",
+    "desc": "Flow: four-track consultation, draft text, public consultation from 1 January 2021 with comments till 25 January 2021, then a separate adoption record that has not been identified.",
+    "caption": "A draft label proves a draft; adoption needs its own record.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V19",
+    "kind": "svg",
+    "file": "assets/V19.svg",
+    "sectionIndex": 6,
+    "title": "Who sits where",
+    "desc": "Tree: Ministry of Science and Technology with DST (1971, administers ANRF), DSIR (1985, administers CSIR with 37 labs) and DBT (1986, runs BioE3).",
+    "caption": "DSIR is the department; CSIR is the council of labs; ANRF is statutory.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V20",
+    "kind": "svg",
+    "file": "assets/V20.svg",
+    "sectionIndex": 7,
+    "title": "The biofoundry cycle",
+    "desc": "Cycle: Design, Build, Test, Learn, then back to Design, as used by the ICGEB biofoundry under BioE3.",
+    "caption": "Design-Build-Test-Learn repeats until a strain works; scale-up still needs control of contamination, consistency, containment and cost.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V21",
+    "kind": "svg",
+    "file": "assets/V21.svg",
+    "sectionIndex": 8,
+    "title": "NQM versus NSM",
+    "desc": "Comparison of the National Quantum Mission and the National Supercomputing Mission: approval, cost, ministry, implementers, targets and status.",
+    "caption": "1,000 km reported is half of the 2,000 km target.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V22",
+    "kind": "svg",
+    "file": "assets/V22.svg",
+    "sectionIndex": 9,
+    "title": "Three stages of an AI model",
+    "desc": "Flow: data, training adjusts parameters, evaluation on held-out data split by subgroup, inference on new input.",
+    "caption": "Only held-out evaluation, split by subgroup, shows whether a model works for everyone.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V23",
+    "kind": "svg",
+    "file": "assets/V23.svg",
+    "sectionIndex": 10,
+    "title": "Deep Ocean Mission: from approval to target",
+    "desc": "Timeline: 2021 approval by CCEA; 2025 wet tests of MATSYA-6000 in January-February; 2026 Lok Sabha reply on 4 February; 2028 target for the first human deep-sea mission.",
+    "caption": "Wet tests are done; the crewed 6000 m dive is a 2028 target.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V24",
+    "kind": "svg",
+    "file": "assets/V24.svg",
+    "sectionIndex": 11,
+    "title": "Well-to-gate boundary for green hydrogen",
+    "desc": "Flow: water treatment, electrolysis, gas purification, drying, compression; total emissions must be at most 2 kg CO2 equivalent per kg H2 as a 12-month average.",
+    "caption": "Compression is inside the boundary; limit is 2 kg CO2e per kg H2.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V25",
+    "kind": "svg",
+    "file": "assets/V25.svg",
+    "sectionIndex": 12,
+    "title": "Mission or agency to ministry",
+    "desc": "Table matching NQM, NSM, IndiaAI, Deep Ocean Mission, Green Hydrogen Mission, BioE3, ISRO and DRDO to their ministry or department.",
+    "caption": "Most wrong options are ministry swaps.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V26",
+    "kind": "svg",
+    "file": "assets/V26.svg",
+    "sectionIndex": 13,
+    "title": "Five evidence states of a mission",
+    "desc": "Flow: approval, release and spending, activity or output, technical performance, outcome evidence.",
+    "caption": "Each state needs its own evidence; skipping a state is overclaiming.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V27",
+    "kind": "svg",
+    "file": "assets/V27.svg",
+    "sectionIndex": 14,
+    "title": "Chapter map",
+    "desc": "Tree: chapter splits into policies (1958, 1983, 2003, 2013, draft), institutions (DST, DSIR, CSIR, DBT, ANRF) and missions (NQM, NSM, IndiaAI, DOM, NGHM, BioE3).",
+    "caption": "Policies set direction; institutions carry it; missions act with targets.",
+    "generatedFrom": "visual-specs.json"
   }
 ]

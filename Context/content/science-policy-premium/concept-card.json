@@ -1,0 +1,785 @@
+{
+ "chapterId": "science-policy-premium",
+ "subject": "Science & Technology",
+ "coreIdea": "India's science policy moved from building scientific capacity (SPR 1958) to technological self-reliance (TPS 1983), to linking R&D with socio-economic sectors (STP 2003), to innovation for inclusive development (STI 2013); the 2020 STIP is a consultation draft. Since 2015 the State acts through time-bound missions run by named ministries with approved outlays and measurable targets; the student must separate approval, outlay, target, milestone and outcome.",
+ "whyItMatters": "APPSC Group 2 Screening General Studies (S&T) asks policy chronology, ministry-mission matching, mission numbers (qubits, km, depth, MMT, kg CO2e) and status traps (draft vs adopted, target vs achieved).",
+ "scope": {
+  "in": [
+   "Science policies 1958-2020",
+   "DST, DSIR, CSIR, DBT, ANRF",
+   "NQM, NSM, IndiaAI, DOM, NGHM, BioE3",
+   "Science concepts behind the missions"
+  ],
+  "out": [
+   "Space missions in detail",
+   "Nuclear policy",
+   "IPR law"
+  ],
+  "buildsOn": [],
+  "extendsNotRepeats": []
+ },
+ "facts": [
+  {
+   "id": "F01",
+   "claim": "The Scientific Policy Resolution of 1958 sought to 'foster, promote and sustain' the 'cultivation of science and scientific research in all its aspects'.",
+   "value": "1958",
+   "risk": "high",
+   "source": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Slide 'Contextual Referencing of STI Policy of India', row 'Scientific Policy Resolution 1958'"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Office of the PSA: 'Harnessing science and technology policy to drive innovation in India: a conversation with Dr Parvinder Maini' (hosted at psa.gov.in/CMS/web/sites/default/files/psa_custom_files/Harnessing_science_and_technology_policy_to_drive_.pdf)",
+    "locator": "Answer 1: 'The foundation of the first science policy in India was laid way back in 1958'"
+   },
+   "context": "First of India's science policies; its focus is building science and research capacity."
+  },
+  {
+   "id": "F02",
+   "claim": "The Technology Policy Statement of 1983 'emphasized the need to attain technological competence and self-reliance'.",
+   "value": "1983",
+   "risk": "high",
+   "source": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Slide 'Contextual Referencing of STI Policy of India', row 'Technology Policy Statement 1983'"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Office of the PSA: 'Harnessing science and technology policy to drive innovation in India: a conversation with Dr Parvinder Maini' (hosted at psa.gov.in/CMS/web/sites/default/files/psa_custom_files/Harnessing_science_and_technology_policy_to_drive_.pdf)",
+    "locator": "Answer 1: 'the Technology Policy Statement of 1983 ... followed'"
+   }
+  },
+  {
+   "id": "F03",
+   "claim": "The Science and Technology Policy 2003 sought to 'integrate programmes of socio-economic sectors with the national R&D system and the creation of a national innovation system'.",
+   "value": "2003",
+   "risk": "high",
+   "source": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Slide 'Contextual Referencing of STI Policy of India', row 'Science and Technology Policy 2003'"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Office of the PSA: 'Harnessing science and technology policy to drive innovation in India: a conversation with Dr Parvinder Maini' (hosted at psa.gov.in/CMS/web/sites/default/files/psa_custom_files/Harnessing_science_and_technology_policy_to_drive_.pdf)",
+    "locator": "Answer 1: 'the Science & Technology Policy of 2003'"
+   }
+  },
+  {
+   "id": "F04",
+   "claim": "The Science, Technology and Innovation Policy 2013 wanted STI 'to focus on faster, sustainable and inclusive development of the people'.",
+   "value": "2013",
+   "risk": "high",
+   "source": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Slide 'Contextual Referencing of STI Policy of India', row 'Science, Technology and Innovation Policy 2013'"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Office of the PSA: 'Harnessing science and technology policy to drive innovation in India: a conversation with Dr Parvinder Maini' (hosted at psa.gov.in/CMS/web/sites/default/files/psa_custom_files/Harnessing_science_and_technology_policy_to_drive_.pdf)",
+    "locator": "Answer 1: STI Policy 2013 'specifically brought S&T-led innovation into policy for the socioeconomic benefit of the country'"
+   }
+  },
+  {
+   "id": "F05",
+   "claim": "The adopted sequence is SPR 1958, TPS 1983, STP 2003, STI 2013; an Office of the PSA interview calls STI Policy 2013 'the latest policy today'.",
+   "value": "1958-1983-2003-2013",
+   "risk": "high",
+   "source": {
+    "ref": "Office of the PSA: 'Harnessing science and technology policy to drive innovation in India: a conversation with Dr Parvinder Maini' (hosted at psa.gov.in/CMS/web/sites/default/files/psa_custom_files/Harnessing_science_and_technology_policy_to_drive_.pdf)",
+    "locator": "Answer 1 (sequence and 'The latest policy today is the Science, Technology & Innovation Policy 2013')"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Slide 'Why India needs a New STI Policy Now?': 'Since 2013 when the last policy was formulated'"
+   },
+   "context": "DST policy-documents index (sources.json sci-policy-current, checked 9 Nov 2026 by an earlier pass) showed no adoption instrument for the 2020 draft."
+  },
+  {
+   "id": "F06",
+   "claim": "DST released the Draft 5th National Science, Technology and Innovation Policy (STIP) for public consultation on 1 January 2021; comments were invited until 25 January 2021.",
+   "value": "1 January 2021",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1685427 (Release ID 1685427, 01 JAN 2021), paras 1 and last"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Slide 'Progress So far: Chronology of Actions': 'Draft approved by Hon'ble Minister for Public Consultation'"
+   },
+   "context": "Drafted through a 4-track process over about 6 months; nearly 300 rounds of consultation with more than 40,000 stakeholders."
+  },
+  {
+   "id": "F07",
+   "claim": "Draft STIP vision: technological self-reliance, India among the top three scientific superpowers in the coming decade, and doubling FTE researchers, GERD and private-sector contribution to GERD every 5 years.",
+   "value": "top three; every 5 years",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1685427, para 4 ('The STIP will be guided by its broad vision...')"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Draft STI Policy Document chapters list"
+   },
+   "context": "Core principles: decentralised, evidence-informed, bottom-up, experts-driven, inclusive; 'dynamic policy' with exit strategy."
+  },
+  {
+   "id": "F08",
+   "claim": "STIP was formulated through 4 tracks: Track 1 extended public and expert consultation; Track 2 thematic group consultation; Track 3 ministries and states; Track 4 apex-level multi-stakeholder consultation. The draft proposed a National STI Observatory and 'One Nation, One Subscription' for journals.",
+   "value": "4 tracks",
+   "risk": "high",
+   "source": {
+    "ref": "Draft 5th STI Policy: A Snapshot of Major Recommendations (DST, STIP-2020 Secretariat presentation), https://static.pib.gov.in/WriteReadData/userfiles/STIP.pdf",
+    "locator": "Slides '4-Track Formulation Process' and 'Chapter-I: Open Science'"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1685427, para 1 ('a 4 track process of consultations')"
+   }
+  },
+  {
+   "id": "F09",
+   "claim": "The Department of Science and Technology (DST) was established on 3 May 1971; it is one of the three departments of the Ministry of Science and Technology.",
+   "value": "3 May 1971",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1531188 (03 MAY 2018), para 2"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1531188 para 3: DST moved into Technology Bhawan on 3rd May 1971"
+   }
+  },
+  {
+   "id": "F10",
+   "claim": "The Department of Scientific and Industrial Research (DSIR) was established on 4 January 1985; it administers CSIR (an autonomous organisation) and two PSEs, NRDC and CEL.",
+   "value": "4 January 1985",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2089868 (03 JAN 2025), paras 1 and 5"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "csir.res.in header",
+    "locator": "CSIR page carries 'Department of Scientific and Industrial Research (Ministry of Science & Technology)'"
+   }
+  },
+  {
+   "id": "F11",
+   "claim": "CSIR is an R&D organisation with a network of 37 national laboratories.",
+   "value": "37",
+   "risk": "high",
+   "source": {
+    "ref": "CSIR, About CSIR",
+    "locator": "https://www.csir.res.in/en/about-us/about-csir, para 1"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2089868 para 5: DSIR administers CSIR, an autonomous organization"
+   }
+  },
+  {
+   "id": "F12",
+   "claim": "The Department of Biotechnology (DBT) was established in 1986; it marked its 40th Foundation Day on 24 February 2026.",
+   "value": "1986",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2232332 (24 FEB 2026), para 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2232332 sub-headline 'DBT Completes 40 Years'"
+   }
+  },
+  {
+   "id": "F13",
+   "claim": "Cabinet approved the National Research Foundation Bill on 28 June 2023: NRF is an apex body for high-level strategic direction of research; total estimated cost Rs 50,000 crore over 2023-28; DST is its administrative department; the Prime Minister is ex-officio President of its Board; it repeals SERB (set up by an Act in 2008).",
+   "value": "Rs 50,000 crore; 2023-28",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1935895 (28 JUN 2023), paras 1-5"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1947230 (09 AUG 2023): 'Rs. 50,000 crore for five years'"
+   }
+  },
+  {
+   "id": "F14",
+   "claim": "Parliament passed the Anusandhan National Research Foundation (ANRF) Bill, 2023: Lok Sabha on 7 August 2023 and Rajya Sabha by voice vote on 9 August 2023; it is now the ANRF Act, 2023 (a statutory body).",
+   "value": "2023",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1947230 (09 AUG 2023), title and para 3"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1935895 (Bill approval)"
+   }
+  },
+  {
+   "id": "F15",
+   "claim": "The Union Cabinet approved the National Quantum Mission (NQM) on 19 April 2023 at Rs 6003.65 crore for 2023-24 to 2030-31.",
+   "value": "Rs 6003.65 crore",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1917888 (19 APR 2023), para 1"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2317241 (30 SEP 2026): 'Mission was planned for eight years'"
+   }
+  },
+  {
+   "id": "F16",
+   "claim": "NQM targets: intermediate-scale quantum computers with 50-1000 physical qubits in 8 years; satellite-based secure quantum communication between ground stations over 2000 km in India; inter-city QKD over 2000 km; multi-node quantum network with quantum memories; high-sensitivity magnetometers and atomic clocks.",
+   "value": "50-1000 qubits; 2000 km",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1917888, paras 2-3"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2317241 para 3: '2,000-km target envisaged for the eight-year period'"
+   }
+  },
+  {
+   "id": "F17",
+   "claim": "NQM has four Thematic Hubs (T-Hubs): Quantum Computing; Quantum Communication; Quantum Sensing & Metrology; Quantum Materials & Devices.",
+   "value": "four",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1917888, para 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2317241 para 4: hubs at IISc Bengaluru, IIT Madras, IIT Bombay and IIT Delhi"
+   }
+  },
+  {
+   "id": "F18",
+   "claim": "On 30 September 2026 the Minister reported that India achieved 1,000-km quantum secure communication in about three years against the 2,000-km target set for the eight-year mission; NQM-supported startups rose from 17 to 26.",
+   "value": "1,000 km vs 2,000 km",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2317241 (30 SEP 2026), sub-headline 2 and para 3"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1917888 para 2 (2000 km targets)"
+   },
+   "context": "'Half of the target in less than half the planned timeframe' (para 3). Not a claim that the 2,000 km target is met."
+  },
+  {
+   "id": "F19",
+   "claim": "CCEA approved the National Supercomputing Mission (NSM) on 25 March 2015: Rs 4500 crore over seven years, steered jointly by DST and DeitY (now MeitY), implemented through C-DAC and IISc Bangalore; it envisaged more than 70 high-performance computing facilities networked over the National Knowledge Network.",
+   "value": "Rs 4500 crore; seven years",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=117703 (25-March-2015), paras 1, 2 and 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318908 (04 OCT 2026): outlay about Rs 4,500 crore; C-DAC Pune and IISc Bengaluru implement"
+   }
+  },
+  {
+   "id": "F37",
+   "claim": "As of September 2026, NSM had 40 supercomputers delivering 68 PF; it plans 50 supercomputers with cumulative capacity above 123 PF (1 PF = one quadrillion calculations per second).",
+   "value": "40 systems; 68 PF",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2318908 (04 OCT 2026), summary bullets"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=117703 (2015 plan of more than 70 facilities, for contrast)"
+   }
+  },
+  {
+   "id": "F20",
+   "claim": "Cabinet approved the IndiaAI Mission on 7 March 2024 with outlay Rs 10,371.92 crore (Ministry of Electronics & IT); implemented by the 'IndiaAI' Independent Business Division under Digital India Corporation; seven pillars: Compute Capacity (10,000 or more GPUs), Innovation Centre, Datasets Platform, Application Development Initiative, FutureSkills, Startup Financing, Safe & Trusted AI.",
+   "value": "Rs 10,371.92 crore",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2012357 (07 MAR 2024), paras 1-3 and numbered components 1-7"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2012357 sub-headline: 'Public AI Compute Infrastructure of 10,000 or more GPUs'"
+   }
+  },
+  {
+   "id": "F21",
+   "claim": "CCEA approved the Deep Ocean Mission (DOM) of the Ministry of Earth Sciences on 16 June 2021: Rs 4077 crore for 5 years, phase-wise; first phase of 3 years (2021-2024) Rs 2823.4 crore; MoES is the nodal ministry.",
+   "value": "Rs 4077 crore",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1727525 (16 JUN 2021), paras 1-2"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223079 (04 FEB 2026): six verticals"
+   }
+  },
+  {
+   "id": "F22",
+   "claim": "DOM's six verticals: (1) deep-sea mining technology, human submersible and underwater robotics; (2) ocean climate change advisory services; (3) exploration and conservation of deep-sea biodiversity; (4) deep-ocean survey and exploration; (5) energy and fresh water from the ocean (OTEC-powered desalination studies); (6) Advanced Marine Station for Ocean Biology.",
+   "value": "six",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2223079 (04 FEB 2026), para 1"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1727525, list of six components"
+   }
+  },
+  {
+   "id": "F23",
+   "claim": "The DOM manned submersible is to carry three people to 6000 metres; an integrated mining system is planned for polymetallic nodules from 6000 m in the central Indian Ocean.",
+   "value": "6000 m; three",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1727525, component 1"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2223079 para 2: MATSYA-6000 'capable of reaching a depth of 6000 meters with three aquanauts'"
+   }
+  },
+  {
+   "id": "F24",
+   "claim": "Lok Sabha reply of 4 February 2026: MATSYA-6000 design and system engineering completed, subsystems realised, wet tests at L&T Harbour, Katupalli (near Chennai) in January-February 2025; NIOT Chennai develops it; its scientists gained pilot experience on the French submersible NAUTILE in August 2025.",
+   "value": "4 February 2026",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2223079 (04 FEB 2026), milestone bullet 1"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332636 (04 NOV 2026): first human deep-sea mission 'by 2028'"
+   }
+  },
+  {
+   "id": "F25",
+   "claim": "On 4 November 2026 the Minister said India is progressing towards its first human deep-sea mission to a depth of up to 6,000 metres by 2028 (a target, not a completed dive).",
+   "value": "2028",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2332636 (04 NOV 2026), sub-headline 1 and para 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2223079 (status: wet tests, not a crewed dive)"
+   }
+  },
+  {
+   "id": "F26",
+   "claim": "Cabinet approved the National Green Hydrogen Mission on 4 January 2023: initial outlay Rs 19,744 crore (SIGHT Rs 17,490 crore; pilot projects Rs 1,466 crore; R&D Rs 400 crore; other components Rs 388 crore); MNRE coordinates and implements.",
+   "value": "Rs 19,744 crore",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1888547 (04 JAN 2023), paras 1 and last"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PIB Press Note NoteId=160593 (28 OCT 2026)"
+   }
+  },
+  {
+   "id": "F27",
+   "claim": "NGHM likely outcomes by 2030: green hydrogen capacity of at least 5 MMT per annum with about 125 GW renewable capacity addition; over Rs 8 lakh crore investment; over 6 lakh jobs; nearly 50 MMT annual GHG abatement. SIGHT gives two incentives: electrolyser manufacturing and green hydrogen production.",
+   "value": "5 MMT by 2030",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1888547, 'likely outcomes by 2030' list and para 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "Press Note NoteId=160593 (28 OCT 2026): 'at least 5 million metric tonnes (MMT) annually by 2030'"
+   }
+  },
+  {
+   "id": "F28",
+   "claim": "Green Hydrogen Standard for India (MNRE; PIB 19 August 2023): green hydrogen means well-to-gate emissions (water treatment, electrolysis, gas purification, drying and compression) of not more than 2 kg CO2 equivalent per kg H2, as a 12-month average; covers electrolysis-based and biomass-based routes; BEE (Ministry of Power) is the nodal authority for accrediting verification agencies.",
+   "value": "2 kg CO2e/kg H2",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1950421 (19 AUG 2023), sub-headline and paras 1-4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "MNRE NGHM portal copy of the same release",
+    "locator": "nghm.mnre.gov.in resources (sources.json sci-gh-standard)"
+   }
+  },
+  {
+   "id": "F29",
+   "claim": "Status note of 28 October 2026: about 8,000 tonnes per annum of green hydrogen capacity commissioned by February 2026; incentives awarded for 8,62,000 tonnes per annum of production capacity and to 15 companies for 3,000 MW per annum of electrolyser manufacturing.",
+   "value": "8,000 t/yr commissioned",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160593 (28 OCT 2026), status bullets"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1888547 (5 MMT target for contrast)"
+   }
+  },
+  {
+   "id": "F30",
+   "claim": "BioE3 = Biotechnology for Economy, Environment and Employment; the Union Cabinet approved it in August 2024 for 'Fostering High-Performance Biomanufacturing'; DBT and BIRAC implement it.",
+   "value": "August 2024",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288306 (23 JUL 2026), para 1"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2147239 (23 JUL 2025), para 1"
+   }
+  },
+  {
+   "id": "F31",
+   "claim": "BioE3's six thematic sectors: bio-based chemicals, biopolymers, APIs and enzymes; smart proteins and functional foods; precision biotherapeutics; climate-resilient agriculture; carbon capture and utilisation; futuristic marine and space research.",
+   "value": "six",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2288306, paragraph beginning 'Through extensive national consultations' (second occurrence)"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2147239 para 1: '6 thematic sectors'"
+   }
+  },
+  {
+   "id": "F32",
+   "claim": "BioE3 enablers are Bio-AI hubs, biofoundries and biomanufacturing hubs (shared infrastructure for pilot and pre-commercial biomanufacturing); 15 Bio-AI hubs recommended; the ICGEB New Delhi biofoundry works on the Design-Build-Test-Learn model with capacity up to 20 L.",
+   "value": "15; 20 L",
+   "risk": "high",
+   "source": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2288306 para 3; PRID=2147239 paras 4-6"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2147239 (biofoundry DBTL)"
+   },
+   "context": "PRID=2147239 paras 2-3 (23 JUL 2025): Indian microalgae and cyanobacteria tested on the International Space Station; PRID=2288306: DBT framework MoU with ISRO on space biotechnology."
+  },
+  {
+   "id": "F33",
+   "claim": "ISRO is a major constituent of the Department of Space (DOS); ISRO was formed on 15 August 1969 and brought under DOS in 1972 (INCOSPAR was set up in 1962).",
+   "value": "1969; 1972",
+   "risk": "high",
+   "source": {
+    "ref": "ISRO, About ISRO (profile)",
+    "locator": "https://www.isro.gov.in/profile.html, paras 1-2"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=2147239 closing para lists 'Department of Space' as a separate charge from Science & Technology"
+   }
+  },
+  {
+   "id": "F34",
+   "claim": "DRDO is the R&D wing of the Ministry of Defence.",
+   "value": "Ministry of Defence",
+   "risk": "medium",
+   "source": {
+    "ref": "DRDO home page",
+    "locator": "https://drdo.gov.in/drdo/en, home page About paragraph"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "Press Information Bureau, Government of India",
+    "locator": "PRID=1585334 (ISRO-DRDO MoU) shows them as separate organisations"
+   }
+  },
+  {
+   "id": "F35",
+   "claim": "Nanoscale means dimensions of about 1-100 nanometres; at this scale melting point, colour, conductivity and reactivity can change with particle size, and surface-area-to-volume ratio rises.",
+   "value": "1-100 nm",
+   "risk": "medium",
+   "source": {
+    "ref": "US National Nanotechnology Initiative, 'What is so special about nano?'",
+    "locator": "https://www.nano.gov/about-nanotechnology/what-is-so-special-about-nano/, sections on quantum effects and surface"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "sources.json sci-nanosafety (OSHA)",
+    "locator": "exposure-based safety"
+   },
+   "context": "Science fact, not an Indian policy fact; foreign government science page."
+  },
+  {
+   "id": "F36",
+   "claim": "A qubit can be 0, 1 or a mix of the two; measuring it makes it randomly 'collapse' to fully 0 or fully 1; stray fields, temperature changes or cosmic rays can destroy superposition, so today's best machines err about once in a thousand operations.",
+   "value": "about once in a thousand operations",
+   "risk": "medium",
+   "source": {
+    "ref": "US NIST, 'Quantum computing explained'",
+    "locator": "https://www.nist.gov/quantum-information-science/quantum-computing-explained, sections on superposition, measurement, errors"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-2026-12-07",
+   "secondSource": {
+    "ref": "sources.json sci-quantum",
+    "locator": "same page"
+   },
+   "context": "Science fact, not Indian policy."
+  }
+ ],
+ "allowedNumbers": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "12",
+  "15",
+  "17",
+  "20",
+  "25",
+  "26",
+  "37",
+  "40",
+  "50",
+  "70",
+  "100",
+  "125",
+  "300",
+  "1000",
+  "1,000",
+  "2000",
+  "2,000",
+  "6000",
+  "6,000",
+  "10,000",
+  "40,000",
+  "2021",
+  "2024",
+  "2025",
+  "2026",
+  "2028",
+  "2030",
+  "2008",
+  "1962",
+  "1971",
+  "1985",
+  "1986",
+  "1",
+  "10",
+  "95",
+  "500",
+  "123",
+  "1969",
+  "1972"
+ ],
+ "misconceptions": [
+  {
+   "id": "M01",
+   "wrong": "Draft STIP 2020 is India's current adopted science policy.",
+   "right": "It was released as a draft for consultation (1 January 2021); official sources still describe STI 2013 as the latest adopted policy.",
+   "whyTempting": "It is newer and widely discussed."
+  },
+  {
+   "id": "M02",
+   "wrong": "TPS 1983 came before SPR 1958 or STP 2003 came before TPS 1983.",
+   "right": "Order is 1958, 1983, 2003, 2013, then the 2020 draft.",
+   "whyTempting": "Similar names (Policy, Statement, Resolution)."
+  },
+  {
+   "id": "M03",
+   "wrong": "CSIR is a department and DSIR is a laboratory.",
+   "right": "DSIR (1985) is the department; CSIR is the autonomous R&D organisation with 37 labs that DSIR administers.",
+   "whyTempting": "Both names contain 'Scientific and Industrial Research'."
+  },
+  {
+   "id": "M04",
+   "wrong": "The 1,000-km quantum communication demonstration means the 2,000-km target is met.",
+   "right": "1,000 km was reported in about three years against a 2,000-km target for the eight-year mission.",
+   "whyTempting": "Headlines celebrate progress."
+  },
+  {
+   "id": "M05",
+   "wrong": "Wet tests of MATSYA-6000 mean Indians have already dived to 6000 m.",
+   "right": "Wet tests were in January-February 2025; the first human deep-sea mission is targeted by 2028.",
+   "whyTempting": "Milestone language sounds like completion."
+  },
+  {
+   "id": "M06",
+   "wrong": "Hydrogen made with renewable electricity is automatically 'green'.",
+   "right": "It must meet 2 kg CO2e/kg H2 well-to-gate, including compression, as a 12-month average.",
+   "whyTempting": "Renewable input looks sufficient."
+  },
+  {
+   "id": "M07",
+   "wrong": "An approved outlay or capacity target equals money spent or output achieved.",
+   "right": "Approval, release, spending, activity, technical milestone and outcome are separate states with separate evidence.",
+   "whyTempting": "Big numbers in announcements."
+  },
+  {
+   "id": "M08",
+   "wrong": "IndiaAI is a DST mission and the Deep Ocean Mission belongs to DST.",
+   "right": "IndiaAI: MeitY (via IndiaAI IBD under Digital India Corporation); DOM: Ministry of Earth Sciences; NQM: DST.",
+   "whyTempting": "All are 'science missions'."
+  }
+ ],
+ "glossary": [],
+ "internalRecords": [
+  {
+   "id": "R01",
+   "claim": "Task008A reviewed selected APPSC Group 2 Mains 2025 Paper II S&T questions: six RELATED observations (Q76, Q85, Q99, Q102, Q115, Q134), zero direct exact-topic observations; does not establish annual frequency.",
+   "source": "Context/content/science-policy-premium/PYQ_EVIDENCE.md para 1; Context/content/task-008a/TASK_008A_PYQ_EVIDENCE_BANK.json",
+   "verified": false,
+   "note": "Repository record only; not re-checked against the APPSC paper in this pass."
+  }
+ ],
+ "concepts": [
+  {
+   "id": "C01",
+   "text": "Science explains, technology applies knowledge to make a tool or process, innovation is a new tool or process adopted in use with a measured benefit.",
+   "source": "teaching synthesis (no numbers)"
+  },
+  {
+   "id": "C02",
+   "text": "Parallel speed-up is limited by the serial part of a job, communication between processors, memory and load imbalance.",
+   "source": "teaching synthesis of standard HPC principle (Amdahl's law); no Indian fact"
+  },
+  {
+   "id": "C03",
+   "text": "AI training fits model parameters from data; evaluation tests performance on held-out data, including subgroups; inference applies the trained model to new input.",
+   "source": "teaching synthesis consistent with NIST AI RMF (sources.json sci-nist-ai)"
+  },
+  {
+   "id": "C04",
+   "text": "Fluid pressure increases with depth, so a deep submersible's crew hull must resist very large external pressure.",
+   "source": "school physics (NCERT Class 11 Physics, Mechanical Properties of Fluids)"
+  }
+ ],
+ "notVerified": [
+  "SPR 1958 exact date (4 March 1958) and the claim that SPR used the phrase 'scientific temper': nstmis-dst.org was unreachable; left out.",
+  "CSIR founding year 1942: no official page seen in this pass; left out.",
+  "Article 51A(h) 'scientific temper' (42nd Amendment): only a search summary seen; left out.",
+  "BioE3 exact approval day (24 August 2024): official pages seen say only 'August 2024'; day left out.",
+  "STI Policy 2013 numerical targets (2% GERD, top five by 2020): policy PDF unreachable (404); left out."
+ ],
+ "pyqLinks": [],
+ "examDNA": {
+  "formats": [
+   "statement",
+   "match",
+   "chronology",
+   "assertion-reason",
+   "status-trap"
+  ],
+  "commonDistractors": [
+   "near-date",
+   "swapped-ministry",
+   "target-as-achievement",
+   "draft-as-adopted",
+   "wrong-number"
+  ]
+ },
+ "review": {
+  "factCheck": "PENDING",
+  "checkedBy": null,
+  "checkedAt": null,
+  "factsChecked": 0,
+  "corrections": [],
+  "note": "Facts verified by the writer on official pages on 2026-12-07; independent G1 pass still required."
+ }
+}

@@ -1,0 +1,438 @@
+[
+ {
+  "id": "V01",
+  "sectionIndex": 0,
+  "type": "flow",
+  "title": "From the ground to a history",
+  "desc": "Flow: excavate the find, sort it by material, judge its function, check its context, compare with other sites and texts, then interpret.",
+  "caption": "Every Harappan fact passes through these steps; the script is skipped because it is unread.",
+  "items": [
+   {
+    "label": "Excavate",
+    "te": "తవ్వకం",
+    "note": "dig and record"
+   },
+   {
+    "label": "Material",
+    "te": "పదార్థం",
+    "note": "stone, clay, metal"
+   },
+   {
+    "label": "Function",
+    "te": "ఉపయోగం",
+    "note": "tool or ornament?"
+   },
+   {
+    "label": "Context",
+    "te": "దొరికిన చోటు",
+    "note": "house, drain, grave"
+   },
+   {
+    "label": "Interpret",
+    "te": "అర్థం",
+    "note": "firm or debated"
+   }
+  ]
+ },
+ {
+  "id": "V02",
+  "sectionIndex": 1,
+  "type": "timeline",
+  "title": "How the civilisation came to light",
+  "desc": "Timeline: 1875 Cunningham's undated seal; 1921 Sahni at Harappa; 1922 Banerji at Mohenjodaro; 1924 Marshall's announcement; 1944 Wheeler and stratigraphy; 1990 Bisht at Dholavira.",
+  "caption": "Found (1921, 1922) is not announced (1924); Wheeler (1944) corrected the method.",
+  "items": [
+   {
+    "when": "1875",
+    "label": "Cunningham",
+    "te": "కన్నింగ్‌హామ్",
+    "note": "seal, undated"
+   },
+   {
+    "when": "1921",
+    "label": "Sahni",
+    "te": "సాహ్ని",
+    "note": "digs Harappa"
+   },
+   {
+    "when": "1922",
+    "label": "Banerji",
+    "te": "బెనర్జీ",
+    "note": "Mohenjodaro seals"
+   },
+   {
+    "when": "1924",
+    "label": "Marshall",
+    "te": "మార్షల్",
+    "note": "announces"
+   },
+   {
+    "when": "1944",
+    "label": "Wheeler",
+    "te": "వీలర్",
+    "note": "stratigraphy"
+   },
+   {
+    "when": "1990",
+    "label": "Bisht",
+    "te": "బిష్ట్",
+    "note": "Dholavira"
+   }
+  ]
+ },
+ {
+  "id": "V03",
+  "sectionIndex": 2,
+  "type": "timeline",
+  "title": "The three Harappan phases",
+  "desc": "Timeline: from 6000 BCE the Early Harappan formative phase; from 2600 BCE the Mature urban phase; from 1900 BCE the Late phase of decline, ending about 1300 BCE.",
+  "caption": "Cities, seals and script belong to the Mature phase (2600–1900 BCE).",
+  "items": [
+   {
+    "when": "6000 BCE",
+    "label": "Early Harappan",
+    "te": "తొలి దశ",
+    "note": "small farming settlements"
+   },
+   {
+    "when": "2600 BCE",
+    "label": "Mature Harappan",
+    "te": "పరిణత దశ",
+    "note": "planned cities"
+   },
+   {
+    "when": "1900 BCE",
+    "label": "Late Harappan",
+    "te": "చివరి దశ",
+    "note": "decline, rural life"
+   },
+   {
+    "when": "1300 BCE",
+    "label": "End of span",
+    "te": "ముగింపు",
+    "note": "successor cultures"
+   }
+  ]
+ },
+ {
+  "id": "V04",
+  "sectionIndex": 3,
+  "type": "hierarchy",
+  "title": "Mohenjodaro: two walled parts",
+  "desc": "Tree: Mohenjodaro divides into the Citadel (smaller, higher, on mud-brick platforms, public buildings) and the Lower Town (larger, lower, houses on a street grid).",
+  "caption": "High goes with small (Citadel); low goes with large (Lower Town).",
+  "root": {
+   "label": "Mohenjodaro",
+   "te": "మొహెంజొదారో",
+   "children": [
+    {
+     "label": "Citadel",
+     "te": "దుర్గం",
+     "children": [
+      {
+       "label": "Smaller, higher"
+      },
+      {
+       "label": "Mud-brick platforms"
+      },
+      {
+       "label": "Great Bath, warehouse"
+      }
+     ]
+    },
+    {
+     "label": "Lower Town",
+     "te": "దిగువ పట్టణం",
+     "children": [
+      {
+       "label": "Larger, lower"
+      },
+      {
+       "label": "Houses on a grid"
+      },
+      {
+       "label": "Walled too"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "V05",
+  "sectionIndex": 4,
+  "type": "flow",
+  "title": "Where the waste water went",
+  "desc": "Flow: brick bathroom in the house, drain through the wall, sump where solids settle, covered street drain with loose bricks, long channel with sumps at intervals.",
+  "caption": "The water path needs a street wall for every house, so drains came before houses.",
+  "items": [
+   {
+    "label": "House bathroom",
+    "te": "స్నానాల గది",
+    "note": "brick-paved"
+   },
+   {
+    "label": "Drain through wall",
+    "te": "గోడ కాలువ"
+   },
+   {
+    "label": "Sump",
+    "te": "గుంట",
+    "note": "solids settle"
+   },
+   {
+    "label": "Street drain",
+    "te": "వీధి కాలువ",
+    "note": "loose brick cover"
+   },
+   {
+    "label": "Long channel",
+    "te": "పెద్ద కాలువ",
+    "note": "sumps at intervals"
+   }
+  ]
+ },
+ {
+  "id": "V06",
+  "sectionIndex": 5,
+  "type": "compare",
+  "title": "Three views on who ruled",
+  "desc": "Table comparing the three scholarly views: no rulers with equal status; several rulers with one per city; a single state supported by uniform artefacts, the brick ratio, planned settlements and placement near raw materials.",
+  "caption": "All three are interpretations; NCERT finds the single-state reasons strongest.",
+  "columns": [
+   "View",
+   "What it says",
+   "Main evidence used"
+  ],
+  "rows": [
+   [
+    "No rulers",
+    "Everybody equal",
+    "No palace or royal burial found"
+   ],
+   [
+    "Several rulers",
+    "One ruler per city",
+    "Each big city had its own Citadel"
+   ],
+   [
+    "Single state",
+    "One authority",
+    "Uniform bricks, seals, weights; planned sites"
+   ]
+  ]
+ },
+ {
+  "id": "V07",
+  "sectionIndex": 6,
+  "type": "compare",
+  "title": "Two ways to find social differences",
+  "desc": "Table: burials show pits, some brick-lined, with pottery and ornaments for men and women but little wealth; luxuries such as faience pots and gold in hoards cluster in Mohenjodaro and Harappa.",
+  "caption": "Graves look similar; the location of luxuries shows the differences.",
+  "columns": [
+   "Strategy",
+   "What is found",
+   "What it suggests"
+  ],
+  "rows": [
+   [
+    "Burials",
+    "Pits, some brick-lined; pots, ornaments",
+    "Little difference; afterlife belief"
+   ],
+   [
+    "Luxuries",
+    "Faience pots, gold from hoards",
+    "Wealth in big cities"
+   ],
+   [
+    "Utilitarian",
+    "Querns, pots, needles",
+    "Found everywhere"
+   ]
+  ]
+ },
+ {
+  "id": "V08",
+  "sectionIndex": 7,
+  "type": "compare",
+  "title": "Farming evidence and where it was found",
+  "desc": "Table of farming evidence: charred grains of wheat and barley at many sites, a ploughed field at Kalibangan, terracotta plough models at Banawali and Cholistan, canal traces at Shortughai, reservoirs at Dholavira.",
+  "caption": "Ploughed field: Kalibangan. Plough model: Banawali. Canals: Shortughai.",
+  "columns": [
+   "Evidence",
+   "Site",
+   "What it shows"
+  ],
+  "rows": [
+   [
+    "Ploughed field",
+    "Kalibangan",
+    "Two crops together"
+   ],
+   [
+    "Plough model",
+    "Banawali, Cholistan",
+    "Ploughing known"
+   ],
+   [
+    "Canal traces",
+    "Shortughai",
+    "Irrigation"
+   ],
+   [
+    "Reservoirs",
+    "Dholavira",
+    "Stored water"
+   ]
+  ]
+ },
+ {
+  "id": "V09",
+  "sectionIndex": 8,
+  "type": "flow",
+  "title": "Making a carnelian bead",
+  "desc": "Flow: yellowish carnelian nodule, firing to turn it red, chipping into a rough shape, fine flaking into form, grinding and polishing, drilling with a specialised drill.",
+  "caption": "The red colour came from firing; drills are found at Chanhudaro, Lothal and Dholavira.",
+  "items": [
+   {
+    "label": "Raw nodule",
+    "te": "ముడి రాయి",
+    "note": "yellowish"
+   },
+   {
+    "label": "Firing",
+    "te": "కాల్చడం",
+    "note": "turns red"
+   },
+   {
+    "label": "Chipping",
+    "te": "చెక్కడం",
+    "note": "rough shape"
+   },
+   {
+    "label": "Flaking",
+    "te": "మలచడం",
+    "note": "final form"
+   },
+   {
+    "label": "Grind, polish",
+    "te": "మెరుగు"
+   },
+   {
+    "label": "Drilling",
+    "te": "రంధ్రం",
+    "note": "special drills"
+   }
+  ]
+ },
+ {
+  "id": "V10",
+  "sectionIndex": 9,
+  "type": "compare",
+  "title": "Where the materials came from",
+  "desc": "Table of raw materials and sources: shell at Nageshwar and Balakot; lapis lazuli near Shortughai; carnelian from Bharuch near Lothal; copper from Khetri and Oman; gold from south India.",
+  "caption": "Two strategies: settle near the source, or send expeditions.",
+  "columns": [
+   "Material",
+   "Source",
+   "Strategy"
+  ],
+  "rows": [
+   [
+    "Shell",
+    "Nageshwar, Balakot",
+    "Settlement"
+   ],
+   [
+    "Lapis lazuli",
+    "Shortughai",
+    "Settlement"
+   ],
+   [
+    "Carnelian",
+    "Bharuch, near Lothal",
+    "Settlement"
+   ],
+   [
+    "Copper",
+    "Khetri; Oman",
+    "Expedition; sea trade"
+   ],
+   [
+    "Gold",
+    "South India",
+    "Expedition"
+   ]
+  ]
+ },
+ {
+  "id": "V11",
+  "sectionIndex": 10,
+  "type": "compare",
+  "title": "Religious readings and their doubts",
+  "desc": "Table: the female figurine read as a mother goddess; the yogic seated figure read as proto-Shiva, doubted because the Rigvedic Rudra is not Pashupati or a yogi; conical stones read as lingas, possibly gamesmen; the Great Bath read as ritual.",
+  "caption": "Each label is an interpretation; the right column says why it is uncertain.",
+  "columns": [
+   "Object",
+   "Reading",
+   "Why uncertain"
+  ],
+  "rows": [
+   [
+    "Female figurines",
+    "Mother goddess",
+    "Use unknown"
+   ],
+   [
+    "Yogic seated figure",
+    "Proto-Shiva",
+    "Rigvedic Rudra not Pashupati"
+   ],
+   [
+    "Conical stones",
+    "Lingas",
+    "Possibly gamesmen"
+   ],
+   [
+    "Great Bath",
+    "Ritual bath",
+    "No text says so"
+   ]
+  ]
+ },
+ {
+  "id": "V12",
+  "sectionIndex": 11,
+  "type": "flow",
+  "title": "From cities to successor cultures",
+  "desc": "Flow: Mature cities until about 1900 BCE; seals, script and standard weights disappear; Cholistan sites abandoned by about 1800 BCE; people move to Gujarat, Haryana and western Uttar Pradesh; rural successor cultures.",
+  "caption": "Shared features vanished together, so NCERT points to the end of a unifying authority.",
+  "items": [
+   {
+    "label": "Mature cities",
+    "te": "పరిణత నగరాలు",
+    "note": "till c. 1900 BCE"
+   },
+   {
+    "label": "Shared features vanish",
+    "te": "ముద్రలు, లిపి మాయం"
+   },
+   {
+    "label": "Cholistan abandoned",
+    "te": "స్థలాలు ఖాళీ",
+    "note": "c. 1800 BCE"
+   },
+   {
+    "label": "New settlements",
+    "te": "కొత్త ఊళ్లు",
+    "note": "Gujarat, Haryana"
+   },
+   {
+    "label": "Rural life",
+    "te": "గ్రామీణ జీవితం",
+    "note": "successor cultures"
+   }
+  ]
+ }
+]

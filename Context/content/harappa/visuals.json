@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "From the ground to a history",
+    "desc": "Flow: excavate the find, sort it by material, judge its function, check its context, compare with other sites and texts, then interpret.",
+    "caption": "Every Harappan fact passes through these steps; the script is skipped because it is unread.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "How the civilisation came to light",
+    "desc": "Timeline: 1875 Cunningham's undated seal; 1921 Sahni at Harappa; 1922 Banerji at Mohenjodaro; 1924 Marshall's announcement; 1944 Wheeler and stratigraphy; 1990 Bisht at Dholavira.",
+    "caption": "Found (1921, 1922) is not announced (1924); Wheeler (1944) corrected the method.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "The three Harappan phases",
+    "desc": "Timeline: from 6000 BCE the Early Harappan formative phase; from 2600 BCE the Mature urban phase; from 1900 BCE the Late phase of decline, ending about 1300 BCE.",
+    "caption": "Cities, seals and script belong to the Mature phase (2600–1900 BCE).",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "Mohenjodaro: two walled parts",
+    "desc": "Tree: Mohenjodaro divides into the Citadel (smaller, higher, on mud-brick platforms, public buildings) and the Lower Town (larger, lower, houses on a street grid).",
+    "caption": "High goes with small (Citadel); low goes with large (Lower Town).",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "Where the waste water went",
+    "desc": "Flow: brick bathroom in the house, drain through the wall, sump where solids settle, covered street drain with loose bricks, long channel with sumps at intervals.",
+    "caption": "The water path needs a street wall for every house, so drains came before houses.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "Three views on who ruled",
+    "desc": "Table comparing the three scholarly views: no rulers with equal status; several rulers with one per city; a single state supported by uniform artefacts, the brick ratio, planned settlements and placement near raw materials.",
+    "caption": "All three are interpretations; NCERT finds the single-state reasons strongest.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "Two ways to find social differences",
+    "desc": "Table: burials show pits, some brick-lined, with pottery and ornaments for men and women but little wealth; luxuries such as faience pots and gold in hoards cluster in Mohenjodaro and Harappa.",
+    "caption": "Graves look similar; the location of luxuries shows the differences.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "Farming evidence and where it was found",
+    "desc": "Table of farming evidence: charred grains of wheat and barley at many sites, a ploughed field at Kalibangan, terracotta plough models at Banawali and Cholistan, canal traces at Shortughai, reservoirs at Dholavira.",
+    "caption": "Ploughed field: Kalibangan. Plough model: Banawali. Canals: Shortughai.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "Making a carnelian bead",
+    "desc": "Flow: yellowish carnelian nodule, firing to turn it red, chipping into a rough shape, fine flaking into form, grinding and polishing, drilling with a specialised drill.",
+    "caption": "The red colour came from firing; drills are found at Chanhudaro, Lothal and Dholavira.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "Where the materials came from",
+    "desc": "Table of raw materials and sources: shell at Nageshwar and Balakot; lapis lazuli near Shortughai; carnelian from Bharuch near Lothal; copper from Khetri and Oman; gold from south India.",
+    "caption": "Two strategies: settle near the source, or send expeditions.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "Religious readings and their doubts",
+    "desc": "Table: the female figurine read as a mother goddess; the yogic seated figure read as proto-Shiva, doubted because the Rigvedic Rudra is not Pashupati or a yogi; conical stones read as lingas, possibly gamesmen; the Great Bath read as ritual.",
+    "caption": "Each label is an interpretation; the right column says why it is uncertain.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "From cities to successor cultures",
+    "desc": "Flow: Mature cities until about 1900 BCE; seals, script and standard weights disappear; Cholistan sites abandoned by about 1800 BCE; people move to Gujarat, Haryana and western Uttar Pradesh; rural successor cultures.",
+    "caption": "Shared features vanished together, so NCERT points to the end of a unifying authority.",
+    "generatedFrom": "visual-specs.json"
+  }
+]

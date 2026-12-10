@@ -1,0 +1,399 @@
+{
+  "chapterId": "interior-rocks-tectonics",
+  "subject": "Geography",
+  "review": {
+    "factCheck": "PENDING",
+    "factsChecked": 0,
+    "authorSourceRead": "2026-12-08",
+    "corrections": [
+      "New source-grounded rewrite; independent verification not claimed.",
+      "NIOS errors equating Moho with asthenosphere and classifying gabbro as extrusive excluded."
+    ]
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "claim": "Surface, mine and borehole rocks and volcanic material are direct sources. Drilling samples only shallow portions; volcanic source depth can be uncertain.",
+      "source": {
+        "ref": "NCERT XI Fundamentals of Physical Geography chapter 3, 2026-27",
+        "locator": "p18 Direct Sources"
+      },
+      "verified": false
+    },
+    {
+      "id": "F02",
+      "claim": "Indirect evidence includes temperature, pressure, density, meteoritic comparisons, gravity anomalies, magnetism and seismic waves. Gravity anomaly means deviation from expected gravity; magnetic surveys reveal magnetic material distribution.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "p19 Indirect Sources"
+      },
+      "verified": false
+    },
+    {
+      "id": "F03",
+      "claim": "Friction locks fault blocks while strain builds; sudden slip releases energy. Focus or hypocentre is underground; epicentre is vertically above it at the surface.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "p19 Earthquake"
+      },
+      "verified": false
+    },
+    {
+      "id": "F04",
+      "claim": "Earthquakes include tectonic, volcanic, collapse, explosion and reservoir-induced types. Seismograph records waves; Richter refers to magnitude, Mercalli to intensity and observed effects, with twelve grades.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "pp19-21 Types and Measurement"
+      },
+      "verified": false
+    },
+    {
+      "id": "F05",
+      "claim": "Effects include shaking, settlement, landslides, liquefaction, avalanches, displacement, fires, collapse and floods. Tsunami is a water-wave hazard, not the earthquake itself; not every submarine earthquake produces one.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "p21 Effects"
+      },
+      "verified": false
+    },
+    {
+      "id": "F06",
+      "claim": "P and S are body waves. P compressions run parallel to propagation and cross solids, liquids and gases. S motion is transverse and cannot cross liquids. Surface waves travel along the surface and can cause major damage.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "pp19-20 Waves"
+      },
+      "verified": false
+    },
+    {
+      "id": "F07",
+      "claim": "Simplified model: P and S arrive within 105 degrees; direct P shadow is 105-145 degrees; P returns beyond 145 but S does not. Liquid outer core blocks direct S; refraction produces P shadow. Python: 145-105=40 degrees.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "pp20-21 Shadow Zone"
+      },
+      "verified": false
+    },
+    {
+      "id": "F08",
+      "claim": "NCERT XI mean crust figures: oceanic 5 km, continental 30 km, Himalayan up to 70 km. NCERT VII uses 35 km continental. These are rounded, varying thicknesses.",
+      "source": {
+        "ref": "NCERT XI chapter 3; NCERT VII Our Environment chapter 2",
+        "locator": "XI p22; VII p7"
+      },
+      "verified": false
+    },
+    {
+      "id": "F09",
+      "claim": "Moho separates crust and mantle; mantle reaches about 2900 km depth. NCERT gives asthenosphere to about 400 km and lithosphere about 10-200 km thick. Lithosphere includes crust and uppermost mantle; asthenosphere is a weaker upper-mantle zone.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "pp22-23 Mantle"
+      },
+      "verified": false
+    },
+    {
+      "id": "F10",
+      "claim": "Core-mantle boundary is about 2900 km deep. Outer core liquid; inner core solid. Iron and nickel dominate, giving nife. Heat alone does not determine state; pressure also matters.",
+      "source": {
+        "ref": "NCERT XI chapter 3; NIOS Geography chapter 2",
+        "locator": "NCERT p23; NIOS pp17-19"
+      },
+      "verified": false
+    },
+    {
+      "id": "F11",
+      "claim": "Volcanoes release lava, gases and fragments. Magma is molten material below ground; lava reaches the surface. Fluid basalt spreads readily; viscous lava moves less easily.",
+      "source": {
+        "ref": "NCERT XI chapter 3; NIOS chapter 2",
+        "locator": "NCERT pp23-24; NIOS p20"
+      },
+      "verified": false
+    },
+    {
+      "id": "F12",
+      "claim": "Shield volcanoes are broad, gently sloping and basaltic; Hawaii supplies examples. Composite volcanoes accumulate lava and fragmental layers with more viscous lava and common explosive eruptions. Water can make shield eruptions explosive.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "pp23-24 Volcano types"
+      },
+      "verified": false
+    },
+    {
+      "id": "F13",
+      "claim": "Calderas are collapse depressions. Flood basalt flows spread widely; Deccan Traps are prominent in Maharashtra. Mid-ocean ridge volcanism occurs at submarine spreading systems.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "p24 Volcanoes"
+      },
+      "verified": false
+    },
+    {
+      "id": "F14",
+      "claim": "Intrusions solidify underground. Batholiths are large deep granitic bodies exposed through erosion. Laccoliths are domes with relatively level bases and conduits; lopoliths are saucers; phacoliths occupy fold crests or troughs.",
+      "source": {
+        "ref": "NCERT XI chapter 3",
+        "locator": "pp24-25 Intrusive Forms; spellings lacolith and lapolith in book"
+      },
+      "verified": false
+    },
+    {
+      "id": "F15",
+      "claim": "Sills follow layers, generally near horizontal; dykes cross layers, commonly steeply. Western Maharashtra dykes fed Deccan flows. Intrusive forms classify geometry, not another rock family.",
+      "source": {
+        "ref": "NCERT XI chapter 3; NIOS chapter 2",
+        "locator": "NCERT p25; NIOS p21"
+      },
+      "verified": false
+    },
+    {
+      "id": "F16",
+      "claim": "Wegener proposed drift in 1912. Pangaea was the supercontinent and Panthalassa its ocean. NCERT dates breakup around 200 million years ago, into northern Laurasia and southern Gondwanaland.",
+      "source": {
+        "ref": "NCERT XI chapter 4 Distribution of Oceans and Continents",
+        "locator": "p27 Continental Drift"
+      },
+      "verified": false
+    },
+    {
+      "id": "F17",
+      "claim": "Drift evidence: matching margins and rocks, glacial tillite, placer deposits and fossils. NCERT links Ghana gold with Brazilian source rocks and Mesosaurus fossils in southern Africa and Brazil. Tillite forms from glacial deposits.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "pp27-28 Evidence"
+      },
+      "verified": false
+    },
+    {
+      "id": "F18",
+      "claim": "Wegener's pole-fleeing force related to rotation; tidal force to Sun-Moon attraction. These were considered inadequate; evidence of connection is distinct from a mechanism of movement.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "p28 Force for Drifting"
+      },
+      "verified": false
+    },
+    {
+      "id": "F19",
+      "claim": "Ocean mapping revealed ridges, trenches and abyssal plains. Ridge volcanism supplies material; opposite equidistant rocks match age and magnetic character. Age generally increases away from spreading crests.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "pp28-30 Ocean Floor"
+      },
+      "verified": false
+    },
+    {
+      "id": "F20",
+      "claim": "NCERT dates Hess's spreading proposal to 1961. New crust forms at ridges and is consumed at trenches. Ridge quakes are shallow; subduction includes deep quakes. Oceanic crust is generally younger than ancient continental formations.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "pp29-31 Sea Floor Spreading"
+      },
+      "verified": false
+    },
+    {
+      "id": "F21",
+      "claim": "Plates include crust and uppermost mantle and may combine oceanic and continental portions. NCERT lists seven major plates: Antarctic, North American, South American, Pacific, India-Australia-New Zealand, African and Eurasian. Minor examples include Cocos, Nazca, Arabian, Philippine and Caroline.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "pp32-33 Plate Tectonics"
+      },
+      "verified": false
+    },
+    {
+      "id": "F22",
+      "claim": "Divergent boundaries separate and form crust. Convergent boundaries approach, including ocean-ocean, ocean-continent and continent-continent cases. Transform boundaries slide past without systematic crust creation or destruction.",
+      "source": {
+        "ref": "NCERT XI chapter 4; NIOS chapter 3",
+        "locator": "NCERT pp32-33; NIOS pp55-56"
+      },
+      "verified": false
+    },
+    {
+      "id": "F23",
+      "claim": "NCERT gives Arctic Ridge below 2.5 cm/year and East Pacific Rise near Easter Island above 15 cm/year. Rates vary. Mantle convection relates to heat and radioactive decay; Holmes discussed it in the 1930s.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "pp33-34 Rates and Force"
+      },
+      "verified": false
+    },
+    {
+      "id": "F24",
+      "claim": "NCERT reconstruction: India near 50 S about 140 million years ago, northward travel across the Tethys region, Asia collision around 40-50 million years ago. Deccan outpourings around 60 million years ago near the equator. These are NCERT's rounded chronology.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "p34 Movement of Indian Plate"
+      },
+      "verified": false
+    },
+    {
+      "id": "F25",
+      "claim": "Indian-Eurasian collision is continent-continent convergence; Himalayan uplift continues. Plates extend beyond visible land. NCERT groups Indian and Australian continental portions in its simplified scheme.",
+      "source": {
+        "ref": "NCERT XI chapter 4",
+        "locator": "pp32-34"
+      },
+      "verified": false
+    },
+    {
+      "id": "F26",
+      "claim": "Minerals have characteristic composition and ordered structure. Rocks aggregate one or more minerals. Native gold, silver and graphite show single-element minerals exist. Petrology studies rocks.",
+      "source": {
+        "ref": "NCERT XI Minerals and Rocks, 2019-20 chapter 5",
+        "locator": "pp40-41"
+      },
+      "verified": false
+    },
+    {
+      "id": "F27",
+      "claim": "Common minerals: feldspar, quartz, pyroxenes, amphiboles, mica, olivine. Granite contains quartz, feldspar and mica. Properties include cleavage, fracture, lustre, streak, colour, transparency and hardness. Mohs endpoints are talc 1 and diamond 10; quartz is 7.",
+      "source": {
+        "ref": "NIOS chapter 2; NCERT XI Minerals and Rocks",
+        "locator": "NIOS p19; NCERT pp40-41"
+      },
+      "verified": false
+    },
+    {
+      "id": "F28",
+      "claim": "Igneous rocks cool from magma or lava. Slow deep cooling allows larger crystals; rapid surface cooling gives smaller crystals. Granite is intrusive and basalt extrusive.",
+      "source": {
+        "ref": "NCERT XI Minerals and Rocks; NCERT VII Inside Our Earth",
+        "locator": "XI pp41-42; VII pp8-9"
+      },
+      "verified": false
+    },
+    {
+      "id": "F29",
+      "claim": "Sedimentary rocks form by deposition and lithification, including compaction and cementation. Sandstone and shale are examples; chemical and organic routes exist. Sediments can come from any pre-existing rock; fossils may be preserved.",
+      "source": {
+        "ref": "NCERT XI Minerals and Rocks; NIOS chapter 2",
+        "locator": "NCERT p42; NIOS pp22-23"
+      },
+      "verified": false
+    },
+    {
+      "id": "F30",
+      "claim": "Metamorphism changes existing rock through heat, pressure and deformation without requiring complete melting. Contact change occurs beside intrusions; regional change accompanies broad tectonic deformation. Foliation aligns minerals; banding separates contrasting mineral layers.",
+      "source": {
+        "ref": "NCERT XI Minerals and Rocks",
+        "locator": "p42 Metamorphic Rocks"
+      },
+      "verified": false
+    },
+    {
+      "id": "F31",
+      "claim": "Limestone becomes marble; clay-rich material becomes slate; sandstone becomes quartzite. Rock-cycle pathways include weathering, transport, deposition, lithification, metamorphism, melting and solidification; the sequence is not compulsory.",
+      "source": {
+        "ref": "NCERT VII Inside Our Earth; NIOS chapter 2; NCERT XI Minerals and Rocks",
+        "locator": "VII p9; NIOS pp23-24; XI pp42-43"
+      },
+      "verified": false
+    }
+  ],
+  "allowedNumbers": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "50",
+    "55",
+    "56",
+    "60",
+    "70",
+    "105",
+    "140",
+    "145",
+    "200",
+    "400",
+    "2900",
+    "2.5",
+    "1912",
+    "1930",
+    "1961",
+    "2019",
+    "2020",
+    "2026",
+    "2027",
+    "49",
+    "52",
+    "53",
+    "3.2",
+    "3.4",
+    "4.6"
+  ],
+  "misconceptions": [
+    {
+      "id": "M01",
+      "wrong": "Epicentre is underground.",
+      "right": "Focus is underground; epicentre is above it.",
+      "whyTempting": "Both locate the event."
+    },
+    {
+      "id": "M02",
+      "wrong": "S waves cross liquids.",
+      "right": "Direct S waves cannot cross liquid core.",
+      "whyTempting": "P and S are grouped together."
+    },
+    {
+      "id": "M03",
+      "wrong": "Lithosphere is crust alone.",
+      "right": "Uppermost mantle is included.",
+      "whyTempting": "Both are outer solid layers."
+    },
+    {
+      "id": "M04",
+      "wrong": "Every volcano is a steep cone.",
+      "right": "Shields and flood basalts spread broadly.",
+      "whyTempting": "Pictures often show cones."
+    },
+    {
+      "id": "M05",
+      "wrong": "Transform boundaries form crust.",
+      "right": "They chiefly slide laterally.",
+      "whyTempting": "All boundaries are active."
+    },
+    {
+      "id": "M06",
+      "wrong": "Metamorphism requires complete melting.",
+      "right": "Melting and cooling produces igneous rock.",
+      "whyTempting": "Both involve heat."
+    }
+  ],
+  "glossary": []
+}

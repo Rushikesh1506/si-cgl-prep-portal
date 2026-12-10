@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "Our place in space",
+    "desc": "Earth belongs to the solar system, within the Milky Way, within the universe.",
+    "caption": "Membership expands; the categories are not synonyms.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "Growing a planet",
+    "desc": "Gravity gathers gas and dust; smaller bodies accrete into planets.",
+    "caption": "Accretion means growth by gathering material.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "Changing the atmosphere",
+    "desc": "Primordial gas loss precedes interior degassing and later photosynthetic modification.",
+    "caption": "Today's air developed through different processes.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "Planets in outward order",
+    "desc": "Rocky inner planets precede the large outer planets.",
+    "caption": "Distance order differs from size order.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "Face and phase answer different questions",
+    "desc": "Matched rotation explains the same face; changing view of sunlight explains phases.",
+    "caption": "Physical orientation is different from visible illumination.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "From space to ground",
+    "desc": "A meteoroid can produce a meteor; surviving material becomes a meteorite.",
+    "caption": "The name changes with the stage and location.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "One tilt, two references",
+    "desc": "Axis angle is 23.5 degrees from the perpendicular and 66.5 degrees to the orbital plane.",
+    "caption": "The two angles add to a right angle.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "Heat belts from equator to pole",
+    "desc": "Tropical belt reaches the tropic, temperate belt the polar circle, and frigid belt the pole.",
+    "caption": "Repeat the arrangement in the opposite hemisphere.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "Location and calendar references",
+    "desc": "Greenwich starts longitude; the opposite meridian meets east and west counts; the date line adjusts dates.",
+    "caption": "A civil boundary can depart from a geometrical meridian.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "Longitude to local time",
+    "desc": "Find longitude difference, convert at four minutes per degree, choose direction, then update the clock and date.",
+    "caption": "The sign is as important as the arithmetic.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "A place turns through light and darkness",
+    "desc": "Rotation carries a marked location into sunlight and then away from it.",
+    "caption": "Rotation produces the daily alternation.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "Textbook seasonal positions",
+    "desc": "March equinox, June solstice, September equinox and December solstice repeat during revolution.",
+    "caption": "The opposite hemisphere has the opposite seasonal response.",
+    "generatedFrom": "visual-specs.json"
+  }
+]

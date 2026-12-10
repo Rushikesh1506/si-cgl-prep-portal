@@ -1,0 +1,62 @@
+[
+  {
+    "id": "M01",
+    "unitId": "u04-hcf",
+    "hook": "Common takes the minimum; covering takes the maximum.",
+    "parts": [
+      "Common = retain only shared primes at their smaller exponents.",
+      "Covering = include every prime at its largest needed exponent."
+    ],
+    "use": "When a word problem asks for greatest equal pieces, choose common; for the next shared event, choose covering.",
+    "limit": "This chooses HCF versus LCM, but does not replace checking units and bounds.",
+    "te": "అందరికీ ఉమ్మడిగా ఉన్న భాగం కావాలంటే చిన్న ఘాతాలు తీసుకోవాలి. అందరినీ కప్పే గుణిజం కావాలంటే పెద్ద ఘాతాలు తీసుకోవాలి. ప్రశ్నలో సమాన ముక్కలా, మళ్లీ కలిసే సమయమా అని ముందు చూడండి."
+  },
+  {
+    "id": "M02",
+    "unitId": "u08-last-digits",
+    "hook": "Two, three, seven, eight: four steps; zero remainder means step four.",
+    "parts": [
+      "Two = the last digits run 2,4,8,6.",
+      "Three = the last digits run 3,9,7,1.",
+      "Seven = the last digits run 7,9,3,1.",
+      "Eight = the last digits run 8,4,2,6."
+    ],
+    "use": "For positive powers of these endings, divide the exponent by four and select the cycle entry.",
+    "limit": "Exponent zero gives one; other base endings can have shorter cycles.",
+    "te": "రెండు, మూడు, ఏడు, ఎనిమిది చివరి అంకెల చక్రం నాలుగు అడుగులు. ఘాతాన్ని నాలుగుతో భాగించినప్పుడు శేషం సున్నా అయితే నాలుగో అంకె తీసుకోవాలి. సున్నా ఘాతాన్ని మాత్రం విడిగా చూడాలి."
+  },
+  {
+    "id": "M03",
+    "unitId": "u09-trailing-zeros",
+    "title": "Every extra five counts",
+    "hook": "Five, twenty-five, one hundred twenty-five: count again for each extra five.",
+    "parts": [
+      "Multiples of 5 = one factor five from each multiple.",
+      "Multiples of 25 = another factor five already hidden inside those multiples.",
+      "Multiples of 125 = one further factor five from each such multiple."
+    ],
+    "use": "For a factorial, add the whole-number counts of multiples until the next power exceeds its size.",
+    "limit": "For a general product, also count twos and take the smaller count.",
+    "te": "ఫాక్టోరియల్‌లో ఐదు గుణిజాలు లెక్కించండి. ఇరవై ఐదు గుణిజాల్లో ఇంకో ఐదు, నూట ఇరవై ఐదు గుణిజాల్లో మరో ఐదు ఉంటాయి. ఇవన్నీ కలిపితే చివరి సున్నాల సంఖ్య వస్తుంది.",
+    "sources": [
+      "F16",
+      "F17"
+    ]
+  },
+  {
+    "id": "M04",
+    "unitId": "u10-decimals",
+    "title": "Cancel before counting",
+    "hook": "Cancel first; only two and five may stay.",
+    "parts": [
+      "Cancel = remove common factors from numerator and denominator first.",
+      "Two and five = the only prime factors allowed in a terminating decimal's reduced denominator."
+    ],
+    "use": "Reduce the fraction, inspect the denominator, then take the larger exponent for the necessary decimal places.",
+    "limit": "The original denominator can mislead because its other primes may cancel completely.",
+    "te": "ముందుగా భిన్నాన్ని తగ్గించాలి. తగ్గించిన హారంలో రెండు, ఐదు తప్ప మరో ప్రధాన కారణాంకం లేకపోతే దశాంశం అంతమవుతుంది. మొదటి హారంలో ఉన్న కారణాంకాలు రద్దవవచ్చు కనుక ముందే నిర్ణయించకండి.",
+    "sources": [
+      "F18"
+    ]
+  }
+]

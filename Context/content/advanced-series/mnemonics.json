@@ -1,0 +1,57 @@
+[
+  {
+    "id": "M01",
+    "unitId": "u02-arithmetic",
+    "hook": "The first place is already occupied: count one fewer jump.",
+    "parts": [
+      "Term position = count the starting entry as well as later entries.",
+      "Jump count = subtract one from the requested term position."
+    ],
+    "use": "Use one fewer difference additions for an AP or ratio multiplications for a GP.",
+    "limit": "A rule indexed from zero needs its own stated starting convention.",
+    "te": "మొదటి పదం ఇప్పటికే ఉంది. పదో స్థానానికి తొమ్మిది అడుగులే కావాలి. అంకశ్రేఢిలో భేదం కలిపినా గుణశ్రేఢిలో నిష్పత్తితో గుణించినా ఈ లెక్క మారదు."
+  },
+  {
+    "id": "M02",
+    "unitId": "u09-letters",
+    "hook": "EJOTY: five anchors, five places apart.",
+    "parts": [
+      "E = position five in the forward alphabet.",
+      "J = position ten in the forward alphabet.",
+      "O = position fifteen in the forward alphabet.",
+      "T = position twenty in the forward alphabet.",
+      "Y = position twenty-five in the forward alphabet."
+    ],
+    "use": "Locate the nearest anchor, then count a few positions to convert a letter quickly.",
+    "limit": "This remembers positions; it does not identify the sequence rule or authorise wrap-around.",
+    "te": "EJOTY గుర్తు పెట్టుకుంటే ఐదు, పది, పదిహేను, ఇరవై, ఇరవై ఐదు స్థానాలు వెంటనే తెలుస్తాయి. దగ్గర గుర్తు నుంచి ముందుకు వెనక్కి లెక్కించండి. నియమాన్ని మాత్రం విడిగా పరీక్షించాలి."
+  },
+  {
+    "id": "M03",
+    "unitId": "u03-differences",
+    "hook": "Bottom first, answer last.",
+    "parts": [
+      "Bottom = extend the lowest established difference row first.",
+      "Upward = add each new difference to rebuild the row above."
+    ],
+    "use": "For second or third differences, calculate the new gap before the new original term.",
+    "limit": "A bottom row inferred from too little evidence still needs a stated rule.",
+    "te": "తేడాల పట్టికలో కింది వరుసను ముందు పొడిగించాలి. అక్కడి కొత్త విలువతో పై వరుసకు వెళ్లాలి. చివర అసలు పదం వస్తుంది; మధ్యలో వచ్చిన తేడానే జవాబు అనుకోకండి."
+  },
+  {
+    "id": "M04",
+    "unitId": "u02-arithmetic",
+    "title": "Pair the ends",
+    "hook": "First plus last stays the same.",
+    "parts": [
+      "First + last = the same total as second + second-last.",
+      "Count × endpoint average = the sum of all AP terms."
+    ],
+    "use": "Find the last term first, then multiply the endpoint average by the number of terms.",
+    "limit": "This pairing shortcut needs equal differences, not a geometric progression.",
+    "te": "అంకశ్రేఢిలో మొదటి చివరి పదాల జత మొత్తం ఒకేలా ఉంటుంది. చివరి పదం కనుక్కొని మొదటి పదంతో సగటు తీసుకోండి. ఆ సగటును పదాల సంఖ్యతో గుణిస్తే మొత్తం వస్తుంది.",
+    "sources": [
+      "F03"
+    ]
+  }
+]

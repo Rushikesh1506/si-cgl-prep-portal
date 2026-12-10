@@ -93,16 +93,16 @@
     "diff": "L2",
     "qtype": "APPLICATION",
     "topic": "classification",
-    "stem": "A company sells a 5-year-old delivery truck for ₹3 lakh through a dealer who charges a ₹20, 000 commission. How much of this transaction enters this year's GDP?",
+    "stem": "A company sells a 5-year-old delivery truck for ₹3 lakh through a dealer who charges a ₹20,000 commission. How much of this transaction enters this year's GDP?",
     "options": [
-      "₹20, 000",
-      "₹3, 20, 000",
-      "₹3, 00, 000",
+      "₹20,000",
+      "₹3,20,000",
+      "₹3,00,000",
       "₹0"
     ],
     "correct": 0,
     "expl": [
-      "Correct: the truck's ₹3 lakh resale value is excluded (already counted as output when first made); only the dealer's ₹20, 000 commission is a newly produced service this year (WE03).",
+      "Correct: the truck's ₹3 lakh resale value is excluded (already counted as output when first made); only the dealer's ₹20,000 commission is a newly produced service this year (WE03).",
       "Wrong — this wrongly includes the truck's resale value, which was already counted when the truck was first produced.",
       "Wrong — the truck's resale value alone is excluded; only the dealer's fee is new production.",
       "Wrong — the commission IS new production and must be included."
@@ -117,7 +117,7 @@
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: the truck's ₹3 lakh resale value is excluded (already counted as output when first made); only the dealer's ₹20, 000 commission is a newly produced service this year (WE03).",
+        "Correct: the truck's ₹3 lakh resale value is excluded (already counted as output when first made); only the dealer's ₹20,000 commission is a newly produced service this year (WE03).",
         "Wrong — this wrongly includes the truck's resale value, which was already counted when the truck was first produced.",
         "Wrong — the truck's resale value alone is excluded; only the dealer's fee is new production.",
         "Wrong — the commission IS new production and must be included."
@@ -496,12 +496,12 @@
       "Only the home-consumed portion is included",
       "Both are included, valued identically at market price"
     ],
-    "correct": 0,
+    "correct": 3,
     "expl": [
-      "Correct: the market sale is straightforwardly included; own-account consumption of self-produced output is the kind of borderline case that, like owner-occupied housing, may be imputed under specific statistical conventions — treat it as a disclosed special case, not an automatic default.",
-      "Wrong — the sold portion is definitely included.",
-      "Wrong — the sold portion is also included; this undercounts total GDP.",
-      "Overstated as an unconditional claim — own-consumption imputation is a specific convention applied in some agricultural-output compilations, not automatic for all home use."
+      "Wrong — goods produced for own final consumption are inside the SNA production boundary, so the vegetables eaten at home are counted too, not only the sold part.",
+      "Wrong — national accounts are not limited to cash sales; both the sold produce and the self-consumed produce are output.",
+      "Wrong — the market sale is certainly included; this option drops the sold portion.",
+      "Correct: under SNA 2008, which India's National Accounts Statistics follow, goods produced for own final consumption are included and valued at market prices, so both portions count."
     ],
     "approach": "Own-account production of food is a genuinely debated classification case — avoid an overconfident blanket rule either way.",
     "telugu": null,
@@ -509,15 +509,16 @@
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
     "id": "national-income.q12",
     "version": 1,
-    "correctOptionIndex": 0,
+    "correctOptionIndex": 3,
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: the market sale is straightforwardly included; own-account consumption of self-produced output is the kind of borderline case that, like owner-occupied housing, may be imputed under specific statistical conventions — treat it as a disclosed special case, not an automatic default.",
-        "Wrong — the sold portion is definitely included.",
-        "Wrong — the sold portion is also included; this undercounts total GDP.",
-        "Overstated as an unconditional claim — own-consumption imputation is a specific convention applied in some agricultural-output compilations, not automatic for all home use."
-      ]
+        "Wrong — goods produced for own final consumption are inside the SNA production boundary, so the vegetables eaten at home are counted too, not only the sold part.",
+        "Wrong — national accounts are not limited to cash sales; both the sold produce and the self-consumed produce are output.",
+        "Wrong — the market sale is certainly included; this option drops the sold portion.",
+        "Correct: under SNA 2008, which India's National Accounts Statistics follow, goods produced for own final consumption are included and valued at market prices, so both portions count."
+      ],
+      "correct": "Correct: under SNA 2008, which India's National Accounts Statistics follow, goods produced for own final consumption are included and valued at market prices, so both portions count."
     },
     "conceptIds": [
       "concept.economy.income"
@@ -973,19 +974,19 @@
     "diff": "L2",
     "qtype": "ONE_STEP",
     "topic": "calculation",
-    "stem": "A tailor buys ₹400 of cloth and sews a suit sold for ₹1, 100. A shoemaker (a separate, unrelated producer) buys ₹200 of leather and makes shoes sold for ₹650. Total value added in this two-producer economy is:",
+    "stem": "A tailor buys ₹400 of cloth and sews a suit sold for ₹1,100. A shoemaker (a separate, unrelated producer) buys ₹200 of leather and makes shoes sold for ₹650. Total value added in this two-producer economy is:",
     "options": [
-      "₹1, 150",
+      "₹1,150",
       "₹600",
       "₹900",
-      "₹1, 750"
+      "₹1,750"
     ],
     "correct": 0,
     "expl": [
-      "Correct: (1, 100−400) + (650−200) = 700+450 = ₹1, 150 — apply the subtraction rule to each independent producer, then sum (3.8).",
+      "Correct: (1,100−400) + (650−200) = 700+450 = ₹1,150 — apply the subtraction rule to each independent producer, then sum (3.8).",
       "Wrong — this only reflects one producer's partial calculation, not the full two-producer total.",
       "Wrong — this is close but miscounts one producer's contribution.",
-      "Wrong — this sums the two SALES prices (1, 100+650), double-counting the purchased inputs."
+      "Wrong — this sums the two SALES prices (1,100+650), double-counting the purchased inputs."
     ],
     "approach": "Independent producers: compute each one's own value added, then sum — don't assume a shared production chain.",
     "telugu": null,
@@ -997,10 +998,10 @@
     "difficulty": "L2",
     "explanation": {
       "perOption": [
-        "Correct: (1, 100−400) + (650−200) = 700+450 = ₹1, 150 — apply the subtraction rule to each independent producer, then sum (3.8).",
+        "Correct: (1,100−400) + (650−200) = 700+450 = ₹1,150 — apply the subtraction rule to each independent producer, then sum (3.8).",
         "Wrong — this only reflects one producer's partial calculation, not the full two-producer total.",
         "Wrong — this is close but miscounts one producer's contribution.",
-        "Wrong — this sums the two SALES prices (1, 100+650), double-counting the purchased inputs."
+        "Wrong — this sums the two SALES prices (1,100+650), double-counting the purchased inputs."
       ]
     },
     "conceptIds": [
@@ -1207,7 +1208,7 @@
       "Correct: Legacy NI (factor cost) = NNI (mp) − Net product taxes = 480−30 = ₹450 crore (8.9, WE20).",
       "Wrong — this is GVA at basic prices, the starting point, not the final legacy figure."
     ],
-    "approach": "Legacy 'National Income' = NNI (mp) minus net product taxes — one more subtraction beyond NNI itself.",
+    "approach": "Legacy 'National Income' = NNI (mp) minus net indirect taxes (here, the net product taxes given) — one more subtraction beyond NNI itself.",
     "telugu": null,
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
@@ -1413,17 +1414,17 @@
     "diff": "L2",
     "qtype": "MISSING_VARIABLE",
     "topic": "conversion",
-    "stem": "GDP at market prices is ₹1, 500 crore and NDP at market prices is ₹1, 350 crore. Depreciation for this period is:",
+    "stem": "GDP at market prices is ₹1,500 crore and NDP at market prices is ₹1,350 crore. Depreciation for this period is:",
     "options": [
-      "₹1, 350 crore",
+      "₹1,350 crore",
       "₹150 crore",
-      "₹1, 500 crore",
-      "₹2, 850 crore"
+      "₹1,500 crore",
+      "₹2,850 crore"
     ],
     "correct": 1,
     "expl": [
       "Wrong — this is NDP itself, not the depreciation gap.",
-      "Correct: Depreciation = GDP − NDP = 1, 500−1, 350 = ₹150 crore.",
+      "Correct: Depreciation = GDP − NDP = 1,500−1,350 = ₹150 crore.",
       "Wrong — this is GDP itself, not the depreciation gap between GDP and NDP.",
       "Wrong — this adds GDP and NDP, which has no economic meaning as 'depreciation.'"
     ],
@@ -1438,7 +1439,7 @@
     "explanation": {
       "perOption": [
         "Wrong — this is NDP itself, not the depreciation gap.",
-        "Correct: Depreciation = GDP − NDP = 1, 500−1, 350 = ₹150 crore.",
+        "Correct: Depreciation = GDP − NDP = 1,500−1,350 = ₹150 crore.",
         "Wrong — this is GDP itself, not the depreciation gap between GDP and NDP.",
         "Wrong — this adds GDP and NDP, which has no economic meaning as 'depreciation.'"
       ]
@@ -1545,16 +1546,16 @@
     "diff": "L3",
     "qtype": "MULTI_STEP",
     "topic": "conversion",
-    "stem": "A different sector: GVA at basic prices = ₹1, 000 crore; product tax = ₹90 crore; product subsidy = ₹30 crore. GDP at market prices for this sector is:",
+    "stem": "A different sector: GVA at basic prices = ₹1,000 crore; product tax = ₹90 crore; product subsidy = ₹30 crore. GDP at market prices for this sector is:",
     "options": [
-      "₹1, 060 crore",
+      "₹1,060 crore",
       "₹880 crore",
-      "₹1, 000 crore",
-      "₹1, 120 crore"
+      "₹1,000 crore",
+      "₹1,120 crore"
     ],
     "correct": 0,
     "expl": [
-      "Correct: GDP(mp) = 1, 000+90−30 = ₹1, 060 crore — tax ADDS, subsidy SUBTRACTS, applied together correctly.",
+      "Correct: GDP(mp) = 1,000+90−30 = ₹1,060 crore — tax ADDS, subsidy SUBTRACTS, applied together correctly.",
       "Wrong — this subtracts BOTH the tax and the subsidy, when tax should be added.",
       "Wrong — this ignores both adjustments.",
       "Wrong — this adds BOTH the tax and the subsidy, when subsidy should be subtracted."
@@ -1569,7 +1570,7 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Correct: GDP(mp) = 1, 000+90−30 = ₹1, 060 crore — tax ADDS, subsidy SUBTRACTS, applied together correctly.",
+        "Correct: GDP(mp) = 1,000+90−30 = ₹1,060 crore — tax ADDS, subsidy SUBTRACTS, applied together correctly.",
         "Wrong — this subtracts BOTH the tax and the subsidy, when tax should be added.",
         "Wrong — this ignores both adjustments.",
         "Wrong — this adds BOTH the tax and the subsidy, when subsidy should be subtracted."
@@ -1591,19 +1592,19 @@
     "topic": "conversion",
     "stem": "Fill the matrix: GDP(mp)=₹450 cr, Depreciation=₹30 cr, NFIA=-15 cr. Which single value below is INCORRECT?",
     "options": [
-      "NNI(mp) = ₹450 cr (claimed)",
+      "NNI(mp) = ₹450 cr",
       "NDP(mp) = ₹420 cr",
       "GNI(mp) = ₹435 cr",
-      "NNI(mp) = ₹405 cr (correct)"
+      "NNI(mp) = ₹405 cr"
     ],
     "correct": 0,
     "expl": [
       "INCORRECT as claimed: this wrongly computes NNI as NDP+Depreciation (ADDING depreciation again); the real rule is NNI = NDP+NFIA = 420+(-15) = ₹405, not 450.",
       "Correct as stated — NDP = GDP−Depreciation checks out.",
       "Correct as stated — GNI = GDP+NFIA checks out.",
-      "Correct as stated — this IS the right NNI figure (₹405 cr), confirming option 3 is the erroneous one."
+      "Correct as stated — this IS the right NNI figure (₹405 cr), confirming option A is the erroneous one."
     ],
-    "approach": "Spot which single value breaks a known identity — here, option 3 misapplies the depreciation step instead of the NFIA step.",
+    "approach": "Spot which single value breaks a known identity — here, option A adds depreciation back instead of applying NFIA.",
     "telugu": null,
     "status": "PUBLISHED",
     "ownerReviewStatus": "OWNER_REVIEW_REQUIRED",
@@ -1616,7 +1617,7 @@
         "INCORRECT as claimed: this wrongly computes NNI as NDP+Depreciation (ADDING depreciation again); the real rule is NNI = NDP+NFIA = 420+(-15) = ₹405, not 450.",
         "Correct as stated — NDP = GDP−Depreciation checks out.",
         "Correct as stated — GNI = GDP+NFIA checks out.",
-        "Correct as stated — this IS the right NNI figure (₹405 cr), confirming option 3 is the erroneous one."
+        "Correct as stated — this IS the right NNI figure (₹405 cr), confirming option A is the erroneous one."
       ]
     },
     "conceptIds": [
@@ -1950,7 +1951,7 @@
     ],
     "correct": 1,
     "expl": [
-      "Wrong — this is just the raw population growth rate, not the per-capita INCOME growth rate.",
+      "Wrong — 2% does not follow from the data; per-capita growth is (12.5−10.0)÷10.0×100 = 25.0%.",
       "Correct: [(12.5−10.0)÷10.0]×100 = 25.0% (WE18).",
       "Wrong — 56.0% is nominal growth, an even less relevant figure here.",
       "Wrong — 30.0% is TOTAL real GDP growth (not adjusted for population growth), which is higher than the per-capita figure."
@@ -1965,7 +1966,7 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Wrong — this is just the raw population growth rate, not the per-capita INCOME growth rate.",
+        "Wrong — 2% does not follow from the data; per-capita growth is (12.5−10.0)÷10.0×100 = 25.0%.",
         "Correct: [(12.5−10.0)÷10.0]×100 = 25.0% (WE18).",
         "Wrong — 56.0% is nominal growth, an even less relevant figure here.",
         "Wrong — 30.0% is TOTAL real GDP growth (not adjusted for population growth), which is higher than the per-capita figure."
@@ -1985,19 +1986,19 @@
     "diff": "L2",
     "qtype": "ONE_STEP",
     "topic": "nominal_real",
-    "stem": "An economy's real GDP is ₹3, 600 crore and its GDP deflator is 150. Its nominal GDP is:",
+    "stem": "An economy's real GDP is ₹3,600 crore and its GDP deflator is 150. Its nominal GDP is:",
     "options": [
-      "₹3, 600 crore",
-      "₹2, 400 crore",
+      "₹3,600 crore",
+      "₹2,400 crore",
       "₹150 crore",
-      "₹5, 400 crore"
+      "₹5,400 crore"
     ],
     "correct": 3,
     "expl": [
       "Wrong — this ignores the deflator entirely.",
       "Wrong — this divides instead of multiplying, reversing the forward formula's direction.",
       "Wrong — this treats the deflator value itself as the answer.",
-      "Correct: Nominal = Real × (Deflator÷100) = 3, 600×1.5 = ₹5, 400 crore."
+      "Correct: Nominal = Real × (Deflator÷100) = 3,600×1.5 = ₹5,400 crore."
     ],
     "approach": "Forward formula: Nominal = Real × (Deflator÷100). A deflator above 100 always makes nominal LARGER than real.",
     "telugu": null,
@@ -2012,7 +2013,7 @@
         "Wrong — this ignores the deflator entirely.",
         "Wrong — this divides instead of multiplying, reversing the forward formula's direction.",
         "Wrong — this treats the deflator value itself as the answer.",
-        "Correct: Nominal = Real × (Deflator÷100) = 3, 600×1.5 = ₹5, 400 crore."
+        "Correct: Nominal = Real × (Deflator÷100) = 3,600×1.5 = ₹5,400 crore."
       ]
     },
     "conceptIds": [
@@ -2469,17 +2470,17 @@
     "diff": "L3",
     "qtype": "MULTI_STEP",
     "topic": "mixed",
-    "stem": "An economy's GDP (mp) is ₹2, 500 crore. Its residents earn ₹80 crore abroad; foreign residents earn ₹120 crore here and repatriate all of it. Depreciation is ₹200 crore. Find NNI (mp).",
+    "stem": "An economy's GDP (mp) is ₹2,500 crore. Its residents earn ₹80 crore abroad; foreign residents earn ₹120 crore here and repatriate all of it. Depreciation is ₹200 crore. Find NNI (mp).",
     "options": [
-      "₹2, 420 crore",
-      "₹2, 260 crore",
-      "₹2, 500 crore",
-      "₹2, 340 crore"
+      "₹2,420 crore",
+      "₹2,260 crore",
+      "₹2,500 crore",
+      "₹2,340 crore"
     ],
     "correct": 1,
     "expl": [
-      "Wrong — this subtracts only the resident's foreign earnings (₹80 crore) from GDP, ignoring the ₹120 crore repatriated by foreign residents and skipping the depreciation step entirely (2, 500−80=2, 420).",
-      "Correct: NFIA=80−120=−40. GNI=2, 500+(−40)=2, 460. NNI=2, 460−200=₹2, 260 crore.",
+      "Wrong — this subtracts only the resident's foreign earnings (₹80 crore) from GDP, ignoring the ₹120 crore repatriated by foreign residents and skipping the depreciation step entirely (2,500−80=2,420).",
+      "Correct: NFIA=80−120=−40. GNI=2,500+(−40)=2,460. NNI=2,460−200=₹2,260 crore.",
       "Wrong — this skips both the NFIA and depreciation adjustments entirely.",
       "Wrong — this appears to use NFIA with the wrong sign (treating it as +40 instead of −40)."
     ],
@@ -2493,8 +2494,8 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Wrong — this subtracts only the resident's foreign earnings (₹80 crore) from GDP, ignoring the ₹120 crore repatriated by foreign residents and skipping the depreciation step entirely (2, 500−80=2, 420).",
-        "Correct: NFIA=80−120=−40. GNI=2, 500+(−40)=2, 460. NNI=2, 460−200=₹2, 260 crore.",
+        "Wrong — this subtracts only the resident's foreign earnings (₹80 crore) from GDP, ignoring the ₹120 crore repatriated by foreign residents and skipping the depreciation step entirely (2,500−80=2,420).",
+        "Correct: NFIA=80−120=−40. GNI=2,500+(−40)=2,460. NNI=2,460−200=₹2,260 crore.",
         "Wrong — this skips both the NFIA and depreciation adjustments entirely.",
         "Wrong — this appears to use NFIA with the wrong sign (treating it as +40 instead of −40)."
       ]
@@ -2513,7 +2514,7 @@
     "diff": "L3",
     "qtype": "MULTI_STEP",
     "topic": "mixed",
-    "stem": "Year 1: a single good, Price=₹20, Quantity=100 units (nominal=real=₹2, 000, the base year). Year 2: Price=₹25, Quantity=130 units. Find the GDP deflator for Year 2.",
+    "stem": "Year 1: a single good, Price=₹20, Quantity=100 units (nominal=real=₹2,000, the base year). Year 2: Price=₹25, Quantity=130 units. Find the GDP deflator for Year 2.",
     "options": [
       "80",
       "130",
@@ -2522,10 +2523,10 @@
     ],
     "correct": 3,
     "expl": [
-      "Wrong — this appears to reverse the ratio (Real÷Nominal instead of Nominal÷Real): (2, 600÷3, 250)×100=80, the classic Q35-style trap.",
+      "Wrong — this appears to reverse the ratio (Real÷Nominal instead of Nominal÷Real): (2,600÷3,250)×100=80, the classic Q35-style trap.",
       "Wrong — 130 is simply the quantity figure, not the computed deflator.",
       "Wrong — this miscalculates one of the two GDP figures before taking the ratio.",
-      "Correct: Nominal Y2 = 25×130=3, 250. Real Y2 (Y1 price) = 20×130=2, 600. Deflator = (3, 250÷2, 600)×100 = 125."
+      "Correct: Nominal Y2 = 25×130=3,250. Real Y2 (Y1 price) = 20×130=2,600. Deflator = (3,250÷2,600)×100 = 125."
     ],
     "approach": "Compute nominal and real GDP for the SAME year independently first, then take their ratio ×100 — never skip straight to a shortcut.",
     "telugu": null,
@@ -2537,10 +2538,10 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Wrong — this appears to reverse the ratio (Real÷Nominal instead of Nominal÷Real): (2, 600÷3, 250)×100=80, the classic Q35-style trap.",
+        "Wrong — this appears to reverse the ratio (Real÷Nominal instead of Nominal÷Real): (2,600÷3,250)×100=80, the classic Q35-style trap.",
         "Wrong — 130 is simply the quantity figure, not the computed deflator.",
         "Wrong — this miscalculates one of the two GDP figures before taking the ratio.",
-        "Correct: Nominal Y2 = 25×130=3, 250. Real Y2 (Y1 price) = 20×130=2, 600. Deflator = (3, 250÷2, 600)×100 = 125."
+        "Correct: Nominal Y2 = 25×130=3,250. Real Y2 (Y1 price) = 20×130=2,600. Deflator = (3,250÷2,600)×100 = 125."
       ]
     },
     "conceptIds": [
@@ -2566,9 +2567,9 @@
     ],
     "correct": 0,
     "expl": [
-      "Correct: Real GDP Y1=2, 000; Real GDP Y2=2, 600. Growth=[(2, 600−2, 000)÷2, 000]×100=30%.",
+      "Correct: Real GDP Y1=2,000; Real GDP Y2=2,600. Growth=[(2,600−2,000)÷2,000]×100=30%.",
       "Wrong — this is simply the raw quantity growth expressed incorrectly, not the properly computed real GDP growth.",
-      "Wrong — this is the NOMINAL growth rate [(3, 250−2, 000)÷2, 000]×100, which includes the price effect.",
+      "Wrong — this is the NOMINAL growth rate [(3,250−2,000)÷2,000]×100, which includes the price effect.",
       "Wrong — this is the PRICE growth rate (20→25 is a 25% price rise), not the real OUTPUT growth rate."
     ],
     "approach": "Real GDP growth uses REAL GDP figures specifically, which already strip out the price effect — don't substitute the price or nominal growth by mistake.",
@@ -2581,9 +2582,9 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Correct: Real GDP Y1=2, 000; Real GDP Y2=2, 600. Growth=[(2, 600−2, 000)÷2, 000]×100=30%.",
+        "Correct: Real GDP Y1=2,000; Real GDP Y2=2,600. Growth=[(2,600−2,000)÷2,000]×100=30%.",
         "Wrong — this is simply the raw quantity growth expressed incorrectly, not the properly computed real GDP growth.",
-        "Wrong — this is the NOMINAL growth rate [(3, 250−2, 000)÷2, 000]×100, which includes the price effect.",
+        "Wrong — this is the NOMINAL growth rate [(3,250−2,000)÷2,000]×100, which includes the price effect.",
         "Wrong — this is the PRICE growth rate (20→25 is a 25% price rise), not the real OUTPUT growth rate."
       ]
     },
@@ -2601,18 +2602,18 @@
     "diff": "L3",
     "qtype": "MULTI_STEP",
     "topic": "mixed",
-    "stem": "An economy's NNI (mp) is ₹1, 800 crore. Its NFIA is +₹50 crore. Its depreciation is ₹150 crore. Find GDP (mp).",
+    "stem": "An economy's NNI (mp) is ₹1,800 crore. Its NFIA is +₹50 crore. Its depreciation is ₹150 crore. Find GDP (mp).",
     "options": [
-      "₹1, 900 crore",
-      "₹2, 000 crore",
-      "₹1, 650 crore",
-      "₹1, 800 crore"
+      "₹1,900 crore",
+      "₹2,000 crore",
+      "₹1,650 crore",
+      "₹1,800 crore"
     ],
     "correct": 0,
     "expl": [
-      "Correct: GNI=NNI+Depreciation=1, 800+150=1, 950. GDP=GNI−NFIA=1, 950−50=₹1, 900 crore.",
-      "Wrong — this adds NFIA instead of subtracting it while reversing the GDP→GNI step (1, 950+50=2, 000).",
-      "Wrong — this subtracts depreciation again instead of adding it back as the first reversal step (1, 800−150=1, 650).",
+      "Correct: GNI=NNI+Depreciation=1,800+150=1,950. GDP=GNI−NFIA=1,950−50=₹1,900 crore.",
+      "Wrong — this adds NFIA instead of subtracting it while reversing the GDP→GNI step (1,950+50=2,000).",
+      "Wrong — this subtracts depreciation again instead of adding it back as the first reversal step (1,800−150=1,650).",
       "Wrong — this is NNI itself, with no reversal steps applied."
     ],
     "approach": "Reverse the LAST forward step first (add depreciation to get GNI), then reverse the GDP→GNI step (subtract NFIA, respecting its sign).",
@@ -2625,9 +2626,9 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Correct: GNI=NNI+Depreciation=1, 800+150=1, 950. GDP=GNI−NFIA=1, 950−50=₹1, 900 crore.",
-        "Wrong — this adds NFIA instead of subtracting it while reversing the GDP→GNI step (1, 950+50=2, 000).",
-        "Wrong — this subtracts depreciation again instead of adding it back as the first reversal step (1, 800−150=1, 650).",
+        "Correct: GNI=NNI+Depreciation=1,800+150=1,950. GDP=GNI−NFIA=1,950−50=₹1,900 crore.",
+        "Wrong — this adds NFIA instead of subtracting it while reversing the GDP→GNI step (1,950+50=2,000).",
+        "Wrong — this subtracts depreciation again instead of adding it back as the first reversal step (1,800−150=1,650).",
         "Wrong — this is NNI itself, with no reversal steps applied."
       ]
     },
@@ -2689,7 +2690,7 @@
     "diff": "L2",
     "qtype": "MULTI_STEP",
     "topic": "mixed",
-    "stem": "An economy's GDP (mp) is ₹1, 000 crore and NDP (mp) is ₹880 crore. Separately, Gross investment is ₹300 crore. Net investment for this economy is:",
+    "stem": "An economy's GDP (mp) is ₹1,000 crore and NDP (mp) is ₹880 crore. Separately, Gross investment is ₹300 crore. Net investment for this economy is:",
     "options": [
       "₹420 crore",
       "₹120 crore",
@@ -2700,7 +2701,7 @@
     "expl": [
       "Wrong — this adds depreciation to gross investment instead of subtracting it.",
       "Wrong — this appears to use the depreciation figure itself as the answer, not the resulting net investment.",
-      "Correct: Depreciation = GDP−NDP = 1, 000−880 = 120. Net investment = Gross−Depreciation = 300−120 = ₹180 crore.",
+      "Correct: Depreciation = GDP−NDP = 1,000−880 = 120. Net investment = Gross−Depreciation = 300−120 = ₹180 crore.",
       "Wrong — this is Gross investment itself, with no depreciation deduction applied."
     ],
     "approach": "Two-step problem: first recover Depreciation from GDP−NDP, THEN apply it to Gross investment to get Net investment.",
@@ -2715,7 +2716,7 @@
       "perOption": [
         "Wrong — this adds depreciation to gross investment instead of subtracting it.",
         "Wrong — this appears to use the depreciation figure itself as the answer, not the resulting net investment.",
-        "Correct: Depreciation = GDP−NDP = 1, 000−880 = 120. Net investment = Gross−Depreciation = 300−120 = ₹180 crore.",
+        "Correct: Depreciation = GDP−NDP = 1,000−880 = 120. Net investment = Gross−Depreciation = 300−120 = ₹180 crore.",
         "Wrong — this is Gross investment itself, with no depreciation deduction applied."
       ]
     },
@@ -2823,17 +2824,17 @@
     "topic": "mixed",
     "stem": "Two goods, Year 1 (base): Good A ₹15×30=450, Good B ₹8×50=400 (nominal=real=₹850). Year 2: Good A ₹18×35, Good B ₹9×60. Find Year 2's real GDP (using Year-1 prices).",
     "options": [
-      "₹1, 170",
+      "₹1,170",
       "₹850",
       "₹630",
-      "₹1, 005"
+      "₹1,005"
     ],
     "correct": 3,
     "expl": [
-      "Wrong — this is Year 2's NOMINAL GDP (18×35+9×60=630+540=1, 170), using Year-2's OWN prices, not base-year prices.",
+      "Wrong — this is Year 2's NOMINAL GDP (18×35+9×60=630+540=1,170), using Year-2's OWN prices, not base-year prices.",
       "Wrong — this is Year 1's total, not Year 2's real GDP.",
-      "Wrong — this computes only Good A's real value at Year 2 quantity, omitting Good B.",
-      "Correct: Real = (15×35)+(8×60) = 525+480 = ₹1, 005 — Year-1 prices with Year-2 quantities."
+      "Wrong — ₹630 is only Good A's nominal Year-2 value (18×35); real GDP needs Year-1 prices and both goods.",
+      "Correct: Real = (15×35)+(8×60) = 525+480 = ₹1,005 — Year-1 prices with Year-2 quantities."
     ],
     "approach": "Real GDP: BASE-year price × CURRENT-year quantity, for every good — recompute from scratch for this fresh dataset, don't reuse the chapter's own bread/rice numbers.",
     "telugu": null,
@@ -2845,10 +2846,10 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Wrong — this is Year 2's NOMINAL GDP (18×35+9×60=630+540=1, 170), using Year-2's OWN prices, not base-year prices.",
+        "Wrong — this is Year 2's NOMINAL GDP (18×35+9×60=630+540=1,170), using Year-2's OWN prices, not base-year prices.",
         "Wrong — this is Year 1's total, not Year 2's real GDP.",
-        "Wrong — this computes only Good A's real value at Year 2 quantity, omitting Good B.",
-        "Correct: Real = (15×35)+(8×60) = 525+480 = ₹1, 005 — Year-1 prices with Year-2 quantities."
+        "Wrong — ₹630 is only Good A's nominal Year-2 value (18×35); real GDP needs Year-1 prices and both goods.",
+        "Correct: Real = (15×35)+(8×60) = 525+480 = ₹1,005 — Year-1 prices with Year-2 quantities."
       ]
     },
     "conceptIds": [
@@ -2865,7 +2866,7 @@
     "diff": "L3",
     "qtype": "MULTI_STEP",
     "topic": "mixed",
-    "stem": "Using the same two-good data (Year 1 nominal=real=₹850; Year 2 nominal=₹1, 170; Year 2 real=₹1, 005), find the Year-2 GDP deflator.",
+    "stem": "Using the same two-good data (Year 1 nominal=real=₹850; Year 2 nominal=₹1,170; Year 2 real=₹1,005), find the Year-2 GDP deflator.",
     "options": [
       "85.90",
       "137.75",
@@ -2874,10 +2875,10 @@
     ],
     "correct": 3,
     "expl": [
-      "Wrong — this reverses the ratio (1, 005÷1, 170×100), the classic Q35-style trap.",
+      "Wrong — this reverses the ratio (1,005÷1,170×100), the classic Q35-style trap.",
       "Wrong — this does not match either the correct or the reversed ratio; miscalculated.",
       "Wrong — 100 would only be correct if this were the base year itself, which Year 2 is not.",
-      "Correct: (1, 170÷1, 005)×100 = 116.42 (approximately) — Nominal÷Real×100, in the correct order."
+      "Correct: (1,170÷1,005)×100 = 116.42 (approximately) — Nominal÷Real×100, in the correct order."
     ],
     "approach": "Always Nominal÷Real×100 — recompute fresh for this new dataset rather than assuming the chapter's earlier 120 applies here.",
     "telugu": null,
@@ -2889,10 +2890,10 @@
     "difficulty": "L3",
     "explanation": {
       "perOption": [
-        "Wrong — this reverses the ratio (1, 005÷1, 170×100), the classic Q35-style trap.",
+        "Wrong — this reverses the ratio (1,005÷1,170×100), the classic Q35-style trap.",
         "Wrong — this does not match either the correct or the reversed ratio; miscalculated.",
         "Wrong — 100 would only be correct if this were the base year itself, which Year 2 is not.",
-        "Correct: (1, 170÷1, 005)×100 = 116.42 (approximately) — Nominal÷Real×100, in the correct order."
+        "Correct: (1,170÷1,005)×100 = 116.42 (approximately) — Nominal÷Real×100, in the correct order."
       ]
     },
     "conceptIds": [
@@ -2953,7 +2954,7 @@
     "diff": "L3",
     "qtype": "CONCEPTUAL",
     "topic": "mixed",
-    "stem": "In a given year, a statistical office's production-method GDP total is ₹10, 000 crore while its independently compiled expenditure-method total is ₹10, 040 crore. What is the most appropriate interpretation?",
+    "stem": "In a given year, a statistical office's production-method GDP total is ₹10,000 crore while its independently compiled expenditure-method total is ₹10,040 crore. What is the most appropriate interpretation?",
     "options": [
       "GDP for this year cannot be reported at all",
       "The larger figure should always be officially adopted as 'the' GDP",

@@ -1,0 +1,548 @@
+[
+ {
+  "id": "V13",
+  "type": "flow",
+  "sectionIndex": 0,
+  "title": "From a problem to a measured benefit",
+  "desc": "Flow: public need, then science explains, technology makes a tool, a prototype is tested, the tool is adopted in use, and a benefit is measured.",
+  "caption": "Innovation needs the last two boxes: adoption and a measured benefit.",
+  "items": [
+   {
+    "label": "Public need",
+    "te": "ప్రజా అవసరం",
+    "note": "vaccines spoil"
+   },
+   {
+    "label": "Science explains",
+    "te": "శాస్త్రం",
+    "note": "heat-transfer paper"
+   },
+   {
+    "label": "Technology makes",
+    "te": "సాంకేతికత",
+    "note": "insulated fridge"
+   },
+   {
+    "label": "Adopted in use",
+    "te": "వినియోగం",
+    "note": "clinics use it"
+   },
+   {
+    "label": "Measured benefit",
+    "te": "కొలిచిన ఫలితం",
+    "note": "less spoilage"
+   }
+  ]
+ },
+ {
+  "id": "V14",
+  "type": "timeline",
+  "sectionIndex": 1,
+  "title": "India's science policy sequence",
+  "desc": "Timeline: 1958 Scientific Policy Resolution; 1983 Technology Policy Statement; 2003 Science and Technology Policy; 2013 Science, Technology and Innovation Policy; 2021 Draft 5th STIP released for consultation.",
+  "caption": "Four adopted policies; the fifth is a draft released on 1 January 2021.",
+  "items": [
+   {
+    "when": "1958",
+    "label": "SPR",
+    "te": "శాస్త్రీయ విధాన తీర్మానం",
+    "note": "science capacity"
+   },
+   {
+    "when": "1983",
+    "label": "TPS",
+    "te": "సాంకేతిక విధాన ప్రకటన",
+    "note": "competence, self-reliance"
+   },
+   {
+    "when": "2003",
+    "label": "STP",
+    "te": "శాస్త్ర సాంకేతిక విధానం",
+    "note": "R&D linked to sectors"
+   },
+   {
+    "when": "2013",
+    "label": "STI",
+    "te": "STI విధానం",
+    "note": "inclusive development"
+   },
+   {
+    "when": "2021",
+    "label": "Draft STIP released",
+    "te": "ముసాయిదా",
+    "note": "consultation only"
+   }
+  ]
+ },
+ {
+  "id": "V15",
+  "type": "compare",
+  "sectionIndex": 2,
+  "title": "1958 Resolution versus 1983 Statement",
+  "desc": "Comparison of SPR 1958 and TPS 1983 by title word, object, key aim and typical wrong claim.",
+  "caption": "1958 grows science; 1983 builds technological competence and self-reliance.",
+  "columns": [
+   "",
+   "SPR 1958",
+   "TPS 1983"
+  ],
+  "rows": [
+   [
+    "Title word",
+    "Resolution",
+    "Statement"
+   ],
+   [
+    "Object",
+    "Science and research",
+    "Technology capability"
+   ],
+   [
+    "Key aim",
+    "Foster, promote, sustain science",
+    "Competence and self-reliance"
+   ],
+   [
+    "Wrong claim",
+    "Created IndiaAI or ANRF",
+    "Replaced science with import bans"
+   ]
+  ]
+ },
+ {
+  "id": "V16",
+  "type": "flow",
+  "sectionIndex": 3,
+  "title": "What the 2003 policy tried to connect",
+  "desc": "Flow: socio-economic sectors state problems, the national R&D system responds, results move through a national innovation system into use.",
+  "caption": "STP 2003 = integration of sector programmes with the national R&D system.",
+  "items": [
+   {
+    "label": "Sector programmes",
+    "te": "సామాజిక-ఆర్థిక రంగాలు",
+    "note": "farm, health, water"
+   },
+   {
+    "label": "National R&D system",
+    "te": "జాతీయ పరిశోధన వ్యవస్థ",
+    "note": "labs, universities"
+   },
+   {
+    "label": "National innovation system",
+    "te": "జాతీయ నవకల్పన వ్యవస్థ",
+    "note": "network of actors"
+   },
+   {
+    "label": "Use",
+    "te": "వినియోగం",
+    "note": "results reach practice"
+   }
+  ]
+ },
+ {
+  "id": "V17",
+  "type": "compare",
+  "sectionIndex": 4,
+  "title": "The four-rung policy ladder",
+  "desc": "Table of the four adopted policies with year, title and the one phrase that identifies each.",
+  "caption": "Capacity, technology, linkage, inclusive innovation.",
+  "columns": [
+   "Year",
+   "Policy",
+   "Identifying phrase"
+  ],
+  "rows": [
+   [
+    "1958",
+    "SPR",
+    "Foster, promote and sustain science"
+   ],
+   [
+    "1983",
+    "TPS",
+    "Technological competence and self-reliance"
+   ],
+   [
+    "2003",
+    "STP",
+    "Integrate sectors with national R&D"
+   ],
+   [
+    "2013",
+    "STI",
+    "Faster, sustainable, inclusive development"
+   ]
+  ]
+ },
+ {
+  "id": "V18",
+  "type": "flow",
+  "sectionIndex": 5,
+  "title": "Draft is not adoption",
+  "desc": "Flow: four-track consultation, draft text, public consultation from 1 January 2021 with comments till 25 January 2021, then a separate adoption record that has not been identified.",
+  "caption": "A draft label proves a draft; adoption needs its own record.",
+  "items": [
+   {
+    "label": "4-track consultation",
+    "te": "నాలుగు దశల సంప్రదింపులు",
+    "note": "2020"
+   },
+   {
+    "label": "Draft 5th STIP",
+    "te": "ముసాయిదా",
+    "note": "proposals"
+   },
+   {
+    "label": "Public consultation",
+    "te": "ప్రజాభిప్రాయం",
+    "note": "1 January 2021 to 25 January 2021"
+   },
+   {
+    "label": "Adoption record?",
+    "te": "ఆమోద రికార్డు",
+    "note": "none identified"
+   }
+  ]
+ },
+ {
+  "id": "V19",
+  "type": "hierarchy",
+  "sectionIndex": 6,
+  "title": "Who sits where",
+  "desc": "Tree: Ministry of Science and Technology with DST (1971, administers ANRF), DSIR (1985, administers CSIR with 37 labs) and DBT (1986, runs BioE3).",
+  "caption": "DSIR is the department; CSIR is the council of labs; ANRF is statutory.",
+  "root": {
+   "label": "Ministry of Science and Technology",
+   "te": "శాస్త్ర సాంకేతిక మంత్రిత్వ శాఖ",
+   "children": [
+    {
+     "label": "DST (1971)",
+     "te": "DST",
+     "children": [
+      {
+       "label": "ANRF (Act 2023)",
+       "te": "ANRF"
+      }
+     ]
+    },
+    {
+     "label": "DSIR (1985)",
+     "te": "DSIR",
+     "children": [
+      {
+       "label": "CSIR: 37 labs",
+       "te": "CSIR"
+      }
+     ]
+    },
+    {
+     "label": "DBT (1986)",
+     "te": "DBT",
+     "children": [
+      {
+       "label": "BioE3",
+       "te": "BioE3"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "V20",
+  "type": "cycle",
+  "sectionIndex": 7,
+  "title": "The biofoundry cycle",
+  "desc": "Cycle: Design, Build, Test, Learn, then back to Design, as used by the ICGEB biofoundry under BioE3.",
+  "caption": "Design-Build-Test-Learn repeats until a strain works; scale-up still needs control of contamination, consistency, containment and cost.",
+  "items": [
+   {
+    "label": "Design",
+    "te": "రూపకల్పన"
+   },
+   {
+    "label": "Build",
+    "te": "నిర్మాణం"
+   },
+   {
+    "label": "Test",
+    "te": "పరీక్ష"
+   },
+   {
+    "label": "Learn",
+    "te": "నేర్చుకోవడం"
+   }
+  ]
+ },
+ {
+  "id": "V21",
+  "type": "compare",
+  "sectionIndex": 8,
+  "title": "NQM versus NSM",
+  "desc": "Comparison of the National Quantum Mission and the National Supercomputing Mission: approval, cost, ministry, implementers, targets and status.",
+  "caption": "1,000 km reported is half of the 2,000 km target.",
+  "columns": [
+   "",
+   "NQM",
+   "NSM"
+  ],
+  "rows": [
+   [
+    "Approved",
+    "19 April 2023",
+    "25 March 2015"
+   ],
+   [
+    "Cost",
+    "Rs 6003.65 crore",
+    "Rs 4500 crore"
+   ],
+   [
+    "Ministry",
+    "DST",
+    "DST + MeitY"
+   ],
+   [
+    "Who builds",
+    "Four T-Hubs",
+    "C-DAC and IISc"
+   ],
+   [
+    "Target",
+    "50-1000 qubits; 2000 km",
+    "More than 70 facilities"
+   ],
+   [
+    "Status",
+    "1,000 km (September 2026)",
+    "40 systems, 68 PF"
+   ]
+  ]
+ },
+ {
+  "id": "V22",
+  "type": "flow",
+  "sectionIndex": 9,
+  "title": "Three stages of an AI model",
+  "desc": "Flow: data, training adjusts parameters, evaluation on held-out data split by subgroup, inference on new input.",
+  "caption": "Only held-out evaluation, split by subgroup, shows whether a model works for everyone.",
+  "items": [
+   {
+    "label": "Data",
+    "te": "డేటా"
+   },
+   {
+    "label": "Training",
+    "te": "శిక్షణ",
+    "note": "fit parameters"
+   },
+   {
+    "label": "Evaluation",
+    "te": "మూల్యాంకనం",
+    "note": "held-out, by subgroup"
+   },
+   {
+    "label": "Inference",
+    "te": "అనుమితి",
+    "note": "new input"
+   }
+  ]
+ },
+ {
+  "id": "V23",
+  "type": "timeline",
+  "sectionIndex": 10,
+  "title": "Deep Ocean Mission: from approval to target",
+  "desc": "Timeline: 2021 approval by CCEA; 2025 wet tests of MATSYA-6000 in January-February; 2026 Lok Sabha reply on 4 February; 2028 target for the first human deep-sea mission.",
+  "caption": "Wet tests are done; the crewed 6000 m dive is a 2028 target.",
+  "items": [
+   {
+    "when": "2021",
+    "label": "CCEA approves DOM",
+    "te": "ఆమోదం",
+    "note": "Rs 4077 crore"
+   },
+   {
+    "when": "2025",
+    "label": "Wet tests at Katupalli",
+    "te": "నీటి పరీక్షలు",
+    "note": "January-February"
+   },
+   {
+    "when": "2026",
+    "label": "Lok Sabha reply",
+    "te": "లోక్‌సభ సమాధానం",
+    "note": "4 February"
+   },
+   {
+    "when": "2028",
+    "label": "Crewed dive target",
+    "te": "లక్ష్యం",
+    "note": "up to 6,000 m"
+   }
+  ]
+ },
+ {
+  "id": "V24",
+  "type": "flow",
+  "sectionIndex": 11,
+  "title": "Well-to-gate boundary for green hydrogen",
+  "desc": "Flow: water treatment, electrolysis, gas purification, drying, compression; total emissions must be at most 2 kg CO2 equivalent per kg H2 as a 12-month average.",
+  "caption": "Compression is inside the boundary; limit is 2 kg CO2e per kg H2.",
+  "items": [
+   {
+    "label": "Water treatment",
+    "te": "నీటి శుద్ధి"
+   },
+   {
+    "label": "Electrolysis",
+    "te": "విద్యుద్విశ్లేషణ"
+   },
+   {
+    "label": "Purification",
+    "te": "శుద్ధీకరణ"
+   },
+   {
+    "label": "Drying",
+    "te": "ఆరబెట్టడం"
+   },
+   {
+    "label": "Compression",
+    "te": "సంపీడనం",
+    "note": "inside boundary"
+   }
+  ]
+ },
+ {
+  "id": "V25",
+  "type": "compare",
+  "sectionIndex": 12,
+  "title": "Mission or agency to ministry",
+  "desc": "Table matching NQM, NSM, IndiaAI, Deep Ocean Mission, Green Hydrogen Mission, BioE3, ISRO and DRDO to their ministry or department.",
+  "caption": "Most wrong options are ministry swaps.",
+  "columns": [
+   "Mission or agency",
+   "Ministry or department"
+  ],
+  "rows": [
+   [
+    "NQM",
+    "DST"
+   ],
+   [
+    "NSM",
+    "DST + MeitY"
+   ],
+   [
+    "IndiaAI",
+    "MeitY"
+   ],
+   [
+    "Deep Ocean Mission",
+    "Earth Sciences"
+   ],
+   [
+    "Green Hydrogen",
+    "MNRE"
+   ],
+   [
+    "BioE3",
+    "DBT"
+   ],
+   [
+    "ISRO",
+    "Department of Space"
+   ],
+   [
+    "DRDO",
+    "Defence"
+   ]
+  ]
+ },
+ {
+  "id": "V26",
+  "type": "flow",
+  "sectionIndex": 13,
+  "title": "Five evidence states of a mission",
+  "desc": "Flow: approval, release and spending, activity or output, technical performance, outcome evidence.",
+  "caption": "Each state needs its own evidence; skipping a state is overclaiming.",
+  "items": [
+   {
+    "label": "Approval",
+    "te": "ఆమోదం"
+   },
+   {
+    "label": "Release/spend",
+    "te": "నిధుల విడుదల"
+   },
+   {
+    "label": "Activity",
+    "te": "కార్యకలాపం"
+   },
+   {
+    "label": "Performance",
+    "te": "పనితీరు"
+   },
+   {
+    "label": "Outcome",
+    "te": "ఫలితం"
+   }
+  ]
+ },
+ {
+  "id": "V27",
+  "type": "hierarchy",
+  "sectionIndex": 14,
+  "title": "Chapter map",
+  "desc": "Tree: chapter splits into policies (1958, 1983, 2003, 2013, draft), institutions (DST, DSIR, CSIR, DBT, ANRF) and missions (NQM, NSM, IndiaAI, DOM, NGHM, BioE3).",
+  "caption": "Policies set direction; institutions carry it; missions act with targets.",
+  "root": {
+   "label": "S&T policy and missions",
+   "te": "శాస్త్ర విధానం",
+   "children": [
+    {
+     "label": "Policies",
+     "te": "విధానాలు",
+     "children": [
+      {
+       "label": "1958, 1983, 2003, 2013",
+       "te": "నాలుగు"
+      },
+      {
+       "label": "Draft STIP",
+       "te": "ముసాయిదా"
+      }
+     ]
+    },
+    {
+     "label": "Institutions",
+     "te": "సంస్థలు",
+     "children": [
+      {
+       "label": "DST, DSIR, DBT",
+       "te": "విభాగాలు"
+      },
+      {
+       "label": "CSIR, ANRF",
+       "te": "సంస్థలు"
+      }
+     ]
+    },
+    {
+     "label": "Missions",
+     "te": "మిషన్లు",
+     "children": [
+      {
+       "label": "NQM, NSM, IndiaAI",
+       "te": "కంప్యూటింగ్"
+      },
+      {
+       "label": "DOM, NGHM, BioE3",
+       "te": "సముద్రం, శక్తి, జీవ"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

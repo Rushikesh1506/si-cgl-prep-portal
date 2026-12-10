@@ -1,0 +1,340 @@
+[
+  {
+    "id": "V01",
+    "sectionIndex": 0,
+    "type": "flow",
+    "title": "A marriage adds relatives",
+    "desc": "Two adults marry. One spouse’s sister becomes the other spouse’s sister-in-law.",
+    "caption": "A marriage creates ties beyond the couple.",
+    "items": [
+      {
+        "label": "Two adults",
+        "te": "ఇద్దరు పెద్దలు",
+        "note": "Separate sets of kin"
+      },
+      {
+        "label": "Recognised marriage",
+        "te": "వివాహం",
+        "note": "The spouses become kin"
+      },
+      {
+        "label": "New relationship",
+        "te": "కొత్త బంధం",
+        "note": "One spouse gains a sister-in-law"
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "sectionIndex": 1,
+    "type": "compare",
+    "title": "Count the couples",
+    "desc": "One couple with five children and two married brothers with children can both have many residents.",
+    "caption": "A household roster reveals relationships that headcount conceals.",
+    "columns": [
+      "Residents",
+      "Couples",
+      "Structure"
+    ],
+    "rows": [
+      [
+        "Parents and five children",
+        "One",
+        "Nuclear example"
+      ],
+      [
+        "Married brothers with children",
+        "Two",
+        "Extended example"
+      ]
+    ]
+  },
+  {
+    "id": "V03",
+    "sectionIndex": 2,
+    "type": "compare",
+    "title": "Three questions about one home",
+    "desc": "Address classifies residence, parental line classifies descent and decision power concerns authority.",
+    "caption": "A clue in one column cannot settle the other two.",
+    "columns": [
+      "Question",
+      "Evidence",
+      "Concept"
+    ],
+    "rows": [
+      [
+        "Where do spouses live?",
+        "Wife’s parental home",
+        "Matrilocal"
+      ],
+      [
+        "Whose line continues?",
+        "Mother’s line",
+        "Matrilineal"
+      ],
+      [
+        "Who decides?",
+        "Recognised decision power",
+        "Authority"
+      ]
+    ]
+  },
+  {
+    "id": "V04",
+    "sectionIndex": 3,
+    "type": "compare",
+    "title": "Two maternal lines in India",
+    "desc": "The Khasi account records an exogamous clan, while the historical Nayar account identifies a senior male manager.",
+    "caption": "Both examples trace descent through women.",
+    "columns": [
+      "Setting",
+      "Shared rule",
+      "Distinctive clue"
+    ],
+    "rows": [
+      [
+        "Khasi, Meghalaya",
+        "Maternal descent",
+        "Marriage outside clan"
+      ],
+      [
+        "Nayar, Kerala",
+        "Maternal descent",
+        "Karanavan managed property"
+      ]
+    ]
+  },
+  {
+    "id": "V05",
+    "sectionIndex": 4,
+    "type": "compare",
+    "title": "Read across the marriage timeline",
+    "desc": "Compare successive spouses with multiple spouses during one interval.",
+    "caption": "Only an overlap establishes simultaneous spouses.",
+    "columns": [
+      "Arrangement",
+      "Earlier interval",
+      "Later interval"
+    ],
+    "rows": [
+      [
+        "Serial monogamy",
+        "One spouse",
+        "Different spouse after first marriage ends"
+      ],
+      [
+        "Polygyny",
+        "One husband",
+        "Two current wives share husband"
+      ],
+      [
+        "Fraternal polyandry",
+        "One wife",
+        "Husbands at same time are brothers"
+      ]
+    ]
+  },
+  {
+    "id": "V06",
+    "sectionIndex": 5,
+    "type": "compare",
+    "title": "One match, several descriptions",
+    "desc": "A bride and groom may share a caste, belong to different villages and occupy differently ranked groups.",
+    "caption": "Identify the boundary or ranking before choosing the label.",
+    "columns": [
+      "Clue",
+      "Starting point",
+      "Result"
+    ],
+    "rows": [
+      [
+        "Same caste required",
+        "Caste boundary",
+        "Endogamy"
+      ],
+      [
+        "Another village required",
+        "Village boundary",
+        "Exogamy"
+      ],
+      [
+        "Groom’s group higher",
+        "Bride’s group rank",
+        "Hypergamy"
+      ]
+    ]
+  },
+  {
+    "id": "V07",
+    "sectionIndex": 6,
+    "type": "flow",
+    "title": "Three links from a husband",
+    "desc": "The route runs from a man through his wife and her brother to the brother’s daughter.",
+    "caption": "Four people on the path give three direct links.",
+    "items": [
+      {
+        "label": "Husband",
+        "te": "ప్రారంభ వ్యక్తి — భర్త",
+        "note": "Start here"
+      },
+      {
+        "label": "His wife",
+        "te": "అతని భార్య",
+        "note": "Marriage link"
+      },
+      {
+        "label": "Her brother",
+        "te": "భార్య అన్న లేదా తమ్ముడు — బావమరిది",
+        "note": "Sibling link"
+      },
+      {
+        "label": "His daughter",
+        "te": "బావమరిది కూతురు",
+        "note": "Parent-child link"
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "sectionIndex": 7,
+    "type": "compare",
+    "title": "What does each descent clue prove?",
+    "desc": "Distinguish traceable ancestors, claimed ancestors, grouped clans and two divisions covering the whole society.",
+    "caption": "Only a division covering the whole population in two parts identifies moieties.",
+    "columns": [
+      "Clue",
+      "Category"
+    ],
+    "rows": [
+      [
+        "Traceable chain to ancestor",
+        "Lineage"
+      ],
+      [
+        "Claimed common descent",
+        "Clan"
+      ],
+      [
+        "Related clans grouped together",
+        "Phratry"
+      ],
+      [
+        "One of two complementary divisions",
+        "Moiety"
+      ]
+    ]
+  },
+  {
+    "id": "V09",
+    "sectionIndex": 8,
+    "type": "compare",
+    "title": "Which relative has the special role?",
+    "desc": "Follow the child through the mother to her brother or through the father to his sister.",
+    "caption": "The parental side and the sibling must both match.",
+    "columns": [
+      "From child",
+      "Next relative",
+      "Usage"
+    ],
+    "rows": [
+      [
+        "Through mother",
+        "Her brother",
+        "Avunculate"
+      ],
+      [
+        "Through father",
+        "His sister",
+        "Amitate"
+      ]
+    ]
+  },
+  {
+    "id": "V10",
+    "sectionIndex": 9,
+    "type": "compare",
+    "title": "Sapinda counting begins at self",
+    "desc": "The individual is generation one on both routes. Ascent through the mother ends at three and through the father at five.",
+    "caption": "For a common ancestor, apply the limit separately from each proposed spouse.",
+    "columns": [
+      "Route",
+      "First",
+      "Second",
+      "Inclusive limit"
+    ],
+    "rows": [
+      [
+        "Through mother",
+        "Self",
+        "Mother",
+        "Third generation"
+      ],
+      [
+        "Through father",
+        "Self",
+        "Father",
+        "Fifth generation"
+      ]
+    ]
+  },
+  {
+    "id": "V11",
+    "sectionIndex": 10,
+    "type": "story",
+    "title": "How a work shift changes a household",
+    "desc": "Later shifts create a childcare gap. A grandparent moves in. A family obligation continues as residence changes.",
+    "caption": "Paid work can bring generations into one home.",
+    "panels": [
+      {
+        "tag": "Work",
+        "label": "Parents work late",
+        "te": "పని ఆలస్యంగా ముగుస్తుంది"
+      },
+      {
+        "tag": "Care",
+        "label": "Child returns earlier",
+        "te": "పిల్ల ముందే వస్తుంది"
+      },
+      {
+        "tag": "Move",
+        "label": "Grandparent joins family",
+        "te": "అమ్మమ్మ వచ్చి ఉంటుంది"
+      },
+      {
+        "tag": "Result",
+        "label": "Care continues at home",
+        "te": "ఇంట్లో సంరక్షణ కొనసాగుతుంది"
+      }
+    ]
+  },
+  {
+    "id": "V12",
+    "sectionIndex": 11,
+    "type": "compare",
+    "title": "Test the final word",
+    "desc": "Compare words that start alike but identify different evidence in a statement question.",
+    "caption": "Match the claim to its own kind of evidence.",
+    "columns": [
+      "Clue",
+      "Supported label",
+      "Further evidence needed"
+    ],
+    "rows": [
+      [
+        "Lives with husband’s parents",
+        "Patrilocal",
+        "Descent rule"
+      ],
+      [
+        "Children enter mother’s line",
+        "Matrilineal",
+        "Who controls decisions"
+      ],
+      [
+        "Woman has multiple husbands",
+        "Polyandry",
+        "Whether husbands are brothers"
+      ]
+    ]
+  }
+]

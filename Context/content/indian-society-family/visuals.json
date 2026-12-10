@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "A marriage adds relatives",
+    "desc": "Two adults marry. One spouse’s sister becomes the other spouse’s sister-in-law.",
+    "caption": "A marriage creates ties beyond the couple.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "Count the couples",
+    "desc": "One couple with five children and two married brothers with children can both have many residents.",
+    "caption": "A household roster reveals relationships that headcount conceals.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "Three questions about one home",
+    "desc": "Address classifies residence, parental line classifies descent and decision power concerns authority.",
+    "caption": "A clue in one column cannot settle the other two.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "Two maternal lines in India",
+    "desc": "The Khasi account records an exogamous clan, while the historical Nayar account identifies a senior male manager.",
+    "caption": "Both examples trace descent through women.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "Read across the marriage timeline",
+    "desc": "Compare successive spouses with multiple spouses during one interval.",
+    "caption": "Only an overlap establishes simultaneous spouses.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "One match, several descriptions",
+    "desc": "A bride and groom may share a caste, belong to different villages and occupy differently ranked groups.",
+    "caption": "Identify the boundary or ranking before choosing the label.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "Three links from a husband",
+    "desc": "The route runs from a man through his wife and her brother to the brother’s daughter.",
+    "caption": "Four people on the path give three direct links.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "What does each descent clue prove?",
+    "desc": "Distinguish traceable ancestors, claimed ancestors, grouped clans and two divisions covering the whole society.",
+    "caption": "Only a division covering the whole population in two parts identifies moieties.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "Which relative has the special role?",
+    "desc": "Follow the child through the mother to her brother or through the father to his sister.",
+    "caption": "The parental side and the sibling must both match.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "Sapinda counting begins at self",
+    "desc": "The individual is generation one on both routes. Ascent through the mother ends at three and through the father at five.",
+    "caption": "For a common ancestor, apply the limit separately from each proposed spouse.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "How a work shift changes a household",
+    "desc": "Later shifts create a childcare gap. A grandparent moves in. A family obligation continues as residence changes.",
+    "caption": "Paid work can bring generations into one home.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "Test the final word",
+    "desc": "Compare words that start alike but identify different evidence in a statement question.",
+    "caption": "Match the claim to its own kind of evidence.",
+    "generatedFrom": "visual-specs.json"
+  }
+]

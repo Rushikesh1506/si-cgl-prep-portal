@@ -1,0 +1,1145 @@
+{
+ "chapterId": "harappa",
+ "subject": "History",
+ "coreIdea": "The Harappan (Indus Valley) Civilisation was South Asia's first urban culture. Its Mature phase (c. 2600-1900 BCE) is known only through archaeology: planned cities, standard bricks and weights, seals with an undeciphered script, specialised crafts and long-distance trade. Because nothing written can be read, every statement about its society, religion or government is an interpretation of material evidence, and the exam tests whether the student keeps evidence and interpretation apart.",
+ "whyItMatters": "APPSC Group 2 Screening (Indian History) asks site-feature matching, discovery chronology, statement questions on town planning, trade, seals and decline. It is the base for the Vedic Age (Week 1) and for every later comparison of urban life (Mauryan, Satavahana cities).",
+ "scope": {
+  "in": [
+   "discovery and naming",
+   "phases and dates",
+   "major sites and their evidence",
+   "town planning and drainage",
+   "subsistence and crafts",
+   "trade, seals, script, weights",
+   "social differences and authority",
+   "religious interpretations",
+   "decline and its explanations",
+   "the AP and Deccan link"
+  ],
+  "out": [
+   "Vedic Age (separate Week 1 chapter)",
+   "Prehistoric Andhra Pradesh (ap-prehistory-expanded)"
+  ],
+  "buildsOn": [],
+  "extendsNotRepeats": []
+ },
+ "facts": [
+  {
+   "id": "F01",
+   "claim": "The Harappan civilisation is named after Harappa, the first site where it was discovered.",
+   "value": "Harappa",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Terminologies box p1; Section 3 p5"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson 2008)",
+    "locator": "Ch 4, The Harappan civilization"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "It is also called the Indus Valley Civilisation; 'Harappan' is preferred because many sites lie outside the Indus valley."
+  },
+  {
+   "id": "F02",
+   "claim": "The Mature Harappan phase is dated c. 2600-1900 BCE; the Early Harappan is c. 6000-2600 BCE and the Late Harappan c. 1900-1300 BCE.",
+   "value": "c. 2600-1900 BCE",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Terminologies box p1"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, chronology table"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The dates are approximate (radiocarbon based)."
+  },
+  {
+   "id": "F03",
+   "claim": "Daya Ram Sahni found seals at Harappa (excavations began in 1921) and Rakhal Das Banerji found similar seals at Mohenjodaro (1922).",
+   "value": "1921; 1922",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 10.2 p20; Timeline 2 p25"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, history of discovery"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Earlier, in 1875, Alexander Cunningham published a Harappan seal but did not realise how old it was (Timeline 2 p25)."
+  },
+  {
+   "id": "F04",
+   "claim": "John Marshall, Director-General of the Archaeological Survey of India, announced the discovery of a new civilisation in the Indus valley to the world in 1924.",
+   "value": "1924",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 10.2 p20"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, history of discovery"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Marshall's announcement linked the finds at Harappa and Mohenjodaro as one civilisation."
+  },
+  {
+   "id": "F05",
+   "claim": "Marshall excavated in regular horizontal units measured uniformly across the mound, ignoring the stratigraphy, so finds from different layers were grouped together; R.E.M. Wheeler later followed the stratigraphy.",
+   "value": "Marshall; Wheeler",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 10.2 p20-21; Section 10.3 p21"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "This is why the exact find-context of many early objects is lost."
+  },
+  {
+   "id": "F06",
+   "claim": "Harappa lies on the Ravi and Mohenjodaro on the Indus; Harappa was badly damaged by brick robbers.",
+   "value": "Ravi; Indus",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Map 1 p2; box The plight of Harappa p6"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, Map"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Both sites are now in Pakistan (Harappa in Punjab, Mohenjodaro in Sindh)."
+  },
+  {
+   "id": "F07",
+   "claim": "Mohenjodaro was divided into a smaller, higher Citadel (built on mud-brick platforms, walled) and a larger, lower Lower Town (also walled) with residential buildings.",
+   "value": "Citadel; Lower Town",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3 p5-6"
+   },
+   "secondSource": {
+    "ref": "NCERT Class VI, Our Pasts I, 'In the Earliest Cities'",
+    "locator": "section on the citadel"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The platforms were laid first, so the settlement was planned before houses were built."
+  },
+  {
+   "id": "F08",
+   "claim": "Harappan bricks, sun-dried or baked, had a standardised ratio: length four times and breadth twice the height (1:2:4).",
+   "value": "1:2:4",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3 p6"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, town planning"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The same ratio is found at sites far apart, which points to shared standards."
+  },
+  {
+   "id": "F09",
+   "claim": "Mohenjodaro's roads and streets were laid out on an approximate grid pattern, intersecting at right angles; streets with drains were laid out first and houses built along them.",
+   "value": "grid",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3.1 p6"
+   },
+   "secondSource": {
+    "ref": "NCERT Class VI, Our Pasts I, 'In the Earliest Cities'",
+    "locator": "section on drains"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Every house had to be connected to the street drains, so the drains came first."
+  },
+  {
+   "id": "F10",
+   "claim": "Houses in Mohenjodaro were centred on a courtyard, had no windows in the walls along the ground level, every house had its own bathroom paved with bricks, and many had wells; the city is estimated to have had about 700 wells.",
+   "value": "about 700 wells",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3.2 p7"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, houses"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The blank street walls are read as a concern for privacy."
+  },
+  {
+   "id": "F11",
+   "claim": "The Great Bath is a large rectangular tank in a courtyard in the Citadel at Mohenjodaro, with flights of steps on the north and south, made watertight by setting bricks on edge with gypsum mortar.",
+   "value": "Great Bath, Mohenjodaro",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3.3 p8"
+   },
+   "secondSource": {
+    "ref": "NCERT Class VI, Our Pasts I, 'In the Earliest Cities'",
+    "locator": "Great Bath box"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Its uniqueness and setting suggest a special ritual bath; that is an interpretation, not a recorded fact."
+  },
+  {
+   "id": "F12",
+   "claim": "The Citadel at Mohenjodaro also had a large structure identified as a warehouse (earlier called a granary), of which only the lower brick portions survive.",
+   "value": "warehouse",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3.3 p8"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh, A History of Ancient and Early Medieval India (Pearson 2008)",
+    "locator": "Ch 4, Mohenjodaro"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Older books, following Wheeler, called it a 'granary'; NCERT uses 'warehouse'."
+  },
+  {
+   "id": "F13",
+   "claim": "Harappans ate wheat, barley, lentil, chickpea and sesame; millets are found at sites in Gujarat; rice grains are relatively rare.",
+   "value": "wheat, barley; millets in Gujarat",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 2 p2-3"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, agriculture"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Animal bones show cattle, sheep, goat, buffalo and pig were domesticated."
+  },
+  {
+   "id": "F14",
+   "claim": "Terracotta models of the plough have been found at sites in Cholistan and at Banawali (Haryana), and a ploughed field has been found at Kalibangan (Rajasthan), associated with Early Harappan levels.",
+   "value": "Banawali; Kalibangan",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 2.1 p3"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, agriculture"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The Kalibangan field had two sets of furrows at right angles, suggesting two crops grown together."
+  },
+  {
+   "id": "F15",
+   "claim": "Most Harappan sites lie in semi-arid lands where irrigation was probably needed; traces of canals have been found at Shortughai in Afghanistan, and water reservoirs at Dholavira.",
+   "value": "Shortughai canals; Dholavira reservoirs",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 2.1 p3-4"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Water stored in reservoirs at Dholavira may have been used for agriculture."
+  },
+  {
+   "id": "F16",
+   "claim": "Chanhudaro is a tiny settlement (less than 7 hectares) almost exclusively devoted to craft production: bead-making, shell-cutting, metal-working, seal-making and weight-making.",
+   "value": "Chanhudaro; less than 7 hectares",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 5 p10"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, crafts"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Mohenjodaro, by contrast, covered about 125 hectares."
+  },
+  {
+   "id": "F17",
+   "claim": "Beads were made of carnelian, jasper, crystal, quartz, steatite, copper, bronze, gold, shell, faience and terracotta; the red colour of carnelian came from firing the yellowish raw material.",
+   "value": "carnelian; steatite; faience",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 5 p10-11"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, crafts"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Archaeologists identify a production centre by raw material, tools, unfinished objects and waste found together."
+  },
+  {
+   "id": "F18",
+   "claim": "Nageshwar and Balakot, near the coast, were specialised centres for making shell objects such as bangles, ladles and inlay.",
+   "value": "Nageshwar; Balakot",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 5 p11; Section 6.1 p12"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, crafts"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Finished shell objects were taken from these centres to the large cities."
+  },
+  {
+   "id": "F19",
+   "claim": "Harappans procured materials by settlements and expeditions: Shortughai in Afghanistan near lapis lazuli sources, Lothal near carnelian (Bharuch) and steatite sources, expeditions to the Khetri region of Rajasthan for copper and to south India for gold.",
+   "value": "Shortughai; Lothal; Khetri; south India",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 6.1 p12"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, trade"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The Khetri area is linked with the Ganeshwar-Jodhpura culture, which had copper objects."
+  },
+  {
+   "id": "F20",
+   "claim": "Copper from Oman reached Harappan sites: chemical analyses show nickel traces in both Omani copper and Harappan artefacts, and a large Harappan jar coated with black clay has been found at Omani sites.",
+   "value": "Oman copper",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 6.2 p13"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, trade"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Harappan goods may have been exchanged for Omani copper."
+  },
+  {
+   "id": "F21",
+   "claim": "Mesopotamian texts mention contact with Dilmun (probably Bahrain), Magan (perhaps Oman) and Meluhha (possibly the Harappan region); products from Meluhha included carnelian, lapis lazuli, copper, gold and varieties of wood, and the texts call Meluhha a land of seafarers.",
+   "value": "Dilmun; Magan; Meluhha",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 6.2 p13-14"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, trade"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The identifications are scholarly inferences, not names read on Harappan objects."
+  },
+  {
+   "id": "F22",
+   "claim": "Seals and sealings were used for long-distance communication: a bag of goods was tied, its knot covered with wet clay and pressed with a seal, so an intact sealing showed the goods had not been tampered with.",
+   "value": "sealing",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 7.1 p15"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, seals"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The sealing also conveyed the identity of the sender."
+  },
+  {
+   "id": "F23",
+   "claim": "The Harappan script is undeciphered; it was not alphabetic, had between 375 and 400 signs, was written from right to left, and most inscriptions are short, the longest containing about 26 signs.",
+   "value": "375-400 signs; about 26 signs; right to left",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 7.2 p15"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, script"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Right-to-left is inferred from wider spacing on the right and cramping on the left on some seals."
+  },
+  {
+   "id": "F24",
+   "claim": "Harappan weights were usually made of chert, generally cubical, with no markings; the lower denominations were binary (1, 2, 4, 8, 16, 32) and the higher denominations followed the decimal system (160, 200, 320, 640).",
+   "value": "chert; binary lower; decimal higher",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 7.3 p15-16"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, weights"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Small weights were probably used for jewellery and beads."
+  },
+  {
+   "id": "F25",
+   "claim": "Burials at Harappan sites were usually in pits; some graves contain pottery and ornaments, and differences in grave goods (for example jewellery or a copper mirror in some graves) are used to study social differences.",
+   "value": "burials",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 4.1 p9"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, burials"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "On the whole the Harappans did not bury precious things with the dead."
+  },
+  {
+   "id": "F26",
+   "claim": "Archaeologists classify artefacts as utilitarian (everyday objects of stone or clay) and luxuries (rare objects of costly non-local materials, such as faience pots), and use their distribution to infer social differences.",
+   "value": "utilitarian vs luxury",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 4.2 p9-10"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Rare objects are found mainly in large settlements such as Mohenjodaro and Harappa."
+  },
+  {
+   "id": "F27",
+   "claim": "Uniform bricks, seals, weights and planning suggest decisions taken and implemented across a wide area, but no certain palace or ruler has been found; scholars hold three views: no rulers and everybody equal; several rulers, one per city; or a single state. A large building at Mohenjodaro was labelled a 'palace' and a stone statue the 'priest-king' without firm evidence.",
+   "value": "priest-king",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 8 p16; Section 8.1 p16-17"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, polity"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "The label 'priest-king' was borrowed from Mesopotamian history."
+  },
+  {
+   "id": "F28",
+   "claim": "Some seals show a figure seated cross-legged in a 'yogic' posture surrounded by animals; it has been interpreted as a 'proto-Shiva', and terracotta female figurines have been interpreted as mother goddesses, but these readings are tentative.",
+   "value": "proto-Shiva",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 11.2 p23"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, religion"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Archaeologists tend to label unusual or unfamiliar objects as 'religious'."
+  },
+  {
+   "id": "F29",
+   "claim": "By c. 1800 BCE most Mature Harappan sites in regions such as Cholistan had been abandoned, while population expanded into new settlements in Gujarat, Haryana and western Uttar Pradesh.",
+   "value": "c. 1800 BCE",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 9 p17"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, decline"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "In the later phase, distinctive artefacts such as weights, seals, special beads and writing disappear, long-distance trade declines, and houses and planning change."
+  },
+  {
+   "id": "F30",
+   "claim": "Explanations offered for the end of the Mature Harappan phase include climatic change, deforestation, excessive floods, the shifting and/or drying up of rivers and overuse of the landscape; the disappearance of a unifying element, perhaps the Harappan state, is also suggested.",
+   "value": "multiple causes",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 9 p17"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, decline"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Some causes explain the abandonment of particular settlements; none alone explains the end of the whole civilisation."
+  },
+  {
+   "id": "F31",
+   "claim": "R.E.M. Wheeler cited skeletons found at Mohenjodaro as evidence of an 'Aryan' invasion; in the 1960s George Dales showed the skeletons did not belong to the same period and that there was no evidence of a massacre.",
+   "value": "Wheeler; Dales",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Source 3 box p18"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, decline"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Wheeler wrote in 1947; Dales published in 1964. Wheeler linked the Rigvedic god Indra, called puramdara (destroyer of forts), to the destruction."
+  },
+  {
+   "id": "F32",
+   "claim": "Lothal, in Gujarat, was a centre of bead-making (drills found) whose excavation began in 1955 under S.R. Rao; a large brick basin there was interpreted by Rao as a dockyard, a reading others dispute.",
+   "value": "Lothal dockyard",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 5 p11 (drills); Timeline 2 p25 (1955 S.R. Rao)"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, Lothal (dockyard debate)"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Excavated by S.R. Rao."
+  },
+  {
+   "id": "F33",
+   "claim": "Dholavira, on the arid island of Khadir in Gujarat, had a fortified citadel (castle with bailey), a middle town and a lower town, reservoirs east and south of the citadel, and a signboard inscription; it was inscribed as a UNESCO World Heritage Site in 2021.",
+   "value": "Dholavira; three parts; 2021",
+   "risk": "high",
+   "source": {
+    "ref": "UNESCO World Heritage List, 'Dholavira: a Harappan City' (No. 1645)",
+    "locator": "Brief synthesis; inscribed 2021 (44th session)"
+   },
+   "secondSource": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 2.1 p4 (reservoirs); Fig 1.21 p15 (signboard)"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Most Harappan cities had two parts; Dholavira's three-part plan is the exception the exam likes."
+  },
+  {
+   "id": "F34",
+   "claim": "Kalibangan (Rajasthan) and Banawali (Haryana) are shown in the Saraswati basin on NCERT's map; structures interpreted as fire altars have been found at Kalibangan and Lothal.",
+   "value": "Kalibangan; fire altars",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 11.2 p23; Map 1 p2"
+   },
+   "secondSource": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, Kalibangan"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Fire altars are another interpretation of a structure, not a written record of ritual."
+  },
+  {
+   "id": "F35",
+   "claim": "No Mature Harappan settlement has been found in present-day Andhra Pradesh; the southernmost site with Harappan links usually cited is Daimabad on the Pravara river in Maharashtra.",
+   "value": "Daimabad",
+   "risk": "high",
+   "source": {
+    "ref": "Upinder Singh (2008)",
+    "locator": "Ch 4, extent of the civilisation"
+   },
+   "secondSource": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Terminologies box p1 (Maharashtra within the extent)"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "VERIFY with owner: standard books cite Daimabad (Ahmednagar district, Late Harappan); some lists name other sites. At the same time the Deccan, including Andhra Pradesh, had Neolithic-Chalcolithic farming villages; south India supplied gold (F19)."
+  },
+  {
+   "id": "F36",
+   "claim": "Mohenjodaro yielded a bronze figurine of a young woman (the 'dancing girl') and a steatite bust of a bearded man (the 'priest-king').",
+   "value": "dancing girl; priest-king",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Fig 1.23 p16; Section 11.2 p23"
+   },
+   "secondSource": {
+    "ref": "NCERT Class VI, Our Pasts I, In the Earliest Cities",
+    "locator": "figures of Mohenjodaro finds"
+   },
+   "verified": true,
+   "verifiedBy": "claude-factcheck-ncert-2026-12-07",
+   "context": "Both names are modern labels given by archaeologists."
+  },
+  {
+   "id": "F37",
+   "claim": "More than 2000 Harappan sites have been found; most lie between the Indus and Saraswati basins, nearly two-thirds in the Saraswati basin. Five major cities are identified: Rakhigarhi, Mohenjodaro, Harappa, Dholavira and Ganweriwala; other sites are regional centres, agricultural villages, ports and manufacturing centres.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Box 'Harappan Settlements' p2"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F38",
+   "claim": "Harappan pottery, bricks, seals, weights, beads and copper-bronze objects are found from Afghanistan, Baluchistan, Sind and Punjab (Pakistan) to Jammu and Kashmir, Punjab, Haryana, Rajasthan, Uttar Pradesh, Gujarat and Maharashtra.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Terminologies box p1; Map 1 p2"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F39",
+   "claim": "Before the Mature phase, the region had several archaeological cultures with distinctive pottery, agriculture, pastoralism and some crafts; settlements were small with virtually no large buildings. NCERT notes the emergence of Harappan culture from early farming communities of around 7000 BCE, and calls the urban phase the result of gradual internal development.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 1 'Beginnings' p2"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F40",
+   "claim": "Archaeo-botanists reconstruct diet from charred grains and seeds. Archaeo-zoologists show that cattle, sheep, goat, buffalo and pig were domesticated. Bones of wild boar, deer and gharial, and of fish and fowl, are also found; we do not know if Harappans hunted the wild animals themselves.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 2 p2-3"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F41",
+   "claim": "The bull appears on seals and in terracotta, so archaeologists infer that oxen were used for ploughing. The Kalibangan ploughed field had two sets of furrows at right angles, suggesting two crops grown together. It is not known whether harvesting used stone blades in wooden handles or metal tools.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 2.1 p3"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F42",
+   "claim": "Grinding used saddle querns of hard gritty igneous rock or sandstone. Ernest Mackay (Further Excavations at Mohenjodaro, 1937) described two types: one for grain and one used as a pounder, which his workmen called 'curry stones'. Archaeologists use present-day analogies like this to identify artefacts.",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Source 1 p4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F43",
+   "claim": "At Mohenjodaro, if one labourer moved about a cubic metre of earth a day, the platforms alone would have needed four million person-days. Once platforms were in place, building was limited to them, so the settlement was planned first and then built.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3 p6"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F44",
+   "claim": "Main drains were bricks set in mortar, covered with loose bricks (sometimes limestone) that could be lifted for cleaning; house drains emptied first into a sump or cesspit; long channels had sumps at intervals. Mackay called it 'the most complete ancient system as yet discovered'. Drains were also found in small settlements: at Lothal houses were mud brick but drains were burnt brick.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Source 2 p7"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F45",
+   "claim": "Most settlements had a small high western part and a larger low eastern part, but at Dholavira and Lothal the entire settlement was fortified and sections inside were separated by walls; the Citadel at Lothal was not walled off but was built at a height.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Box 'Citadels' p6"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F46",
+   "claim": "Every house in Mohenjodaro needed at least one wall on a street so waste water could reach the street drains. The main entrance gave no direct view of the interior or courtyard. Some houses had staircases to a second storey or roof; many wells were in rooms reachable from outside, perhaps for passers-by.",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3.1 p6; Section 3.2 p7"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F47",
+   "claim": "The Great Bath had rooms on three sides, one with a large well; water from the tank flowed into a huge drain. Across a lane to the north was a smaller building with eight bathrooms, four on each side of a corridor. Its uniqueness and its setting in the Citadel led scholars to suggest a special ritual bath.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 3.3 p8"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F48",
+   "claim": "In some burial pits the hollow was lined with bricks; whether this shows social difference is not certain. Jewellery is found in burials of both men and women: in the mid-1980s, at the Harappa cemetery, an ornament of three shell rings, a jasper bead and hundreds of micro beads was found near a male skull. On the whole, Harappans did not bury precious things with the dead.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 4.1 p9"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F49",
+   "claim": "Rare objects of valuable materials are concentrated in large settlements like Mohenjodaro and Harappa: miniature faience pots, perhaps perfume bottles, are found mostly there and none at small Kalibangan. All the gold jewellery at Harappan sites came from hoards (objects stored, often in pots, and never retrieved). Spindle whorls of faience blur the utilitarian/luxury line.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 4.2 p9-10"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F50",
+   "claim": "Mohenjodaro covered 125 hectares, Chanhudaro under 7. Steatite, a very soft stone, was easy to work, and some beads were moulded from steatite paste; how the steatite micro bead was made is still a puzzle. Carnelian nodules were chipped, flaked, ground, polished and drilled; specialised drills are found at Chanhudaro, Lothal and Dholavira.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 5 p10-11"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F51",
+   "claim": "To identify a craft centre, archaeologists look for raw material (stone nodules, whole shells, copper ore), tools, unfinished objects, rejects and waste; waste is one of the best indicators. Such traces show craft production also in large cities such as Mohenjodaro and Harappa.",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 5.1 p11-12"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F52",
+   "claim": "Clay was local, but stone, timber and metal came from outside the alluvial plain. Terracotta toy models of bullock carts suggest overland transport; routes along the Indus and its tributaries and along the coast were probably used too.",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 6 p12"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F53",
+   "claim": "Expeditions went to the Khetri region of Rajasthan for copper and to south India for gold. The Khetri area has the Ganeshwar-Jodhpura culture, with non-Harappan pottery and unusual wealth of copper objects; its people possibly supplied copper. Steatite micro beads found in such areas show contact.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 6.1 p12"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F54",
+   "claim": "Mesopotamian texts of the third millennium BCE say copper came from Magan (perhaps Oman), and copper at Mesopotamian sites also has nickel traces. Harappan seals, weights, dice and beads found there suggest contact. A Mesopotamian cylinder seal carries a humped bull motif from the Indus region; round 'Persian Gulf' seals in Bahrain carry Harappan motifs, and Dilmun weights followed the Harappan standard. Meluhha is called a land of seafarers; a myth mentions its haja-bird, perhaps the peacock; seals show ships and boats.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 6.2 p13-14; Figs 1.18-1.20"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F55",
+   "claim": "Seals were made of steatite and usually carry an animal motif and a line of writing, probably the owner's name and title; the motif may have conveyed meaning to those who could not read. Writing is found on seals, copper tools, jar rims, copper and terracotta tablets, jewellery, bone rods and a signboard at Dholavira.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Intro p1; Section 7.2 p15; Fig 1.21"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F56",
+   "claim": "The smaller weights were probably used for jewellery and beads, and metal scale-pans have been found.",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 7.3 p16"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F57",
+   "claim": "A large building at Mohenjodaro was labelled a palace, but no spectacular finds came from it. The 'priest-king' name was borrowed from Mesopotamian history. The three views: no rulers and equal status; several rulers (one each for Mohenjodaro, Harappa and so on); or a single state, argued from similar artefacts, planned settlements, standard brick ratio and settlements near raw materials. The current NCERT adds that the Harappans likely practised some sort of democratic system.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 8.1 p16-17"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F58",
+   "claim": "After 1900 BCE, in sites still occupied, weights, seals and special beads disappeared; writing, long-distance trade and craft specialisation disappeared; house building got worse and large public buildings stopped. Life became rural in the 'Late Harappan' or 'successor cultures'. NCERT reads the change as the end of a strong unifying element, perhaps the Harappan state; new cities arose more than a millennium later in a different region.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 9 p17; Map 4"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F59",
+   "claim": "Marshall (1931) described skeletons in Deadman Lane at Mohenjodaro; sixteen skeletons with ornaments were found in the same area in 1925. In 1947 Wheeler linked them to the Rigveda, where Indra is called puramdara, fort-destroyer, and wrote 'Indra stands accused'. George Dales (1964, 'The Mythical Massacre at Mohenjodaro') found no destruction level, no burning and no final defence of the citadel.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Source 3 p18"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F60",
+   "claim": "Rakhigarhi in Hisar district, Haryana, is the biggest Harappan city, spread over 550 hectares. DNA from its skeletons was studied by Deccan College (Pune) with CCMB (Hyderabad) and Harvard Medical College. NCERT reports that the Harappans were indigenous, their genetic roots go back to 10,000 BCE, and the continuity rules out large-scale immigration of 'Aryans' (Vasant Shinde et al., Cell, 2019). Reconstructed 3D faces of a Harappan male and female resemble the modern population of Haryana.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Source 3 p18"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F61",
+   "claim": "Alexander Cunningham, first Director-General of the ASI and 'father of Indian archaeology', studied the Early Historic period (c. sixth century BCE to fourth century CE), used the accounts of Chinese Buddhist pilgrims to locate sites, and believed Indian history began with the first cities of the Ganga valley; so he could not date the Harappan seal an Englishman gave him. In 1875 he noted that bricks taken from Harappa could lay about 100 miles of the Lahore-Multan railway.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 10.1 p19; box p6"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F62",
+   "claim": "Marshall was the first professional archaeologist in India, with experience in Greece and Crete. S.N. Roy wrote that 'Marshall left India three thousand years older than he had found her', because similar seals at Mesopotamian sites showed the civilisation was contemporaneous with Mesopotamia.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 10.2 p20"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F63",
+   "claim": "Wheeler, an ex-army brigadier, became Director-General in 1944 and dug by stratigraphy. After Partition the major sites were in Pakistan, so Indian archaeologists surveyed Kutch, Punjab and Haryana, finding and excavating Kalibangan, Lothal, Rakhigarhi and Dholavira.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 10.3 p21"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F64",
+   "claim": "NCERT Timeline 2: Wheeler excavated Harappa in 1946; B.B. Lal and B.K. Thapar began at Kalibangan in 1960; M.R. Mughal explored Bahawalpur from 1974; an American team began at Harappa in 1986; R.S. Bisht began Dholavira in 1990; Amrendra Nath began Rakhigarhi in 1997; Vasant Shinde began archaeogenetic research at Rakhigarhi in 2013.",
+   "risk": "high",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Timeline 2 p25"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F65",
+   "claim": "Organic materials (cloth, leather, wood, reeds) usually decay; stone, terracotta and metal survive. Only broken or useless objects were thrown away, so intact valuables are accidental finds. Archaeologists classify by material and by function, judge function by present-day resemblance and by context (house, drain, grave, kiln), and learn about clothing indirectly from sculpture, though cotton traces exist.",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 11-11.1 p22"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F66",
+   "claim": "A mound is built up from occupational debris; sterile layers mark abandonment. Normally the lowest layers are oldest and the highest most recent; studying layers is stratigraphy.",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Box 'Sites, mounds, layers' p20"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F67",
+   "claim": "Early archaeologists treated unusual objects as religious: jewelled female figurines as mother goddesses, the seated 'priest-king' type of statue, the Great Bath, and fire altars at Kalibangan and Lothal. Plant motifs on seals are read as nature worship; the one-horned 'unicorn' seems a mythical composite animal; conical stones were called lingas, though Mackay (1948) thought they could be gamesmen for board-games.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 11.2 p23-24"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F68",
+   "claim": "The Rigveda (compiled c. 1500-1000 BCE) mentions Rudra, a later name of Shiva, but Rudra there is neither Pashupati nor a yogi, so the 'proto-Shiva' reading is uncertain; some scholars call the figure a shaman.",
+   "risk": "medium",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 11.2 p23-24"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F69",
+   "claim": "Questions NCERT leaves open: was the Great Bath ritual, how widespread was literacy, why cemeteries show little social difference, gender roles (did women make or only paint pots?), what female figurines were for, whether a bilingual inscription will ever be found, and the relation between Harappans and the Vedic people (some scholars argue they were the same).",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Section 11.2 p24"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  },
+  {
+   "id": "F70",
+   "claim": "Wheeler described reaching Harappa on a May night in 1944 by a four-mile tonga ride from a small railway station; warned to finish by 7.30 next morning because of heat, he was still digging six hours later (My Archaeological Mission to India and Pakistan, 1976).",
+   "risk": "low",
+   "source": {
+    "ref": "NCERT Class XII, Themes in Indian History Part I, Theme 1 'Bricks, Beads and Bones' (reprint 2026-27, lehs101.pdf)",
+    "locator": "Box 'Wheeler at Harappa' p21"
+   },
+   "verified": true,
+   "verifiedBy": "claude-ncert-read-2026-12-07"
+  }
+ ],
+ "allowedNumbers": [
+  "6000",
+  "2600",
+  "1900",
+  "1300",
+  "1800",
+  "1875",
+  "1921",
+  "1922",
+  "1924",
+  "1944",
+  "1947",
+  "1955",
+  "1960",
+  "1964",
+  "1990",
+  "2021",
+  "375",
+  "400",
+  "26",
+  "700",
+  "125",
+  "7",
+  "160",
+  "200",
+  "320",
+  "640",
+  "2000",
+  "7000",
+  "1937",
+  "1948",
+  "1931",
+  "1925",
+  "1946",
+  "1974",
+  "1980",
+  "1986",
+  "1997",
+  "2013",
+  "2019",
+  "550",
+  "10000",
+  "1500",
+  "1000",
+  "100",
+  "1976"
+ ],
+ "misconceptions": [
+  {
+   "id": "M01",
+   "wrong": "The civilisation was discovered in 1924.",
+   "right": "Excavation at Harappa began in 1921 and at Mohenjodaro in 1922; 1924 is when Marshall announced a new civilisation.",
+   "whyTempting": "1924 is the famous announcement date."
+  },
+  {
+   "id": "M02",
+   "wrong": "Every Harappan city had the same two-part plan.",
+   "right": "Most had a Citadel and a Lower Town, but Dholavira had three parts and Lothal's layout differs; some small sites had no citadel at all.",
+   "whyTempting": "Mohenjodaro is the textbook model and gets generalised."
+  },
+  {
+   "id": "M03",
+   "wrong": "The Harappan script has been deciphered as an early form of Sanskrit or Tamil.",
+   "right": "The script remains undeciphered; signs are evidence, not translated text.",
+   "whyTempting": "Popular claims of decipherment appear often in the media."
+  },
+  {
+   "id": "M04",
+   "wrong": "The Aryan invasion destroyed the Harappan cities in a massacre.",
+   "right": "Dales showed the Mohenjodaro skeletons were not from one period and showed no massacre; decline was gradual and regional with several causes.",
+   "whyTempting": "Wheeler's dramatic theory is still repeated."
+  },
+  {
+   "id": "M05",
+   "wrong": "Harappan weights followed the decimal system throughout.",
+   "right": "Lower denominations were binary (1, 2, 4, 8, 16...); only higher denominations were decimal.",
+   "whyTempting": "Students assume ancient systems match the modern decimal habit."
+  },
+  {
+   "id": "M06",
+   "wrong": "The Great Bath and the 'priest-king' prove a temple-based priestly government.",
+   "right": "They are interpretations; no temple, palace or king has been identified with certainty.",
+   "whyTempting": "Modern labels sound like recorded facts."
+  },
+  {
+   "id": "M07",
+   "wrong": "Rice was the staple Harappan crop.",
+   "right": "Wheat and barley were the main grains; rice grains are relatively rare; millets are found in Gujarat.",
+   "whyTempting": "Students project present-day Indian staple foods backward."
+  },
+  {
+   "id": "M08",
+   "wrong": "Harappan sites have been found in Andhra Pradesh.",
+   "right": "None of the Mature phase; Daimabad in Maharashtra is the southernmost site usually cited; AP was linked through materials such as gold from south India.",
+   "whyTempting": "Questions on 'southern extent' tempt students to name a familiar region."
+  },
+  {
+   "id": "M09",
+   "wrong": "Chanhudaro and Lothal had large citadels like Mohenjodaro.",
+   "right": "Chanhudaro is a tiny craft settlement with no citadel; Lothal is known for bead-making and a basin read as a dockyard.",
+   "whyTempting": "Students expect every famous site to be a big city."
+  }
+ ],
+ "glossary": [],
+ "pyqLinks": [],
+ "examDNA": {
+  "formats": [
+   "site-feature match",
+   "statement (two or three statements)",
+   "chronology of discovery",
+   "assertion-reason on decline"
+  ],
+  "commonDistractors": [
+   "right-fact-wrong-person",
+   "near-date",
+   "swapped-pair",
+   "over-generalisation"
+  ]
+ },
+ "review": {
+  "factCheck": "PENDING",
+  "checkedBy": "independent fact-check session required",
+  "checkedAt": null,
+  "factsChecked": 0,
+  "corrections": [],
+  "openItems": [
+   "F35 Daimabad: confirmed only by a standard book, not by NCERT or ASI; owner to confirm",
+   "F37-F69 added 2026-12-07 from NCERT XII Theme 1 by Claude; need the independent fact-check like F01-F36"
+  ],
+  "factCheckResetForPrelimsFix": true
+ }
+}

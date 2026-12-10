@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "kind": "svg",
+    "file": "assets/V01.svg",
+    "sectionIndex": 0,
+    "title": "Cabinet Mission seat allocation",
+    "desc": "389 seats divide into 296 for British India and 93 for princely states. British India divides into 292 and four.",
+    "caption": "292 is only the governors' province component of 296.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V02",
+    "kind": "svg",
+    "file": "assets/V02.svg",
+    "sectionIndex": 1,
+    "title": "Meeting, proposal, acceptance",
+    "desc": "The opening meeting preceded Nehru's introduction, which preceded the Assembly's adoption of the Objectives Resolution.",
+    "caption": "Moving and adopting the Resolution were separate events.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V03",
+    "kind": "svg",
+    "file": "assets/V03.svg",
+    "sectionIndex": 2,
+    "title": "Collective constitution-making",
+    "desc": "Subject committees prepared recommendations. The Assembly debated them and sought consensus, with voting where needed.",
+    "caption": "Drafting leadership worked within collective deliberation.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V04",
+    "kind": "svg",
+    "file": "assets/V04.svg",
+    "sectionIndex": 3,
+    "title": "Adopt, sign, commence",
+    "desc": "Adoption occurred in November, signatures in January, then general commencement. Some provisions began at adoption.",
+    "caption": "The event verb determines the correct date.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V05",
+    "kind": "svg",
+    "file": "assets/V05.svg",
+    "sectionIndex": 4,
+    "title": "Specific sources, specific features",
+    "desc": "American influence concerns rights and the Preamble precedent; Irish influence concerns Directive Principles; British influence concerns cabinet government.",
+    "caption": "Identify the feature before naming its source.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V06",
+    "kind": "svg",
+    "file": "assets/V06.svg",
+    "sectionIndex": 5,
+    "title": "Read authority before character",
+    "desc": "The people establish the Constitution. Sovereign describes independence, Socialist addresses inequality and Secular requires equal religious protection.",
+    "caption": "Each expression answers a different question about the State.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V07",
+    "kind": "svg",
+    "file": "assets/V07.svg",
+    "sectionIndex": 6,
+    "title": "Popular rule, elected head, voting rights",
+    "desc": "Democratic concerns people's authority. Republic concerns an elected head. Articles 325 and 326 concern electoral inclusion and adult suffrage.",
+    "caption": "An indirectly elected head can satisfy the republican principle.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V08",
+    "kind": "svg",
+    "file": "assets/V08.svg",
+    "sectionIndex": 7,
+    "title": "Fraternity connects people and nation",
+    "desc": "Fraternity assures individual dignity and national unity and integrity. The individual and the national community are both protected.",
+    "caption": "Shared belonging must preserve each person's worth.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V09",
+    "kind": "svg",
+    "file": "assets/V09.svg",
+    "sectionIndex": 8,
+    "title": "Preamble: status and amendment",
+    "desc": "Berubari denied membership in 1960; Kesavananda recognised it in 1973. The 1976 amendment added words; LIC reaffirmed membership in 1995.",
+    "caption": "Constitutional membership does not mean independent enforceability.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V10",
+    "kind": "svg",
+    "file": "assets/V10.svg",
+    "sectionIndex": 9,
+    "title": "Federal division and unitary bias",
+    "desc": "Constitutional division, constitutional supremacy and an independent judiciary support federalism. Common institutions and a strong Centre produce unitary bias.",
+    "caption": "Common citizenship does not cancel constitutional division of governmental power.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V11",
+    "kind": "svg",
+    "file": "assets/V11.svg",
+    "sectionIndex": 10,
+    "title": "Different checks on public power",
+    "desc": "Executive government answers to the legislature. Judicial review tests legislation against the Constitution, while judicial safeguards protect impartial decisions.",
+    "caption": "Political accountability and constitutional review perform different tasks.",
+    "generatedFrom": "visual-specs.json"
+  },
+  {
+    "id": "V12",
+    "kind": "svg",
+    "file": "assets/V12.svg",
+    "sectionIndex": 11,
+    "title": "Protect, direct, take responsibility",
+    "desc": "Part III protects through enforceable rights. Part IV directs State policy. Part IV-A states citizen duties that are non-justiciable in themselves.",
+    "caption": "Purpose and enforceability distinguish the constitutional categories.",
+    "generatedFrom": "visual-specs.json"
+  }
+]
