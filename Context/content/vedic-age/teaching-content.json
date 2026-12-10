@@ -1,614 +1,649 @@
 [
-  {
-    "id": "u01-sources",
-    "title": "Sources: Rigvedic hymns, Painted Grey Ware and the Boghazkoi treaty",
-    "subtitle": "Why can a late manuscript preserve an early hymn?",
-    "mustAnswer": [
-      "Why can a late manuscript preserve an early hymn?",
-      "What did Vishvamitra ask the rivers to do?",
-      "Which objects identify Painted Grey Ware?",
-      "Which divine names occur in the Boghazkoi treaty?",
-      "Why are Vedic dates given as ranges?"
-    ],
-    "body": "<h3>How can a historian study words spoken before anyone wrote them down?</h3>\n<p>Imagine finding an old handwritten song in your grandmother's cupboard. The paper tells you when somebody could have copied it. Your grandmother may remember hearing the same song from someone who never saw that paper. The age of the surviving copy and the age of the composition are therefore different questions. This distinction matters for the Rigveda, the oldest surviving collection of Vedic hymns. A hymn is a composition addressed to a deity, often in praise or petition.</p>\n<h3>Listening before writing</h3>\n<p>Teachers transmitted the hymns orally. A pupil learned the words, their sequence and the sounds by listening and repeating them. The next generation could learn from that pupil without handling a written page. A surviving manuscript belongs to the history of copying. Its physical age differs from the age of the orally transmitted hymn. They cannot tell us when each composer first recited each verse.</p>\n<p>The collection also has layers. A mandala is one of its books. Mandalas 2–7 are the older family books; books 1 and 10 contain later additions. Historians compare language, ideas and the social arrangements mentioned across those books. Two passages appearing inside the same modern binding need not describe the same generation. A history of the whole period therefore requires more than treating the Rigveda as a diary.</p>\n<h3>How a prayer becomes historical evidence</h3>\n<p>In a Rigvedic dialogue, Vishvamitra asks two rivers to allow a crossing. He travels with carts and chariots and worries about water rising above their axles. The poet compares the rivers with swift horses and cows tending calves. We can distinguish three observations. The poem names rivers, describes transport and assumes listeners will recognise the animal imagery. Those details connect the composition with the Beas and Sutlej and illuminate what its audience valued.</p>\n<p>Nothing in that dialogue supplies the date of the crossing. Nor must the historian treat the rivers' spoken reply as a literal interview. The personification matters because it shows how the composer represented a natural obstacle. A different question about river depth on a particular day would require different evidence.</p>\n<h3>What the ground and a treaty can add</h3>\n<p>Painted Grey Ware is a distinctive kind of fine grey pottery bearing painted designs. Archaeologists record where pieces occur and what else occupies the same layer. Bowls beside traces of houses, hearths or grains can illuminate settlement and food preparation. Such finds provide material evidence alongside Later Vedic references to settlements. A bowl carries no label identifying the language or descent of the person who used it.</p>\n<p>Boghazkoi supplies another kind of evidence. A treaty involving Hittite and Mitanni rulers invokes divine names corresponding to Mitra, Varuna, Indra and the Nasatyas. This inscription records names outside the Indian subcontinent. It provides an independent comparison with names familiar from Vedic tradition. It neither contains the Rigveda nor dates every hymn that invokes one of those gods.</p>\n<h3>An Andhra comparison with three different witnesses</h3>\n<p>At a village festival, a sung invocation, a written invitation and used cooking vessels survive in different ways. The invitation may identify the occasion. Vessels suggest preparation of a meal. The song may preserve words older than either object. That comparison explains how questions select evidence.</p>\n{{V01}}\n<h3>What is firm and what remains approximate?</h3>\n<p>The early phase is conventionally dated around 1500–1000 BCE and the later phase around 1000–600 BCE. These ranges organise changing patterns across many generations. No inscription announces a single morning when the later phase began. A securely identified vessel or named god answers a narrower question with greater precision.</p>\n<h3>How to write the answer in the exam for a source question</h3>\n<p>1. Identify whether the clue is a recited hymn, an archaeological find or an inscription. 2. State the observation each actually preserves. 3. Connect supporting clues without assigning one source the powers of another.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT VI Our Pasts I (pre-2024 edition), Books and Burials, pages 35–39, reads the river hymn. Sharma, Ancient India, pages 45 and 51–55, compares texts and finds. NIOS History, pages 48–51, explains chronology.</p>\n<p>IGNCA, Dawn of Iron Age, p. 89, records the Boghazkoi treaty names.</p>",
-    "rows": [
-      [
-        "Manuscript",
-        "A physical copy preserves an already transmitted text."
-      ],
-      [
-        "PGW",
-        "Painted grey bowls and dishes survive in excavated layers."
-      ],
-      [
-        "Boghazkoi",
-        "A treaty preserves divine names outside India."
-      ]
-    ],
-    "trap": "A dated copy may tempt you to date the original hymn to its copying year. Ask whether the evidence dates the physical page or the composition transmitted on it.",
-    "worked": "Question: Consider these statements. 1. A birch-bark copy proves prior transmission was written. 2. The river hymn uses cattle imagery. 3. Boghazkoi gives an external comparison for divine names. Which hold? (a) 1 only (b) 2 and 3 (c) 1 and 3 (d) All three. Step 1: A surviving copy cannot erase an earlier oral stage. Step 2: The river comparison assumes listeners know cows and calves. Step 3: The treaty names gods in a different political setting. Answer (b). Why the others fail: (a) mistakes copying for composition. (c) drops the animal imagery. (d) includes the unsupported claim about writing.",
-    "tryq": "Could one painted bowl identify the language spoken by its owner or the gods that person worshipped?",
-    "answer": "Its fabric and design identify a pottery tradition, while the owner’s language and beliefs require additional independent evidence.",
-    "revision": "Hymns preserve words, excavation recovers material contexts, and Boghazkoi supplies an external inscription naming gods.",
-    "te": "పాత పాటను ఈ రోజు పుస్తకంలో రాస్తే పాట ఈ రోజే పుట్టిందా? ఋగ్వేదం విషయంలో కూడా రాసిన ప్రతి వయసు, నోటిమాటగా వచ్చిన మంత్రం వయసు వేరు. నదిని దాటేందుకు బండి చక్రం గురించి కవి చెప్పిన మాట ప్రయాణాన్ని చూపుతుంది. తవ్వకంలో దొరికిన బూడిదరంగు గిన్నె పాత్రల తయారీని చూపుతుంది. ఆ గిన్నె వాడిన వ్యక్తి ఏ భాష మాట్లాడాడో మాత్రం దానిపై రాసి ఉండదు.",
-    "sources": [
-      "F01",
-      "F02",
-      "F03",
-      "F08",
-      "F09",
-      "F24",
-      "F25",
-      "F26",
-      "F27",
-      "F40",
-      "F48"
-    ],
-    "summary": [
-      "The Rigveda survived through oral teaching before scribes copied it into manuscripts.",
-      "Painted Grey Ware supplies material evidence for settlements, dining vessels and crafts.",
-      "The Boghazkoi treaty names Mitra, Varuna, Indra and the Nasatyas outside India."
-    ]
-  },
-  {
-    "id": "u02-literature",
-    "title": "Sources: the four Vedas, Brahmanas, Aranyakas, Upanishads and Vedangas",
-    "subtitle": "What does samhita mean in Vedic literature?",
-    "mustAnswer": [
-      "What does samhita mean in Vedic literature?",
-      "How do Rigveda and Samaveda overlap?",
-      "Which collection guides the performance of sacrifice?",
-      "What separates shruti from remembered tradition?",
-      "How do the six Vedangas support learning?"
-    ],
-    "body": "<h3>Why would a singer and a priest want different versions of the same words?</h3>\n<p>A verse can be studied for what it says, sung to a melody or recited during an offering. Those activities make different demands on the person learning it. The names of the Vedic collections become easier to remember once their uses are clear. Veda means sacred knowledge. A samhita is a collection of compositions. Several different kinds of writing and recitation grew around these collections over time.</p>\n<h3>The four collections have distinctive uses</h3>\n<p>The Rigveda gathers hymns composed by families of poets. It contains 1,028 hymns in ten books called mandalas. The gods praised include Agni and Indra. A question asking for the earliest collection of hymns therefore points to the Rigveda. The family books, numbered two through seven, hold much of the older material. Book ten includes later compositions, so the oldest collection itself preserves differences of time.</p>\n<p>The Samaveda arranges verses for singing. Many come from the Rigveda. If an examiner asks where a verse occurs, the same words could therefore occur in both collections. If the question asks about arranging verses for melodic performance, the answer is Samaveda. Overlap in the words explains the connection between the collections. The different purpose explains why one collection did not make the other redundant.</p>\n<p>The Yajurveda connects spoken formulae with sacrificial action. A performer must know what to say and how the words accompany the offering. Its Black and White recensions are different transmitted versions. The Atharvaveda includes spells and charms concerning illness and other dangers of ordinary life. Historians learn what people feared and what protection they sought. A charm against an illness is evidence of a response to suffering, without proving that the remedy worked.</p>\n<h3>Explanations, forest reflections and conversations</h3>\n<p>Brahmanas are prose works explaining rites and their meaning. The word designates a kind of text here. In a question about society, Brahmanas can instead designate the priestly social category. Read the verb. A text can explain an offering, whereas a priest can receive a gift. Aranyakas, often described as forest treatises, reflect on ritual and its significance. Upanishads pursue questions about the self, knowledge and ultimate reality. Conversations between a questioner and a teacher make such reasoning visible.</p>\n<h3>Hearing, remembering and studying</h3>\n<p>Shruti refers to revelation understood within the tradition as heard by sages. Smriti means remembered tradition and includes later normative works such as Manusmriti. Both kinds of teaching could be transmitted orally. Merely hearing somebody read a passage aloud cannot turn a Smriti text into Shruti. The distinction concerns the status attributed to a text within the tradition.</p>\n<p>The Vedangas are six supporting disciplines. Shiksha concerns pronunciation and chandas concerns metre, the pattern of syllables in verse. Vyakarana deals with grammar, while nirukta investigates words and their meanings. Kalpa concerns ritual procedure. Jyotisha supplies astronomical and calendrical knowledge for timing. A question about interpreting an unfamiliar word thus differs from a question about pronouncing that word correctly.</p>\n<h3>How we know which function a text served</h3>\n<p>The words inside each collection reveal its purpose. A mantra supplies words to recite; a ritual explanation tells the performer what an action means. Think of an Andhra music pupil learning lyrics, melody and correct pronunciation. One performance needs all three skills, yet the printed words and the teacher's tune answer different questions. This analogy illustrates specialised uses of words.</p>\n{{V02}}\n<h3>What the sequence establishes</h3>\n<p>The Rigvedic collection chiefly illuminates the earlier phase. The other samhitas and ritual prose chiefly illuminate the later phase. A sequence of genres is more secure than assigning a single year to every composition. The six auxiliary disciplines are also distinct from the four collections they help students study.</p>\n<h3>How to write the answer in the exam on literary categories</h3>\n<p>1. Identify the task named in the question. 2. Decide whether it requires a collection, a commentary or an auxiliary discipline. 3. Check the exact distinction between sound, metre, meaning and action.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 45 and 51, and NIOS History, pages 48–49, distinguish the collections. The Government of India Vedic Heritage Portal explains each Vedanga under its own heading.</p>\n<p>NCERT XII, Kinship, Caste and Class, pp. 55–56, discusses prescriptive codes and Manusmriti.</p>",
-    "rows": [
-      [
-        "Samaveda",
-        "Rigvedic verses are rearranged for melodic recitation."
-      ],
-      [
-        "Yajurveda",
-        "Formulae accompany actions performed during sacrifice."
-      ],
-      [
-        "Nirukta",
-        "The discipline explains words and their meanings."
-      ]
-    ],
-    "trap": "“Chanted verses must be new compositions” overlooks the relationship between the two collections. Look for words about arranging an existing verse for melody before identifying its purpose.",
-    "worked": "Question: Test these pairs. 1. Samaveda and melodies. 2. Nirukta and ritual timing. 3. Yajurveda and sacrificial formulae. Which pairs are accurate? (a) 1 and 2 (b) 2 only (c) 1 and 3 (d) 3 only. Step 1: A sung arrangement belongs with the Samaveda. A verse can retain its wording when a singer gives it a tune. Step 2: Nirukta explains words, while timing belongs with jyotisha. Step 3: Formulae accompanying the offering correctly identify the Yajurveda. Answer (c). Why the others fail: (a) includes the misplaced timing function. (b) selects only the wrong pair. (d) loses the valid connection between sung performance and the Samaveda.",
-    "tryq": "Which supporting discipline would help explain an obscure word, and which would help the pupil pronounce it correctly?",
-    "answer": "Nirukta addresses the meaning of the word, while shiksha supplies instruction in producing its sounds correctly.",
-    "revision": "Hymn, melody, offering and charm distinguish four collections; pronunciation, metre, grammar, interpretation, procedure and timing distinguish six Vedangas.",
-    "te": "ఒకే పద్యాన్ని చదవటం, రాగంలో పాడటం రెండు వేరు పనులు. సామవేదంలో ఋగ్వేద మంత్రాలు ఉన్నాయంటే రెండూ ఒకే పనికి అని కాదు. యజ్ఞంలో ఏ చర్యకు ఏ మాట పలకాలో అడిగితే యజుర్వేదం గుర్తుకు రావాలి. పదం ఎలా పలకాలో శిక్ష చెబుతుంది. దానికి అర్థం ఎలా వివరించాలో నిరుక్తం చెబుతుంది. వేదాలు నాలుగు, వాటి అధ్యయనానికి తోడయ్యే అంగాలు ఆరు అని విడిగా గుర్తుంచుకో.",
-    "sources": [
-      "F03",
-      "F04",
-      "F05",
-      "F06",
-      "F07",
-      "F44",
-      "F48",
-      "F49",
-      "F50",
-      "F51"
-    ],
-    "summary": [
-      "Rigveda collects hymns, while Samaveda arranges many Rigvedic verses for singing.",
-      "Yajurveda supplies sacrificial formulae and directions; Atharvaveda includes charms and healing concerns.",
-      "Brahmanas explain ritual, Aranyakas develop reflection, and Upanishads explore the self and ultimate reality.",
-      "The six Vedangas are disciplines that support Vedic study and transmission."
-    ]
-  },
-  {
-    "id": "u03-geography",
-    "title": "Time and place: Sapta Sindhu, Rigvedic rivers and the Ganga–Yamuna doab",
-    "subtitle": "What do the conventional Vedic date ranges mean?",
-    "mustAnswer": [
-      "What do the conventional Vedic date ranges mean?",
-      "Which modern rivers correspond to Vitasta and Asikni?",
-      "Which two rivers speak in Vishvamitra’s hymn?",
-      "How does the later geographical horizon change?",
-      "What can language establish about origins?"
-    ],
-    "body": "<h3>Where would you put a hymn on a map without a modern place name?</h3>\n<p>Begin with the places it actually names. A river can connect an old description with a landscape we can recognise. A group travelling with animals needs water, grazing and a way across channels. A poet asking a river for safe passage therefore gives us more than a decorative place name. Historians compare several such references before identifying the area familiar to the composers.</p>\n<h3>Two approximate periods</h3>\n<p>The Early or Rig Vedic phase is dated about 1500–1000 BCE. The Later Vedic phase is dated about 1000–600 BCE. BCE dates count backwards towards the beginning of the Common Era. Thus 1500 BCE comes before 1000 BCE, which comes before 600 BCE. The shared boundary is a convenient way to organise a long historical transition. Changes in settlement, ritual and political organisation could proceed at different speeds in different places.</p>\n<p>The early geographical horizon centres on the north-west, especially the Indus and its tributaries. A horizon here means the area recognisable from the evidence. It does not mean that every settlement inside a line on a modern map spoke alike. A river named repeatedly in poetry may be central to the poets' world. Infrequent mention of another river gives weaker evidence about the communities beyond it.</p>\n<h3>Read the names across time</h3>\n<p>Sapta Sindhu means the region of seven rivers. Sindhu is the Indus. Vitasta corresponds to Jhelum and Asikni to Chenab. Parushni is Ravi, Vipash is Beas and Shutudri is Sutlej. Sarasvati completes this seven-river list. The seven names are not simply the five streams familiar from the name Punjab. Counting only those five drops both the Indus and Sarasvati from this seven-river grouping.</p>\n<p>Now connect the pairs with different kinds of events. Vishvamitra addresses the Beas and Sutlej in a crossing hymn. The Battle of Ten Kings is associated with the Parushni. An option placing that battle on the Beas borrows a genuine Rigvedic river from a different passage. The event supplies an independent check on a name that otherwise has to be memorised.</p>\n<h3>From a river region to the doab</h3>\n<p>Doab means land between two rivers. The upper Ganga–Yamuna doab became especially important in the later account. Kuru and Panchala belong to this region. Later texts also refer to Kosala in eastern Uttar Pradesh and Videha in north Bihar. These names extend the geographical picture farther east. They do not turn the whole of north India into a single kingdom governed by one rajan.</p>\n<p>PGW settlements give a second line of inquiry. Finds at places such as Hastinapura show material occupation in the upper Gangetic region. River references and settlement archaeology can support a broad picture of eastward expansion. The excavation alone cannot identify the journey taken by a specific family of poets.</p>\n<h3>How historians compare language and place</h3>\n<p>Related languages share similar words for close relatives. Sanskrit matri and Latin mater provide an example. Correspondences across languages support a historical linguistic relationship. They cannot identify an exact ancestral village from a single word. One account traces migration from the steppe through Central Asia; the question of origins remains debated. Indo-Aryan here describes a language grouping.</p>\n<p>Think of following the Krishna across a modern map using names in songs from different towns. You may identify places familiar to the singers without drawing a boundary around everyone who shared their language.</p>\n{{V03}}\n<h3>Firm identifications and debated origins</h3>\n<p>A river-name question can have a clear keyed answer even when the homeland question remains debated. Distinguish the region where the surviving hymns place their composers from hypotheses about much earlier movements.</p>\n<h3>How to write the answer in the exam about time and place</h3>\n<p>1. Put the two BCE ranges in descending numerical order. 2. Match the river to its ancient name and event. 3. For later geography, distinguish the upper doab from regions farther east.</p>\n<h3>Where these facts come from</h3>\n<p>NIOS History, sections 4.1–4.3, pages 49–52, gives the dates, rivers and migration discussion. Sharma, Ancient India, pages 45–46 and 51–52, follows the geographical contrast.</p>",
-    "rows": [
-      [
-        "Parushni",
-        "The Ravi is associated with the conflict involving Sudas."
-      ],
-      [
-        "Vipash and Shutudri",
-        "The Beas and Sutlej appear in the crossing hymn."
-      ],
-      [
-        "Videha",
-        "Videha lay in north Bihar, farther east than the upper doab."
-      ]
-    ],
-    "trap": "Treating Sapta Sindhu as another name for the Ganga–Yamuna doab moves the early river setting eastward. Identify the five Punjab river correspondences before adding Sindhu and Sarasvati.",
-    "worked": "Question: Examine these river pairs. 1. Vitasta and Jhelum. 2. Asikni and Ravi. 3. Shutudri and Sutlej. Which are correct? (a) 2 only (b) 1 and 3 (c) 1 and 2 (d) All three. Step 1: Place Vitasta against Jhelum in the northwestern group. Step 2: Asikni corresponds to Chenab, while Ravi belongs to Parushni. Step 3: Shutudri is the Sutlej of the river-crossing account. Recognising one river pair therefore eliminates two tempting combinations immediately. Answer (b). Why the others fail: (a) retains only the false identification. (c) replaces a correct Sutlej link with the wrong Ravi link. (d) accepts that substitution as well.",
-    "tryq": "Why would knowing that two languages have related words for mother fail to locate the Sapta Sindhu rivers?",
-    "answer": "Linguistic similarity indicates historical affinity, while locating the river region requires geographical names and descriptions in the texts.",
-    "revision": "Vitasta–Jhelum, Asikni–Chenab, Parushni–Ravi, Vipash–Beas and Shutudri–Sutlej anchor the early map; the later horizon extends eastward.",
-    "te": "వేల సంవత్సరాల నాటి నది పేరు ఈ రోజున్న పేరుతో కలిపితే పటం అర్థమవుతుంది. పరుష్ణి అంటే రావి. విశ్వామిత్రుడు దాటాలని కోరినవి మాత్రం బియాస్, సట్లెజ్. రెండు నదుల మధ్య భూభాగమే దోయాబ్. తర్వాతి కాలంలో గంగా యమున నడిమి ప్రాంతానికి ప్రాధాన్యం పెరిగింది. భాషల్లో ఒకే తరహా పదం ఉందన్న ఆధారంతో ఒక తెగ మొదట ఏ ఊరిలో ఉండేదో చెప్పలేం.",
-    "sources": [
-      "F01",
-      "F02",
-      "F10",
-      "F11",
-      "F26",
-      "F37",
-      "F52",
-      "F53",
-      "F54",
-      "F55",
-      "F63"
-    ],
-    "summary": [
-      "The Early Vedic phase is dated around 1500–1000 BCE and the Later phase around 1000–600 BCE.",
-      "Sapta Sindhu names a northwestern river region, including the Indus and several Punjab rivers.",
-      "Later texts describe the upper Gangetic doab and regions farther east, including Kosala and Videha."
-    ]
-  },
-  {
-    "id": "u04-political",
-    "title": "Political life in the Early Vedic age: jana, rajan, assemblies and Sudas",
-    "subtitle": "Who owed allegiance to an early rajan?",
-    "mustAnswer": [
-      "Who owed allegiance to an early rajan?",
-      "What distinguished the purohita from the senani?",
-      "How did assemblies limit a chief’s power?",
-      "Who won the Battle of Ten Kings and where?",
-      "What separates early bali from regular taxation?"
-    ],
-    "body": "<h3>If a herd moved to new pasture, whom did the chief still lead?</h3>\n<p>The answer begins with jana, a people connected through kinship and shared membership. A Bharata remained a Bharata when the group's cattle crossed a stream. A jana could defend grazing grounds and fight over access to resources. Its identity nevertheless rested primarily on people. A janapada, by contrast, attached a people’s name to an established territory. Importing the later meaning into every earlier reference changes the political system being described.</p>\n<h3>Protection, gifts and leadership</h3>\n<p>The rajan was the chief charged with defending the jana and its cattle. Success in conflict could bring animals and other movable wealth back to the group. Distribution mattered because the men who fought, the chief who led and the priests who praised all had claims. War gains were shared among leaders, priests and other people. Some wealth could be used for a sacrifice. Thus a victory could strengthen authority through gifts as well as through military success.</p>\n<p>Early bali was an offering or contribution to the chief. It was generally voluntary in this early setting. The word later occurs in accounts of more regular tribute. A repeated word should therefore be read in its political context. Receiving cattle from followers differs from maintaining officials who routinely assess land revenue throughout a province. The early raja had no capital city, palace or permanent army.</p>\n<h3>People around the chief</h3>\n<p>The purohita was the priest associated with the chief. Prayers and praise linked the chief's cause to divine favour in the eyes of the participants. The senani was the military leader. Leadership in war could exist without a permanent force employed throughout the year. Fighting groups could assemble when needed. The presence of a commander therefore cannot establish the existence of a standing army.</p>\n<p>The Rigveda also mentions sabha, samiti and vidatha. These were gatherings where collective concerns could be addressed. Sabha and samiti were especially significant in political life. The samiti figures in discussions of selection or acceptance of a chief. Sabha and vidatha also appear in accounts of participation by women. Their support mattered to the chief, so collective gatherings limited his power. References to these assemblies in the Rigveda show how we know about collective participation in political life.</p>\n<p>Vrajapati supervised pasture grounds and led family or fighting-group heads into battle. Kulapa was the head of a family. Gramani first headed a small fighting group and later became a village head as the group settled.</p>\n<p>For an exam distinction, connect samiti with selection or acceptance of the chief. Sabha was another collective assembly; in the later phase it became dominated by nobles and Brahmanas. These are historical clues about functions and change, not names for modern parliamentary houses.</p>\n<h3>How we know about a particular conflict</h3>\n<p>The Rigveda describes the Battle of Ten Kings: Sudas led the Bharatas against a coalition on the Parushni. The river is the modern Ravi. Vasishtha supported the Bharata ruler. Vishvamitra was another prominent priest associated with the earlier history of Sudas. Distinguish the traditions about priestly rivalry from the plain identification of the victor and the river. The Purus appear among the opponents. Bharatas and Purus later combined in the formation of the Kurus. Former opponents could become partners in a different political setting.</p>\n<p>Picture an Andhra village choosing who will organise protection for a shared cattle herd. The organiser needs cooperation from families that supply animals and people. A person who speaks for the group and a person who leads its defence have different roles. The analogy illustrates dependence on participants.</p>\n{{V04}}\n<h3>What changed and what historians qualify</h3>\n<p>Succession could stay within a family, but a son did not automatically inherit the chiefship. Acceptance by followers also mattered. Family succession and selection could therefore coexist.</p>\n<h3>How to write the answer in the exam about chiefs and assemblies</h3>\n<p>1. Identify the people led by the rajan. 2. Assign priestly and military functions to their respective offices. 3. For the named battle, anchor Sudas to Bharata and Parushni before testing other details.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 47–48 and 55, treats the conflict, assemblies and officers. NIOS History, pages 57–58, explains chiefship. Telugu and Sanskrit Akademi, Intermediate History I, pages 39–40, discusses the battle and assemblies.</p>\n<p>NCERT VI Our Pasts I (pre-2024 edition), chapter 4, pp. 38–39, explains war gains and chiefly succession.</p>",
-    "rows": [
-      [
-        "Rajan",
-        "The chief defended his followers and their herds."
-      ],
-      [
-        "Senani",
-        "A military leader could muster fighters when needed."
-      ],
-      [
-        "Samiti",
-        "The assembly appears in accounts of chiefly selection."
-      ]
-    ],
-    "trap": "Some options turn a military leader into evidence for a permanent army. Check whether the question describes an office, a temporary mobilisation or an institution maintained continuously by taxes.",
-    "worked": "Question: Consider three identifications. 1. Sudas was the Bharata victor. 2. His battle took place on the Vipash. 3. The purohita supplied priestly support. Which are correct? (a) 1 only (b) 2 and 3 (c) All three (d) 1 and 3. Step 1: Recall who defeated the coalition rather than treating all ten opponents as allies. Step 2: Parushni means Ravi, while Vipash is Beas. Step 3: A purohita performed priestly duties and a senani led fighters. Answer (d). Why the others fail: (a) discards the priestly role. (b) changes the river and omits the victor. (c) includes the false river identification.",
-    "tryq": "What would you need beyond a reference to a senani before claiming that the early chief maintained a standing army?",
-    "answer": "You would need evidence of a permanently maintained force because an appointed military leader could also command a temporary muster.",
-    "revision": "Jana identifies the people; rajan their chief; purohita the priest; senani the commander. Sudas won on the Ravi.",
-    "te": "రాజు అనే పదం కనిపించగానే కోట, శాశ్వత సైన్యం ఊహించకు. తొలికాలపు రాజన్ ప్రధానంగా తన జనాన్నీ పశువులనూ కాపాడేవాడు. యుద్ధానికి నాయకుడు సేనాని. ప్రార్థనలు చేసే వ్యక్తి పురోహితుడు. సభ, సమితి ఉండటం వల్ల నిర్ణయంలో ఇతరుల మాటకూ స్థానం ఉండేది. పది రాజుల యుద్ధంలో గెలిచింది భరతుల సుదాసుడు. జరిగిన నది పరుష్ణి అంటే ఇప్పటి రావి. Vrajapati పచ్చిక భూముల బాధ్యత చూసేవాడు. Kulapa కుటుంబ పెద్ద. Gramani మొదట చిన్న పోరాట బృందానికి నాయకుడు; ఆ బృందం స్థిరపడిన తర్వాత గ్రామ పెద్ద అయ్యాడు. సమితిని నాయకుడి ఎంపిక లేదా ఆమోదంతో గుర్తుపెట్టుకో. తర్వాతి కాలంలో సభలో ప్రభువులు, బ్రాహ్మణుల ఆధిపత్యం పెరిగింది.",
-    "sources": [
-      "F12",
-      "F13",
-      "F14",
-      "F29",
-      "F30",
-      "F31",
-      "F33",
-      "F54",
-      "F55",
-      "F56",
-      "F74",
-      "F75"
-    ],
-    "summary": [
-      "The rajan led a jana, protected cattle and depended on the support of assemblies.",
-      "Sabha, samiti and vidatha appear as collective gatherings in the Rigvedic account.",
-      "Sudas of the Bharatas defeated a coalition on the Parushni, the modern Ravi."
-    ]
-  },
-  {
-    "id": "u05-social",
-    "title": "Social life in the Early Vedic age: kinship, women poets and varna",
-    "subtitle": "Which women are remembered as composers?",
-    "mustAnswer": [
-      "Which women are remembered as composers?",
-      "What did household patriarchy mean in practice?",
-      "Which occupations appear in one family verse?",
-      "Why does the tenth mandala matter?",
-      "What do clothes and games reveal?"
-    ],
-    "body": "<h3>What can a poet tell us about the work done in one house?</h3>\n<p>A poet describes composing verses while his father heals people and his mother grinds grain. The three people share a household but practise different occupations. We can use this evidence to test a claim about early society. If every child had to inherit the father's occupation, this particular family would be difficult to explain. The example tells us less about how common each occupation was across the whole region. A poem gives us a household to examine, not a population count.</p>\n<h3>Kinship gave people a place in a wider group</h3>\n<p>A family belonged to a larger circle of relatives. The vis was a clan within the jana. Belonging to the Bharatas meant belonging to a people. It did not require owning land inside a district named Bharata. A person could move with other members of the group without losing that connection. This helps explain why relations between relatives appear alongside herding, marriage and leadership in accounts of early society.</p>\n<p>The household was generally patriarchal. Authority commonly rested with men, and prayers often expressed a wish for sons. A woman ordinarily joined her husband's household at marriage. Monogamy was usual, although chiefs could have several wives. That difference warns us against describing everyone through the marriage arrangements of prominent men. The hopes expressed by a poet also need not describe the full experience of every daughter.</p>\n<h3>The women who composed</h3>\n<p>Apala, Ghosha, Vishvavara and Lopamudra were women poets of the Rigvedic tradition. Most hymns were composed and taught by men. A smaller number are attributed to women. Attribution identifies the person traditionally associated with a composition. It differs from the identity of the deity whom the composition praises. Ushas, for example, is the dawn addressed in poetry. Finding a goddess in a hymn answers a different question from identifying a woman who composed it.</p>\n<p>Women could participate in gatherings and in sacrifices. Wives could participate alongside their husbands in ritual. Such participation rules out an assertion that early women were wholly excluded from public or religious activity. It cannot demonstrate equal access to every office or resource. Household authority, authorship and ritual participation each require their own evidence.</p>\n<h3>How we know about the beginnings of varna</h3>\n<p>Varna denotes a broad social category in this discussion. The Purusha Sukta describes four orders through the body of a cosmic being. They are Brahmana, Rajanya, Vaishya and Shudra. Rajanya refers to the ruling or warrior category also called Kshatriya. The hymn occurs in mandala ten of the Rigveda. This relatively late part differs from the earlier family books, mandalas 2–7. That placement matters because a collection assembled over time can contain signs of change within itself.</p>\n<p>Unequal shares of war gains could favour chiefs and priests. That mechanism helps explain social differences without assuming a fixed occupation for every household from the beginning. The poet's description of family work and the fourfold account address different questions. Reading them together gives a more specific picture than treating either passage as a description of every generation.</p>\n<h3>Everyday details and their limits</h3>\n<p>Milk, curd and ghee connect meals with livestock. Barley connects food with cultivation. Horse and chariot racing, dicing, music and dancing appear among recreations. Later vajapeya included a royal chariot race, while rajasuya was consecration. That ritual use does not make every race a royal consecration. Think of an Andhra festival photograph showing a musician beside a meal. It establishes the presence of those activities on that occasion.</p>\n{{V05}}\n<h3>What can be stated firmly?</h3>\n<p>Named composers establish women's intellectual participation. The list of four varnas establishes that a fourfold order was articulated in a particular hymn. Neither observation justifies a uniform rule for the entire period.</p>\n<h3>How to write the answer in the exam on early households</h3>\n<p>1. Identify the person or social category named. 2. Place the relevant evidence within the collection. 3. Separate a specific example from a claim about every household.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 48–49, discusses family and social divisions. NIOS History, page 54, explains occupations. Telugu and Sanskrit Akademi, Intermediate History I, pages 40–41, covers poets and daily life.</p>\n<p>NCERT VI Our Pasts I (pre-2024 edition), chapter 4, p. 35, describes women’s hymn composition. Rigveda 10.90.12 supplies the fourfold social image.</p>\n<p>Sharma, Ancient India, pp. 55–56, distinguishes the royal rites used for comparison.</p>",
-    "rows": [
-      [
-        "Lopamudra",
-        "A woman traditionally associated with composing hymns."
-      ],
-      [
-        "Mandala ten",
-        "The Purusha Sukta appears in this later book."
-      ],
-      [
-        "Patriarchy",
-        "Household authority commonly rested with men."
-      ]
-    ],
-    "trap": "Four varnas appear in the Rigveda, but assigning a rigid system to its oldest family books overlooks the hymn's location. Check mandala ten before generalising from that passage.",
-    "worked": "Question: Consider three claims. 1. Apala is named among women poets. 2. The Purusha Sukta belongs to an older family book. 3. A poet describes several occupations in his family. Which hold? (a) 1 and 3 (b) 1 and 2 (c) 2 only (d) All three. Step 1: Apala was one of the women composers. Step 2: Locate the fourfold account in mandala ten rather than the older family books. Step 3: The poet distinguishes his own activity from both parents' work. Answer (a). Why the others fail: (b) misplaces the hymn. (c) selects only the incorrect location. (d) disregards the collection's internal chronology.",
-    "tryq": "Does finding women composers establish that every woman exercised equal authority in early Vedic society?",
-    "answer": "Named compositions establish intellectual participation by particular women, while equality of authority would require separate evidence about decisions and resources.",
-    "revision": "The poet's household illustrates occupational variety. Women composed hymns, and the tenth mandala preserves a fourfold social image.",
-    "te": "ఒకే ఇంట్లో కొడుకు కవి, తండ్రి వైద్యుడు, తల్లి ధాన్యం విసురుతోంది అని వర్ణన ఉంది. అంటే ఆ ఇంట్లో పనులన్నీ ఒకటే కావు. అపాల, లోపాముద్ర వంటి స్త్రీలు మంత్రాలు రచించారని చదివితే విద్యలో స్త్రీల జాడ తెలుస్తుంది. అందరికీ ఒకే అధికారం ఉందని మాత్రం చెప్పలేం. నాలుగు వర్ణాల ప్రస్తావన ఉన్న పురుషసూక్తం పదో మండలంలో ఉంది. పాత మంత్రాల కాలానికీ అదే స్థితి అని పొడిగించకూడదు.",
-    "sources": [
-      "F18",
-      "F19",
-      "F23",
-      "F28",
-      "F33",
-      "F48",
-      "F59",
-      "F60",
-      "F71",
-      "F72",
-      "F73",
-      "F64"
-    ],
-    "summary": [
-      "Women including Apala and Lopamudra are remembered as composers of Rigvedic hymns.",
-      "The Purusha Sukta describes four social orders in the relatively late tenth mandala.",
-      "Different occupations could coexist within one family in the Rigvedic account."
-    ]
-  },
-  {
-    "id": "u06-economic",
-    "title": "Economic life in the Early Vedic age: cattle, gavishti, yava, ayas and barter",
-    "subtitle": "Why were cattle especially valuable to herders?",
-    "mustAnswer": [
-      "Why were cattle especially valuable to herders?",
-      "What connects gavishti with warfare in the hymns?",
-      "Which crop does yava commonly identify?",
-      "Did early ayas necessarily mean iron?",
-      "What distinguishes barter from payment in coins?"
-    ],
-    "body": "<h3>Why would a poet measure success in cattle?</h3>\n<p>Imagine a family preparing to move towards better pasture. Grain stored beside a field must be carried if the family leaves. Cattle can travel with their owners and continue to supply milk. Animals can reproduce, be exchanged or be offered as gifts. A herd therefore combines several kinds of value. Losing it can threaten food, wealth and a family's capacity to meet its obligations at the same time.</p>\n<h3>How we know that herding mattered</h3>\n<p>The Rigveda repeatedly requests cattle and describes cattle among the rewards given to priests. The word gomat refers to someone possessing cattle and therefore to a wealthy person. Gavishti literally evokes a search for cows and can mean conflict. That double meaning becomes intelligible when the object of a raid is a herd. The term tells us why cattle could become a cause of disputes. It does not establish that every battle mentioned in the poems had only one cause.</p>\n<p>Milk, curd and ghee connect daily nourishment to the herd. Ghee also entered sacrificial offerings. A cow given to a priest could therefore supply more than a single meal. Compare such a gift with a portion of cooked food that is consumed immediately. Both can be valuable, but they support the recipient over different periods. That difference helps explain the repeated appearance of cattle in accounts of rewards.</p>\n<h3>Cultivation beside pasture</h3>\n<p>Pastoralism means reliance chiefly on raising animals. It does not require complete ignorance of farming. Small-scale cultivation supplemented food from herding. Yava is usually rendered barley, although the word could refer more broadly to grain. Where an exam pairs the main early cereal with a conventional name, barley is the expected association. Where a historian asks about every occurrence of a word, the broader usage matters.</p>\n<p>Sowing, harvesting and threshing accompanied cultivation. A mention of agricultural activity establishes knowledge of that activity. Conversely, repeated references to herds justify giving pastoral life prominence. They do not justify erasing the cultivators and grain processors from the same account.</p>\n<h3>Who made the objects people needed?</h3>\n<p>A chariot needs someone who can work wood. Clothing requires materials and skills such as weaving. Hides create work for people who prepare leather. Carpenters, chariot makers, weavers and leather workers supplied different needs. Those references provide evidence of differentiated tasks. Craft work is compatible with a community depending heavily on cattle.</p>\n<p>The metal term ayas needs particular care. In the early context it generally means copper or bronze. The later expression krishna ayas specifies dark metal and is associated with iron. Referring simply to a metal worker in an early passage cannot establish the presence of an iron plough. The adjective, the date and the kind of object all affect the identification.</p>\n<h3>Exchange without a coin price</h3>\n<p>Barter means exchanging goods directly. Cows were a favoured medium of exchange. An animal could also provide a way of expressing relative value. Neither function requires a mint stamping coins for every transaction. Imagine an Andhra farmer comparing the value of two goods in sacks of grain. The comparison does not tell you that a sack changed hands in every deal. Similarly, a cattle-based measure leaves room for other goods to be exchanged.</p>\n{{V06}}\n<h3>What the evidence supports</h3>\n<p>Textual gifts and vocabulary are strong evidence for the prestige of cattle. They give less secure information about the extent of long-distance commerce. A reference to exchange is enough for barter. It is insufficient for an elaborate monetary market with standard minted currency.</p>\n<h3>How to write the answer in the exam about early production</h3>\n<p>1. Link the named object to its function. 2. Allow cattle keeping and cultivation to coexist. 3. Separate the general term for metal from the later qualified expression for iron.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 46–49, discusses cattle, crafts and metals. NIOS History, sections 4.4–4.5, pages 51–53, explains barter and yava. Telugu and Sanskrit Akademi, Intermediate History I, pages 40–41, describes food and clothing.</p>",
-    "rows": [
-      [
-        "Gavishti",
-        "The search for cattle could signify conflict."
-      ],
-      [
-        "Yava",
-        "Barley is the usual early cereal identification."
-      ],
-      [
-        "Ayas",
-        "The early term generally refers to copper or bronze."
-      ]
-    ],
-    "trap": "“Pastoral means no grain was grown” treats the chief occupation as the only occupation. Check the evidence for yava and grain processing alongside the prominence of cattle gifts.",
-    "worked": "Question: Which statements fit the early economy? 1. Cattle could reward priests. 2. Yava proves that herding had already disappeared. 3. Early ayas need not name iron. (a) 2 and 3 (b) 1 only (c) 1 and 3 (d) All three. Step 1: Look at the goods repeatedly distributed after sacrifice. Step 2: A reference to barley shows supplementary farming without removing cattle from the picture. Step 3: Early copper or bronze differs from the later qualified iron term. Answer (c). Why the others fail: (a) accepts the disappearance of herding. (b) omits the valid metal qualification. (d) overstates what grain establishes.",
-    "tryq": "How can a hymn naming barley coexist with evidence that herding was the main occupation?",
-    "answer": "A community can grow grain to supplement its diet while cattle continue to dominate its wealth and gift exchanges.",
-    "revision": "Cattle shaped food, wealth, gifts and conflict. Yava, crafts and barter reveal other activities within the pastoral economy.",
-    "te": "పశువే సంపద అంటే అన్నం గానీ ధాన్యం గానీ లేవని కాదు. ఆవు పాలు ఇస్తుంది, దానంగా ఇవ్వవచ్చు, మరో వస్తువుతో మార్చవచ్చు. అందుకే పశువుల కోసం పోరు అన్న మాటకు అర్థం వస్తుంది. యవ అనే ధాన్యం గురించి కూడా ఆధారం ఉంది. అయస్ అని మాత్రమే ఉంటే వెంటనే ఇనుము అని గుర్తు పెట్టకు. తర్వాతి గ్రంథాల్లో నల్లని లోహం అనే విశేషణం కలిసినప్పుడు దాని అర్థం మారుతుంది.",
-    "sources": [
-      "F16",
-      "F31",
-      "F32",
-      "F57",
-      "F58",
-      "F59",
-      "F62",
-      "F73"
-    ],
-    "summary": [
-      "Cattle provided food, measured wealth and figured prominently in gifts to priests.",
-      "Gavishti connects the search for cattle with conflict in the Rigvedic vocabulary.",
-      "Yava is usually identified with barley, while early ayas generally denotes copper or bronze."
-    ]
-  },
-  {
-    "id": "u07-religious-cultural",
-    "title": "Religious and cultural life in the Early Vedic age: Indra, Agni, Varuna and Soma",
-    "subtitle": "Why do prayers ask for cattle and rain?",
-    "mustAnswer": [
-      "Why do prayers ask for cattle and rain?",
-      "What does the epithet Purandara identify?",
-      "How does Agni connect the sacrificer with other gods?",
-      "What does rita mean in the hymns?",
-      "Why is Soma both a drink and a deity?"
-    ],
-    "body": "<h3>Why would people ask the same god for rain and victory?</h3>\n<p>Think about the needs of people whose wealth includes herds. Rain helps sustain the pastures on which animals depend. Success in a conflict may protect or recover those animals. A prayer can therefore connect weather, protection and prosperity without treating them as unrelated concerns. The Rigveda preserves many such appeals. A historian asks what the speakers hoped to gain and how they imagined the powers they addressed.</p>\n<h3>Indra and the force of the storm</h3>\n<p>Indra is associated with victory, rain and the thunderbolt in Rigvedic worship. His thunderbolt connects him with storms. Hymns associate him with bringing rain and helping warriors to victory. Prayers for victory express the power worshippers attributed to Indra.</p>\n<p>The same community needed rain for pasture and protection for its cattle. These needs connect Indra’s weather and military associations.</p>\n<h3>Agni and the path of an offering</h3>\n<p>Agni is fire understood as divine. Fire was familiar in the home, and fire also received offerings in sacrifice. Ghee or grain could be offered as the worshippers recited a prayer. Worshippers understood Agni as carrying offerings to the gods. An intermediary connects two sides. Agni's role therefore answers a question about the route by which an offering reaches its recipients. Indra's thunderbolt answers a different question about the power invoked for rain or victory.</p>\n<p>A yajna is a sacrifice or offering. A chief might sponsor one, a priest could conduct it and a group could participate. Different participants had different roles in the same event. Wealth taken in conflict could be shared, with some used in sacrifice. The event thus concerned material resources as well as religious hopes. Receiving a gift from a sponsor is distinct from being the deity addressed by the prayer.</p>\n<h3>Varuna, Soma and other divine figures</h3>\n<p>Varuna watches over rita, the ordered course of the cosmos. The stability people perceived in natural processes could be expressed through a guardian of order. Rita is a principle, while Varuna is the deity associated with its preservation. Soma has two connected meanings. A plant supplied juice prepared for ritual use, and Soma was also invoked as a deity. A passage about pressing Soma and a passage praising Soma need not concern different traditions.</p>\n<p>Ushas personifies dawn. Pushan is associated with paths, herdsmen and cattle. These associations show why pairing every god with the single word nature is insufficient. A question about guidance on a journey calls for a different answer from one about the return of daylight.</p>\n<h3>How a hymn reveals a hope</h3>\n<p>Read a request for long life as evidence of what worshippers valued. It cannot establish how long the worshipper actually lived. Imagine an Andhra farmer expressing hope for rain before sowing. The request reveals dependence on water, while a rainfall record would answer whether the rain came. This comparison helps distinguish a prayer's purpose from its outcome.</p>\n{{V07}}\n<h3>Firm associations and open questions</h3>\n<p>The texts securely associate Soma with a pressed drink. The exact modern identification of the plant remains uncertain. Memorising a modern plant species as a settled identification would add certainty the evidence cannot supply.</p>\n<h3>Follow the offering from giver to recipient</h3>\n<p>Suppose a chief gives grain for a yajna. The chief supplies a resource, and the priest conducts the rite. Agni carries the offering to the gods in the worshippers’ understanding. These are three distinct roles within one ceremony. A question can swap the priest and the deity even when both are connected with sacrifice. First ask who supplies the goods, who performs the rite and who receives the prayer. Then match each name to its role.</p>\n<h3>How to write the answer in the exam about early worship</h3>\n<p>1. Identify the requested benefit or ritual action. 2. Match the divine name to that function. 3. When an option identifies a modern site or plant, ask what independent evidence supports it.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 49–50, discusses the gods and the purpose of prayer. NIOS History, section 4.8, page 56, explains rita, Soma and sacrifice. NCERT VI Our Pasts I (pre-2024 edition), Books and Burials, pages 38–39, describes offerings.</p>",
-    "rows": [
-      [
-        "Purandara",
-        "The title identifies Indra as a breaker of forts."
-      ],
-      [
-        "Agni",
-        "Sacrificial fire mediates between humans and gods."
-      ],
-      [
-        "Varuna",
-        "The maintenance of rita belongs with this deity."
-      ]
-    ],
-    "trap": "Rain and rivers both involve water, but the clue about guarding cosmic order points specifically to Varuna. Read the divine function before selecting a name from a general association.",
-    "worked": "Question: Which pairs describe Rigvedic worship? 1. Agni and transmission of offerings. 2. Varuna and rita. 3. Soma and a securely identified modern plant species. (a) 1 and 2 (b) 2 and 3 (c) 3 only (d) All three. Step 1: Agni links worshippers with gods receiving an offering. Step 2: The order guarded by Varuna is called rita. Step 3: The ritual preparation is known more securely than the modern botanical identification. Answer (a). Why the others fail: (b) adds a certainty the source lacks. (c) misses both established associations. (d) treats the detailed description of a drink as proof of its exact species.",
-    "tryq": "Why would finding a reference to Indra as Purandara be insufficient to identify the excavated remains of a particular fort?",
-    "answer": "A praise name establishes a role attributed to Indra in poetry, while identifying an excavated structure requires independent material evidence.",
-    "revision": "Indra brings rain and victory, Agni carries offerings, Varuna guards rita, and Soma connects the pressed drink with divine praise.",
-    "te": "వాన కోసం, పశువుల క్షేమం కోసం ప్రార్థిస్తే వారికి ఏది అవసరమో తెలుస్తుంది. వాన నిజంగా పడిందా అనేది వేరే ప్రశ్న. ఇంద్రుడి దగ్గర వజ్రం, అగ్ని ద్వారా దేవతలకు ఆహుతి, వరుణుడి దగ్గర ఋతం అనే క్రమం గుర్తుంచుకో. సోమం అంటే పానీయానికీ దేవతకీ పేరు. రసం తీశారని తెలిసినా ఇప్పటి ఏ మొక్కతో అది సమానమో ఖచ్చితంగా చెప్పలేం.",
-    "sources": [
-      "F21",
-      "F27",
-      "F31",
-      "F32",
-      "F61"
-    ],
-    "summary": [
-      "Indra is associated with rain, the thunderbolt and victory in battle.",
-      "Agni carries offerings between worshippers and gods, while Varuna guards rita or cosmic order.",
-      "Soma names both a deity and a ritual drink prepared from a plant."
-    ]
-  },
-  {
-    "id": "u08-later-political",
-    "title": "Political life in the Later Vedic age: janapadas, ratnins and royal sacrifices",
-    "subtitle": "How did a people’s name become a territorial name?",
-    "mustAnswer": [
-      "How did a people’s name become a territorial name?",
-      "Why did a ruler need agricultural surplus?",
-      "What distinguished rajasuya from vajapeya?",
-      "How did the ashvamedha test political claims?",
-      "Who were the ratnins in royal ritual?"
-    ],
-    "body": "<h3>How could a ruler claim authority over people outside his own clan?</h3>\n<p>A chief who leads his relatives can appeal to shared ancestry. A ruler claiming several settlements needs a wider basis for authority. People living in the same territory may belong to different descent groups. Later Vedic texts show a stronger connection between political power and control of land. They also describe public ceremonies through which a ruler made that claim visible to others.</p>\n<h3>From jana to janapada</h3>\n<p>A jana was a people. Janapada names the land where a people established itself. Panchala illustrates the change because the name of a people also became a name for a region. The Kurus and Panchalas occupied a prominent place in the upper Gangetic basin. Bharatas and Purus combined in the formation of the Kurus. The political geography that followed cannot simply be projected onto the earlier battle between their predecessors.</p>\n<p>Settled agriculture helped make territorial claims meaningful. Families returned to fields, stored produce and occupied settlements over time. A share of that produce could support a chief and people serving him. Regular claims on production were easier to sustain than a dependence on occasional booty alone. Tribute, including bali, became more regular. The early word for an offering could therefore acquire a different political meaning as obligations changed.</p>\n<h3>Three sacrifices, three public actions</h3>\n<p>Rajasuya was a royal consecration. Its purpose concerned the ruler's status and recognition. Calling it a coronation helps identify the political meaning, although a modern ceremony cannot reproduce the ancient rite. Vajapeya included a chariot race in which the royal victory was arranged. The spectacle displayed superiority before participants. It was a ritual performance rather than an uncertain sporting contest that determined who should govern.</p>\n<p>Ashvamedha centred on a horse allowed to wander under guard. A ruler who stopped it challenged the sponsor's claim. Letting it pass could signify acceptance of that claim. The movement of the horse made the claim visible beyond the ruler's own settlement. Guards accompanied the horse, while priests conducted the sacrifice. The ability to issue a challenge is distinct from the claim that every neighbouring ruler accepted it.</p>\n<h3>Who stood beside the ruler?</h3>\n<p>Ratnins, often described as the jewels of kingship, were people associated with the royal consecration. The priest, military leader and principal queen figure among these participants. Different roles in the ritual connected the royal household with priestly and political functions. The word does not mean that each participant ruled an independent kingdom. Neither does a list of ritual participants establish a modern cabinet with precisely separated departments.</p>\n<p>Sabha and samiti continued, but their influence declined as leading men gained greater control. The change was gradual. A surviving assembly name is compatible with a substantial shift in who took decisions. Conversely, stronger kingship does not immediately produce a permanent army or a mature state bureaucracy. Later Vedic rulers still assembled tribal units for war.</p>\n<h3>How royal ritual supplies political evidence</h3>\n<p>A text prescribing visits, gifts or public acts reveals the relationships a sponsor wished to affirm. Consider an Andhra village ceremony in which hosts publicly acknowledge several families. The order of participation may express an intended relationship. It does not prove that participants always agree outside the ceremony. Royal ritual likewise reveals claims to recognition more directly than it reveals daily obedience in every settlement.</p>\n{{V08}}\n<h3>What the texts establish about royal power</h3>\n<p>The three sacrifices are distinguishable through consecration, the staged race and the guarded horse. A statement claiming permanent conquest from a reference to a prescribed rite needs more evidence. A ritual ideal and a record of completed conquest answer different questions.</p>\n<h3>How to write the answer in the exam on royal ceremonies</h3>\n<p>1. Find the action that distinguishes the rite. 2. Connect that action to the kind of authority displayed. 3. Check whether the statement describes a royal claim or evidence of actual control.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 55–56, distinguishes the royal sacrifices. NIOS History, pages 58–59, explains political change. Telugu and Sanskrit Akademi, Intermediate History I, page 43, distinguishes the three public rites.</p>\n<p>Gauhati University, Agriculture, Trade and Urbanization in Early India, PDF p. 47, lists the ratnins associated with consecration.</p>",
-    "rows": [
-      [
-        "Rajasuya",
-        "Consecration publicly establishes the ruler’s ritual standing."
-      ],
-      [
-        "Vajapeya",
-        "A chariot race stages the sponsor’s victory."
-      ],
-      [
-        "Ashvamedha",
-        "The guarded horse tests a ruler’s claim beyond home territory."
-      ]
-    ],
-    "trap": "A chariot and a horse can appear together in ordinary travel, making two royal rites easy to swap. Ask whether the defining action is racing or permitting a guarded horse to wander.",
-    "worked": "Question: Evaluate these descriptions. 1. Rajasuya concerns consecration. 2. Vajapeya centres on a wandering horse challenged by neighbours. 3. Ashvamedha could test a claim to supremacy. Which hold? (a) 2 only (b) 1 and 3 (c) 1 and 2 (d) All three. Step 1: Identify the ceremony concerned with establishing royal standing. Step 2: The race belongs to vajapeya while the wandering horse belongs to ashvamedha. Step 3: Stopping the horse challenged the sponsor and made the political issue public. Answer (b). Why the others fail: (a) retains a swapped symbol. (c) misses the valid supremacy claim. (d) attaches the horse test to both rites.",
-    "tryq": "If a Later Vedic text still mentions the sabha, does that establish that its political influence remained the same?",
-    "answer": "A continuing name establishes the presence of an assembly but leaves its composition and actual influence open to historical comparison.",
-    "revision": "Royal claims grew territorial. Consecration, the royal race and the guarded horse distinguish rajasuya, vajapeya and ashvamedha.",
-    "te": "జనం పేరే తర్వాత భూభాగానికి పేరుగా మారవచ్చు. పాంచాల అనే ఉదాహరణ గుర్తుంచుకో. రాజసూయంలో రాజు హోదాకు గుర్తింపు, వాజపేయంలో రథపందెం, అశ్వమేధంలో అడ్డుకుంటారా అని చూసే గుర్రం ప్రధాన గుర్తులు. గుర్రం వెళ్లిందంటే ప్రతిచోటా శాశ్వత పాలన ఏర్పడిందనే కాదు. సభ పేరు అలాగే ఉన్నా నిర్ణయాల్లో దాని బలం మారవచ్చు.",
-    "sources": [
-      "F11",
-      "F14",
-      "F15",
-      "F17",
-      "F35",
-      "F36",
-      "F37",
-      "F55",
-      "F56",
-      "F64",
-      "F65",
-      "F70"
-    ],
-    "summary": [
-      "Kuru and Panchala became associated with territorial power in the upper Gangetic basin.",
-      "Rajasuya consecrated the ruler, vajapeya featured a royal chariot race, and ashvamedha tested supremacy through a horse.",
-      "Bali became more regular as kingship strengthened and assemblies lost influence."
-    ]
-  },
-  {
-    "id": "u09-later-social",
-    "title": "Social life in the Later Vedic age: varna, gotra, ashramas and women",
-    "subtitle": "How did tribute connect producers and rulers?",
-    "mustAnswer": [
-      "How did tribute connect producers and rulers?",
-      "Who was entitled to upanayana in the prescribed order?",
-      "Why were people of the same gotra excluded as spouses?",
-      "Which ashrama followed household life in the ideal sequence?",
-      "What does Gargi establish about women and learning?"
-    ],
-    "body": "<h3>Could two people share a varna and still be forbidden to marry each other?</h3>\n<p>Yes, because varna and gotra classify people in different ways. Varna concerns a broad social order and the duties or rights assigned to it. Gotra concerns a line of descent understood to connect members with a common ancestor. A rule against marriage within one gotra therefore cannot be inferred from a list of occupations alone. A third term, ashrama, describes a stage of life. Keeping these three distinctions clear resolves many apparently contradictory exam statements.</p>\n<h3>Four orders and the work supporting them</h3>\n<p>Later Vedic texts assign learning, teaching and sacrificial performance to Brahmanas. Kshatriyas or Rajanyas are associated with rule and protection. Vaishyas engage in production, including farming, herding and exchange. Shudras are assigned service in the prescribed order. These statements tell us how writers presented a hierarchy. Their language of obligation matters because a prescribed duty need not describe every individual's actual occupation.</p>\n<p>Agricultural production helped support activities outside the farming household. A share of produce could maintain chiefs who exercised power and priests who conducted sacrifices. Vaishyas were expected to provide tribute. Brahmanas and Kshatriyas depended on producers even as they claimed higher standing. Economic dependence and ritual rank can point in opposite directions. The people producing food need not occupy the position of greatest religious prestige.</p>\n<h3>Initiation and inequality</h3>\n<p>Upanayana was initiation associated with learning and the sacred thread. In the prescribed scheme the three higher varnas were eligible. Shudras were generally excluded. Those entitled to initiation could be described as twice-born because initiation marked a second, ritual birth. A question about this expression concerns eligibility for a rite. It tells us nothing about a second biological birth or a person's age at marriage.</p>\n<p>Some people assigned lower standing nevertheless participated in particular public rituals. Participation in a ceremony is a narrower claim than entitlement to every initiation or branch of learning. A single ritual exception therefore cannot overturn the wider hierarchy. Equally, we should not erase an observed exception simply because it complicates the general prescription.</p>\n<h3>Gotra and the stages of life</h3>\n<p>Gotra came to signify descent from a common ancestor. Members claimed descent from a shared ancestor. Exogamy required a spouse outside the gotra. Changing one's place of residence would not by itself change that claimed descent. Think of an Andhra family keeping track of relatives after moving to another town. The address changes while a remembered connection can continue. The example explains the difference between place and ancestry without assigning any ancient rule to every modern family.</p>\n<p>Brahmacharya is the student stage. Grihastha refers to life as a householder. Vanaprastha is withdrawal towards a forest or retired life. Samnyasa means full renunciation. The first three stages were clearer in Later Vedic texts; full renunciation became established later. Listing all four in their conventional order is correct when a question asks about the completed scheme. Assigning equal prominence to all four in every Later Vedic text is a different and weaker claim.</p>\n<h3>Women, prescriptions and known exceptions</h3>\n<p>The later accounts describe restrictions on women's participation in assemblies and on Vedic learning. Yet Gargi appears as a learned participant in philosophical debate. Some queens also appear in royal ceremonies. Neither case licenses a universal claim. A named thinker establishes that a woman took part in the intellectual tradition. A passage restricting access reveals a social expectation that could narrow opportunity.</p>\n{{V09}}\n<h3>How to judge the evidence</h3>\n<p>Textual prescriptions reveal distinctions that writers sought to maintain. An excavated hearth may show cooking in a settlement, but it cannot identify a cook's varna. Assign social categories only where the source gives grounds for doing so.</p>\n<h3>How to write the answer in the exam about social categories</h3>\n<p>1. Distinguish rank, descent and stage of life. 2. Identify the rite if initiation is mentioned. 3. Qualify a claim about women by considering both restrictions and the named exception.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 56–57, discusses varnas, gotra and stages of life. NIOS History, page 55, covers initiation. NCERT VI Our Pasts I (pre-2024 edition), New Questions and Ideas, discusses Gargi and the ashramas.</p>",
-    "rows": [
-      [
-        "Gotra",
-        "A descent grouping provides the boundary for exogamy."
-      ],
-      [
-        "Upanayana",
-        "Eligibility for initiation differentiated the three higher varnas."
-      ],
-      [
-        "Vanaprastha",
-        "Withdrawal follows the householder stage in the conventional sequence."
-      ]
-    ],
-    "trap": "An option can list all four ashramas correctly and still date the completed scheme too early. Check whether it asks for the conventional sequence or its historical development.",
-    "worked": "Question: Which claims fit the later social account? 1. Gotra exogamy bars a spouse from the same gotra. 2. Vanaprastha designates student life. 3. Upanayana was generally restricted to the three higher varnas. (a) 1 only (b) 2 and 3 (c) 1 and 3 (d) All three. Step 1: Common descent supplies the prohibited boundary in the gotra rule. Step 2: Brahmacharya designates study, while vanaprastha comes after household life. Step 3: The prescribed initiation rule differentiates Shudras from the higher orders. Answer (c). Why the others fail: (a) loses the initiation distinction. (b) mislabels retirement. (d) accepts the incorrect student stage.",
-    "tryq": "Why can an account of Gargi's debate coexist with descriptions of restrictions on women's access to learning?",
-    "answer": "A particular woman's recognised participation is compatible with wider restrictions, because an exception and a general social expectation describe different evidence.",
-    "revision": "Varna classifies social standing, gotra descent, and ashrama life stage. Prescriptive texts reveal ideals that could admit historical exceptions.",
-    "te": "వర్ణం, గోత్రం, ఆశ్రమం అనే మూడు మాటలు మూడు వేరు ప్రశ్నలకు జవాబు. గోత్రం వంశం గురించి. గృహస్థం అంటే జీవితంలోని ఒక దశ. ఉపనయనం అనే ఆచారానికి ఎవరు అర్హులు అన్నది వర్ణ వ్యవస్థతో ముడిపడింది. గార్గి చర్చలో పాల్గొందన్న ఆధారం ఉంది. అందుకని స్త్రీలందరికీ అన్ని చోట్లా చదువుకునే అవకాశం ఒకేలా ఉండేదని చెప్పలేం.",
-    "sources": [
-      "F18",
-      "F19",
-      "F20",
-      "F41",
-      "F42",
-      "F43",
-      "F46",
-      "F47",
-      "F66",
-      "F68"
-    ],
-    "summary": [
-      "Later texts prescribe different occupations and initiation rights for four varnas.",
-      "Gotra marks claimed common descent, and gotra exogamy requires marriage outside that group.",
-      "The full four-ashrama scheme developed gradually; renunciation became an established fourth stage later."
-    ]
-  },
-  {
-    "id": "u10-later-economic",
-    "title": "Economic life in the Later Vedic age: vrihi, iron, crafts and Painted Grey Ware",
-    "subtitle": "Which evidence connects rice with Hastinapura?",
-    "mustAnswer": [
-      "Which evidence connects rice with Hastinapura?",
-      "How did agricultural surplus support specialised work?",
-      "What distinguishes early ayas from krishna ayas?",
-      "Why are iron weapons insufficient evidence for iron ploughs?",
-      "What makes Painted Grey Ware archaeologically distinctive?"
-    ],
-    "body": "<h3>How could one household feed someone who spent the day making pots?</h3>\n<p>A potter needs grain even on a day spent shaping bowls. Someone else must produce food beyond the amount their household immediately consumes. That extra portion is a surplus. It can be exchanged, given or claimed as tribute. This simple relationship helps explain why expanding settled agriculture mattered beyond the field. It supported a wider range of occupations and could support chiefs and priests alongside producers.</p>\n<h3>A change in the balance of work</h3>\n<p>During the Later Vedic phase agriculture became a principal means of livelihood. Herding continued, and animals still provided food and labour. Ploughing itself required draught animals. A shift towards cultivation therefore gave some animals additional economic uses. Treating farming and cattle keeping as mutually exclusive would make it difficult to explain a plough drawn by oxen.</p>\n<p>Plant foods included rice, wheat, barley, pulses and sesame. Vrihi is the textual name for rice. Barley continued to be grown, so the later importance of rice did not remove an older cereal. Cooked rice and sesame appear in ritual contexts. A food named in an offering can provide economic evidence because somebody had to grow, obtain and prepare it. Its ritual value, however, cannot tell us the exact acreage planted.</p>\n<h3>Words for metal and objects from the ground</h3>\n<p>Shyama ayas and krishna ayas refer to dark metal identified with iron. Early ayas without that qualification generally referred to copper or bronze. The difference matters when a statement tries to take every early reference to metal as proof of iron. Reading the surrounding period and adjective gives a stronger identification.</p>\n<p>Iron tools could assist agricultural expansion. Excavated early iron objects include weapons, while iron agricultural tools are less abundant. Wooden ploughshares could still serve in suitable soils. These observations are compatible. Iron could assist expansion without every farmer immediately acquiring an iron plough. A change in available technology is distinct from uniform adoption across all villages.</p>\n<h3>How texts and excavation answer each other</h3>\n<p>The Shatapatha Brahmana discusses rites connected with ploughing. Those prescriptions show agricultural operations receiving ritual attention. Excavated rice remains at Hastinapura provide a different kind of evidence for the crop itself. A writer describing a rite and an archaeologist identifying grain do not make identical observations. Their evidence can nevertheless converge on the prominence of cultivation.</p>\n<p>Painted Grey Ware takes its name from a fine grey ceramic with painted designs. Bowls and dishes appear among the forms. Excavations at Hastinapura, Atranjikhera and Noh contribute to the regional picture. Other pottery also existed. PGW is especially useful as a distinctive marker, although a conspicuous pottery type need not be the commonest household vessel. Sites can yield traces of buildings, ovens, grains and metal objects alongside pottery.</p>\n<h3>Skilled work in settlements</h3>\n<p>Smiths, weavers, carpenters, leather workers and potters practised specialised crafts. A craft object reveals material and skill more directly than it reveals the social identity of its maker. A copper ornament from a layer containing iron presents no contradiction. New materials did not automatically eliminate older ones. Some settlements grew larger, but the evidence supports only the beginnings of urban development towards the period's close.</p>\n<p>Imagine studying an Andhra farming village solely through discarded metal objects. A surviving metal tool would be easier to recognise than a vanished wooden handle. This analogy explains why the surviving sample matters.</p>\n{{V10}}\n<h3>What remains uncertain about a find?</h3>\n<p>A pot associated with rice remains helps identify a settlement context. Neither object alone proves the owner's ritual status, language or occupation. Counting many kinds of finds makes the economic picture more convincing.</p>\n<h3>How to write the answer in the exam on later agriculture</h3>\n<p>1. Pair the crop or metal with its textual name. 2. Name the excavated site for the material claim. 3. Distinguish evidence of use from claims that a technology immediately became universal.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 52–55, discusses tools, rice and PGW settlements. NIOS History, section 4.5, page 53, explains agricultural expansion. NCERT VI Our Pasts I (pre-2024 edition), Kingdoms and an Early Republic, page 48, describes janapada sites.</p>",
-    "rows": [
-      [
-        "Vrihi",
-        "Rice occurs in texts and in settlement evidence."
-      ],
-      [
-        "Shyama ayas",
-        "The dark metal is identified with iron."
-      ],
-      [
-        "Hastinapura",
-        "Excavated rice supplements the textual account of cultivation."
-      ]
-    ],
-    "trap": "“Iron was known, therefore every ploughshare was iron” moves from the existence of a material to universal ownership of a specific implement. Compare actual finds with evidence for wooden ploughshares.",
-    "worked": "Question: Test the following pairs. 1. Vrihi and rice. 2. Krishna ayas and iron. 3. Painted Grey Ware and the disappearance of copper. Which hold? (a) 1 and 2 (b) 2 and 3 (c) 1 only (d) All three. Step 1: The grain identified at Hastinapura also has a later textual name. Step 2: The adjective denoting dark metal helps distinguish iron from earlier ayas. Step 3: Copper objects could continue to be used alongside iron in PGW settlements. Answer (a). Why the others fail: (b) discards the valid rice identification. (c) loses the valid metal identification. (d) assumes that introducing iron removed copper entirely.",
-    "tryq": "What two independent observations would support an answer connecting Later Vedic cultivation with rice at Hastinapura?",
-    "answer": "The texts identify rice as vrihi and discuss its use, while excavated grain provides material evidence at the named settlement.",
-    "revision": "Rice, ploughing rites and settlement remains point to expanded agriculture. A PGW layer can contain several materials and several crafts.",
-    "te": "వరిధాన్యానికి వ్రీహి అనే పేరు గ్రంథంలో వస్తుంది. హస్తినాపురంలో దొరికిన ధాన్యం మరో రకమైన ఆధారం. ఒకటి వ్రాసిన మాట, రెండోది తవ్వకంలో దొరికిన వస్తువు. నల్ల లోహం అంటే ఇనుము అని తెలిసినా ప్రతి రైతు దగ్గర ఇనుప నాగలి ఉందని ఊహించకూడదు. చెక్క నాగలికీ ఉపయోగం ఉంది. మిగులు ధాన్యం ఉంటే రోజంతా కుండలు చేసేవారికి కూడా ఆహారం అందుతుంది.",
-    "sources": [
-      "F09",
-      "F17",
-      "F38",
-      "F39",
-      "F40",
-      "F62",
-      "F63",
-      "F65",
-      "F69"
-    ],
-    "summary": [
-      "Vrihi denotes rice, and later texts also mention barley, wheat and pulses.",
-      "Krishna ayas and shyama ayas describe iron, while wooden ploughshares remained useful.",
-      "Hastinapura and Atranjikhera connect the upper Gangetic settlement evidence with Later Vedic economic change."
-    ]
-  },
-  {
-    "id": "u11-later-religion",
-    "title": "Religious and cultural life in the Later Vedic age: Prajapati, sacrifice and the Upanishads",
-    "subtitle": "How did the relative prominence of gods change?",
-    "mustAnswer": [
-      "How did the relative prominence of gods change?",
-      "What linked a yajamana with a priest?",
-      "Why did detailed ritual rules increase specialisation?",
-      "How do atman and brahman differ as questions?",
-      "How do karma, rebirth and moksha connect?"
-    ],
-    "body": "<h3>What if performing an offering leaves the worshipper with another question?</h3>\n<p>A patron wants a ritual to succeed and asks a priest how it should be performed. A thinker might ask what makes any success permanent when the person who enjoys it will die. The first question concerns the correct performance of a particular action. The second concerns the nature of existence and the limits of its rewards. Later Vedic literature preserves both kinds of enquiry. Understanding their relationship helps explain why ritual texts and philosophical dialogues belong in the same historical account.</p>\n<h3>The relative standing of gods changed</h3>\n<p>Prajapati, associated with creation, rose to prominence among the later gods. Rudra and Vishnu also gained significance. They were present in the earlier tradition and gained greater importance later. A change in prominence is different from the first appearance of a name. It is therefore unsafe to claim that these gods were completely unknown to the composers of earlier hymns.</p>\n<p>Indra and Agni remained recognisable divine figures. Fire still mattered when offerings were made at home or in public. Earlier prayers also continued to be recited. What changed was the growing weight given to the sequence of actions, prescribed formulae and knowledge of specialists. The evidence describes a different emphasis within a continuing tradition.</p>\n<h3>The sponsor and the specialist</h3>\n<p>Yajamana refers to the person sponsoring a sacrifice. Dakshina is the gift or fee received by the officiating priest. These two terms identify opposite sides of a transaction. A king could sponsor a large public rite and call on specialists to carry it out. A household could also undertake domestic offerings on a smaller scale. A statement that all Later Vedic sacrifices involved a royal horse would confuse one spectacular rite with the whole range.</p>\n<p>The Brahmanas explain how rites should be performed and what their parts signify. More elaborate ceremonies required people who knew the sequence and the words associated with it. A mistake in an action or recitation mattered within the ritual theory. Expertise thus gave priests a recognised position, while patrons supplied the resources. Larger sacrifices could require substantial gifts and animals. Criticism of such expenditure could arise even while patrons continued to sponsor ceremonies.</p>\n<h3>What the Upanishads ask</h3>\n<p>Atman concerns the self. Brahman concerns ultimate reality or the underlying principle of existence. A Brahmana is a ritual prose text or, in a social context, a member of the priestly order. Brahman in the philosophical question has a different meaning. Confusing the two makes a question about reality sound like a question about membership of a social category.</p>\n<p>Some Upanishadic enquiries explore how knowledge of self relates to knowledge of ultimate reality. Karma concerns action and its consequences. Karma links deeds with rebirth; moksha means liberation from that cycle. A sacrifice might seek a reward within ordinary life. Receiving that reward leaves the question of liberation open. The distinction explains why knowledge could be valued above reliance on ritual performance alone.</p>\n<h3>How dialogue becomes evidence</h3>\n<p>Upanishadic thinkers debated and learned through questions. Gargi appears among those participating in learned debate. Her presence bears on intellectual life as well as the history of women. Think of an Andhra pupil who can follow every instruction for a demonstration but still asks why it works. Correct performance and understanding can coexist. The classroom comparison explains two questions a person might ask.</p>\n{{V11}}\n<h3>The limits of the word reaction</h3>\n<p>Upanishadic criticism and reflection occurred within a world where rituals continued. It would misread the evidence to date the end of sacrifice to the appearance of the first philosophical question. Different writers and patrons could value different routes to knowledge or religious benefit.</p>\n<h3>How to write the answer in the exam about ritual and knowledge</h3>\n<p>1. Identify whether the term names a deity, a patron, a payment or an idea. 2. For a philosophical claim, separate action, rebirth and release. 3. Avoid making one tradition disappear when another gains prominence.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 57–58, discusses gods, priests and philosophy. NIOS History, section 4.9, page 57, explains karma and release. NCERT VI Our Pasts I (pre-2024 edition), New Questions and Ideas, pages 59–60, illustrates philosophical enquiry.</p>",
-    "rows": [
-      [
-        "Yajamana",
-        "The patron supplies resources for the sacrifice."
-      ],
-      [
-        "Dakshina",
-        "The officiating priest receives the ritual gift."
-      ],
-      [
-        "Moksha",
-        "Liberation ends the cycle of repeated birth."
-      ]
-    ],
-    "trap": "An option may replace brahman with Brahmana because the spellings look similar. Ask whether the passage concerns ultimate reality, a priestly social category or prose explaining ritual actions.",
-    "worked": "Question: Which statements fit the later religious account? 1. Prajapati gained prominence as creator. 2. Dakshina names the patron who funds a rite. 3. Moksha concerns release from rebirth. (a) 2 only (b) 1 and 2 (c) All three (d) 1 and 3. Step 1: Match creation with Prajapati in the changing pantheon. Step 2: The person is the yajamana and the gift is dakshina. Step 3: Distinguish obtaining a desired object from release from repeated birth. Answer (d). Why the others fail: (a) selects the exchanged terms. (b) omits the accurate account of liberation. (c) wrongly accepts the gift as a person.",
-    "tryq": "If Upanishadic thinkers emphasised knowledge, why is it inaccurate to say that royal sacrifices immediately ceased?",
-    "answer": "The philosophical enquiry challenged reliance on performance alone while texts and patrons continued to support sacrificial activity in the same cultural setting.",
-    "revision": "Prajapati gains prominence; yajamana sponsors and priests receive dakshina. Upanishadic enquiry connects knowledge of self with questions of ultimate reality and liberation.",
-    "te": "యజ్ఞం చేయించే వ్యక్తి యజమానుడు. పురోహితుడికి ఇచ్చేది దక్షిణ. రెండు పేర్లను తారుమారు చేయకు. ఉపనిషత్తుల్లో ఆత్మ అంటే ఎవరు, అంతిమ సత్యం ఏమిటి అనే ప్రశ్నలు వస్తాయి. కర్మ ఫలితాన్ని పునర్జన్మతో కలిపి చూస్తారు. ఆ చక్రం నుంచి విడుదలే మోక్షం. జ్ఞానం గురించి చర్చ మొదలైందంటే ఆ రోజుతో అందరూ యజ్ఞాలు మానేశారు అని అర్థం కాదు.",
-    "sources": [
-      "F07",
-      "F20",
-      "F21",
-      "F22",
-      "F44",
-      "F45",
-      "F61",
-      "F67",
-      "F69"
-    ],
-    "summary": [
-      "Prajapati the creator gained prominence, while Rudra and Vishnu became more important in later worship.",
-      "Elaborate public sacrifices linked royal patrons, specialist priests and gifts called dakshina.",
-      "Upanishadic thinkers investigated atman, brahman, karma, rebirth and liberation."
-    ]
-  },
-  {
-    "id": "u12-significance",
-    "title": "Early vs Later Vedic life: political, social, economic and religious changes and their significance",
-    "subtitle": "What changed between jana and janapada?",
-    "mustAnswer": [
-      "What changed between jana and janapada?",
-      "What distinguishes sabha from samiti in an exam clue?",
-      "Which two grain names are easily exchanged?",
-      "How did the political meaning of bali change?",
-      "What makes comparison stronger than two lists?"
-    ],
-    "body": "<h3>What would change if the same word appeared in both columns of a comparison?</h3>\n<p>Bali occurs when historians discuss early gifts and when they discuss later tribute. Sabha appears in accounts of early meetings and later political arrangements. Repetition can signal continuity of vocabulary while disguising a change in function. A useful comparison therefore asks who participated, what resources were available and what obligations people recognised. It does more than place an object entirely inside one period or the other.</p>\n<h3>Political and material changes reinforced each other</h3>\n<p>A jana was a people held together through kinship. A janapada identified a territory associated with a people. As settled cultivation grew, harvests supplied a more regular resource than occasional gains from raids. A share of the produce could support rulers and ritual specialists. Those resources helped rulers sponsor ceremonies and make wider claims. This connects the economic comparison with the political one without reducing political change to the invention of one tool.</p>\n<p>Sabha and samiti are two early assemblies, not two kingship sacrifices. The samiti is associated with selection or acceptance of a chief. The later sabha became dominated by nobles and Brahmanas. Do not turn those clues into fixed modern definitions of an upper and lower legislative chamber. Early bali and later bali form another easily confused pair. A contribution to a chiefly leader differs from a more regular obligation to a territorial ruler.</p>\n<h3>Grains, metals and excavated pottery</h3>\n<p>Yava is generally associated with barley and vrihi with rice. The later use of rice is supported by excavated remains at Hastinapura. It does not establish that later cultivators abandoned barley. Early ayas often means copper or bronze. Later krishna ayas names the dark metal identified as iron. Copper tools could remain useful after iron appeared.</p>\n<p>Compare the Rigveda with Painted Grey Ware as sources. One preserves compositions, the other surviving pottery in material contexts. A phrase can identify a name or an aspiration. An excavated layer can associate a vessel with a hearth or a crop. Neither source automatically provides the kind of information supplied by the other. A bowl cannot recite a river name, and a hymn cannot establish a bowl's excavated depth.</p>\n<h3>Social classifications changed at different speeds</h3>\n<p>Varna and gotra are another pair to separate. The first concerns a social category, the second descent and a marriage boundary. The Purusha Sukta belongs to the tenth mandala and names four orders. Later texts elaborate occupational and ritual distinctions. Both facts matter because the sequence is more complex than placing all social difference after the Rigveda. Similarly, evidence of women poets belongs alongside evidence of later restrictions and learned exceptions such as Gargi.</p>\n<h3>Sacrifices and the questions people asked</h3>\n<p>Rajasuya and vajapeya can both display kingship. Consecration identifies the first and a ceremonial chariot race the second. Vajapeya and ashvamedha both evoke movement, but only the second centres on the passage of a guarded horse. Agni and Varuna both appear in the hymns, yet carrying offerings differs from guarding rita. Atman and brahman form a final philosophical pair. Questions about self and ultimate reality belong to Upanishadic enquiry and differ from instructions about paying a priest.</p>\n<h3>How sources establish significance</h3>\n<p>Imagine comparing two Andhra village accounts written generations apart. Both mention a gift, but the later account requires it regularly from cultivators. The word stayed familiar while the obligation changed. This analogy explains why two inventories of names cannot establish the history of an institution.</p>\n{{V12}}\n<h3>Continuity without assuming an unchanged society</h3>\n<p>Sacred recitation, sacrifice, philosophical enquiry and ideas about social duty continued to shape later Indian traditions. Their meanings and the people using them changed. Early Vedic chiefship is therefore a starting point for studying territorial politics, not a complete model of later Indian kingship.</p>\n<h3>How to write the answer in the exam across two phases</h3>\n<p>1. Compare like with like, such as membership with membership or metal with metal. 2. Identify a text or find supporting the change. 3. Name one continuing practice whose role altered.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, chapters 7–8, pages 45–58, traces the two phases. NIOS History, pages 48–59, compares developments across economy, society, religion and polity. NCERT VI Our Pasts I (pre-2024 edition), Books and Burials, pages 35–39, explains the literary evidence.</p>",
-    "rows": [
-      [
-        "Jana and janapada",
-        "Political membership becomes increasingly associated with settled territory."
-      ],
-      [
-        "Yava and vrihi",
-        "Barley and rice distinguish names without excluding continued cultivation."
-      ],
-      [
-        "Atman and brahman",
-        "Self and ultimate reality belong to philosophical enquiry."
-      ]
-    ],
-    "trap": "A statement can correctly associate iron with the later phase and then incorrectly claim that copper vanished. Check both halves before accepting an otherwise familiar Early versus Later comparison.",
-    "worked": "Question: Which comparisons preserve both change and continuity? 1. More regular tribute developed from earlier contributions. 2. Later rice cultivation necessarily replaced all barley. 3. Royal ritual grew while philosophical enquiry also developed. (a) 2 only (b) 1 and 3 (c) 1 and 2 (d) All three. Step 1: The word bali can persist while the obligation becomes more regular. Step 2: Later lists include several cereals, so rice does not erase barley. Step 3: Royal sacrifices and Upanishadic questions are both attested in the later account. Answer (b). Why the others fail: (a) selects an unsupported disappearance. (c) excludes philosophical enquiry. (d) adds the false crop substitution.",
-    "tryq": "How would you explain the connection between expanding agriculture and stronger kingship without making either change automatic?",
-    "answer": "A surplus could maintain officials and ceremonies, giving chiefs resources for wider claims, although the political result still depended on recognition and organisation.",
-    "revision": "Compare institutions by function and evidence. Later cultivation, tribute and royal ritual expanded while older crops, deities, assemblies and recitation continued in changing roles.",
-    "te": "రెండు కాలాల్లో ఒకే పదం కనిపిస్తే అర్థం కూడా అచ్చంగా ఒకటే అనుకోవద్దు. బలి అనే కానుక తర్వాత క్రమంగా చెల్లించాల్సిన బాధ్యతగా మారవచ్చు. వ్రీహి అంటే వరి వచ్చింది కాబట్టి యవ పంట మాయమైందని కాదు. రాజసూయానికి అభిషేకం, వాజపేయానికి రథపందెం, అశ్వమేధానికి తిరిగే గుర్రం గుర్తు. ఏ మార్పుకు ఏ గ్రంథం లేదా తవ్వకం ఆధారమో కలిపి చెబితే పోలిక స్పష్టమవుతుంది.",
-    "sources": [
-      "F01",
-      "F02",
-      "F08",
-      "F09",
-      "F15",
-      "F17",
-      "F19",
-      "F20",
-      "F22",
-      "F23",
-      "F37",
-      "F55",
-      "F56",
-      "F58",
-      "F61",
-      "F62",
-      "F64",
-      "F66",
-      "F67",
-      "F75",
-      "F57",
-      "F65"
-    ],
-    "summary": [
-      "The political focus shifted from a kin-based jana towards the territory of a janapada.",
-      "Herding and cultivation existed together, but settled farming gained greater weight in the later phase.",
-      "Ritual and prayer continued while royal sacrifices and philosophical enquiry developed in different directions."
-    ]
-  }
+ {
+  "id": "u01-sources",
+  "title": "Sources: Rigvedic hymns, Painted Grey Ware and the Boghazkoi treaty",
+  "subtitle": "Hymns, pottery and a treaty: what does each tell us?",
+  "mustAnswer": [
+   "How was the Rigveda preserved before writing?",
+   "Which mandalas are the older family books?",
+   "Which rivers does Vishvamitra address?",
+   "What is Painted Grey Ware?",
+   "Which gods are named in the Boghazkoi treaty?"
+  ],
+  "body": "<h3>Sources: start with the three kinds</h3>\n<p>The Rigveda preserves hymns, meaning verses of praise or prayer. Painted Grey Ware preserves objects used in settlements. The Boghazkoi treaty preserves divine names outside India. These sources help us study different parts of Vedic life.</p>\n<p>The Early Vedic period is usually dated about 1500–1000 BCE. The Later Vedic period is usually dated about 1000–600 BCE. BCE means before the Common Era. These dates describe broad periods, not the year when every practice changed.</p>\n<h3>The Rigveda: words learnt by listening</h3>\n<p>The Rigveda is the oldest surviving Vedic collection. Teachers recited its hymns, and pupils learnt them by listening and repeating. This is oral transmission: passing words from one person to another through speech. Careful repetition preserved the words before people wrote them down.</p>\n<p>A manuscript is a handwritten copy. A late manuscript can preserve a much older hymn. Think of writing down a song your grandmother learnt as a child. The paper is new, but the song is older. This comparison explains copying; it does not give a date for any Vedic hymn.</p>\n<p>A mandala is a book within the Rigveda. Mandalas 2–7 are the older family books. Books 1 and 10 contain later additions. The collection therefore includes hymns composed at different times. This matters when comparing early customs with later social ideas.</p>\n<h3>What the river hymn tells us</h3>\n<p>Vishvamitra addresses the Beas and Sutlej in a Rigvedic hymn. He asks the rivers to allow a crossing. Carts and chariots appear in the description. Their axles must remain above the water. An axle is the bar around which wheels turn.</p>\n<p>The rivers are compared with horses and cows. These comparisons show that the audience knew and valued those animals. The named rivers help locate the scene. The transport details tell us about travel. The hymn gives these facts without giving the exact date of the crossing.</p>\n<h3>Painted Grey Ware: objects from the ground</h3>\n<p>Painted Grey Ware, shortened to PGW, is fine grey pottery with painted designs. Plates and bowls are among its forms. Archaeology studies past life through objects and remains found in the ground. Houses, hearths and grains found with pottery help explain settlement life. A hearth is a place where a fire burns.</p>\n<p>PGW is associated with Later Vedic settlements in the Ganga–Yamuna region. It gives material evidence alongside the texts. Its colour and design identify the pottery; they do not identify its user's language.</p>\n<h3>Boghazkoi: divine names in a treaty</h3>\n<p>A treaty is an agreement between rulers. The Boghazkoi treaty involved Hittite and Mitanni rulers. It invokes Mitra, Varuna, Indra and the Nasatyas. These names connect an external written record with gods known in Vedic tradition.</p>\n<p>For the exam, connect Boghazkoi with the treaty and these divine names. Connect PGW with pottery. Connect the Rigveda with orally preserved hymns. The treaty does not contain the Rigveda or date all its hymns.</p>\n{{V01}}\n<h3>How to answer a source question</h3>\n<p>Ask what the question needs: a hymn, an object or an inscription. A river dialogue points to the Rigveda. Painted grey bowls point to PGW. Divine names in an external treaty point to Boghazkoi.</p>\n<h3>Memory hook</h3><p>Picture a recited hymn, a painted bowl and a treaty.</p><ul><li>Hymn → the Rigveda was preserved through spoken recitation.</li><li>Bowl → Painted Grey Ware is grey pottery with painted designs.</li><li>Treaty → Boghazkoi names Mitra, Varuna, Indra and the Nasatyas.</li></ul><p>Choose Boghazkoi for divine names in an external treaty; choose PGW for pottery. These clues do not give the date of every hymn.</p>\n<h3>Where these facts come from</h3>\n<p>NCERT VI Our Pasts I (pre-2024 edition), Books and Burials, pages 35–39, reads the river hymn. Sharma, Ancient India, pages 45 and 51–55, compares texts and finds. NIOS History, pages 48–51, explains chronology.</p>\n<p>IGNCA, Dawn of Iron Age, p. 89, records the Boghazkoi treaty names.</p>",
+  "rows": [
+   [
+    "Manuscript",
+    "A physical copy preserves an already transmitted text."
+   ],
+   [
+    "PGW",
+    "Painted grey bowls and dishes survive in excavated layers."
+   ],
+   [
+    "Boghazkoi",
+    "A treaty preserves divine names outside India."
+   ]
+  ],
+  "trap": "A handwritten copy can be younger than the hymn it preserves. The Rigveda was passed on orally before writing. Do not use the copy’s date as every hymn’s date.",
+  "worked": "Question: Consider these statements. 1. PGW is grey pottery with painted designs. 2. Boghazkoi names Indra and Varuna. 3. Rigvedic mandalas 2–7 are later additions. Which are correct? (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) All three. First, PGW describes a pottery type, so statement 1 is true. Second, the treaty names both gods, so statement 2 is true. Third, mandalas 2–7 are older family books, making statement 3 false. Answer (b). Option (a) omits the treaty names. Option (c) wrongly includes statement 3. Option (d) also wrongly treats the older books as later additions.",
+  "tryq": "Name the four divine names in the Boghazkoi treaty.",
+  "answer": "The treaty names Mitra, Varuna, Indra and the Nasatyas. It supplies written evidence outside the Indian subcontinent.",
+  "revision": "Hymns preserve words, excavation recovers material contexts, and Boghazkoi supplies an external inscription naming gods.",
+  "te": "ఋగ్వేద మంత్రాలను ముందు విని నేర్చుకున్నారు. గురువు చెప్పగా శిష్యుడు మళ్లీ పలికేవాడు. తర్వాత వాటిని రాసిన ప్రతులు వచ్చాయి. పాత పాటను ఈ రోజు రాస్తే పాట ఈ రోజే పుట్టినట్టు కాదు కదా! 2–7 మండలాలు పాత కుటుంబ మండలాలు. విశ్వామిత్రుడు మాట్లాడిన నదులు బియాస్, సట్లెజ్. బూడిదరంగుపై చిత్రాలున్న పాత్రలను Painted Grey Ware అంటారు. బొగజ్‌కోయి ఒడంబడికలో మిత్రుడు, వరుణుడు, ఇంద్రుడు, నాసత్యుల పేర్లు ఉన్నాయి. మంత్రం, పాత్ర, ఒడంబడిక మూడు వేరు ఆధారాలు.",
+  "sources": [
+   "F01",
+   "F02",
+   "F03",
+   "F08",
+   "F09",
+   "F24",
+   "F25",
+   "F26",
+   "F27",
+   "F40",
+   "F48"
+  ],
+  "summary": [
+   "The Rigveda survived through oral teaching before scribes copied it into manuscripts.",
+   "Painted Grey Ware provides material evidence through fine grey bowls and plates with painted designs.",
+   "The Boghazkoi treaty names Mitra, Varuna, Indra and the Nasatyas outside India."
+  ]
+ },
+ {
+  "id": "u02-literature",
+  "title": "Sources: the four Vedas, Brahmanas, Aranyakas, Upanishads and Vedangas",
+  "subtitle": "What does samhita mean in Vedic literature?",
+  "mustAnswer": [
+   "What does samhita mean in Vedic literature?",
+   "How do Rigveda and Samaveda overlap?",
+   "Which collection guides the performance of sacrifice?",
+   "What separates shruti from remembered tradition?",
+   "How do the six Vedangas support learning?"
+  ],
+  "body": "<h3>Sources: what the four Vedas contain</h3>\n<p>Veda means sacred knowledge. A samhita is a collection of compositions. The four Vedas have different main uses. Learn the use with the name: hymns, singing, sacrifice and charms.</p>\n<p>The Rigveda contains 1,028 hymns in ten books called mandalas. It is the oldest surviving Vedic collection. Its hymns praise gods such as Indra and Agni. Mandalas 2–7 are the older family books. Books 1 and 10 contain later additions.</p>\n<p>The Samaveda arranges verses for singing. Many verses come from the Rigveda. The words can be shared while their use differs. Think of reading song lyrics and then singing them to a tune. The comparison explains why the same words can serve two purposes.</p>\n<p>The Yajurveda supplies words and instructions for sacrifice. A sacrifice is a religious offering. The performer needs to know which words accompany each action. The Yajurveda has Black and White versions. A recension means a version passed down through a particular tradition.</p>\n<p>The Atharvaveda contains spells and charms concerning illness, protection and everyday dangers. A charm is a spoken formula intended to bring protection or another desired result. Its contents show concerns about health and daily life.</p>\n<h3>Texts explaining rituals and ideas</h3>\n<p>Brahmanas explain rituals in prose, meaning ordinary sentences rather than verse. Here, Brahmanas are texts. In a discussion of society, Brahmanas can mean members of the priestly group. The surrounding sentence tells you which meaning applies.</p>\n<p>Aranyakas are forest texts that reflect on rituals and their meaning. Upanishads examine the self, knowledge and ultimate reality. Ultimate reality means what thinkers considered the deepest basis of existence. Upanishad means approaching and sitting near. Teacher–student conversations are one way these texts explore questions.</p>\n<h3>Shruti and Smriti</h3>\n<p>Shruti means sacred revelation understood as heard by sages. Revelation means knowledge regarded as coming from a divine source. Smriti means remembered tradition. Manusmriti belongs to Smriti and lays down rules for conduct.</p>\n<p>These names describe the traditional status of texts. Reading a Smriti work aloud does not turn it into Shruti. Both could be passed on orally. A rule written in a text also does not prove that everyone followed it.</p>\n<h3>The six Vedangas</h3>\n<p>Vedangas are supporting subjects used in Vedic study. Shiksha teaches pronunciation: how to produce the sounds correctly. Chandas studies metre: the pattern of syllables in verse. Vyakarana deals with grammar: how words and sentences are formed.</p>\n<p>Nirukta explains words and their meanings. Kalpa deals with ritual procedure: which actions to perform and in what order. Jyotisha deals with calendar and astronomical knowledge used to choose ritual times.</p>\n<p>Suppose a pupil knows a verse but cannot pronounce a word. The relevant subject is shiksha. If the pupil asks what the word means, choose nirukta. If the question asks when to perform a ritual, choose jyotisha. These distinctions prevent similar-sounding options from becoming guesses.</p>\n{{V02}}\n<h3>How to answer a literature question</h3>\n<p>The Rigveda mainly helps explain the earlier period. The other samhitas and ritual prose mainly help explain the later period. The four collections and six Vedangas are different lists. A collection contains compositions; a Vedanga helps people study or use them.</p>\n<p>For matching questions, identify the action first. Singing points to Samaveda, offering instructions to Yajurveda, and charms to Atharvaveda. For supporting subjects, separate sound, meaning, grammar, metre, procedure and timing.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 45 and 51, and NIOS History, pages 48–49, distinguish the collections. The Government of India Vedic Heritage Portal explains each Vedanga under its own heading.</p>\n<p>NCERT XII, Kinship, Caste and Class, pp. 55–56, discusses prescriptive codes and Manusmriti.</p>",
+  "rows": [
+   [
+    "Samaveda",
+    "Rigvedic verses are rearranged for melodic recitation."
+   ],
+   [
+    "Yajurveda",
+    "Formulae accompany actions performed during sacrifice."
+   ],
+   [
+    "Nirukta",
+    "The discipline explains words and their meanings."
+   ]
+  ],
+  "trap": "Many Samaveda verses also occur in the Rigveda. Shared words do not mean identical uses. Singing identifies the Samaveda; sacrificial formulae point to the Yajurveda.",
+  "worked": "Question: Test these pairs. 1. Samaveda and melodies. 2. Nirukta and ritual timing. 3. Yajurveda and sacrificial formulae. Which pairs are accurate? (a) 1 and 2 (b) 2 only (c) 1 and 3 (d) 3 only. Step 1: A sung arrangement belongs with the Samaveda. A verse can retain its wording when a singer gives it a tune. Step 2: Nirukta explains words, while timing belongs with jyotisha. Step 3: Formulae accompanying the offering correctly identify the Yajurveda. Answer (c). Why the others fail: (a) includes the misplaced timing function. (b) selects only the wrong pair. (d) loses the valid connection between sung performance and the Samaveda.",
+  "tryq": "Which supporting discipline would help explain an obscure word, and which would help the pupil pronounce it correctly?",
+  "answer": "Nirukta addresses the meaning of the word, while shiksha supplies instruction in producing its sounds correctly.",
+  "revision": "Hymn, melody, offering and charm distinguish four collections; pronunciation, metre, grammar, interpretation, procedure and timing distinguish six Vedangas.",
+  "te": "ఒకే పద్యాన్ని చదవటం, రాగంలో పాడటం రెండు వేరు పనులు. సామవేదంలో ఋగ్వేద మంత్రాలు ఉన్నాయంటే రెండూ ఒకే పనికి అని కాదు. యజ్ఞంలో ఏ చర్యకు ఏ మాట పలకాలో అడిగితే యజుర్వేదం గుర్తుకు రావాలి. పదం ఎలా పలకాలో శిక్ష చెబుతుంది. దానికి అర్థం ఎలా వివరించాలో నిరుక్తం చెబుతుంది. వేదాలు నాలుగు, వాటి అధ్యయనానికి తోడయ్యే అంగాలు ఆరు అని విడిగా గుర్తుంచుకో.",
+  "sources": [
+   "F03",
+   "F04",
+   "F05",
+   "F06",
+   "F07",
+   "F44",
+   "F48",
+   "F49",
+   "F50",
+   "F51"
+  ],
+  "summary": [
+   "Rigveda collects hymns, while Samaveda arranges many Rigvedic verses for singing.",
+   "Yajurveda supplies sacrificial formulae and directions; Atharvaveda includes charms and healing concerns.",
+   "Brahmanas explain ritual, Aranyakas develop reflection, and Upanishads explore the self and ultimate reality.",
+   "The six Vedangas are disciplines that support Vedic study and transmission."
+  ]
+ },
+ {
+  "id": "u03-geography",
+  "title": "Time and place: Sapta Sindhu, Rigvedic rivers and the Ganga–Yamuna doab",
+  "subtitle": "Match the rivers, then follow the later movement east.",
+  "mustAnswer": [
+   "What are the Early and Later Vedic date ranges?",
+   "What are the seven rivers listed for Sapta Sindhu?",
+   "Which rivers appear in Vishvamitra’s crossing hymn?",
+   "Where were Kuru, Panchala, Kosala and Videha?",
+   "What does Indo-Aryan describe?"
+  ],
+  "body": "<h3>Time and place: learn the dates and rivers first</h3>\n<p>The Early Vedic period is usually dated about 1500–1000 BCE. The Later Vedic period is usually dated about 1000–600 BCE. BCE means before the Common Era. Therefore, 1500 BCE comes before 1000 BCE, which comes before 600 BCE. Changes happened gradually across these periods.</p>\n<p>Early Vedic communities centred on the north-west, especially the Indus and its tributaries. A tributary is a river that joins another river. Sapta Sindhu means the region of seven rivers. River names in the hymns help us identify this setting.</p>\n<h3>Ancient names and modern names</h3>\n<ul><li>Sindhu is the Indus.</li><li>Vitasta is the Jhelum.</li><li>Asikni is the Chenab.</li><li>Parushni is the Ravi.</li><li>Vipash is the Beas.</li><li>Shutudri is the Sutlej.</li><li>Sarasvati completes this seven-river list.</li></ul>\n<p>The five Punjab river pairs alone do not complete this list. Add Sindhu and Sarasvati when recalling Sapta Sindhu. Learn each pair in both directions. An exam can ask for an ancient name or its modern equivalent.</p>\n<h3>Use events to remember the rivers</h3>\n<p>Vishvamitra addresses the Vipash and Shutudri in a river-crossing hymn. Their modern names are Beas and Sutlej. Sudas won the Battle of Ten Kings on the Parushni, now called Ravi.</p>\n<p>These are different events involving different rivers. A question may correctly name Sudas but place his battle on the Beas. That combination is wrong because the battle river was Ravi. The Beas belongs with the crossing hymn.</p>\n<h3>The later movement east</h3>\n<p>A doab is land between two rivers. The upper Ganga–Yamuna doab gained importance in the Later Vedic period. Kuru and Panchala were associated with the upper Gangetic region. Later texts also mention Kosala in eastern Uttar Pradesh and Videha in north Bihar.</p>\n<p>These places show a wider geographical spread towards the east. Videha is not another name for the early Sapta Sindhu region. The first lies in north Bihar; the second belongs to the north-west.</p>\n<p>Painted Grey Ware is fine grey pottery with painted designs. Finds at Hastinapura support the picture of settlement in the upper Gangetic region. Texts provide place names, while excavations provide remains of settlements. Together, they help explain where later communities lived.</p>\n<h3>Language and the question of origins</h3>\n<p>Indo-Aryan describes a language group. Related words help show connections between languages. Sanskrit matri and Latin mater are an example. Such a connection does not identify one exact birthplace.</p>\n<p>One account traces migration from the steppe through Central Asia. A steppe is a broad grassland. Origins remain debated. Keep that debate separate from the river-name pairs, which have clear exam answers.</p>\n{{V03}}\n<h3>How to keep the map clear</h3>\n<p>Imagine following a river through places named in local songs. The names help you locate the scenes described. They do not draw exact political borders. Vedic river references work similarly as clues to familiar places.</p>\n<p>For an exam answer, begin with the period. Then give its main region. Finally, add the river pair or named place requested. Use Ravi for the battle, Beas and Sutlej for the crossing, and north Bihar for Videha.</p>\n<h3>Memory hook</h3><p>Trace Jhelum, Chenab, Ravi, Beas and Sutlej while saying their older names.</p><ul><li>Vitasta and Asikni → Jhelum and Chenab respectively.</li><li>Parushni → the Ravi of Sudas’s battle.</li><li>Vipash and Shutudri → Beas and Sutlej in the crossing hymn.</li></ul><p>Use the battle and crossing to anchor the middle and final pairs. The Punjab pairs alone do not complete the seven-river list.</p>\n<h3>Where these facts come from</h3>\n<p>NIOS History, sections 4.1–4.3, pages 49–52, gives the dates, rivers and migration discussion. Sharma, Ancient India, pages 45–46 and 51–52, follows the geographical contrast.</p>",
+  "rows": [
+   [
+    "Parushni",
+    "The Ravi is associated with the conflict involving Sudas."
+   ],
+   [
+    "Vipash and Shutudri",
+    "The Beas and Sutlej appear in the crossing hymn."
+   ],
+   [
+    "Videha",
+    "Videha lay in north Bihar, farther east than the upper doab."
+   ]
+  ],
+  "trap": "Sapta Sindhu is the early northwestern river region. The upper Ganga–Yamuna doab gained importance later. Do not move Videha into Sapta Sindhu; Videha lay in north Bihar.",
+  "worked": "Question: Examine these river pairs. 1. Vitasta and Jhelum. 2. Asikni and Ravi. 3. Shutudri and Sutlej. Which are correct? (a) 2 only (b) 1 and 3 (c) 1 and 2 (d) All three. Step 1: Place Vitasta against Jhelum in the northwestern group. Step 2: Asikni corresponds to Chenab, while Ravi belongs to Parushni. Step 3: Shutudri is the Sutlej of the river-crossing account. Recognising one river pair therefore eliminates two tempting combinations immediately. Answer (b). Why the others fail: (a) retains only the false identification. (c) replaces a correct Sutlej link with the wrong Ravi link. (d) accepts that substitution as well.",
+  "tryq": "Which rivers belong to the crossing hymn, and which river belongs to the Battle of Ten Kings?",
+  "answer": "Vishvamitra addresses the Beas and Sutlej. The Battle of Ten Kings took place on the Parushni, now called Ravi.",
+  "revision": "Vitasta–Jhelum, Asikni–Chenab, Parushni–Ravi, Vipash–Beas and Shutudri–Sutlej anchor the early map; the later horizon extends eastward.",
+  "te": "తొలి వేదకాలం క్రీ.పూ. 1500–1000. తర్వాతి వేదకాలం క్రీ.పూ. 1000–600. తొలి ప్రాంతం సింధు, దాని ఉపనదుల వైపు. వితస్త అంటే జీలం, అసిక్ని అంటే చీనాబ్, పరుష్ణి అంటే రావి. విపాశ్ బియాస్, శుతుద్రి సట్లెజ్. విశ్వామిత్రుడు దాటాలని కోరినవి చివరి రెండు నదులు. సుదాసుడి యుద్ధం మాత్రం రావి వద్ద జరిగింది. రెండు నదుల మధ్య భూమిని దోయాబ్ అంటారు. తర్వాత గంగా–యమున ఎగువ ప్రాంతానికి ప్రాధాన్యం పెరిగింది. విదేహ ఉత్తర బిహార్‌లో ఉంది; తొలి సప్తసింధు ప్రాంతం కాదు.",
+  "sources": [
+   "F01",
+   "F02",
+   "F10",
+   "F11",
+   "F26",
+   "F37",
+   "F52",
+   "F53",
+   "F54",
+   "F55",
+   "F63"
+  ],
+  "summary": [
+   "The Early Vedic phase is dated around 1500–1000 BCE and the Later phase around 1000–600 BCE.",
+   "Sapta Sindhu names a northwestern river region, including the Indus and several Punjab rivers.",
+   "Later texts describe the upper Gangetic doab and regions farther east, including Kosala and Videha."
+  ]
+ },
+ {
+  "id": "u04-political",
+  "title": "Political life in the Early Vedic age: jana, rajan, assemblies and Sudas",
+  "subtitle": "The rajan, his officials, assemblies and the Battle of Ten Kings.",
+  "mustAnswer": [
+   "Who did the early rajan lead and protect?",
+   "How did purohita and senani differ?",
+   "What were the jobs of vrajapati, kulapa and gramani?",
+   "Which assembly was linked with selecting or accepting the chief?",
+   "Who won the Battle of Ten Kings, and on which river?",
+   "How did early bali differ from later tribute?"
+  ],
+  "body": "<h3>Political life: the chief led a people</h3>\n<p>A jana was a people or tribe. A vis was a clan, meaning a group linked through family ties. Kula meant family. The rajan was the chief who protected the jana and its cattle. His leadership centred on people rather than a clearly bounded territorial kingdom.</p>\n<p>A janapada meant the land where a jana settled. This territorial meaning became more important later. Moving a herd did not automatically end someone's membership of the jana. Family ties and belonging to the group still mattered.</p>\n<h3>Protection and wealth</h3>\n<p>The rajan led the group's defence. Victory could bring cattle and other movable wealth. War gains were shared among leaders, priests and other people. Some wealth financed sacrifices. A sacrifice is a religious offering, often conducted by a priest.</p>\n<p>Bali was a contribution to the chief, generally voluntary in the early period. Later, tribute became more regular. Tribute means goods or payments given to a ruler. Do not read the later payment system into every early gift.</p>\n<p>Early rajas lacked capital cities, palaces and permanent armies. They did not collect regular taxes. A chief could call people together for war without keeping soldiers permanently employed. A son did not automatically succeed his father as chief. Acceptance by followers also mattered.</p>\n<h3>Officials and their jobs</h3>\n<p>The purohita was the priest who supported the chief through rituals and prayers. The senani was the military leader. Keep these jobs separate: one conducted priestly work, while the other led fighters.</p>\n<p>Vrajapati supervised pasture grounds and led family or fighting-group heads into battle. Pasture means land where animals graze. Kulapa headed a family. Gramani first led a small fighting group. When that group settled, gramani came to mean a village head.</p>\n<p>This change explains why gramani does not always have the same meaning. The early fighting group and later village belonged to different stages of settlement. Neither meaning makes gramani the priest conducting sacrifices.</p>\n<h3>Assemblies limited the chief</h3>\n<p>Sabha, samiti and vidatha were collective gatherings mentioned in the Rigveda. An assembly is a gathering where people discuss shared concerns. Sabha and samiti mattered in political life. Samiti is associated with selecting or accepting the chief.</p>\n<p>The chief needed support from such gatherings. Their influence therefore limited his freedom to decide alone. Their functions could overlap. They were not modern parliamentary houses with fixed powers.</p>\n<h3>The Battle of Ten Kings</h3>\n<p>Sudas led the Bharatas to victory on the Parushni, now called Ravi. A coalition is several groups joining together; the opposing kings formed one. Vasishtha supported the Bharata leadership. Vishvamitra was another prominent priest, also known from the river-crossing hymn.</p>\n<p>Keep the three main answers together: Sudas, Bharatas and Ravi. Vasishtha was a priest, not the victorious ruler. Beas and Sutlej belong to Vishvamitra's crossing hymn, not this battle. Bharatas and Purus later combined in the formation of the Kurus.</p>\n{{V04}}\n<h3>How to understand the political system</h3>\n<p>Imagine families choosing someone to organise protection for their shared cattle. That organiser still needs their cooperation. This comparison explains dependence on followers; it does not describe a modern election.</p>\n<p>The Rigveda supplies names of leaders, gatherings and conflicts. Together, they show chiefship supported by kinship, gifts and collective participation. For the exam, distinguish a chief's title from the institutions of a later kingdom.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 47–48 and 55, treats the conflict, assemblies and officers. NIOS History, pages 57–58, explains chiefship. Telugu and Sanskrit Akademi, Intermediate History I, pages 39–40, discusses the battle and assemblies.</p>\n<p>NCERT VI Our Pasts I (pre-2024 edition), chapter 4, pp. 38–39, explains war gains and chiefly succession.</p>",
+  "rows": [
+   [
+    "Rajan",
+    "The chief defended his followers and their herds."
+   ],
+   [
+    "Senani",
+    "A military leader could muster fighters when needed."
+   ],
+   [
+    "Samiti",
+    "The assembly appears in accounts of chiefly selection."
+   ]
+  ],
+  "trap": "A senani was a military leader, but early rajas lacked permanent armies. Fighters could gather when needed. A commander’s title alone does not prove year-round military employment.",
+  "worked": "Question: Consider three identifications. 1. Sudas was the Bharata victor. 2. His battle took place on the Vipash. 3. The purohita supplied priestly support. Which are correct? (a) 1 only (b) 2 and 3 (c) All three (d) 1 and 3. Step 1: Recall who defeated the coalition rather than treating all ten opponents as allies. Step 2: Parushni means Ravi, while Vipash is Beas. Step 3: A purohita performed priestly duties and a senani led fighters. Answer (d). Why the others fail: (a) discards the priestly role. (b) changes the river and omits the victor. (c) includes the false river identification.",
+  "tryq": "How did the jobs of vrajapati, kulapa and gramani differ?",
+  "answer": "Vrajapati supervised pasture and led fighting heads. Kulapa headed a family. Gramani led a fighting group and later a village.",
+  "revision": "Jana identifies the people; rajan their chief; purohita the priest; senani the commander. Sudas won on the Ravi.",
+  "te": "రాజు అనే పదం కనిపించగానే కోట, శాశ్వత సైన్యం ఊహించకు. తొలికాలపు రాజన్ ప్రధానంగా తన జనాన్నీ పశువులనూ కాపాడేవాడు. యుద్ధానికి నాయకుడు సేనాని. ప్రార్థనలు చేసే వ్యక్తి పురోహితుడు. సభ, సమితి ఉండటం వల్ల నిర్ణయంలో ఇతరుల మాటకూ స్థానం ఉండేది. పది రాజుల యుద్ధంలో గెలిచింది భరతుల సుదాసుడు. జరిగిన నది పరుష్ణి అంటే ఇప్పటి రావి. వ్రజపతి పచ్చిక భూముల బాధ్యత చూసేవాడు. కులప కుటుంబ పెద్ద. గ్రామణి మొదట చిన్న పోరాట బృందానికి నాయకుడు; ఆ బృందం స్థిరపడిన తర్వాత గ్రామ పెద్ద అయ్యాడు. సమితిని నాయకుడి ఎంపిక లేదా ఆమోదంతో గుర్తుపెట్టుకో. తర్వాతి కాలంలో సభలో ప్రభువులు, బ్రాహ్మణుల ఆధిపత్యం పెరిగింది.",
+  "sources": [
+   "F12",
+   "F13",
+   "F14",
+   "F29",
+   "F30",
+   "F31",
+   "F33",
+   "F54",
+   "F55",
+   "F56",
+   "F74",
+   "F75"
+  ],
+  "summary": [
+   "The rajan led a jana, protected cattle and depended on the support of assemblies.",
+   "Sabha, samiti and vidatha appear as collective gatherings in the Rigvedic account.",
+   "Sudas of the Bharatas defeated a coalition on the Parushni, the modern Ravi."
+  ]
+ },
+ {
+  "id": "u05-social",
+  "title": "Social life in the Early Vedic age: kinship, women poets and varna",
+  "subtitle": "Which women are remembered as composers?",
+  "mustAnswer": [
+   "Who were the four named women poets?",
+   "What does patriarchal household authority mean?",
+   "Which jobs appear in the Rigvedic family verse?",
+   "Which body parts represent the four orders in the Purusha Sukta?",
+   "Which foods and recreations were known?"
+  ],
+  "body": "<h3>Social life: family, work and women</h3>\n<p>Early households were generally patriarchal. This means that men commonly held authority in the family. Prayers often expressed a preference for sons. Yet women could take part in gatherings and sacrifices. Some also composed hymns.</p>\n<p>Kinship means relationships through family connections. Families belonged to wider groups. A vis was a clan, and a jana was a people. Belonging to such a group did not depend only on living in one fixed settlement.</p>\n<h3>Different jobs in one household</h3>\n<p>A Rigvedic verse describes a poet, his father who heals, and his mother who grinds grain. The son composes verses; the father treats people; the mother prepares grain. The three family members therefore do different work.</p>\n<p>This example shows that birth did not fix one occupation for everyone in that household. Occupation means the work a person does. It does not prove that every family had these same jobs. It also does not prove that everyone had equal social standing.</p>\n<h3>Women who composed hymns</h3>\n<p>Apala, Ghosha, Vishvavara and Lopamudra are remembered as women poets of the Rigvedic period. Most hymns were composed, taught and learnt by men. A smaller number were composed by women.</p>\n<p>Separate the poet from the deity praised. A poet composes the words. A deity is the god or goddess addressed. Ushas is the goddess of dawn, not one of these women composers. This distinction matters in matching and statement questions.</p>\n<p>Women could participate in sacrifices as well as gatherings. This shows participation in religious and public life. It does not mean that household authority was equally shared. Family power and the ability to compose a hymn are different matters.</p>\n<h3>Varna and the Purusha Sukta</h3>\n<p>Varna means a broad social category. The Purusha Sukta is Rigveda 10.90, in the tenth mandala. It describes four social orders through parts of a cosmic being's body. Cosmic here means connected with the universe.</p>\n<p>Brahmana is linked with the mouth, Rajanya with the arms, Vaishya with the thighs, and Shudra with the feet. Rajanya refers to the ruling or warrior category, also called Kshatriya. Learn the four body-part pairs with their names.</p>\n<p>The tenth mandala contains later material. The older family books are mandalas 2–7. Therefore, the fourfold description should not be placed in an older family book. The hymn expresses a social ideal rather than describing every person's daily work.</p>\n<p>Chiefs and priests could receive larger shares of war gains. Unequal shares helped create differences in wealth and standing. This explains how social differences could exist alongside households with varied occupations.</p>\n<h3>Food and recreation</h3>\n<p>Foods included wheat, barley, milk, curd, ghee, vegetables and fruits. Milk products connect daily meals with cattle keeping. Grain connects meals with cultivation. Both activities belonged to early life.</p>\n<p>Recreation included horse racing, chariot racing, dice, music and dancing. Recreation means activities enjoyed during leisure. A chariot race for enjoyment was not automatically a royal ceremony. Later vajapeya included a ceremonial race; rajasuya concerned royal consecration.</p>\n{{V05}}\n<h3>How to answer a society question</h3>\n<p>Use the Rigvedic family verse for occupations, named women poets for authorship, and the Purusha Sukta for four varnas. Each gives a different fact about society. Keep the person's role, the hymn's location and the period separate.</p>\n<h3>Memory hook</h3><p>Picture one household performing three distinct kinds of work.</p><ul><li>Poet → the son composed verses.</li><li>Healer → his father treated people.</li><li>Grinder → his mother ground grain.</li></ul><p>Use the three jobs to remember that occupations could differ within one family. This example does not describe the jobs in every household.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 48–49, discusses family and social divisions. NIOS History, page 54, explains occupations. Telugu and Sanskrit Akademi, Intermediate History I, pages 40–41, covers poets and daily life.</p>\n<p>NCERT VI Our Pasts I (pre-2024 edition), chapter 4, p. 35, describes women’s hymn composition. Rigveda 10.90.12 supplies the fourfold social image.</p>\n<p>Sharma, Ancient India, pp. 55–56, distinguishes the royal rites used for comparison.</p>",
+  "rows": [
+   [
+    "Lopamudra",
+    "A woman traditionally associated with composing hymns."
+   ],
+   [
+    "Mandala ten",
+    "The Purusha Sukta appears in this later book."
+   ],
+   [
+    "Patriarchy",
+    "Household authority commonly rested with men."
+   ]
+  ],
+  "trap": "The Purusha Sukta is in mandala ten, not the older family books numbered 2–7. The Rigveda contains material from different times. Keep the hymn’s location clear.",
+  "worked": "Question: Consider three claims. 1. Apala is named among women poets. 2. The Purusha Sukta belongs to an older family book. 3. A poet describes several occupations in his family. Which are correct? (a) 1 and 3 (b) 1 and 2 (c) 2 only (d) All three. Step 1: Apala was one of the women composers. Step 2: Locate the fourfold account in mandala ten rather than the older family books. Step 3: The poet distinguishes his own activity from both parents' work. Answer (a). Why the others fail: (b) misplaces the hymn. (c) selects only the incorrect location. (d) wrongly places the Purusha Sukta in mandalas 2–7.",
+  "tryq": "Was Ushas a woman poet? Name two women who composed hymns.",
+  "answer": "Ushas is the goddess of dawn. Apala and Lopamudra were women poets who composed Rigvedic hymns.",
+  "revision": "The poet's household illustrates occupational variety. Women composed hymns, and the tenth mandala preserves a fourfold social image.",
+  "te": "ఇంట్లో నిర్ణయాధికారం సాధారణంగా పురుషుల చేతిలో ఉండేది. అయినా కొందరు స్త్రీలు మంత్రాలు రచించారు. అపాల, ఘోష, విశ్వవార, లోపాముద్ర పేర్లు గుర్తుపెట్టుకో. ఉషస్సు మాత్రం ఉదయానికి దేవత; కవయిత్రి కాదు. ఒక కుటుంబ వర్ణనలో కొడుకు కవి, తండ్రి వైద్యుడు, తల్లి ధాన్యం విసిరేది. ఒకే ఇంట్లో వేరు పనులు ఉండేవని తెలుస్తుంది. పురుషసూక్తం పదో మండలంలో ఉంది. అందులో బ్రాహ్మణుడికి నోరు, రాజన్యుడికి చేతులు, వైశ్యుడికి తొడలు, శూద్రుడికి పాదాలను జతచేస్తారు. ఇవి సామాజిక వర్గాల వర్ణనలు.",
+  "sources": [
+   "F18",
+   "F19",
+   "F23",
+   "F28",
+   "F33",
+   "F48",
+   "F59",
+   "F60",
+   "F71",
+   "F72",
+   "F73",
+   "F64",
+   "F12",
+   "F61"
+  ],
+  "summary": [
+   "Women including Apala and Lopamudra are remembered as composers of Rigvedic hymns.",
+   "The Purusha Sukta describes four social orders in the relatively late tenth mandala.",
+   "The Rigvedic family verse describes a poet, a healer and a grain grinder in one household."
+  ]
+ },
+ {
+  "id": "u06-economic",
+  "title": "Economic life in the Early Vedic age: cattle, gavishti, yava, ayas and barter",
+  "subtitle": "Why were cattle especially valuable to herders?",
+  "mustAnswer": [
+   "Why were cattle especially valuable to herders?",
+   "What connects gavishti with warfare in the hymns?",
+   "Which crop does yava commonly identify?",
+   "Did early ayas necessarily mean iron?",
+   "What distinguishes barter from payment in coins?"
+  ],
+  "body": "<h3>Economic life: why cattle were wealth</h3>\n<p>Pastoralism means making a living mainly by raising animals. Cattle supplied milk and formed wealth that people could move, exchange or give. Milk, curd and ghee were foods. Ghee also entered religious offerings.</p>\n<p>The Rigveda asks for cattle and describes them among gifts to priests. A cow could support its recipient beyond one meal. A herd could grow as animals reproduced. Losing cattle therefore meant losing food, wealth and future income.</p>\n<h3>Three words the exam asks</h3>\n<p>Gomat describes a person rich in cattle. Gavishti literally means a search for cattle and could mean conflict. Yava is usually translated as barley, though it could mean grain more broadly.</p>\n<p>Keep the three meanings separate. Gomat describes a person's wealth. Gavishti describes an activity that could involve fighting. Yava names grain. The shared cattle connection does not make gomat and gavishti interchangeable.</p>\n<p>Cattle raids help explain the link between searching for cows and conflict. Groups could fight to capture herds or protect them. Cattle also appeared in gifts and exchanges. Their value connected everyday life, warfare and religious offerings.</p>\n<h3>Herding and farming existed together</h3>\n<p>Small-scale cultivation supplemented herding. Supplemented means added to what another activity already provided. Grain supplied food alongside milk products. Knowing agriculture did not make farming the main occupation everywhere.</p>\n<p>The Rigvedic description of a mother grinding grain shows grain preparation within a household. Yava gives another link with cultivation. These details prevent the mistake that pastoral people knew nothing about crops.</p>\n<p>Think of a family that keeps cattle and grows a small crop. The herd may hold most of its wealth. The crop still contributes food. This comparison explains how one main occupation can coexist with another activity.</p>\n<h3>Crafts supplied everyday needs</h3>\n<p>Carpenters worked with wood. Chariot makers built vehicles. Weavers produced woven material, while leather workers prepared hides. These jobs supplied objects used in travel, clothing and daily work.</p>\n<p>A cattle-based economy therefore included more than herders. People also needed tools, vehicles and prepared materials. The presence of crafts does not by itself mean that the society had large cities.</p>\n<h3>Ayas and the metal trap</h3>\n<p>Early ayas usually means copper or bronze. Bronze is a metal alloy, meaning a mixture of metals. Later krishna ayas and shyama ayas identify dark metal associated with iron.</p>\n<p>Read the period and the complete expression. Ayas alone in an early passage does not automatically mean iron. A metal worker could work with copper or bronze. An iron weapon and an iron farming tool are also different objects.</p>\n<h3>Exchange before a coin price</h3>\n<p>Barter means exchanging goods directly. Cows could serve as a medium of exchange and a measure of value. A medium is what people give in payment. A measure expresses how much something is worth.</p>\n<p>For example, comparing two goods in sacks of grain gives them a common measure. It does not prove that grain changed hands in every exchange. Similarly, cattle valuation does not prove that a mint issued coins. A mint is a place where coins are made.</p>\n{{V06}}\n<h3>How to answer an economy question</h3>\n<p>Start with cattle as wealth, then add cultivation, crafts and exchange. Use gomat for the wealthy cattle owner. Use gavishti for cattle seeking or conflict. Match yava with barley and early ayas with copper or bronze.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 46–49, discusses cattle, crafts and metals. NIOS History, sections 4.4–4.5, pages 51–53, explains barter and yava. Telugu and Sanskrit Akademi, Intermediate History I, pages 40–41, describes food and clothing.</p>",
+  "rows": [
+   [
+    "Gavishti",
+    "The search for cattle could signify conflict."
+   ],
+   [
+    "Yava",
+    "Barley is the usual early cereal identification."
+   ],
+   [
+    "Ayas",
+    "The early term generally refers to copper or bronze."
+   ]
+  ],
+  "trap": "Pastoralism means that herding was the main occupation. It does not mean that no crops were grown. Yava and grain processing show cultivation alongside cattle keeping.",
+  "worked": "Question: Which statements fit the early economy? 1. Cattle could reward priests. 2. Yava proves that herding had already disappeared. 3. Early ayas need not name iron. (a) 2 and 3 (b) 1 only (c) 1 and 3 (d) All three. Step 1: Cattle were given to priests as rewards. Step 2: A reference to barley shows supplementary farming without removing cattle from the picture. Step 3: Early copper or bronze differs from the later qualified iron term. Answer (c). Why the others fail: (a) accepts the disappearance of herding. (b) omits the valid metal qualification. (d) overstates what grain establishes.",
+  "tryq": "How can a hymn naming barley coexist with evidence that herding was the main occupation?",
+  "answer": "A community can grow grain to supplement its diet while cattle continue to dominate its wealth and gift exchanges.",
+  "revision": "Cattle shaped food, wealth, gifts and conflict. Yava, crafts and barter reveal other activities within the pastoral economy.",
+  "te": "పశువే సంపద అంటే అన్నం గానీ ధాన్యం గానీ లేవని కాదు. ఆవు పాలు ఇస్తుంది, దానంగా ఇవ్వవచ్చు, మరో వస్తువుతో మార్చవచ్చు. అందుకే పశువుల కోసం పోరు అన్న మాటకు అర్థం వస్తుంది. యవ అనే ధాన్యం గురించి కూడా ఆధారం ఉంది. అయస్ అని మాత్రమే ఉంటే వెంటనే ఇనుము అని గుర్తు పెట్టకు. తర్వాతి గ్రంథాల్లో నల్లని లోహం అనే విశేషణం కలిసినప్పుడు దాని అర్థం మారుతుంది.",
+  "sources": [
+   "F16",
+   "F31",
+   "F32",
+   "F57",
+   "F58",
+   "F59",
+   "F62",
+   "F73"
+  ],
+  "summary": [
+   "Cattle provided food, measured wealth and figured prominently in gifts to priests.",
+   "Gavishti connects the search for cattle with conflict in the Rigvedic vocabulary.",
+   "Yava is usually identified with barley, while early ayas generally denotes copper or bronze."
+  ]
+ },
+ {
+  "id": "u07-religious-cultural",
+  "title": "Religious and cultural life in the Early Vedic age: Indra, Agni, Varuna and Soma",
+  "subtitle": "Why do prayers ask for cattle and rain?",
+  "mustAnswer": [
+   "Why were cattle and rain sought in prayers?",
+   "Which roles belong to Indra and Agni?",
+   "Which god guards rita?",
+   "What are the two meanings of Soma?",
+   "How do Ushas and Pushan differ?"
+  ],
+  "body": "<h3>Religious and cultural life: gods and their roles</h3>\n<p>Rigvedic worship centred on hymns and offerings. A hymn is a verse of praise or prayer. A yajna is a religious sacrifice or offering. People sought cattle, protection, rain and success in war.</p>\n<p>These wishes connect worship with daily needs. Rain supported pasture, pasture fed cattle, and cattle supplied food and wealth. Victory could protect or recover a herd. This helps explain why prayers mention both rain and cattle.</p>\n<h3>Indra: rain, thunderbolt and victory</h3>\n<p>Indra is associated with rain, the thunderbolt and victory. A thunderbolt is the weapon linked with him in the hymns. These associations connect storm imagery with hopes for success in battle.</p>\n<p>For a matching question, pair Indra with rain or victory. Do not assign him Agni's role of carrying offerings. Several gods relate to nature, but their particular roles differ.</p>\n<h3>Agni: carrying offerings</h3>\n<p>Agni is sacrificial fire understood as divine. Worshippers regarded him as carrying offerings to the gods. This made him an intermediary, meaning someone connecting two sides. Here the two sides were human worshippers and gods.</p>\n<p>Offerings could include ghee, grain and sometimes animals. A chief could provide goods, while a priest conducted the sacrifice. Some wealth captured in war financed offerings. Providing resources and performing the ceremony were different roles.</p>\n<h3>Varuna and rita</h3>\n<p>Varuna guards rita, meaning the order of the cosmos. Cosmos means the universe. Rita names the order; Varuna names its guardian. The exam often tests this pair.</p>\n<p>Do not select Agni merely because both gods appear in religious questions. Carrying offerings belongs with Agni. Guarding rita belongs with Varuna. Read the function before choosing the name.</p>\n<h3>Soma: a deity and a drink</h3>\n<p>Soma names a deity and the pressed plant juice used in ritual. Pressing means squeezing a plant to obtain juice. A hymn can praise Soma as divine. A description of preparation can refer to the drink.</p>\n<p>The two meanings are connected. Neither makes the other incorrect. The exact modern identification of the plant remains uncertain. The known ritual use does not settle its modern species.</p>\n<h3>Ushas and Pushan</h3>\n<p>Ushas personifies dawn. Personifies means presenting something as a person or deity. Pushan is associated with paths, herdsmen and cattle. A herdsman looks after a herd.</p>\n<p>The dawn clue therefore points to Ushas. Protection of herds and paths points to Pushan. Ushas is a goddess praised in hymns, not a woman poet such as Apala.</p>\n<h3>Follow one offering</h3>\n<p>Imagine a chief supplying grain for a yajna. The chief gives the resource. The priest conducts the ceremony. Agni carries the offering in the worshippers' understanding. These roles explain why the sponsor, priest and deity cannot be treated as the same person.</p>\n<p>Think of sending a gift through a messenger. The giver, messenger and receiver have different roles. The comparison explains Agni's connecting role; it does not describe a literal delivery service.</p>\n{{V07}}\n<h3>How we know and how to answer</h3>\n<p>The Rigvedic hymns name these gods and describe the benefits sought from them. Prayers show what worshippers wanted, not whether each wish came true. For exam pairs, remember rain, offerings, order, drink, dawn and herds as distinct clues.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 49–50, discusses the gods and the purpose of prayer. NIOS History, section 4.8, page 56, explains rita, Soma and sacrifice. NCERT VI Our Pasts I (pre-2024 edition), Books and Burials, pages 38–39, describes offerings.</p>",
+  "rows": [
+   [
+    "Indra",
+    "Rain, the thunderbolt and victory are his main associations."
+   ],
+   [
+    "Agni",
+    "Sacrificial fire carries offerings to the gods."
+   ],
+   [
+    "Varuna",
+    "This deity guards rita, the order of the cosmos."
+   ],
+   [
+    "Pushan",
+    "This deity protects paths, herdsmen and cattle."
+   ]
+  ],
+  "trap": "Several gods relate to nature, but their roles differ. Varuna guards rita, while Agni carries offerings. Pushan protects herds and paths; Ushas represents dawn. Do not exchange these pairs.",
+  "worked": "Question: Consider these pairs. 1. Agni—carries offerings. 2. Varuna—guards rita. 3. Pushan—represents dawn. Which are correct? (a) 1 and 2 (b) 2 and 3 (c) 3 only (d) All three. First, Agni is sacrificial fire through which offerings reach the gods. Pair 1 is correct. Second, rita is the order guarded by Varuna. Pair 2 is correct. Third, dawn belongs to Ushas; Pushan protects paths and herds. Pair 3 is wrong. Answer (a). Option (b) includes the wrong dawn pair and drops Agni. Option (c) chooses only the wrong pair. Option (d) wrongly accepts all three pairs.",
+  "tryq": "Which deity is linked with paths and herds, and which deity represents dawn?",
+  "answer": "Pushan protects paths, herdsmen and cattle. Ushas represents dawn, so the two roles must not be exchanged.",
+  "revision": "Indra brings rain and victory. Agni carries offerings, Varuna guards rita, Soma names deity and drink, Ushas represents dawn, and Pushan protects paths and herds.",
+  "te": "వాన కోసం, పశువుల క్షేమం కోసం ప్రార్థిస్తే వారికి ఏది అవసరమో తెలుస్తుంది. వాన నిజంగా పడిందా అనేది వేరే ప్రశ్న. ఇంద్రుడి దగ్గర వజ్రం, అగ్ని ద్వారా దేవతలకు ఆహుతి, వరుణుడి దగ్గర ఋతం అనే క్రమం గుర్తుంచుకో. సోమం అంటే పానీయానికీ దేవతకీ పేరు. రసం తీశారని తెలిసినా ఇప్పటి ఏ మొక్కతో అది సమానమో ఖచ్చితంగా చెప్పలేం.",
+  "sources": [
+   "F21",
+   "F27",
+   "F31",
+   "F32",
+   "F61"
+  ],
+  "summary": [
+   "Indra is associated with rain, the thunderbolt and victory in battle.",
+   "Agni carries offerings between worshippers and gods, while Varuna guards rita or cosmic order.",
+   "Soma names both a deity and a ritual drink prepared from a plant."
+  ]
+ },
+ {
+  "id": "u08-later-political",
+  "title": "Political life in the Later Vedic age: janapadas, ratnins and royal sacrifices",
+  "subtitle": "How did a people’s name become a territorial name?",
+  "mustAnswer": [
+   "How did a people’s name become a territorial name?",
+   "Why did a ruler need agricultural surplus?",
+   "What distinguished rajasuya from vajapeya?",
+   "How did the ashvamedha test political claims?",
+   "Who were the ratnins in royal ritual?"
+  ],
+  "body": "<h3>Later political life: people and territory</h3>\n<p>A jana was a people. A janapada was the land where that people settled. Later Vedic political power became more closely connected with territory. Territory means an area over which a ruler claims authority.</p>\n<p>Panchala changed from the name of a people into a territorial name. Kurus and Panchalas were prominent in the upper Gangetic region. Bharatas and Purus combined in the formation of the Kurus.</p>\n<h3>Why settled farming helped rulers</h3>\n<p>Surplus means produce left after meeting the producer's needs. Settled cultivation supplied a modest surplus that could support princes and priests. A ruler could claim part of the harvest as tribute. Tribute means goods or payments given to a ruler.</p>\n<p>Bali became more regular in the later period. Earlier bali had generally been a voluntary contribution. Regular receipts gave rulers resources for ceremonies and people serving them. This linked stronger kingship with agricultural production.</p>\n<h3>Rajasuya: recognition of the ruler</h3>\n<p>Rajasuya was a royal consecration. Consecration means a ceremony giving someone sacred recognition for a role. Here it affirmed the ruler's standing. Priests received gifts, and the ruler occupied a prominent place in the ceremony.</p>\n<p>For the exam, connect rajasuya with royal consecration. Its distinguishing clue is recognition of royal status. A wandering horse belongs to a different rite.</p>\n<h3>Vajapeya: the arranged chariot victory</h3>\n<p>Vajapeya included a chariot race arranged for the ruler to win. The victory displayed his superiority before the participants. It was a ritual display, not an open contest to decide who should rule.</p>\n<p>Remember the action: a chariot races. This separates vajapeya from rajasuya and ashvamedha. Horses can draw chariots, so simply remembering the word horse is insufficient.</p>\n<h3>Ashvamedha: the guarded horse</h3>\n<p>In ashvamedha, a horse wandered under guard. A neighbouring ruler who stopped it challenged the sponsoring ruler's supremacy. Supremacy means a claim to higher political authority. Letting the horse pass acknowledged the sponsor's strength.</p>\n<p>The horse's movement carried the claim beyond the ruler's own settlement. The decisive clue is whether another ruler allowed or stopped its passage. The rite expressed a claim; it does not alone prove permanent control of every place crossed.</p>\n<h3>Ratnins and assemblies</h3>\n<p>Ratnins, called the jewels of kingship, were people whose participation mattered in royal consecration. They included the priest, military leader and principal queen. The word names participants, not a kind of assembly.</p>\n<p>Sabha and samiti continued, but their influence declined. The later sabha became dominated by nobles and Brahmanas. Nobles were leading people of high social standing. Brahmanas here means members of the priestly group.</p>\n<p>Stronger kingship did not immediately create a permanent army. Later Vedic rulers still gathered tribal groups for war. Keep political growth separate from assumptions about modern state institutions.</p>\n{{V08}}\n<h3>How to remember the ceremonies</h3>\n<p>Picture recognition, a race and a wandering horse. Recognition recalls rajasuya. The arranged race recalls vajapeya. The guarded horse recalls ashvamedha. Use the action to choose between similar options. This memory aid distinguishes the ceremonies without proving their political results.</p>\n<p>Ritual descriptions show how rulers sought recognition. Accounts of tribute and assemblies show changes in their practical support. Together, these explain stronger territorial kingship.</p>\n<h3>Memory hook</h3><p>Recognition, race, wandering horse.</p><ul><li>Recognition → rajasuya consecrated the ruler.</li><li>Race → vajapeya arranged the ruler’s chariot victory.</li><li>Wandering horse → ashvamedha tested the ruler’s claim to supremacy.</li></ul><p>Identify the decisive action before choosing between similar royal sacrifices. A prescribed rite alone does not prove permanent conquest.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 55–56, distinguishes the royal sacrifices. NIOS History, pages 58–59, explains political change. Telugu and Sanskrit Akademi, Intermediate History I, page 43, distinguishes the three public rites.</p>\n<p>Gauhati University, Agriculture, Trade and Urbanization in Early India, p. 47, lists the ratnins associated with consecration.</p>",
+  "rows": [
+   [
+    "Rajasuya",
+    "Consecration publicly establishes the ruler’s ritual standing."
+   ],
+   [
+    "Vajapeya",
+    "A chariot race stages the sponsor’s victory."
+   ],
+   [
+    "Ashvamedha",
+    "The guarded horse tests a ruler’s claim beyond home territory."
+   ]
+  ],
+  "trap": "Horses appear in both travel and royal ceremonies. For vajapeya, remember the arranged chariot race. For ashvamedha, remember the guarded wandering horse and the challenge made by stopping it.",
+  "worked": "Question: Evaluate these descriptions. 1. Rajasuya concerns consecration. 2. Vajapeya centres on a wandering horse challenged by neighbours. 3. Ashvamedha could test a claim to supremacy. Which are correct? (a) 2 only (b) 1 and 3 (c) 1 and 2 (d) All three. Step 1: Identify the ceremony concerned with establishing royal standing. Step 2: The race belongs to vajapeya while the wandering horse belongs to ashvamedha. Step 3: Stopping the horse challenged the sponsor and made the political issue public. Answer (b). Why the others fail: (a) retains a swapped symbol. (c) wrongly assigns the wandering horse to vajapeya. (d) attaches the horse test to both rites.",
+  "tryq": "Which people were included among the ratnins?",
+  "answer": "Ratnins included the priest, military leader and principal queen. Their participation mattered in royal consecration; they were not assemblies.",
+  "revision": "Royal claims grew territorial. Consecration, the royal race and the guarded horse distinguish rajasuya, vajapeya and ashvamedha.",
+  "te": "జన అంటే ప్రజా సమూహం. వారు స్థిరపడిన భూమి జనపదం. పాంచాల అనే ప్రజల పేరు భూభాగానికీ వర్తించింది. పంటలో మిగులు రాజులు, పురోహితులను పోషించేది. బలి తర్వాత మరింత క్రమంగా ఇచ్చే కప్పంగా మారింది. రాజసూయంలో రాజు హోదాకు గుర్తింపు, వాజపేయంలో రాజు గెలిచే రథపందెం ప్రధాన గుర్తులు. అశ్వమేధంలో కాపలాతో తిరిగే గుర్రాన్ని ఆపితే రాజు ఆధిపత్యాన్ని సవాలు చేసినట్టు. రత్నిన్లు అభిషేకంలో పాత్ర ఉన్న వ్యక్తులు. వారిలో పురోహితుడు, సైన్య నాయకుడు, ప్రధాన రాణి ఉన్నారు.",
+  "sources": [
+   "F11",
+   "F14",
+   "F15",
+   "F17",
+   "F35",
+   "F36",
+   "F37",
+   "F55",
+   "F56",
+   "F64",
+   "F65",
+   "F70",
+   "F75"
+  ],
+  "summary": [
+   "Kuru and Panchala became associated with territorial power in the upper Gangetic basin.",
+   "Rajasuya consecrated the ruler, vajapeya featured a royal chariot race, and ashvamedha tested supremacy through a horse.",
+   "Bali became more regular as kingship strengthened and assemblies lost influence."
+  ]
+ },
+ {
+  "id": "u09-later-social",
+  "title": "Social life in the Later Vedic age: varna, gotra, ashramas and women",
+  "subtitle": "How did tribute connect producers and rulers?",
+  "mustAnswer": [
+   "How did tribute connect producers and rulers?",
+   "Who was entitled to upanayana in the prescribed order?",
+   "Why were people of the same gotra excluded as spouses?",
+   "Which ashrama followed household life in the ideal sequence?",
+   "What does Gargi establish about women and learning?"
+  ],
+  "body": "<h3>Later social life: three different classifications</h3>\n<p>Varna means a broad social category. Gotra means a group claiming descent from a common ancestor. Ashrama means a stage of life. These terms answer different questions: social duties, ancestry and life stage.</p>\n<p>Two people could share a varna but still belong to a prohibited marriage group. The gotra rule concerned common ancestry. It cannot be understood simply from their occupations.</p>\n<h3>The four varnas and their assigned duties</h3>\n<p>Brahmanas were assigned Vedic learning, teaching, sacrifices and receiving gifts. Kshatriyas were assigned fighting and protection. Vaishyas were expected to farm, herd and trade. Shudras were assigned service to the other groups.</p>\n<p>These were prescribed duties, meaning duties the texts said people should follow. They are not a complete record of every person's actual work. Social differences grew stronger in the later period.</p>\n<p>Farmers produced food that helped support rulers and priests. The producers could therefore support people with higher ritual standing. Producing food and holding the highest social rank were different things.</p>\n<h3>Upanayana and access to learning</h3>\n<p>Upanayana was an initiation associated with Vedic learning. Initiation means a ceremony admitting someone to a new religious or learning role. The three higher varnas were generally entitled to it. Shudras were generally excluded.</p>\n<p>This restriction shows unequal access to learning. It must be distinguished from participation in a particular ceremony. Joining one ritual did not necessarily give someone every right assigned to the higher varnas.</p>\n<h3>Gotra and marriage</h3>\n<p>People of one gotra claimed a common ancestor. Gotra exogamy required marriage outside that group. Exogamy means marrying outside a specified group. Moving to another village did not by itself change a person's gotra.</p>\n<p>Imagine relatives moving to different towns. Their addresses change, but their family connection continues. This comparison explains the difference between ancestry and residence. It does not make every modern family rule identical to the ancient one.</p>\n<h3>The ashramas in order</h3>\n<p>Brahmacharya is student life. Grihastha is household life. Vanaprastha is withdrawal towards forest or retired life. Samnyasa is full renunciation, meaning giving up ordinary worldly attachments.</p>\n<p>The usual sequence is brahmacharya, grihastha, vanaprastha and samnyasa. The first three stages were clearer in Later Vedic texts. Full renunciation became established later. Thus, learning the completed sequence does not mean all four developed together.</p>\n<p>The ashrama ideal was presented for Brahmana, Kshatriya and Vaishya men. Women faced different restrictions. Do not assume that every person followed this whole sequence.</p>\n<h3>Women and named exceptions</h3>\n<p>Women faced restrictions on Vedic learning. Yet Gargi took part in philosophical debates in royal courts. Some queens participated in royal consecration. These examples show participation despite wider restrictions.</p>\n<p>Gargi's example disproves the claim that no woman debated philosophy. It does not prove unrestricted education for every woman. State the restriction and the named exception together.</p>\n{{V09}}\n<h3>How to answer social questions</h3>\n<p>For duties, identify the varna. For marriage outside common descent, identify gotra exogamy. For student or household life, identify the ashrama. For initiation, use upanayana and remember the three higher varnas.</p>\n<p>The social rules and named participants come from texts. Those texts show both expected conduct and exceptions. Keep these distinctions when checking statements containing words such as all or none.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 56–57, discusses varnas, gotra and stages of life. NIOS History, page 55, covers initiation. NCERT VI Our Pasts I (pre-2024 edition), New Questions and Ideas, discusses Gargi and the ashramas.</p>",
+  "rows": [
+   [
+    "Gotra",
+    "People claimed descent from a common ancestor."
+   ],
+   [
+    "Upanayana",
+    "The three higher varnas were generally eligible for initiation."
+   ],
+   [
+    "Vanaprastha",
+    "Withdrawal followed household life in the completed sequence."
+   ]
+  ],
+  "trap": "The completed ashrama list has four stages. That does not mean all four became established together. The first three were clearer earlier; full renunciation became established later.",
+  "worked": "Question: Which statements about Later Vedic society are correct? 1. Gotra exogamy bars a spouse from the same gotra. 2. Vanaprastha designates student life. 3. Upanayana was generally restricted to the three higher varnas. (a) 1 only (b) 2 and 3 (c) 1 and 3 (d) All three. Step 1: Common descent supplies the prohibited boundary in the gotra rule. Step 2: Brahmacharya designates study, while vanaprastha comes after household life. Step 3: The prescribed initiation rule differentiates Shudras from the higher orders. Answer (c). Why the others fail: (a) loses the initiation distinction. (b) mislabels retirement. (d) accepts the incorrect student stage.",
+  "tryq": "Why can an account of Gargi's debate coexist with descriptions of restrictions on women's access to learning?",
+  "answer": "Gargi took part in philosophical debate, although women faced wider restrictions. Her example does not prove equal access for everyone.",
+  "revision": "Varna identifies social duties, gotra common descent, and ashrama life stage. Upanayana generally admitted the three higher varnas; Gargi participated in philosophical debate.",
+  "te": "వర్ణం అంటే సమాజంలో ఒక పెద్ద వర్గం. గోత్రం అంటే ఒకే పూర్వీకుడి నుంచి వచ్చామని చెప్పుకునే సమూహం. ఆశ్రమం అంటే జీవిత దశ. గోత్రం వెలుపల వివాహం చేసుకోవాలనే నియమం ఉండేది. ఉపనయనం ద్వారా వేద అధ్యయనానికి ప్రవేశం పొందేవారు; సాధారణంగా పై మూడు వర్ణాలకే అవకాశం ఉండేది. బ్రహ్మచర్యం చదువుకునే దశ, గృహస్థం కుటుంబ జీవితం, వానప్రస్థం తర్వాతి విరమణ దశ. పూర్తి సన్యాసం తర్వాత స్థిరపడింది. స్త్రీలకు ఆంక్షలు ఉన్నా గార్గి తాత్విక చర్చల్లో పాల్గొంది. ఆమె ఉదాహరణతో అందరికీ సమాన అవకాశాలున్నాయని చెప్పలేం.",
+  "sources": [
+   "F18",
+   "F19",
+   "F20",
+   "F41",
+   "F42",
+   "F43",
+   "F46",
+   "F47",
+   "F66",
+   "F68"
+  ],
+  "summary": [
+   "Later texts assigned different duties and access to initiation to the four varnas.",
+   "Gotra marks claimed common descent, and gotra exogamy requires marriage outside that group.",
+   "The first three life stages were clearer earlier; full renunciation became established later."
+  ]
+ },
+ {
+  "id": "u10-later-economic",
+  "title": "Economic life in the Later Vedic age: vrihi, iron, crafts and Painted Grey Ware",
+  "subtitle": "Which evidence connects rice with Hastinapura?",
+  "mustAnswer": [
+   "What do vrihi and krishna ayas mean?",
+   "Which text describes ploughing rituals?",
+   "Where were rice remains found?",
+   "Which three sites are associated with Painted Grey Ware?",
+   "How did surplus support people doing other work?",
+   "Did iron replace all copper and wooden farming tools?"
+  ],
+  "body": "<h3>Later economic life: farming gained importance</h3>\n<p>Settled agriculture became a main means of livelihood in the Later Vedic period. Herding continued alongside farming. Animals still supplied food and helped with agricultural work. Farming's growth therefore did not mean that cattle keeping disappeared.</p>\n<p>Agricultural surplus means produce beyond the farmer's immediate needs. It could feed people working as potters, priests or rulers. The surplus remained modest. It did not support extensive urban growth across the region.</p>\n<h3>Crops and their uses</h3>\n<p>Later crops included rice, wheat, barley, pulses and sesame. Vrihi means rice. Yava is usually identified with barley. Rice became important without replacing barley completely.</p>\n<p>Cooked rice was given as a gift. Sesame supplied edible oil and was used in rituals. These uses connect farming with meals, gifts and religious practice. A crop could serve more than one purpose.</p>\n<h3>Evidence for ploughing and rice</h3>\n<p>The Shatapatha Brahmana describes ploughing rituals. A plough turns the soil before sowing. Ritual attention to ploughing shows its place in settled agricultural life.</p>\n<p>Rice remains were found at Hastinapura. This is material evidence of the crop. The word vrihi supplies a textual name, while excavated grain supplies a physical remain. Learn the crop, site and text separately because the exam can exchange their roles.</p>\n<h3>Iron and older materials</h3>\n<p>Krishna ayas and shyama ayas refer to dark metal identified as iron. Early ayas usually meant copper or bronze. The full expression and the period help identify the metal.</p>\n<p>Iron could help agricultural expansion, but early finds include more weapons than agricultural tools. Wooden ploughshares continued in use. A ploughshare is the soil-cutting part of a plough. Knowing iron therefore does not prove that every farmer used an iron ploughshare.</p>\n<p>Copper also continued after iron appeared. New materials did not immediately remove older ones. A settlement could contain objects made from both metals.</p>\n<h3>Painted Grey Ware settlements</h3>\n<p>Painted Grey Ware, or PGW, is fine grey pottery with painted designs. Plates and bowls are among its forms. Hastinapura, Atranjikhera and Noh are PGW sites. Learn all three names together.</p>\n<p>Excavations reveal buildings, hearths, cereals, pottery and craft objects. A hearth is a place used for fire. These finds help show cooking, food use and settled activity. PGW existed alongside other pottery.</p>\n<p>Hastinapura matters for both PGW and rice remains. Atranjikhera also contributes evidence from objects found in PGW layers. Do not exchange a site with a text: Shatapatha Brahmana is a text, not an excavated settlement.</p>\n<h3>Crafts and surplus</h3>\n<p>Smiths worked metal, potters made vessels, and carpenters worked wood. Weavers and leather workers also supplied goods. Settled farming helped maintain people who spent time on these crafts.</p>\n<p>Imagine a farming household exchanging some grain for pots. The potter can eat while spending time making vessels. This explains how surplus supports specialised work. It does not mean that every craft worker lived in a large town.</p>\n{{V10}}\n<h3>How to answer a later-economy question</h3>\n<p>Match vrihi with rice and krishna ayas with iron. Match Hastinapura with rice remains and Shatapatha Brahmana with ploughing rituals. Add Atranjikhera and Noh when asked about PGW sites. Remember continued barley, herding, copper and wooden ploughshares.</p>\n<h3>Memory hook</h3><p>Yava–barley; vrihi–rice; early ayas–copper or bronze; dark ayas–iron.</p><ul><li>Yava and vrihi → barley and rice respectively.</li><li>Early ayas → usually copper or bronze in context.</li><li>Dark ayas → krishna or shyama qualifies the metal as iron.</li></ul><p>Match the grain first. For metal, check both the period and the full expression. Later cultivators continued growing barley alongside newer crops.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 52–55, discusses tools, rice and PGW settlements. NIOS History, section 4.5, page 53, explains agricultural expansion. NCERT VI Our Pasts I (pre-2024 edition), Kingdoms and an Early Republic, page 48, describes janapada sites.</p>",
+  "rows": [
+   [
+    "Vrihi",
+    "Rice occurs in texts and in settlement evidence."
+   ],
+   [
+    "Shyama ayas",
+    "The dark metal is identified with iron."
+   ],
+   [
+    "Hastinapura",
+    "Excavated rice supplements the textual account of cultivation."
+   ]
+  ],
+  "trap": "An iron weapon shows that iron was known. It does not show that every farmer used an iron ploughshare. Wooden ploughshares continued, and copper remained in use.",
+  "worked": "Question: Test the following pairs. 1. Vrihi and rice. 2. Krishna ayas and iron. 3. Painted Grey Ware and the disappearance of copper. Which are correct? (a) 1 and 2 (b) 2 and 3 (c) 1 only (d) All three. Step 1: Vrihi means rice; rice remains were found at Hastinapura. Step 2: The adjective denoting dark metal helps distinguish iron from earlier ayas. Step 3: Copper objects could continue to be used alongside iron in PGW settlements. Answer (a). Why the others fail: (b) includes the false claim that copper disappeared. (c) loses the valid metal identification. (d) wrongly includes statement 3, although copper continued in use.",
+  "tryq": "Name three PGW sites and identify the one where rice remains were found.",
+  "answer": "Hastinapura, Atranjikhera and Noh are PGW sites. Rice remains at Hastinapura provide material evidence alongside textual references to rice.",
+  "revision": "Rice, ploughing rites and settlement remains point to expanded agriculture. A PGW layer can contain several materials and several crafts.",
+  "te": "వ్యవసాయం పెరిగినా పశుపోషణ ఆగలేదు. వ్రీహి అంటే వరి, యవ అంటే సాధారణంగా బార్లీ. హస్తినాపురంలో వరి అవశేషాలు దొరికాయి. శతపథ బ్రాహ్మణంలో దున్నే ఆచారాల ప్రస్తావన ఉంది. హస్తినాపురం, అత్రంజిఖేరా, నోహ్ PGW స్థలాలు. కృష్ణ అయస్, శ్యామ అయస్ ఇనుమును సూచిస్తాయి. ఇనుప ఆయుధాలు దొరికాయని ప్రతి నాగలీ ఇనుపదే అనుకోకు. చెక్క నాగలి భాగాలు కూడా వాడారు. రైతు అవసరానికి మించి పంట మిగిలితే ఇతర పనులు చేసేవారిని పోషించవచ్చు.",
+  "sources": [
+   "F09",
+   "F17",
+   "F38",
+   "F39",
+   "F40",
+   "F62",
+   "F63",
+   "F65",
+   "F69"
+  ],
+  "summary": [
+   "Vrihi denotes rice, and later texts also mention barley, wheat and pulses.",
+   "Krishna ayas and shyama ayas describe iron, while wooden ploughshares remained useful.",
+   "Hastinapura and Atranjikhera connect the upper Gangetic settlement evidence with Later Vedic economic change."
+  ]
+ },
+ {
+  "id": "u11-later-religion",
+  "title": "Religious and cultural life in the Later Vedic age: Prajapati, sacrifice and the Upanishads",
+  "subtitle": "How did the relative prominence of gods change?",
+  "mustAnswer": [
+   "How did the relative prominence of gods change?",
+   "What linked a yajamana with a priest?",
+   "Why did detailed ritual rules increase specialisation?",
+   "How do atman and brahman differ as questions?",
+   "How do karma, rebirth and moksha connect?"
+  ],
+  "body": "<h3>Later religion: changing gods and growing rituals</h3>\n<p>Prajapati gained prominence as creator. Rudra and Vishnu also became more important. They were known earlier; greater later importance does not mean first appearance. Indra and Agni continued in the tradition.</p>\n<p>Religious offerings became more elaborate. Elaborate means involving more detailed actions and rules. Public and household offerings continued. Large royal ceremonies were only part of this wider religious life.</p>\n<h3>Yajamana and dakshina</h3>\n<p>The yajamana was the person sponsoring a sacrifice. Sponsoring means providing what the ceremony needed. Dakshina was the gift received by the priest who conducted it. One term names a person; the other names a gift.</p>\n<p>A ruler could supply resources for a large ceremony. Priests supplied knowledge of the words and actions. As ceremonies became more detailed, such knowledge became more valuable. This helped strengthen the position of ritual specialists.</p>\n<p>The Brahmanas explain rituals and their meanings in prose. Prose means ordinary sentences rather than verse. They show the attention given to correct actions, words and order. They also help explain the connection between patrons and priests.</p>\n<h3>Why ask questions beyond ritual?</h3>\n<p>A ceremony might seek wealth or another reward. A thinker could still ask what the self is or what survives death. Upanishadic enquiry examined such questions. Enquiry means asking and reasoning about a problem.</p>\n<p>Think of a pupil who can follow instructions but also asks why they work. Performing an action and understanding its basis are different tasks. This comparison explains why ritual practice and philosophical questioning could exist together.</p>\n<h3>Atman and brahman</h3>\n<p>Atman means the self. Brahman means ultimate reality, or the underlying basis of existence. Upanishadic thinkers explored the relationship between them. Some valued knowledge rather than reliance on sacrifice alone.</p>\n<p>Keep brahman separate from Brahmana. Brahman is the philosophical idea of ultimate reality. Brahmana can mean a ritual prose text or a member of the priestly social group. Similar spellings do not give them the same meaning.</p>\n<h3>Karma, rebirth and moksha</h3>\n<p>Karma connects deeds with their consequences and rebirth. Rebirth means being born again. Moksha means release from the cycle of birth and rebirth. These concepts connect action, repeated existence and liberation.</p>\n<p>A reward within ordinary life differs from release from rebirth. Receiving wealth does not define moksha. Paying dakshina also does not explain the meaning of liberation. Learn each term through the question it answers.</p>\n<h3>Learning through dialogue</h3>\n<p>Upanishad means approaching and sitting near. Teacher–student conversations appear in these texts. Gargi is remembered for participating in philosophical debate. Most Upanishadic thinkers were men, but her example shows women's participation too.</p>\n<p>Satyakama Jabala was named after his mother Jabali. Gautama accepted him as a student despite his disadvantaged origin. This account concerns access to learning. It should not be turned into a claim that everyone faced identical opportunities.</p>\n{{V11}}\n<h3>How to answer a religious comparison</h3>\n<p>Use Prajapati for creation, yajamana for the sponsor, and dakshina for the priest's gift. Use atman for self, brahman for ultimate reality, and moksha for release from rebirth. Philosophical enquiry developed while sacrifices continued. The appearance of new questions did not end every older practice.</p>\n<h3>Memory hook</h3><p>Follow a gift from the sponsor to the priest, then listen to the philosopher.</p><ul><li>Sponsor → yajamana provides resources for the sacrifice.</li><li>Gift → dakshina goes to the priest conducting it.</li><li>Self → atman is examined in Upanishadic thought.</li></ul><p>Use sponsor, gift and self to distinguish the person, payment and philosophical idea. Philosophical questioning did not make sacrifice disappear immediately.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, pages 57–58, discusses gods, priests and philosophy. NIOS History, section 4.9, page 57, explains karma and release. NCERT VI Our Pasts I (pre-2024 edition), New Questions and Ideas, pages 59–60, illustrates philosophical enquiry.</p>",
+  "rows": [
+   [
+    "Yajamana",
+    "The patron supplies resources for the sacrifice."
+   ],
+   [
+    "Dakshina",
+    "The officiating priest receives the ritual gift."
+   ],
+   [
+    "Moksha",
+    "Liberation ends the cycle of repeated birth."
+   ]
+  ],
+  "trap": "Brahman means ultimate reality. Brahmana can mean a ritual prose text or a member of the priestly group. Check the context before choosing between these similar words.",
+  "worked": "Question: Which statements about Later Vedic religion are correct? 1. Prajapati gained prominence as creator. 2. Dakshina names the patron who funds a rite. 3. Moksha concerns release from rebirth. (a) 2 only (b) 1 and 2 (c) All three (d) 1 and 3. Step 1: Prajapati gained prominence as creator. Step 2: The person is the yajamana and the gift is dakshina. Step 3: Distinguish obtaining a desired object from release from repeated birth. Answer (d). Why the others fail: (a) selects the exchanged terms. (b) wrongly calls dakshina a person and omits the true moksha statement. (c) wrongly accepts the gift as a person.",
+  "tryq": "How do yajamana, dakshina and moksha differ?",
+  "answer": "Yajamana names the sacrifice’s sponsor, dakshina names the priest’s gift, and moksha means release from the cycle of rebirth.",
+  "revision": "Prajapati gained prominence. Yajamana sponsored sacrifice and priests received dakshina. Upanishadic thinkers explored atman, brahman, karma and release from rebirth.",
+  "te": "యజ్ఞం చేయించే వ్యక్తి యజమానుడు. పురోహితుడికి ఇచ్చేది దక్షిణ. రెండు పేర్లను తారుమారు చేయకు. ఉపనిషత్తుల్లో ఆత్మ అంటే ఎవరు, అంతిమ సత్యం ఏమిటి అనే ప్రశ్నలు వస్తాయి. కర్మ ఫలితాన్ని పునర్జన్మతో కలిపి చూస్తారు. ఆ చక్రం నుంచి విడుదలే మోక్షం. జ్ఞానం గురించి చర్చ మొదలైందంటే ఆ రోజుతో అందరూ యజ్ఞాలు మానేశారు అని అర్థం కాదు.",
+  "sources": [
+   "F07",
+   "F20",
+   "F21",
+   "F22",
+   "F44",
+   "F45",
+   "F61",
+   "F67",
+   "F69"
+  ],
+  "summary": [
+   "Prajapati the creator gained prominence, while Rudra and Vishnu became more important in later worship.",
+   "Elaborate public sacrifices linked royal patrons, specialist priests and gifts called dakshina.",
+   "Upanishadic thinkers investigated atman, brahman, karma, rebirth and liberation."
+  ]
+ },
+ {
+  "id": "u12-significance",
+  "title": "Decline and significance: changes from Early to Later Vedic life",
+  "subtitle": "What changed between jana and janapada?",
+  "mustAnswer": [
+   "How do jana and janapada differ?",
+   "How did bali and the assemblies change?",
+   "Which grains and metals distinguish the two periods?",
+   "Which earlier economic activities continued?",
+   "How did royal ritual and philosophical enquiry develop?"
+  ],
+  "body": "<h3>Significance: compare each part of life</h3>\n<p>The Early Vedic period is usually dated about 1500–1000 BCE. The Later Vedic period is usually dated about 1000–600 BCE. Across these periods, settled farming and territorial kingship gained importance. Older crops, herding and religious practices also continued.</p>\n<p>Use the same topic on both sides of a comparison. Compare rulers with rulers, crops with crops, and rituals with rituals. This makes the change clear without treating the two periods as unrelated societies.</p>\n<h3>Political change: jana and janapada</h3>\n<p>A jana was a people linked through kinship. A janapada was the territory where a people settled. Panchala changed from a people's name into a territorial name. Political authority became more closely connected with settled land.</p>\n<p>Early bali was generally a voluntary contribution to the chief. Later bali became more regular tribute. Tribute means goods or payments given to a ruler. The same word remained while the payment became a stronger obligation.</p>\n<p>Sabha and samiti were assemblies. Samiti is associated with selecting or accepting a chief. The later sabha became dominated by nobles and Brahmanas. Assemblies lost influence as kingship strengthened. Later rulers still gathered tribal groups for war.</p>\n<h3>Economic change: more farming, continued herding</h3>\n<p>Cattle were a major form of early wealth. Small-scale farming existed alongside herding. Later, settled cultivation gained importance and produced a modest surplus. Surplus means produce left after meeting immediate needs.</p>\n<p>This food could support princes, priests and craft workers. It remained too limited for extensive urban growth. More farming did not remove cattle keeping. Animals continued to supply food and agricultural labour.</p>\n<p>Yava usually means barley, while vrihi means rice. Later rice cultivation did not end barley cultivation. Rice remains at Hastinapura support the evidence for later farming.</p>\n<p>Early ayas usually means copper or bronze. Later krishna ayas and shyama ayas refer to iron. Copper continued after iron appeared, and wooden ploughshares remained in use. New materials did not instantly replace every older tool.</p>\n<h3>Social change: stronger distinctions</h3>\n<p>Women such as Apala and Lopamudra composed Rigvedic hymns. The Purusha Sukta in the tenth mandala describes four social orders. Later texts set out stronger distinctions in duties and access to learning.</p>\n<p>Varna identifies a social category. Gotra identifies claimed descent from a common ancestor. Ashrama identifies a stage of life. Later restrictions on learning coexisted with examples such as Gargi's philosophical debate.</p>\n<h3>Religious change: ceremonies and questions</h3>\n<p>Early hymns praise Indra, Agni, Varuna, Soma and other gods. Later Prajapati gained prominence, as did Rudra and Vishnu. Offerings continued while royal rituals became more elaborate.</p>\n<p>Rajasuya concerned royal consecration, meaning sacred recognition of the ruler. Vajapeya included an arranged chariot victory. Ashvamedha tested a ruler's claim through a guarded wandering horse.</p>\n<p>Upanishadic thinkers also asked about atman, the self, and brahman, ultimate reality. Moksha meant release from rebirth. Ritual and philosophical enquiry belonged to the same broad period.</p>\n{{V12}}\n<h3>Sources and significance</h3>\n<p>The Rigveda preserves hymns; later Vedic texts explain rituals and ideas. Painted Grey Ware and settlement remains add material evidence. Together, they show changes in livelihood, authority and belief.</p>\n<p>Vedic traditions continued to influence later religious and social thought. Territorial politics also developed further. For the exam, state the specific change and remember what continued. Rice did not erase barley, and stronger kingship did not automatically create a permanent army.</p>\n<h3>Where these facts come from</h3>\n<p>Sharma, Ancient India, chapters 7–8, pages 45–58, traces the two phases. NIOS History, pages 48–59, compares developments across economy, society, religion and polity. NCERT VI Our Pasts I (pre-2024 edition), Books and Burials, pages 35–39, explains the literary evidence.</p>",
+  "rows": [
+   [
+    "Feature",
+    "Early Vedic period",
+    "Later Vedic period"
+   ],
+   [
+    "Political focus",
+    "Jana: people linked through kinship",
+    "Janapada: people associated with settled territory"
+   ],
+   [
+    "Bali",
+    "Generally a voluntary contribution to the chief",
+    "Tribute became a more regular obligation"
+   ],
+   [
+    "Assemblies",
+    "Collective support limited the chief’s power",
+    "Assemblies lost influence as kingship strengthened"
+   ],
+   [
+    "Economy",
+    "Herding was prominent alongside small-scale cultivation",
+    "Settled cultivation grew while herding continued"
+   ],
+   [
+    "Metals",
+    "Ayas usually meant copper or bronze",
+    "Krishna ayas and shyama ayas identified iron"
+   ],
+   [
+    "Religion",
+    "Hymns and offerings addressed gods such as Indra",
+    "Royal rites expanded alongside Upanishadic questions"
+   ]
+  ],
+  "trap": "Later rice cultivation did not remove barley. Iron did not immediately remove copper or wooden tools. Compare the actual change without assuming that every earlier practice disappeared.",
+  "worked": "Question: Consider these statements. 1. Janapada referred to settled territory. 2. The later sabha was dominated by nobles and Brahmanas. 3. Early bali was regular taxation. Which are correct? (a) 3 only (b) 1 and 2 (c) 1 and 3 (d) All three. First, jana names a people; janapada names their settled land. Statement 1 is correct. Second, nobles and Brahmanas gained control of the later sabha. Statement 2 is correct. Third, early bali was generally voluntary. Statement 3 is false. Answer (b). Option (a) selects the false payment claim. Option (c) drops the sabha fact and adds that false claim. Option (d) also wrongly accepts statement 3.",
+  "tryq": "Who dominated the later sabha, and how did this differ from the earlier importance of assemblies?",
+  "answer": "Nobles and Brahmanas dominated the later sabha. Assemblies had earlier limited the chief, but their influence declined as kingship strengthened.",
+  "revision": "Territorial kingship, regular tribute and settled farming grew. Older crops, herding and offerings continued. Social restrictions strengthened while philosophical enquiry developed.",
+  "te": "తొలి కాలంలో జన అంటే ప్రజల సమూహం. తర్వాత జనపదం అంటే వారు స్థిరపడిన భూమి అనే భావం ముఖ్యమైంది. తొలి బలి సాధారణంగా ఇష్టపూర్వక కానుక; తర్వాత క్రమంగా ఇచ్చే కప్పం. సభలో ప్రభువులు, బ్రాహ్మణుల ఆధిపత్యం పెరిగింది. సాగు పెరిగినా పశుపోషణ కొనసాగింది. వరి వచ్చినా బార్లీ పోలేదు. ఇనుము వచ్చినా రాగి, చెక్క పరికరాలు వాడారు. రాజుల యజ్ఞాలు విస్తరించగా ఆత్మ, బ్రహ్మం, మోక్షం గురించి తాత్విక ప్రశ్నలూ వచ్చాయి. మారింది ఏమిటో, కొనసాగింది ఏమిటో విడిగా గుర్తుంచుకో.",
+  "sources": [
+   "F01",
+   "F02",
+   "F08",
+   "F09",
+   "F15",
+   "F17",
+   "F19",
+   "F20",
+   "F22",
+   "F23",
+   "F37",
+   "F55",
+   "F56",
+   "F58",
+   "F61",
+   "F62",
+   "F64",
+   "F66",
+   "F67",
+   "F75",
+   "F57",
+   "F65",
+   "F21",
+   "F48",
+   "F71"
+  ],
+  "summary": [
+   "The political focus shifted from the jana, a people, towards the janapada, their settled territory.",
+   "Herding and cultivation existed together, but settled farming gained greater weight in the later phase.",
+   "Ritual and prayer continued while royal sacrifices and philosophical enquiry developed in different directions."
+  ]
+ }
 ]

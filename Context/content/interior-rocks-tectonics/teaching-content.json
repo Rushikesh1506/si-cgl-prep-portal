@@ -1,512 +1,512 @@
 [
-  {
-    "id": "u01-evidence",
-    "title": "How we know the interior without reaching the centre",
-    "mustAnswer": [
-      "Which sources provide actual Earth samples?",
-      "Why does drilling reveal only limited depths?",
-      "How do meteorites provide indirect comparisons?",
-      "What does a gravity anomaly indicate?",
-      "Why do seismic waves reveal hidden boundaries?"
-    ],
-    "body": "<h3>How can a scientist describe rock that nobody has touched?</h3><p>A doctor can examine a body without cutting every part open. Signals passing through it reveal differences hidden below the surface. Earth science faces a similar problem on a much larger scale. We can collect some material directly, but most of the deep interior must be understood through measured effects.</p><h3>Begin with samples we can handle</h3><p>Surface rocks are readily available for examination. Mines expose material below the surface, while boreholes recover samples from greater depths. These are direct sources because the material itself can be inspected. Its minerals, texture and other properties can be examined in a laboratory.</p><p>However, a sample represents its sampled location and depth. It does not automatically describe the entire mantle or core. Temperature and pressure increase the difficulty of deeper exploration. A borehole is therefore a narrow window into Earth, not a tunnel providing an uninterrupted view to its centre.</p><p>Volcanic material provides another direct source. Molten material reaches the surface and later can be studied as rock. Yet its exact original depth may be uncertain, and it can change during ascent. Direct access to erupted material does not mean direct access to every condition where that material originated.</p>{{V01}}<h3>Measure effects when samples are unavailable</h3><p>Temperature observations from mines and wells indicate increasing heat with depth. Pressure reflects the weight of overlying material. Density describes how much mass occupies a given volume. Together these observations constrain possible internal conditions. They do not justify extending a shallow temperature trend unchanged all the way to the centre.</p><p>Meteorites provide material for comparison with the substances that formed planetary bodies. They are real objects we can handle, but they are not samples drilled from Earth's core. Their use in reconstructing Earth's interior is therefore indirect. The classification concerns their relationship to the question, not whether they are physically tangible.</p><h3>Gravity and magnetism reveal uneven material</h3><p>Gravity measurements vary across Earth's surface. Part of that variation follows known geographical factors. A difference between a measured value and the expected value is a gravity anomaly. It can indicate differences in the distribution of mass below the surface.</p><p>Magnetic surveys respond to magnetic materials. Their patterns help infer where such materials occur within crustal rocks. A magnetic reading is not a photograph of an underground object. Interpretation connects an observed signal with possible material arrangements. Different evidence is needed to constrain ambiguous interpretations.</p><h3>Waves carry information through inaccessible places</h3><p>Earthquake waves travel through Earth and arrive at recording stations. Their speeds and directions change when they encounter different material properties. Some kinds of wave cannot pass through certain states of matter. Arrival times, bending and missing direct arrivals therefore reveal internal structure.</p><p>This reasoning combines a physical rule with an observation. If a particular wave cannot cross liquid, its systematic absence along relevant paths becomes evidence about those paths. Absence alone is insufficient without knowing the wave's behaviour. Later diagrams connect this principle with the liquid outer core.</p><h3>An everyday comparison with a boundary</h3><p>Tapping a closed vessel can reveal whether its contents differ from another vessel's contents. The sound changes because the system transmitting it changes. This illustrates inference from a signal. It cannot identify Earth's layers by ear or replace calibrated seismic measurements. The analogy explains why indirect evidence can still be useful.</p><h3>How to classify an evidence question</h3><p>Ask first whether the evidence is material sampled from Earth or a measured response used to infer conditions. Then state what the evidence can establish. A mine sample reveals actual sampled rock; a gravity anomaly constrains mass distribution. Neither should be credited with answering every question about the whole planet.</p><p>Finally distinguish a direct source from a perfectly complete source. All observations have limits of coverage and interpretation. Combining independent observations strengthens a reconstruction because each constrains what the others leave uncertain.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 18-19, distinguishes direct and indirect sources. NIOS Geography, Earth's Interior and Its Material, pages 15-19, explains observational limits and changing internal conditions.</p>",
-    "summary": [
-      "Mine and drilling samples provide direct material from limited depths.",
-      "Meteorites, gravity, magnetism and waves support indirect inference.",
-      "An indirect measurement needs a physical explanation linking signal to structure."
-    ],
-    "rows": [
-      [
-        "Mine sample",
-        "Actual rock is available from its sampled depth."
-      ],
-      [
-        "Gravity anomaly",
-        "Unexpected gravity helps infer uneven subsurface mass distribution."
-      ],
-      [
-        "Seismic record",
-        "Wave behaviour constrains inaccessible material and internal boundaries."
-      ]
-    ],
-    "trap": "A meteorite is tangible, which tempts you to call it direct evidence from Earth's core. Ask where it came from: comparison material is different from a sample collected inside Earth.",
-    "worked": "Question: Consider these sources. 1. Rock recovered from a mine. 2. A gravity anomaly. 3. A meteorite used for comparison. Which provides direct sampled Earth material? (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) All three. Step 1: The mine supplies actual material from a known Earth location. Step 2: Gravity is a measured effect interpreted through mass distribution. Step 3: The meteorite comes from outside Earth and supports comparison. Answer (a). Why the others fail: (b) treats a signal as a sample; (c) selects two indirect sources; (d) ignores the different origins and roles of the evidence.",
-    "tryq": "Why is erupted volcanic material direct evidence even when its source depth remains uncertain?",
-    "answer": "The material itself is available for analysis, while the uncertainty concerns its original location rather than whether a sample exists.",
-    "revision": "Direct means sampled Earth material; indirect means inference from comparisons or measured effects. Both require stated limits.",
-    "te": "భూమి మధ్యకు వెళ్లకపోయినా లోపలి గురించి తెలుసుకోవచ్చు. గనిలో దొరికిన రాయిని చేతిలో పట్టుకుని పరీక్షించవచ్చు. అది ప్రత్యక్ష నమూనా. కానీ గురుత్వంలో తేడా కనిపిస్తే లోపల పదార్థం ఎలా ఉందో ఊహించడానికి నియమాలు వాడాలి. అంతరిక్షం నుంచి వచ్చిన రాయి చేతిలో ఉన్నా అది భూమి కేంద్రం నుంచి తీసింది కాదు. కాబట్టి ఏ వస్తువు ఉందన్నదే కాదు, అది ఎక్కడి నుంచి వచ్చిందో కూడా చూడాలి.",
-    "sources": [
-      "F01",
-      "F02"
-    ]
-  },
-  {
-    "id": "u02-earthquakes",
-    "title": "Earthquakes: locked rocks, sudden slip and different measures",
-    "mustAnswer": [
-      "How does a locked fault release energy?",
-      "How do focus and epicentre differ?",
-      "What are the different earthquake types?",
-      "What separates magnitude from intensity?",
-      "Why is a tsunami not the earthquake itself?"
-    ],
-    "body": "<h3>Why can apparently stationary ground suddenly move?</h3><p>Neighbouring rock blocks can experience forces tending to move them. Friction along a break may prevent immediate sliding. The blocks deform while stress builds. Eventually the resistance is overcome and movement occurs abruptly. Energy released during that slip travels away as waves, producing the shaking we call an earthquake.</p><h3>Name the break and the starting point</h3><p>A fault is a break along which rock movement can occur. The point where earthquake energy begins to be released is the focus, also called the hypocentre. It lies within Earth. The epicentre is the surface point vertically above that source. These terms describe related locations, not interchangeable names for one point.</p><p>Draw a surface line and place the focus below it. Draw a vertical line upwards to the epicentre. Wave paths spread outward from the source in different directions. This construction prevents the common mistake of placing the epicentre deep underground because its name sounds more central.</p>{{V02}}<h3>Different triggers can produce shaking</h3><p>Tectonic earthquakes arise from rock movement along faults. Volcanic earthquakes are associated with active volcanic settings. Collapse earthquakes can occur when underground mine roofs fail. Explosion earthquakes result from explosive activity. Reservoir-induced earthquakes are associated with large reservoirs and changes caused by their presence.</p><p>The classification identifies the setting or trigger. It does not imply that all earthquakes have identical size or effects. Nor does recognising a volcanic earthquake mean every earthquake is volcanic. A matching question often tests this overextension by moving a specific trigger into the definition of the whole category.</p><h3>Recording is different from describing damage</h3><p>A seismograph records arriving earthquake waves. The record provides information about motion over time. The Richter scale measures magnitude. The Mercalli scale measures intensity. Magnitude describes the earthquake's size; intensity describes effects experienced at a particular place.</p><p>Mercalli intensity uses observed shaking and damage and has twelve grades. Different places affected by the same earthquake can experience different intensities. Distance, local ground conditions and buildings influence what people observe. Thus a report of severe damage at one place does not mean every affected place experienced equal damage.</p><p>Do not assume that magnitude has a universal fixed upper limit. The useful examination distinction here is event size versus local effects. Likewise, a photograph of a damaged building is evidence about consequences, not a complete instrumental measurement of the earthquake's source.</p><h3>Follow the chain from shaking to secondary hazards</h3><p>Shaking can damage structures and displace the ground. Slopes can fail as landslides or avalanches. Water-saturated ground may lose strength during liquefaction, undermining foundations. Dam or embankment failure can cause flooding. Fires can follow damaged infrastructure even after the original shaking stops.</p><p>A tsunami is a water-wave hazard associated with suitable disturbances of a large water body. It is not another name for the earthquake. An earthquake below the sea does not automatically produce a tsunami. The disturbance must transfer suitable displacement to the water. Keep the triggering event and the resulting hazard separate.</p><h3>A practical comparison</h3><p>A jammed drawer resists pulling until it suddenly slips. That illustrates stored effort followed by abrupt movement. Real fault systems involve rock deformation, friction and much larger forces. The drawer comparison explains the sequence without implying identical materials or a predictable moment of release.</p><h3>How to answer a location-and-scale question</h3><p>Locate the source first and project vertically to identify the epicentre. Next decide whether the measurement describes the event or its local effects. Finally inspect the causal chain: shaking, slope failure, flooding and tsunami are connected possibilities, not synonyms.</p><p>A statement can correctly name a scale but wrongly describe what it measures. Another can correctly name an effect but claim it occurs after every earthquake. Test both the definition and the strength of the claim before choosing.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 19-21, explains fault movement, earthquake types, recording, measurement and effects. The distinctions preserve its basic framework without treating simplified ranges as absolute physical limits.</p>",
-    "summary": [
-      "Focus is the source inside Earth; epicentre lies directly above it.",
-      "Magnitude describes event size; intensity describes effects at a place.",
-      "Earthquakes can trigger additional hazards without making those hazards identical."
-    ],
-    "rows": [
-      [
-        "Focus",
-        "Underground point where energy release begins during the earthquake."
-      ],
-      [
-        "Epicentre",
-        "Surface location vertically above the underground earthquake source."
-      ],
-      [
-        "Intensity",
-        "Observed effects can differ between places during one event."
-      ]
-    ],
-    "trap": "Severe damage tempts you to treat intensity as one fixed number for the whole earthquake. Check whether the description concerns the event's size or the effects at a particular place.",
-    "worked": "Question: Consider these claims. 1. The epicentre lies vertically above the focus. 2. Mercalli describes local effects. 3. Every submarine earthquake produces a tsunami. Which hold? (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) All three. Step 1: Draw the underground source and its surface projection. Step 2: Separate observed damage from source size. Step 3: A water-wave hazard needs suitable water displacement, so underwater location alone is insufficient. Answer (b). Why the others fail: (a) omits the correct intensity statement; (c) accepts the universal tsunami claim; (d) also includes that unsupported guarantee. Compare the measurement being requested before using the observed damage to select a scale.",
-    "tryq": "Can two towns report different Mercalli intensities for the same earthquake?",
-    "answer": "Yes. Intensity describes local effects, which vary with location and ground or building conditions even when the source event is shared.",
-    "revision": "Fault slip releases energy; focus locates the source, epicentre its surface projection, and intensity records local consequences.",
-    "te": "రాళ్లు కదలాలని బలం ఉన్నా రాపిడి వల్ల కొంతకాలం ఆగిపోవచ్చు. ఒక్కసారిగా జారితే శక్తి తరంగాలుగా బయటకు వెళుతుంది. శక్తి మొదలైన లోపలి చోటు focus. దానికి నేరుగా పైన నేలపై ఉన్నది epicentre. ఒకే భూకంపానికి రెండు ఊళ్లలో నష్టం వేరుగా ఉండవచ్చు. అందుకే సంఘటన పరిమాణం, స్థానిక ప్రభావం వేరు. సముద్రం కింద భూకంపం వచ్చిందంటే తప్పనిసరిగా సునామీ వస్తుందని అనుకోకూడదు.",
-    "sources": [
-      "F03",
-      "F04",
-      "F05"
-    ]
-  },
-  {
-    "id": "u03-waves",
-    "title": "Seismic waves and the shadow of the liquid core",
-    "mustAnswer": [
-      "How does particle motion differ in P and S waves?",
-      "Which materials transmit P and S waves?",
-      "Where are the P and S shadow zones?",
-      "Why can P waves return beyond their shadow?",
-      "What does missing direct S transmission indicate?"
-    ],
-    "body": "<h3>Why does a missing arrival tell us something?</h3><p>Suppose a signal normally travels through a material but disappears when its path crosses another material. That pattern may reveal a barrier or a change in transmission. Earthquake waves provide such evidence about Earth's interior. Their absence becomes informative when compared with known physical behaviour and recordings from many stations.</p><h3>Compression and sideways motion</h3><p>P waves alternately compress and expand material in the direction the wave travels. Particle motion is parallel to propagation. These waves are the faster body waves and usually arrive first. They can pass through solids, liquids and gases because compression can travel through those materials.</p><p>S waves move particles transversely, across the direction of propagation. They require material capable of sustaining the relevant shear deformation. They pass through solids but do not travel through liquids as direct S waves. That distinction is central to interpreting the outer core.</p><p>Body waves travel through Earth's interior. Surface waves travel along the surface and can produce destructive ground motion. Arrival order does not measure destructive power directly. The first arriving wave is not automatically the one producing the greatest damage to buildings.</p>{{V03}}<h3>Boundaries change wave paths</h3><p>When waves meet materials with different properties, they may reflect or refract. Reflection sends energy back from a boundary. Refraction changes the direction of travel through the new medium. These effects mean earthquake waves do not simply follow straight lines through a uniform planet.</p><p>A bent path can leave a region without a particular direct arrival even when the wave can cross the material. Therefore the P-wave shadow does not prove that liquids cannot transmit P waves. It reflects changes in wave paths associated with the core boundary and contrasting material properties.</p><h3>Read the shadow-zone angles correctly</h3><p>Measure angular distance from the epicentre along Earth's surface. In this simplified model, stations within 105 degrees receive both P and S waves. Between 105 and 145 degrees, direct P arrivals are absent. Beyond 145 degrees, P waves appear again.</p><p>The direct S-wave shadow extends beyond 105 degrees. S waves do not simply reappear in the same way after 145 degrees. Their inability to cross the liquid outer core explains the broad missing region. P and S shadows therefore have different extents and different immediate explanations.</p><p>Subtract 105 from 145 to obtain a 40-degree angular interval for the P-wave shadow on a radial surface section. This is an angular width, not kilometres or a depth. Converting it to a physical arc distance would require additional geometric information. Do not silently treat degrees as a linear measurement.</p><h3>What the result supports</h3><p>The contrast between P and S transmission supports a liquid outer core. It does not establish that the whole mantle is liquid. S waves travel through solid parts of the interior before encountering the relevant barrier. Their observed paths therefore constrain where the liquid region can lie.</p><p>The word direct also matters. The simple shadow-zone diagram shows only the main direct arrivals. Real records contain more complicated paths and transformed waves. These approximate ranges teach the basic inference. They do not promise complete absence of all energy in every detailed seismogram.</p><h3>A comparison using a rope and a spring</h3><p>A stretched spring can demonstrate compressions moving along its length. A rope moved sideways demonstrates a transverse disturbance. These models clarify particle direction relative to wave direction. Neither reproduces Earth's pressure, temperature or layered composition. Use them to identify motion, then use seismic evidence to infer Earth structure.</p><h3>How to answer a shadow-zone option</h3><p>Identify the named wave first. Then locate the station relative to the angular interval and examine the proposed mechanism. For P waves, test refraction. For direct S waves, test the liquid barrier. Reject an answer that gets the angle right but supplies the wrong wave behaviour.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 19-21, explains wave propagation and shadow zones. Figure 3.2 gives the simplified angular limits. The interval measures angular separation along the surface, not core thickness.</p>",
-    "summary": [
-      "P waves compress; S waves shear and cannot cross liquid directly.",
-      "The P-wave shadow spans 105 to 145 degrees from the epicentre.",
-      "The wider direct S shadow supports a liquid outer core."
-    ],
-    "rows": [
-      [
-        "P waves",
-        "Compression travels through solids and liquids as well as gases."
-      ],
-      [
-        "S waves",
-        "Transverse body waves cannot pass directly through liquid."
-      ],
-      [
-        "P shadow",
-        "Refraction produces missing direct arrivals within the angular band."
-      ]
-    ],
-    "trap": "A missing P arrival tempts you to conclude that P waves cannot travel through liquid. Check the full pattern: their return beyond the shadow supports bending, while S transmission remains blocked.",
-    "worked": "Question: A station lies beyond 145 degrees in the simplified diagram. Which direct-wave pattern is expected? (a) S only (b) Neither P nor S anywhere beyond that angle (c) P but not S (d) Both must arrive. Step 1: The P shadow ends at the far boundary. Step 2: Refraction permits P arrivals beyond that band. Step 3: Liquid outer core still prevents direct S transmission. Answer (c). Why the others fail: (a) reverses material behaviour; (b) extends the P shadow indefinitely; (d) treats liquid as able to transmit direct shear waves just like compression.",
-    "tryq": "Does the absence of direct S waves beyond 105 degrees prove that the entire Earth is liquid?",
-    "answer": "No. It indicates a liquid barrier along relevant paths; observed S travel through other regions is consistent with solid material there.",
-    "revision": "P shadow comes from refraction; direct S shadow comes from liquid blocking shear. Read angles as angular distance from the epicentre.",
-    "te": "ఒక తరంగం కనిపించలేదంటే కారణం ఏదో తెలుసుకోవాలి. P తరంగం ద్రవంలో వెళ్లగలదు; దారి వంగడం వల్ల కొన్ని చోట్ల నేరుగా చేరదు. S తరంగం మాత్రం ద్రవంలో నేరుగా వెళ్లదు. అందుకే రెండింటి నీడ ప్రాంతాలు ఒకేలా ఉండవు. 105, 145 అన్నవి లోతులు కాదు; భూకంప కేంద్రానికి సంబంధించిన కోణ దూరాలు. ఈ తేడా గుర్తుంటే బయటి కేంద్రం ద్రవమని ఎలా తెలిసిందో అర్థమవుతుంది.",
-    "sources": [
-      "F06",
-      "F07"
-    ]
-  },
-  {
-    "id": "u04-structure",
-    "title": "Crust, mantle and core: composition and strength are different maps",
-    "mustAnswer": [
-      "How do oceanic and continental crust differ?",
-      "What does the Moho separate?",
-      "How does lithosphere differ from crust?",
-      "Where is the asthenosphere located?",
-      "Which core portion is liquid and which is solid?",
-      "Why do crustal thickness averages differ?"
-    ],
-    "body": "<h3>Does every solid outer layer mean the crust?</h3><p>Earth can be divided according to material composition or according to mechanical behaviour. These classifications overlap without being identical. Crust, mantle and core describe major internal divisions. Lithosphere identifies the relatively rigid outer shell, including more than the crust alone. Mixing these descriptions creates several common examination errors.</p><h3>The thin outer crust</h3><p>The crust forms Earth's outermost solid layer. It is comparatively thin beneath oceans and thicker beneath continents. Mean crustal thickness is about 5 kilometres beneath oceans and around 30 kilometres beneath continents. Beneath the Himalayas, it can reach about 70 kilometres.</p><p>These numbers describe averages or particular settings. They do not assign one exact thickness to every ocean floor or continent. A rounded school value and another rounded average should not be treated as precise universal measurements.</p><h3>A boundary is not a broad layer</h3><p>The Moho is the discontinuity separating crust from mantle. A discontinuity is a boundary across which measured properties change. Its depth follows the changing thickness of crust. It is therefore not a uniform surface located at the same depth everywhere.</p><p>The mantle extends below the crust to about 2900 kilometres depth. That depth marks its lower boundary against the core. It does not mean that mantle thickness measured from the local crustal base is exactly identical everywhere. Distinguish depth below the surface from thickness between two boundaries.</p>{{V04}}<h3>Rigid shell over a weaker region</h3><p>The lithosphere includes crust and the uppermost mantle. Its thickness ranges broadly from 10-200 kilometres. It behaves as the rigid outer shell divided into tectonic plates. Thus a plate is not simply a continent's visible land surface, and lithosphere is not another name for crust.</p><p>The asthenosphere is a weaker zone within the upper mantle. It extends to about 400 kilometres. Weak does not mean that the entire mantle is an open ocean of liquid. Material can deform over long times while remaining predominantly solid. The mechanical contrast helps explain movement of the overlying plates.</p><p>Do not identify the asthenosphere with the Moho. One is a zone defined partly by mechanical behaviour; the other is the crust-mantle boundary.</p><p>Imagine tracing a path downward from the crust into the uppermost mantle. Crossing the Moho changes the material layer from crust to mantle. Yet this does not immediately take you outside the lithosphere, because the rigid shell includes both. Therefore, a diagram showing the Moho as the bottom of the entire lithosphere confuses composition with mechanical behaviour.</p><h3>Core: similar dominant elements, different states</h3><p>The core begins beneath the mantle at approximately 2900 kilometres depth. It is dominated by iron and nickel, reflected in the term nife. Its outer portion is liquid, while its inner portion is solid. The state difference is essential for interpreting seismic transmission.</p><p>High temperature alone does not require all material to be molten. Pressure and material properties also influence state. Pressure increases under the weight of overlying material. This helps prevent the false inference that the deepest and hottest region must necessarily be liquid everywhere.</p><h3>A layered-food analogy and its limit</h3><p>Cutting a layered food shows different materials arranged above one another. That helps picture composition. But a soft layer and a hard layer classify mechanical behaviour instead. Earth also requires both descriptions. The analogy cannot reproduce planetary scale, pressure or the gradual transitions that a simple drawing compresses into lines.</p><h3>How to answer a structure comparison</h3><p>First decide whether the option names a material layer, a boundary or a mechanical zone. Place crust above mantle and mantle above core. Then place lithosphere across crust and uppermost mantle, and asthenosphere within the upper mantle. Finally test the liquid-outer and solid-inner core distinction separately from composition.</p><p>When a number appears, identify what it measures. An average crustal thickness, a maximum beneath a mountain range and a core-boundary depth answer different questions. Correct digits attached to the wrong quantity still make an option false.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 22-23, provides these divisions and approximate depths. NIOS Geography, pages 17-19, discusses pressure.</p>",
-    "summary": [
-      "Crust is thinner beneath oceans and thicker beneath major mountains.",
-      "Lithosphere includes crust and uppermost mantle above the weaker asthenosphere.",
-      "The iron-nickel core has a liquid outer and solid inner portion."
-    ],
-    "rows": [
-      [
-        "Moho",
-        "Boundary separates crust from the underlying mantle material."
-      ],
-      [
-        "Lithosphere",
-        "Rigid shell contains crust plus the uppermost mantle."
-      ],
-      [
-        "Asthenosphere",
-        "Weaker upper-mantle zone differs from the crust-mantle boundary."
-      ]
-    ],
-    "trap": "A familiar outer-layer name tempts you to equate lithosphere with crust. Check its lower part: the uppermost mantle belongs to the lithosphere. Moho marks a compositional boundary inside that broader shell.",
-    "worked": "Question: Consider these statements. 1. Lithosphere contains uppermost mantle. 2. Moho is another name for asthenosphere. 3. Outer core is liquid. Which hold? (a) 1 and 2 (b) 2 only (c) All three (d) 1 and 3. Step 1: Separate mechanical shell from crust alone. Step 2: A boundary cannot be substituted for the weaker mantle zone described here. Step 3: Recall the seismic distinction between liquid outer and solid inner core. Answer (d). Why the others fail: (a) accepts the boundary-zone confusion; (b) retains only that false claim; (c) includes the same incorrect identification. Temperature alone cannot settle the answer because pressure also affects whether material remains solid.",
-    "tryq": "Why should a 30-kilometre continental average not be used as the thickness beneath every mountain?",
-    "answer": "Crustal thickness varies by setting, and crust beneath the Himalayas is much thicker than the general continental average.",
-    "revision": "Keep three questions separate: material layer, mechanical behaviour and boundary depth. Lithosphere exceeds crust; Moho is not asthenosphere.",
-    "te": "భూమి పొరలను రెండు రకాలుగా చూడాలి. ఏ పదార్థం ఉందో ఒక ప్రశ్న; అది ఎంత గట్టిగా ప్రవర్తిస్తుందో మరో ప్రశ్న. lithosphereలో భూపటలంతో పాటు mantle పైభాగం కూడా ఉంటుంది. Moho ఒక సరిహద్దు; asthenosphere బలహీనమైన ప్రాంతం. రెండూ ఒకటి కాదు. బయటి కేంద్రం ద్రవం, లోపలి కేంద్రం ఘనం. లోపల వేడి ఎక్కువ కాబట్టి అంతా కరిగిపోయిందని అనుకోకు; పీడనం కూడా ముఖ్యం.",
-    "sources": [
-      "F08",
-      "F09",
-      "F10"
-    ]
-  },
-  {
-    "id": "u05-volcanoes",
-    "title": "Volcanoes: fluidity, fragments and the landforms they build",
-    "mustAnswer": [
-      "How do magma and lava differ?",
-      "Why are shield volcanoes broad?",
-      "What makes a composite volcano composite?",
-      "How does a caldera differ from a cone?",
-      "Why do flood basalts spread widely?",
-      "Which volcanic setting produces new ocean-floor material?"
-    ],
-    "body": "<h3>Why does one eruption build a hill while another spreads across a landscape?</h3><p>Molten rock does not always behave like the same liquid. Some lava flows readily; other lava resists movement. Escaping gases and erupted fragments add further differences. The resulting landform depends on these processes, so learning names without the behaviour leaves the shapes unexplained.</p><h3>Material below and above the surface</h3><p>Molten rock below Earth's surface is called magma. When it reaches the surface, it is called lava. Eruptions can also release gases, ash and larger fragments. A volcano is therefore more than a stream of glowing liquid. Different mixtures and eruption conditions produce different deposits.</p><p>Viscosity describes resistance to flow. Fluid basaltic lava can travel readily across the ground. More viscous lava tends to move less easily and accumulate nearer its outlet. These contrasts help explain slope and extent, but the full behaviour also depends on gas and other eruption conditions.</p>{{V05}}<h3>Broad shields from flowing basalt</h3><p>Shield volcanoes commonly develop broad, gently sloping forms from mobile basaltic lava. Successive flows spread rather than remaining as a steep pile immediately around the opening. Hawaiian volcanoes are familiar examples.</p><p>The usual association is relatively low explosivity. However, interaction with water can produce explosive behaviour. Therefore shield does not mean incapable of explosion under every circumstance. A generally true pattern becomes false when an option replaces commonly with always.</p><h3>Composite cones accumulate different materials</h3><p>Composite volcanoes develop through accumulated lava and fragmental deposits. Their lava is generally more viscous than the fluid basalt emphasised for shields. Ash and other erupted material can settle around the vent, while lava forms additional layers. The layered construction explains the name composite.</p><p>Ash does not automatically mean the whole mountain consists only of ash. Likewise, one lava flow does not establish that every volcanic landform is a shield. Examine the mixture, eruption style and accumulation described in the question.</p><h3>Collapse produces a depression</h3><p>A caldera is a large collapse depression associated with major volcanic activity. Instead of simply adding height, the system can collapse as underlying support changes after eruption. This gives the opposite topographic outcome from straightforward cone building.</p><p>Calderas occur in highly explosive volcanic settings. For identification, the decisive landform clue is collapse depression. Calling every volcanic hollow a caldera without examining its origin would lose that process-based distinction.</p><h3>Extensive flows produce flood-basalt landscapes</h3><p>Highly fluid basalt can spread across large areas through repeated outpourings. The accumulated flows build a flood-basalt province rather than one isolated steep cone. India's Deccan Traps provide an example, prominently covering the Maharashtra plateau.</p><p>The present exposed extent need not equal the original extent of the flows. Erosion and subsequent geological change modify what remains visible. Thus a modern outline is not automatically a complete map of the original volcanic event.</p><h3>Volcanism beneath ocean water</h3><p>Mid-ocean ridges are submarine mountain systems associated with spreading. Volcanic material supplied along the ridge helps form new oceanic crust. The presence of seawater does not prevent volcanic construction. It changes the setting in which the molten material cools and becomes part of the ocean floor.</p><h3>A kitchen comparison, used carefully</h3><p>A thin batter spreads farther on a flat surface than a thick paste. This illustrates resistance to flow and resulting shape. It does not reproduce volcanic gases, temperature, pressure or explosive fragmentation. Use the comparison to understand mobility, then return to the actual geological evidence.</p><h3>How to identify the landform</h3><p>Follow a simple question sequence: did material spread, pile up in mixed layers, or collapse? Broad mobile flows suggest shield or flood-basalt construction, distinguished by setting and extent. Alternating deposits suggest composite construction. A major collapse depression points towards a caldera. Submarine spreading identifies the ridge setting.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 23-24, describes eruption materials and volcanic types. NIOS Geography, Earth's Interior and Its Material, page 20, distinguishes magma below ground from lava at the surface.</p>",
-    "summary": [
-      "Fluid basalt spreads widely and commonly builds gentle volcanic slopes.",
-      "Composite volcanoes accumulate both lava and fragmental deposits.",
-      "Calderas reflect collapse; Deccan Traps exemplify extensive flood-basalt flows."
-    ],
-    "rows": [
-      [
-        "Shield",
-        "Mobile basaltic flows construct a broad gently sloping volcano."
-      ],
-      [
-        "Composite",
-        "Lava and fragmental material accumulate in successive deposits."
-      ],
-      [
-        "Caldera",
-        "Collapse produces a depression rather than simply adding height."
-      ]
-    ],
-    "trap": "The familiar steep-cone picture tempts you to identify every volcano by that shape. Begin with lava mobility and collapse: volcanic processes also produce broad shields, extensive flows and large depressions.",
-    "worked": "Question: Match processes mentally. 1. Mobile basalt spreads across a vast region. 2. Lava and fragments accumulate in layers. 3. A volcanic structure collapses into a depression. Which sequence fits? (a) Shield—caldera—composite (b) Flood basalt—composite—caldera (c) Caldera—flood basalt—shield (d) Composite—shield—flood basalt. Step 1: Large regional outpourings identify flood basalt. Step 2: Mixed accumulated layers explain composite construction. Step 3: Collapse identifies the depression. Answer (b). Why the others fail: (a) swaps layering and collapse; (c) begins with collapse where spreading is described; (d) assigns all three processes to unsuitable outcomes.",
-    "tryq": "Why is the statement that shield volcanoes can never erupt explosively too strong?",
-    "answer": "Water entering the volcanic system can produce explosive behaviour. Fluid lava therefore does not guarantee harmless eruptions.",
-    "revision": "Explain mobility and deposits before naming shapes: spreading, layering and collapse produce different volcanic landscapes.",
-    "te": "పలుచని ద్రవం దూరంగా పారుతుంది; చిక్కని పదార్థం దగ్గరే పేరుకుంటుంది. లావా విషయంలో కూడా ప్రవాహ స్వభావం ఆకారాన్ని మార్చుతుంది. అందుకే ప్రతి అగ్నిపర్వతం ఎత్తైన శంకువులా ఉండదు. కొన్ని వెడల్పుగా ఉంటాయి; కొన్ని ప్రవాహాలు పెద్ద ప్రాంతాన్ని కప్పేస్తాయి. కూలిపోతే గుంట ఏర్పడుతుంది. దక్కన్ ట్రాప్స్‌ను ఒక్క కొండగా ఊహించకూడదు. అక్కడ విస్తారంగా పారిన లావా పొరల గురించి ఆలోచించాలి.",
-    "sources": [
-      "F11",
-      "F12",
-      "F13"
-    ]
-  },
-  {
-    "id": "u06-intrusions",
-    "title": "Intrusive forms: magma follows the available space",
-    "mustAnswer": [
-      "How can underground magma later appear at the surface?",
-      "How do batholith and laccolith differ?",
-      "What distinguishes lopolith from phacolith?",
-      "How does a sill differ from a dyke?",
-      "Why is intrusive geometry different from rock-family classification?"
-    ],
-    "body": "<h3>Must molten material erupt before becoming rock?</h3><p>Magma can enter cracks and spaces within the crust without reaching the open surface. If it cools there, it solidifies underground. The resulting rock body is an intrusion. Its shape depends on the spaces it occupies and the surrounding rock structure.</p><h3>Cooling location and later exposure are different events</h3><p>An intrusive body forms below the surface. Later erosion can remove the rocks above it and expose the body. Finding it in today's landscape therefore does not prove that it originally cooled in the open air. Formation environment must be reconstructed from geological relationships.</p><p>This distinction matters when a photograph shows a large granitic hill. The visible hill can be the exposed part of a formerly buried body. Erosion reveals material; it does not change an originally intrusive cooling history into an extrusive one.</p>{{V06}}<h3>Large masses and smaller domed bodies</h3><p>A batholith is a large body of magma that cooled at depth, commonly producing granitic rock. These extensive masses are cooled portions of magma chambers. Their present exposure can follow removal of overlying material.</p><p>A laccolith is a dome-shaped intrusion with a relatively level base. Magma supplied through a conduit spreads and raises the overlying material into a dome. Its characteristic geometry distinguishes it from the broader, irregular deep mass represented by a batholith. Both remain intrusive bodies.</p><h3>Saucers and folded positions</h3><p>A lopolith has a saucer-like form, concave upwards. The direction of curvature matters. A dome arches upwards, while a saucer's centre lies lower than its margins. An option that calls both simply rounded has removed the useful distinction.</p><p>A phacolith occupies appropriate crests or troughs within folded rocks. An anticline is an upward arch in a fold; a syncline is a downward trough. The intrusive material follows the available folded arrangement. The name therefore requires a relationship with folds, not merely a vague resemblance to a bowl.</p><p>Alternative spellings are lacolith and lapolith. Laccolith and lopolith are the spellings used here for the same described forms. Spelling variation should not distract from the diagnostic shape and relationship taught in the diagram.</p><h3>Following layers or cutting across them</h3><p>A sill follows an existing layer boundary, commonly forming a near-horizontal sheet. A dyke cuts across the surrounding layers and commonly forms a steep wall-like body. The relation to surrounding rock is more useful than assuming all present-day examples remain perfectly horizontal or vertical.</p><p>Rock bodies can be tilted after their formation. A sill may then appear inclined while still following its host layers. A dyke remains cross-cutting even if later deformation changes its visible angle. Thus the words along and across protect the distinction better than an unqualified orientation rule.</p><p>Dykes in western Maharashtra served as feeders associated with the Deccan flows. A conduit can supply an eruption while some magma solidifies underground along its path. The intrusive feeder and the surface flow are different parts of a connected volcanic system.</p><h3>A wall-crack comparison</h3><p>Material entering gaps in a layered wall can spread along a joint or cut through a crossing crack. The available space controls its shape. This resembles the contrast between sill and dyke geometry. However, building filler does not reproduce magma's heat or the deformation of surrounding rock.</p><h3>Do not invent an extra rock family</h3><p>Batholith, laccolith, lopolith, phacolith, sill and dyke name forms of intrusion. They do not add new families beside igneous, sedimentary and metamorphic rocks. A granitic batholith describes both material and geometry. These are complementary classifications rather than competing answers to one question.</p><h3>How to solve an intrusive-form match</h3><p>Locate the body relative to the surface and host layers. Test deep mass, dome, saucer, folded position, layer-following sheet or cross-cutting wall. Finally distinguish the shape from the rock composing it. A correct rock name alone cannot resolve a question specifically asking for intrusion geometry.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 24-25 and figure 3.4, describes intrusive forms. NIOS Geography, Earth's Interior and Its Material, page 21, contrasts sills and dykes.</p>",
-    "summary": [
-      "Intrusions cool underground and can later be exposed by erosion.",
-      "Laccoliths dome upwards; lopoliths resemble upward-facing saucers.",
-      "Sills follow host layers while dykes cut across them."
-    ],
-    "rows": [
-      [
-        "Batholith",
-        "Large deep intrusive mass commonly consists of granitic rock."
-      ],
-      [
-        "Phacolith",
-        "Intrusive material occupies crests or troughs in folded rocks."
-      ],
-      [
-        "Dyke",
-        "Cross-cutting intrusion commonly forms a steep wall-like body."
-      ]
-    ],
-    "trap": "Horizontal equals sill is tempting but incomplete because later tilting can change visible orientation. Inspect the host layers: following them identifies a sill, while cutting across them identifies a dyke.",
-    "worked": "Question: A solidified body follows tilted sedimentary layers, while another cuts across those layers. Which identification is best? (a) First dyke, second sill (b) Both batholiths because underground (c) First sill, second dyke (d) Both calderas because inclined. Step 1: Formation below ground establishes intrusion but not its specific shape. Step 2: Following the host layering identifies the sill even after tilting. Step 3: Cross-cutting geometry identifies the dyke. Answer (c). Why the others fail: (a) reverses the structural relations; (b) ignores the sheet-like relationships; (d) confuses underground bodies with volcanic collapse depressions.",
-    "tryq": "Can an exposed granitic body still be intrusive in origin?",
-    "answer": "Yes. It may have cooled beneath the surface before erosion removed the covering rocks and revealed the formerly buried body.",
-    "revision": "Cooling location establishes intrusion; shape and host-rock relationship distinguish its form; erosion can expose what originally formed underground.",
-    "te": "మాగ్మా బయటకు రాకుండానే లోపల చల్లబడి రాయిగా మారవచ్చు. తరువాత పై రాళ్లు తొలగితే అది బయట కనిపిస్తుంది. ఇప్పుడు కనిపిస్తోందని మొదటే బయట ఏర్పడిందనకూడదు. పొరల వెంట పరుచుకుంటే sill, పొరలను అడ్డంగా కోస్తే dyke. తరువాత పొరలు వంగినా ఈ సంబంధం చూడాలి. గిన్నెలా కిందకు వంగిన రూపం, గుమ్మటంలా పైకి ఉబ్బిన రూపం కూడా వేర్వేరు.",
-    "sources": [
-      "F14",
-      "F15",
-      "F28"
-    ]
-  },
-  {
-    "id": "u07-drift",
-    "title": "Continental drift: evidence of connection and the missing force",
-    "mustAnswer": [
-      "What did Wegener propose in 1912?",
-      "How do Pangaea and Panthalassa differ?",
-      "Which evidence connects separated continents?",
-      "What do tillite and Mesosaurus contribute?",
-      "Why were Wegener's proposed forces criticised?"
-    ],
-    "body": "<h3>Why do facing Atlantic margins look as though they could fit?</h3><p>A map places South America and Africa on opposite sides of an ocean. Their facing margins suggest that their present separation may not be permanent. A resemblance alone cannot settle the history, but it creates a testable question. Other evidence must show whether the landmasses once shared geological and biological conditions.</p><h3>One landmass, one surrounding ocean</h3><p>Alfred Wegener proposed continental drift in 1912. His reconstruction joined the continents into Pangaea, the supercontinent. Panthalassa named the surrounding ocean. These similar-looking names refer to different parts of the reconstruction, so they are a natural matching-question trap.</p><p>Breakup began around 200 million years ago. Pangaea separated into northern Laurasia and southern Gondwanaland before further fragmentation. These are broad stages in a reconstruction, not a claim that today's coastlines appeared instantly in one event.</p>{{V07}}<h3>A fit needs more than a modern shoreline</h3><p>Continental margins provide a stronger comparison than assuming every modern beach preserves the original edge. Erosion, deposition and sea-level change modify shorelines. The jigsaw idea concerns reconstructing former adjacency while allowing for those changes.</p><p>Matching rocks provide another line of evidence. Similar formations and geological histories on separated coasts can be compared. A match in rock history is more informative when combined with geographical fit. Neither should be accepted merely because two isolated rocks happen to have similar colours.</p><h3>Ice leaves evidence of an earlier climate</h3><p>Tillite is rock formed from consolidated glacial deposits. Related glacial deposits across separated southern landmasses suggest a shared earlier history. Their distribution becomes easier to explain when those landmasses are reconstructed together in suitable former positions.</p><p>The inference concerns past conditions, not necessarily the climate at each locality today. A warm present location can preserve evidence of earlier glaciation. Therefore a statement rejecting ancient ice because the modern place is warm confuses two different times.</p><h3>Gold and fossils connect the argument</h3><p>Placer gold on the Ghana coast is linked with source rocks in Brazil. A placer is a concentration of transported valuable material. The proposed former connection helps explain a deposit whose nearby present source is inadequate.</p><p>Mesosaurus fossils provide a biological comparison across southern Africa and Brazil. Finding corresponding remains on now-separated landmasses raises a question about their former relationship. The argument does not require the animal to cross today's full ocean. Reconstructing adjacency offers an alternative explanation for the distribution.</p><p>Each clue answers part of the problem: shape, rock history, climate record, transported material or organism distribution. Their agreement strengthens the reconstruction. A single clue should not be described as containing every detail of the later tectonic explanation.</p><h3>Evidence of movement is not the driving mechanism</h3><p>Wegener proposed pole-fleeing force associated with Earth's rotation and tidal force associated with lunar and solar attraction. Contemporary criticism held these forces inadequate for the movement he proposed. This was a weakness in the mechanism, even when some evidence of former connection was persuasive.</p><p>The distinction matters in evaluating scientific ideas. Evidence can support a historical reconstruction while its first proposed cause remains insufficient. Later ocean-floor research and plate tectonics supplied a different framework for explaining movement. Rejecting an early mechanism does not automatically erase the observations it tried to explain.</p><h3>A torn-pattern comparison</h3><p>Pieces of a patterned cloth can be matched using both their edges and a design crossing the tear. Matching the pattern strengthens the edge fit. Yet the fit does not reveal what force tore the cloth. Similarly, geological matches and proposed driving forces must be evaluated separately.</p><h3>How to answer a drift question</h3><p>First separate landmass names from ocean names. Then identify what each clue records: former ice, common organisms or related rocks. Finally ask whether a claim concerns evidence for connection or a force causing movement. This prevents mixing Wegener's evidence with later discoveries about oceanic crust.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, pages 27-28, describes continental drift, its evidence and proposed forces. NIOS Geography, Dynamic Surface of the Earth, pages 49-52, supplies a second discussion of reconstruction and later evidence.</p>",
-    "summary": [
-      "Pangaea names the supercontinent; Panthalassa names its surrounding ocean.",
-      "Matching rocks, glacial deposits and fossils support former continental connections.",
-      "Wegener's proposed forces were criticised separately from the evidence of connection."
-    ],
-    "rows": [
-      [
-        "Tillite",
-        "Consolidated glacial deposits preserve evidence of earlier icy conditions."
-      ],
-      [
-        "Mesosaurus",
-        "Related fossils occur across now-separated southern African and Brazilian localities."
-      ],
-      [
-        "Pole-fleeing force",
-        "Wegener connected this proposed force with Earth's rotation."
-      ]
-    ],
-    "trap": "A criticism of Wegener's force tempts you to dismiss every observation supporting former connection. Separate the evidence from the mechanism: an inadequate explanation of movement does not make matching geological records disappear.",
-    "worked": "Question: Consider three claims. 1. Panthalassa was the supercontinent. 2. Tillite records glacial deposition. 3. Wegener's suggested forces were judged inadequate. Which hold? (a) 1 and 2 (b) 1 only (c) All three (d) 2 and 3. Step 1: Assign Pangaea to land and Panthalassa to ocean. Step 2: Connect tillite with consolidated glacial material rather than current climate. Step 3: Separate the proposed mechanism from supporting observations. Answer (d). Why the others fail: (a) includes the land-ocean swap; (b) retains only that error; (c) also accepts the incorrect name assignment. Matching evidence supports the reconstruction, while the proposed mechanism requires its own physical justification.",
-    "tryq": "Why can matching fossils support former connection without proving Wegener's proposed tidal mechanism?",
-    "answer": "Fossil distribution constrains past geographical relationships, while the strength and operation of a driving force require a separate physical explanation.",
-    "revision": "Match continents with several independent clues, then evaluate the force separately. Pangaea is land; Panthalassa is ocean.",
-    "te": "చిరిగిన బట్ట ముక్కలు కలిపేటప్పుడు అంచులే కాదు, వాటిపై బొమ్మ కూడా సరిపోతుందో చూస్తాం. ఖండాల విషయంలో రాళ్లు, శిలాజాలు, మంచు గుర్తులు కూడా అలాగే ఆధారాలు. కానీ ముక్కలు కలుస్తున్నాయని తెలిసినా ఎవరు ఎలా చింపారో వెంటనే తెలియదు. ఖండాలు ఒకప్పుడు కలిసున్నాయనే ఆధారం వేరు; వాటిని కదిలించిన బలం వేరు. వేగనర్ చెప్పిన బలం బలహీనమని విమర్శ వచ్చినా అన్ని ఆధారాలూ తప్పు కావు.",
-    "sources": [
-      "F16",
-      "F17",
-      "F18"
-    ]
-  },
-  {
-    "id": "u08-spreading",
-    "title": "Sea-floor spreading: the ocean floor records its own construction",
-    "mustAnswer": [
-      "What did ocean-floor mapping reveal?",
-      "Why are ridge rocks younger than rocks farther away?",
-      "How do matching magnetic bands support spreading?",
-      "What happens to older crust at trenches?",
-      "How did Hess's explanation differ from evidence collected only on continents?"
-    ],
-    "body": "<h3>If continents move, what happens to the ocean floor between them?</h3><p>Wegener's evidence largely concerned continents. Later investigations examined the submerged ground itself. The ocean floor turned out to contain mountain systems, plains and deep trenches rather than a featureless basin. Those landforms and their rocks supplied a record of ongoing construction and consumption.</p><h3>Map the relief before explaining the motion</h3><p>Mid-ocean ridges form connected submarine mountain systems. Their crests include zones of volcanic activity. Abyssal plains occupy extensive deeper areas, while trenches form especially deep elongated depressions. These features are different parts of the ocean floor, not alternative names for one uniformly deep surface.</p><p>The distribution of earthquakes also supplies clues. Ridge earthquakes are generally shallow. Subduction settings associated with trenches can contain deep earthquake sources. The difference suggests that the processes operating beneath ridges and trenches are not identical.</p>{{V08}}<h3>New rock appears at the ridge</h3><p>Molten material reaches the spreading zone and cools into new oceanic crust. As separation continues, previously formed crust moves away from the crest. New material then occupies the space between the diverging sides. Repetition produces a progressively wider arrangement of crust around the ridge.</p><p>This mechanism predicts an age pattern. Rock near the active crest should be younger, while rock farther away should generally be older. Rocks at equivalent distances on opposite sides have matching ages and chemical properties. Those paired observations fit construction at a central spreading zone.</p><h3>Magnetic properties provide a second pattern</h3><p>Magnetic minerals in cooling rock preserve information about Earth's magnetic field at formation. Changes in field direction become recorded in successive bands of crust. Corresponding patterns on opposite sides of a spreading ridge provide evidence that both sides developed through a linked history.</p><p>The logic depends on the organised pattern, not merely finding one magnetic rock underwater. Rock age, composition and magnetic character reinforce one another. A matching question may separate these ocean-floor observations from older continental evidence such as fossils or tillite.</p><h3>Where does the older floor go?</h3><p>Continuous creation without any consumption would leave an incomplete explanation of Earth's surface. Hess proposed that older oceanic crust sinks at trenches and is consumed into the interior. This process is subduction. It connects ridge construction with destruction or recycling elsewhere.</p><p>Oceanic crust is generally young compared with ancient continental formations. Recycling helps explain why the ocean floor does not simply preserve the entire history of Earth as an unchanged basement. Sediment cover also differs from what would be expected on an indefinitely ancient stationary floor.</p><h3>Name and date of the proposal</h3><p>Hess proposed sea-floor spreading in 1961. The explanation combines volcanism, age patterns, magnetic evidence and crustal consumption. Merely remembering the scientist's name without these relationships leaves the central reasoning untaught.</p><h3>A moving-belt comparison</h3><p>Imagine fresh material emerging between two belts moving apart. Material placed earlier lies farther from the centre. This illustrates the age-distance relationship. If material is also removed at the far ends, the system can continue operating without unlimited accumulation.</p><p>The comparison does not imply literal mechanical belts beneath the ocean. Real plates and mantle interact through geological forces, and spreading rates need not be identical everywhere. The model isolates construction, movement and recycling so their relationship is easy to redraw.</p><h3>What an apparent exception requires</h3><p>This pattern describes a spreading system, not every possible piece of rock anywhere in an ocean basin. Before applying it, identify the ridge and the compared positions. Unrelated samples from different geological settings cannot be treated as a controlled test of equal distance from one crest.</p><h3>How to answer a spreading question</h3><p>Connect the youngest crust with formation, increasing age with outward movement, and trenches with subduction. Then distinguish observations from the explanation built from them. A fossil distribution can support former continental connections, but paired magnetic bands specifically strengthen the ocean-floor spreading account.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, pages 28-31, explains mapping, ridge observations and Hess's proposal. NIOS Geography, Dynamic Surface of the Earth, page 52, discusses magnetic evidence and spreading as later developments.</p>",
-    "summary": [
-      "Ocean-floor mapping revealed ridges, abyssal plains and deep trenches.",
-      "New ridge crust becomes progressively older as it moves away.",
-      "Paired magnetic patterns and crustal recycling support sea-floor spreading."
-    ],
-    "rows": [
-      [
-        "Ridge crest",
-        "New volcanic material cools into relatively young oceanic crust."
-      ],
-      [
-        "Opposite ridge flanks",
-        "Equivalent positions show related ages and magnetic histories."
-      ],
-      [
-        "Trench setting",
-        "Subduction carries older oceanic lithosphere into the interior."
-      ]
-    ],
-    "trap": "The phrase spreading ocean tempts you to imagine continents sliding across an unchanged floor. Follow the material itself: new oceanic crust forms at ridges and older material moves away and can be subducted.",
-    "worked": "Question: Which evidence most directly supports construction at a spreading ridge? (a) Matched ages and magnetic bands on opposite flanks (b) Only a modern coastline resemblance (c) A single fossil found on land (d) A constant age across every ocean-floor position. Step 1: Construction at the crest predicts younger material there. Step 2: Outward movement predicts paired histories across the ridge. Step 3: Ages and magnetic bands test both predictions together. Answer (a). Why the others fail: (b) concerns continental shape alone; (c) lacks the required ocean-floor pattern; (d) contradicts progressive age change away from the crest.",
-    "tryq": "Why does a spreading explanation need a process that consumes older oceanic crust?",
-    "answer": "Creation alone leaves the surface balance unexplained. Subduction at trenches provides a pathway for older oceanic material to return inward.",
-    "revision": "Ridges create, flanks move, magnetic patterns record, and trenches recycle. Ocean-floor evidence explains more than a coastline fit.",
-    "te": "సముద్రపు అడుగు ఒకే గుంత కాదు. మధ్యలో కొండల వరుసలు, పక్కన మైదానాలు, లోతైన కందకాలు ఉంటాయి. మధ్య వరుస దగ్గర కొత్త రాయి ఏర్పడితే పాతది పక్కకు వెళుతుంది. అందుకే మధ్యకు దగ్గరగా కొత్తది, దూరంగా పాతది కనిపిస్తుంది. రెండు వైపులా వయసు, అయస్కాంత గుర్తులు సరిపోవడం ఆధారం. కొత్తది ఏర్పడటమే కాదు; పాతది లోపలికి వెళ్లే మార్గం కూడా ఉండాలి.",
-    "sources": [
-      "F19",
-      "F20"
-    ]
-  },
-  {
-    "id": "u09-plates",
-    "title": "Plate tectonics: separating, approaching and sliding boundaries",
-    "mustAnswer": [
-      "What material does a tectonic plate include?",
-      "Can one plate contain ocean and continent?",
-      "What are the seven major plates?",
-      "How do the three boundary types differ?",
-      "Are all plate movements equally fast?",
-      "How does mantle heat connect with movement?"
-    ],
-    "body": "<h3>Does a continent move alone like a loose boat?</h3><p>A tectonic plate is a large rigid part of the lithosphere. It includes crust and uppermost mantle. It can contain continental and oceanic portions together. Thus the moving object is larger than the visible coastline, and a political border does not define its edge.</p><h3>Major plates and smaller neighbours</h3><p>The seven major plates in this simplified classification are: Antarctic, North American, South American, Pacific, India-Australia-New Zealand, African and Eurasian. Its grouping is the scheme used for questions here. A plate described as mainly oceanic can still contain some land, and a mainly continental plate can include oceanic portions.</p><p>Minor examples include Cocos, Nazca, Arabian, Philippine and Caroline plates. Minor describes relative size in this classification, not geological inactivity. Smaller plates can participate in significant boundary interactions. Do not substitute geographical importance or population for the geological size distinction.</p>{{V09}}<h3>Moving apart creates space</h3><p>At a divergent boundary, neighbouring plates separate. Material rises into the opening and cools, contributing new crust. Mid-ocean ridges supply the familiar oceanic example. The word constructive describes this addition of crust, rather than a judgement that the process has no hazards.</p><p>Separation concerns relative motion. The two plates need not be moving equally fast in a fixed external frame. What defines the boundary is that their relative movement opens space between them. This prevents confusing direction on a map with the actual relationship at the boundary.</p><h3>Approaching plates interact according to their material</h3><p>At a convergent boundary, plates approach one another. Oceanic lithosphere can descend beneath another plate through subduction. Ocean-continent and ocean-ocean convergence therefore differ in the materials on either side while sharing an approaching relationship.</p><p>Continent-continent convergence can thicken and deform crust, producing mountain building. The India-Eurasia collision provides the Himalayan example. It should not be described as the same surface process as two plates moving apart at a ridge. Compression and crustal thickening answer a different geometrical problem.</p><h3>Sliding past preserves the boundary's basic crust balance</h3><p>At a transform boundary, neighbouring plates slide past one another. The motion does not systematically create new crust or consume it as the defining process. This is sometimes described as conservative movement. Conservative does not mean motionless or harmless: friction and sudden slip can still generate earthquakes.</p><p>A fault's existence alone does not prove divergence. Determine whether movement separates, approaches or slides laterally. These are relative-motion categories, so the arrows in a diagram are more useful than a familiar boundary name without context.</p><h3>Movement rates vary</h3><p>Arctic Ridge movement is below 2.5 centimetres per year. East Pacific Rise movement near Easter Island exceeds 15 centimetres per year. These examples demonstrate variability. They do not provide a universal speed for every plate or a single rate valid indefinitely.</p><p>Centimetres per year express distance divided by time. A small yearly displacement can accumulate over geological intervals. However, multiplying a present rate across all past time assumes constancy that the observation does not establish. Use rate calculations only with the interval and assumptions explicitly given.</p><h3>Heat supplies a physical connection</h3><p>Mantle heat and radioactive decay contribute to thermal differences. Hotter material can rise while cooler material descends in convection. Holmes discussed mantle convection in the 1930s. Slow mantle movement is linked with movement of the overlying rigid plates.</p><p>A heated cooking liquid can illustrate rising and sinking circulation. The mantle is not simply a pot of freely boiling liquid. Its long-term deformation and interaction with plates are more complex. The comparison explains circulation without replacing the geological mechanism with kitchen-scale behaviour.</p><h3>How to answer a boundary question</h3><p>Identify the moving lithospheric bodies, then draw relative arrows. Ask whether crust is formed, consumed or chiefly displaced laterally. Finally check whether the proposed earthquake or mountain-building consequence follows from that specific interaction.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, pages 32-34, describes plates, boundaries, rates and forces. NIOS Geography, Dynamic Surface of the Earth, pages 53-56, provides a second boundary comparison.</p>",
-    "summary": [
-      "Plates contain crust and uppermost mantle, often spanning land and ocean.",
-      "Divergence separates, convergence approaches, and transform motion slides laterally.",
-      "Movement rates vary; slow mantle motion connects internal heat with plate movement."
-    ],
-    "rows": [
-      [
-        "Divergent",
-        "Relative separation creates space where new crust can form."
-      ],
-      [
-        "Convergent",
-        "Relative approach produces subduction or continental collision and thickening."
-      ],
-      [
-        "Transform",
-        "Lateral sliding does not systematically create or consume crust."
-      ]
-    ],
-    "trap": "Conservative boundary sounds inactive, tempting you to exclude earthquakes. It refers to the absence of systematic crust creation or destruction. Lateral motion and friction can still release seismic energy.",
-    "worked": "Question: A boundary shows lateral sliding without systematic new crust formation. Which statement follows? (a) It must be divergent (b) It is transform and may generate earthquakes (c) It cannot move because crust is preserved (d) It must be continent-continent collision. Step 1: Identify the relative arrows as sideways rather than apart or together. Step 2: Match that relation with transform movement. Step 3: Friction can still resist and release slip. Answer (b). Why the others fail: (a) requires separation; (c) mistakes preserved crust for absence of motion; (d) substitutes approaching continental bodies for lateral sliding.",
-    "tryq": "Why can a plate described as mainly oceanic still include some land?",
-    "answer": "The label describes its dominant portion. A lithospheric plate can contain continental and oceanic material within the same moving body.",
-    "revision": "Identify the whole lithospheric plate and its relative arrows; boundary names follow movement, not coastlines or political borders.",
-    "te": "ఖండం కనిపించే నేల మాత్రమే కదలడం కాదు. దాని కింద గట్టి పొర, పక్క సముద్రపు భాగం కూడా ఒకే ఫలకంలో ఉండవచ్చు. రెండు భాగాలు దూరమైతే కొత్త పదార్థానికి స్థలం వస్తుంది. దగ్గరైతే ఢీకొనవచ్చు లేదా ఒకటి కిందకు వెళ్లవచ్చు. పక్కపక్కన జారితే కొత్త పొర తయారవకపోయినా భూకంపం రావచ్చు. కాబట్టి పదార్థం అలాగే ఉందంటే కదలిక లేదని అనుకోకూడదు.",
-    "sources": [
-      "F21",
-      "F22",
-      "F23",
-      "F25"
-    ]
-  },
-  {
-    "id": "u10-india",
-    "title": "The Indian plate: northward travel and Himalayan collision",
-    "mustAnswer": [
-      "Where was India before its northward journey?",
-      "What separated India from Asia?",
-      "Which event preceded Himalayan collision?",
-      "What kind of boundary formed the Himalayas?",
-      "Why must these dates be treated as approximations?",
-      "Does the Indian plate stop at India's coastline?"
-    ],
-    "body": "<h3>Why do high mountains stand where an ocean once separated landmasses?</h3><p>Present geography is the result of movement over long intervals. The Indian landmass did not remain fixed in its current position throughout Earth's history. Its northward movement brought continental material towards Asia. As the intervening oceanic region narrowed and collision followed, the resulting deformation helped build the Himalayas.</p><h3>Begin with India's earlier position</h3><p>The Indian subcontinent was near 50 degrees south about 140 million years ago. Its account describes a northward journey across the region associated with the Tethys Sea. The Tethys separated the approaching continental areas before collision.</p><p>The reconstruction concerns relative positions through geological time. It is not a historical travel diary with daily coordinates. Evidence from rocks and tectonic relationships constrains the sequence. A map showing selected positions simplifies a continuous and complicated history into points that can be compared.</p>{{V10}}<h3>Read ages backwards from the present</h3><p>A position dated 140 million years before the present is relatively older. An event dated 60 million years is younger. Both numbers count backwards. Therefore descending ages can describe movement forward through geological history. This convention differs from reading an ordinary modern calendar year sequence.</p><p>Major Deccan outpourings occurred around 60 million years ago while India was near the equator. Collision with Asia followed around 40-50 million years ago. These are rounded dates in a simplified reconstruction, not exact determinations.</p><p>The chronology supports an examination sequence: southern position, northward travel, Deccan volcanism near the equator, and continental collision. It does not imply that volcanic activity itself pushed India north. A sequence of events is not automatically a chain in which each event caused the next.</p><h3>Why collision raises mountains</h3><p>Continental material approaching another continent is compressed and deformed. Crust can shorten and thicken rather than simply opening a gap. Himalayan uplift is associated with this continent-continent convergence. The mountain belt is therefore linked to approaching motion, not the separation that creates a spreading ridge.</p><p>The collision involves lithospheric plates, not merely two visible coastlines touching. Material beneath the continents participates in the interaction. This is why identifying the plate rather than just the landmass matters when explaining forces and structures.</p><h3>The boundary is part of a larger moving body</h3><p>This simplified classification groups Indian and Australian continental portions within a broader plate description. A plate also includes oceanic lithosphere beyond visible land. The Indian plate therefore cannot be drawn by tracing India's modern political boundary or coastline.</p><p>The Himalayan margin represents one interaction along a larger system. Describing that collision does not assign the same kind of boundary to every edge of the plate. Different margins can have different relative movements, so a single plate name cannot replace analysis of the particular boundary.</p><h3>Movement did not end when mountains appeared</h3><p>Himalayan uplift continues. Mountain formation is a process extending through time rather than a completed event on one dated day. Present tectonic activity is consistent with continuing interaction. The existence of mountains does not mean the boundary became permanently locked and inactive.</p><p>Likewise, present height alone does not measure total uplift since collision. Erosion and other landscape changes also modify the surface. Continued convergence produces continuing deformation across the region. This does not mean every summit rises by an identical amount annually.</p><h3>A compressed-cloth comparison</h3><p>Push the ends of a cloth towards one another on a table. It wrinkles and thickens locally instead of leaving an opening. This illustrates shortening under compression. Real continental collision involves strong rocks, deep structures and geological timescales, so the cloth does not reproduce the full mechanism.</p><h3>How to answer an Indian-plate chronology</h3><p>First arrange dates as ages before present. Then locate the equatorial volcanic stage relative to collision. Finally identify continent-continent convergence as the mountain-building interaction. Check the boundary type even when a statement gives the correct date. Chronological order alone does not prove causation.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, page 34 and figure 4.6, presents the Indian-plate movement. Pages 32-33 define the broader plate and boundary framework. The dates here are explicitly the textbook's rounded reconstruction.</p>",
-    "summary": [
-      "India lay far south before its northward travel towards Asia.",
-      "Its rounded sequence places Deccan volcanism before the Himalayan collision stage.",
-      "Himalayan mountain building reflects continuing continent-continent convergence."
-    ],
-    "rows": [
-      [
-        "Tethys",
-        "The intervening oceanic region separated approaching continental areas."
-      ],
-      [
-        "Deccan stage",
-        "Outpourings occurred near the equator before collision."
-      ],
-      [
-        "Himalayan boundary",
-        "Continental convergence shortens and deforms the interacting crust."
-      ]
-    ],
-    "trap": "A correct sequence can tempt you to invent a cause, such as Deccan lava pushing India into Asia. Separate chronology from mechanism: plate convergence explains collision, while the eruption is another event along that history.",
-    "worked": "Question: In this simplified reconstruction, which sequence is appropriate? (a) Collision—southern position—Deccan flows (b) Deccan flows—southern position—collision (c) Southern position—Deccan flows—collision (d) Collision—Deccan flows—southern position. Step 1: The southern position at about 140 million years is the oldest listed stage. Step 2: The volcanic stage around 60 million years follows. Step 3: Its collision range around 40-50 million years is younger. Answer (c). Why the others fail: (a) starts with the later collision; (b) reverses the southern and volcanic stages; (d) reads ages before present in the wrong direction.",
-    "tryq": "Why is India's modern coastline insufficient for drawing the full tectonic plate?",
-    "answer": "A plate includes lithosphere beneath continental and oceanic areas. Its geological boundaries extend beyond the visible land and political borders.",
-    "revision": "Read these ages as approximations: south, northward travel, equatorial volcanism, then continental collision and continuing Himalayan uplift.",
-    "te": "భారత భూభాగం ఎప్పుడూ ఇప్పటి చోటే లేదు. దక్షిణం నుంచి ఉత్తరంగా కదిలి ఆసియాను చేరింది. మధ్యలో టెథిస్ ప్రాంతం ఉండేది. రెండు ఖండ భాగాలు దగ్గరపడితే పొరలు ముడుచుకుని మందమవుతాయి; అదే హిమాలయ నిర్మాణానికి సంబంధం. పాత కాలాన్ని ఇప్పటికి ముందు సంవత్సరాలుగా చెబితే పెద్ద సంఖ్య పాతది. దక్కన్ లావా ముందుగా వచ్చిందని అది భారతాన్ని తోసిందని మాత్రం అనుకోకూడదు.",
-    "sources": [
-      "F24",
-      "F25",
-      "F22"
-    ]
-  },
-  {
-    "id": "u11-minerals",
-    "title": "Minerals and igneous rocks: ingredients, crystals and cooling",
-    "mustAnswer": [
-      "How does a mineral differ from a rock?",
-      "Can a mineral contain a single element?",
-      "Which common minerals occur in granite?",
-      "How do streak, hardness and cleavage differ?",
-      "Why does slow cooling produce larger crystals?",
-      "How do granite and basalt differ in formation setting?"
-    ],
-    "body": "<h3>Is a granite slab one substance or several ingredients together?</h3><p>A rock can contain several mineral constituents. Granite commonly contains quartz, feldspar and mica. These constituents can differ in appearance and properties while remaining joined within one rock. A rock therefore need not have the fixed composition associated with an individual mineral.</p><h3>Define the ingredient before the mixture</h3><p>A mineral has characteristic chemical composition and an ordered internal structure. A rock is an aggregate of one or more minerals. Some minerals contain several elements, while native gold, silver and graphite illustrate single-element examples. The statement that every mineral requires multiple elements is therefore too strong.</p><p>Petrology is the study of rocks, including their composition, texture, origin and relationships. The mineral-rock distinction supports that study. An examination may ask for a mineral among rock names, or a rock among mineral names. Classify the object before using its colour as a shortcut.</p><h3>Common constituents and useful properties</h3><p>Common rock-forming minerals include feldspar, quartz, pyroxenes, amphiboles, mica and olivine. Knowing the names helps identify options, but physical properties explain how samples can be distinguished. One visible feature alone is often insufficient because impurities and variation can alter appearance.</p><p>Colour is the appearance of the specimen. Streak is the colour of its powder. These need not be identical. Lustre describes how the surface reflects light, such as a metallic or non-metallic appearance. Transparency concerns whether light passes through and how clearly objects can be seen beyond it.</p><p>Cleavage is a tendency to split along particular planes related to internal structure. Fracture describes breaking without those preferred cleavage planes. These are breaking patterns, while hardness describes resistance to scratching. A hard mineral can still break; scratch resistance is not the same as indestructibility.</p><p>The Mohs hardness scale runs from talc at 1 to diamond at 10, with quartz at 7. These are relative positions on the scale. Do not infer that diamond is exactly ten times as hard as talc from the labels. The sequence ranks scratch resistance rather than giving a simple linear multiplication rule.</p>{{V11}}<h3>Cooling creates igneous rock</h3><p>When molten material cools and solidifies, it forms igneous rock. Magma below the surface can cool within the crust. Lava can cool after reaching the surface. Both routes belong to the same rock family because the defining process is solidification from melt.</p><p>Slow cooling at depth gives mineral crystals more time to grow. The resulting rock commonly has larger visible grains. Rapid cooling at the surface allows less time for crystal growth and commonly produces finer grains. Texture therefore contains information about cooling conditions.</p><h3>Granite and basalt as a comparison</h3><p>Granite is the familiar intrusive example: magma solidifies beneath the surface and can develop coarse grains. Basalt is the familiar extrusive example: lava cools at the surface and commonly has fine grains. Their contrast joins setting, cooling rate and texture into one causal explanation.</p><p>An intrusive rock can later be exposed through erosion. Present location on the surface does not erase the earlier underground cooling history. Likewise, dark colour alone does not prove a particular cooling rate. Use the combination of composition, texture and geological setting described in the question.</p><h3>An everyday crystallisation comparison</h3><p>Crystals growing from a solution need suitable conditions and time to develop. This helps explain why crystal size can record the growth environment. A household crystallisation example does not reproduce the chemistry of magma. The useful connection is between growth opportunity and visible texture.</p><h3>How to solve a rock-and-mineral question</h3><p>First decide whether the option names an ingredient or an aggregate. Next identify whether the property concerns powder colour, scratching or preferred splitting. For igneous rocks, follow melt, cooling location, cooling rate and crystal size in that order. This prevents memorising granite and basalt as unrelated labels.</p><h3>Where these facts come from</h3><p>NCERT XI, Minerals and Rocks, chapter 5 in the 2019-20 edition, pages 40-42, explains properties and igneous formation. NIOS Geography, Earth's Interior and Its Material, pages 19-21, lists common minerals and granite constituents. NCERT VII, pages 8-9, contrasts granite and basalt.</p>",
-    "summary": [
-      "Minerals are constituents; rocks aggregate one or more mineral substances.",
-      "Hardness tests scratching, streak tests powder colour, and cleavage tests splitting.",
-      "Slow underground cooling commonly gives larger crystals than rapid surface cooling."
-    ],
-    "rows": [
-      [
-        "Streak",
-        "Powder colour may differ from the intact specimen's colour."
-      ],
-      [
-        "Hardness",
-        "Relative scratch resistance is distinct from resistance to breaking."
-      ],
-      [
-        "Granite and basalt",
-        "Both are igneous but illustrate different cooling settings."
-      ]
-    ],
-    "trap": "A hard specimen tempts you to assume it cannot break or must have a particular colour. Hardness tests resistance to scratching; cleavage, fracture and colour describe separate properties that need separate observations.",
-    "worked": "Question: Consider these claims. 1. Granite can contain quartz, feldspar and mica. 2. Every mineral contains multiple elements. 3. Slow cooling generally permits larger crystals. Which hold? (a) 1 and 2 (b) 2 only (c) All three (d) 1 and 3. Step 1: Separate the rock aggregate from its mineral ingredients. Step 2: Native gold and graphite defeat the universal multiple-element claim. Step 3: More time for crystal growth explains the cooling relationship. Answer (d). Why the others fail: (a) accepts the universal error; (b) selects only that error; (c) includes it despite the valid granite and cooling statements. Identify the formation process before comparing the resulting crystal sizes.",
-    "tryq": "Why cannot a rock's current exposure prove that it cooled as surface lava?",
-    "answer": "Erosion can expose rock that crystallised underground. Infer its formation setting from texture and geological relationships, rather than present visibility.",
-    "revision": "Identify ingredient versus aggregate, then property versus process. Igneous texture records cooling opportunity; exposure today does not establish formation at the surface.",
-    "te": "గ్రానైట్ ఒకే పదార్థం కాదు; దానిలో వేర్వేరు ఖనిజాలు కలిసుంటాయి. రాయి రంగు, పొడి రంగు, గీత పడే స్వభావం వేర్వేరు పరీక్షలు. గట్టిగా ఉందంటే ఎప్పటికీ విరగదని కాదు. మాగ్మా లోపల నెమ్మదిగా చల్లబడితే స్ఫటికాలు పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే చిన్న ధాన్యాలు ఏర్పడతాయి. ఇప్పుడు బయట కనిపించే గ్రానైట్ మొదట లోపల ఏర్పడి ఉండవచ్చు.",
-    "sources": [
-      "F26",
-      "F27",
-      "F28",
-      "F14"
-    ]
-  },
-  {
-    "id": "u12-rock-cycle",
-    "title": "Sedimentary and metamorphic rocks: different paths through the rock cycle",
-    "mustAnswer": [
-      "How do loose sediments become rock?",
-      "Can sediments come from any older rock family?",
-      "How does metamorphism differ from complete melting?",
-      "What separates contact from regional metamorphism?",
-      "Which parent rocks become marble and quartzite?",
-      "Must every rock follow the same cycle order?"
-    ],
-    "body": "<h3>How can loose grains become a solid layer?</h3><p>Older rocks exposed at the surface can break down. Moving water, wind or ice can transport the fragments elsewhere. When transport weakens, material is deposited. Burial and subsequent changes can turn those loose deposits into a coherent sedimentary rock.</p><h3>Deposition is not the whole process</h3><p>Compaction presses grains together under overlying material. Cementation binds grains as mineral material occupies spaces between them. Lithification is the transformation of sediment into rock through such processes. Depositing a pile of sand and producing sandstone are therefore connected but distinct stages.</p><p>Sandstone and shale are familiar sedimentary examples. Layering can preserve successive episodes of deposition. Fossils may also be preserved, providing evidence of earlier organisms or environments. May is essential: a sedimentary classification does not guarantee a visible fossil in every hand specimen.</p><h3>Fragments are not the only route</h3><p>Sedimentary rocks form through mechanical, chemical and organic routes. Mechanical deposits contain transported fragments. Chemical deposits form through material precipitating from solution. Organic contributions involve biological material or activity. The family is broader than sand simply squeezed into stone.</p><p>Sediments can come from igneous, metamorphic or older sedimentary rocks. Once an older sedimentary rock is broken and transported again, its fragments can form another sedimentary deposit. There is no rule requiring all sediments to come directly from freshly cooled lava.</p>{{V12}}<h3>Changing solid rock without starting again as melt</h3><p>Heat, pressure and deformation can reorganise existing rock and its minerals. This produces metamorphic change. The original rock remains the starting material, but its texture and mineral arrangement can change. Complete melting is not required for metamorphism.</p><p>If rock melts completely and later solidifies, the resulting formation process is igneous. Thus heat appears in both stories but produces different outcomes depending on whether melting occurs. A question mentioning heat alone does not provide enough information to classify the final rock.</p><h3>Contact and regional settings</h3><p>Contact metamorphism affects rock heated beside an intrusion. The nearby hot body changes surrounding material. Regional metamorphism affects broader areas associated with tectonic deformation and pressure-temperature changes. These terms distinguish settings and scale, not separate additional rock families.</p><p>Minerals may become aligned into foliation. Contrasting mineral groups may form bands. Such arrangements can help identify metamorphic textures, but not every metamorphic rock displays obvious foliation. The family includes both foliated and non-foliated examples.</p><h3>Parent and product pairs</h3><p>Limestone can change into marble. Sandstone can change into quartzite. Clay-rich material can develop into slate. These pairs connect the earlier material with its transformed product. Reversing a pair changes the geological story rather than merely changing word order.</p><p>Marble is therefore a useful trap when an option lists sedimentary rocks. Its limestone parent is sedimentary, but the transformed product is metamorphic. Classify the material actually named, not the family of an earlier stage in its history.</p><h3>The cycle is a network of possible paths</h3><p>Igneous rock can weather into sediment or undergo metamorphism. Sedimentary rock can be reworked, metamorphosed or eventually melted. Metamorphic rock can also weather or melt. Solidification from melt produces igneous rock again. The diagram connects processes without requiring every sample to visit every category.</p><p>A cycle drawing is therefore not a compulsory timetable. A rock may remain in one setting for a long interval or follow a shorter route. The available heat, pressure, exposure and transport conditions determine what happens next. Arrows describe possible transformations, not an obligation imposed by the diagram.</p><h3>A reuse comparison and its limit</h3><p>Building material can be broken, moved and combined into a new structure. That resembles recycling fragments through sedimentary processes. Reheating and changing material internally illustrates another kind of transformation. Neither household comparison supplies the mineral reactions or geological pressures needed for actual metamorphism.</p><h3>How to distinguish the families in options</h3><p>Look for the decisive process: cooling from melt, deposition and lithification, or transformation of existing solid rock. Then check named examples and parent-product pairs. Reject any fixed-cycle sequence that excludes a physically possible alternative pathway taught here.</p><h3>Where these facts come from</h3><p>NCERT XI, Minerals and Rocks, 2019-20 edition, pages 42-43, explains sedimentary and metamorphic formation and the cycle. NCERT VII, Inside Our Earth, page 9, provides introductory transformation examples. NIOS Geography, pages 22-24, adds sedimentation and metamorphic comparisons.</p>",
-    "summary": [
-      "Sedimentary formation combines deposition with later lithification processes.",
-      "Metamorphism transforms existing rock without requiring complete melting.",
-      "The rock cycle permits several pathways instead of one compulsory sequence."
-    ],
-    "rows": [
-      [
-        "Limestone to marble",
-        "A sedimentary parent changes into a metamorphic product."
-      ],
-      [
-        "Sandstone to quartzite",
-        "Transformation changes the original sedimentary rock's texture and structure."
-      ],
-      [
-        "Melting then cooling",
-        "Complete melting followed by solidification produces igneous rock."
-      ]
-    ],
-    "trap": "Limestone's sedimentary origin tempts you to classify marble the same way. Follow the final process: metamorphism changes the parent into a product belonging to a different rock family.",
-    "worked": "Question: A sandstone is heated and compressed without complete melting, producing quartzite. Which statement is correct? (a) The product is metamorphic (b) It must remain sedimentary because its parent was sandstone (c) It is igneous whenever heat is mentioned (d) It must first become marble. Step 1: Identify the original rock but do not stop there. Step 2: Observe solid-state transformation rather than complete melting. Step 3: Match quartzite with the metamorphic product. Answer (a). Why the others fail: (b) ignores transformation; (c) confuses heat with melting; (d) imposes an unrelated limestone-marble pathway.",
-    "tryq": "Can an older sedimentary rock supply fragments for a new sedimentary rock without becoming magma first?",
-    "answer": "Yes. Weathering, transport, deposition and lithification can recycle those fragments directly, so melting is not a compulsory intermediate stage.",
-    "revision": "Cooling creates igneous rock; deposition and lithification create sedimentary rock; solid-state transformation creates metamorphic rock. Follow processes, not a compulsory loop.",
-    "te": "ఇసుక పడటం ఒక్కటే రాయి కావడం కాదు. పై బరువుతో కుదిగి, మధ్య ఖాళీల్లో పదార్థం బంధిస్తే గట్టి రాయి అవుతుంది. మరో రాయి వేడి, పీడనం వల్ల పూర్తిగా కరగకుండానే మారవచ్చు. సున్నపురాయి పాలరాయిగా మారితే పాత వర్గాన్నే కొత్తదానికి పెట్టకూడదు. రాతి చక్రంలో ప్రతి రాయి అన్ని దశలూ తప్పకుండా తిరగాల్సిన పని లేదు. పరిస్థితిని బట్టి వేర్వేరు మార్గాలు ఉంటాయి.",
-    "sources": [
-      "F29",
-      "F30",
-      "F31",
-      "F28"
-    ]
-  }
+ {
+  "id": "u01-evidence",
+  "title": "How we know the interior without reaching the centre",
+  "mustAnswer": [
+   "Which sources provide actual Earth samples?",
+   "Why does drilling reveal only limited depths?",
+   "How do meteorites provide indirect comparisons?",
+   "What does a gravity anomaly indicate?",
+   "Why do seismic waves reveal hidden boundaries?"
+  ],
+  "body": "<h3>How can a scientist describe rock that nobody has touched?</h3><p>A doctor can examine a body without cutting every part open. Signals passing through it reveal differences hidden below the surface. Earth science faces a similar problem on a much larger scale. We collect rocks where we can reach them. For deeper regions, we study gravity, magnetism and earthquake waves.</p><h3>Begin with samples we can handle</h3><p>Surface rocks are readily available for examination. Mines expose material below the surface, while boreholes recover samples from greater depths. These are direct sources because the material itself can be inspected. A laboratory can examine what the rock contains and how its grains are arranged.</p><p>A mine sample shows the rock at that place and depth. It cannot show every deeper layer. Temperature and pressure increase the difficulty of deeper exploration. A borehole is therefore a narrow window into Earth, not a tunnel providing an uninterrupted view to its centre.</p><p>Volcanic material provides another direct source. Molten material reaches the surface and later can be studied as rock. We can examine erupted rock even when we do not know its original depth.</p>{{V01}}<h3>Measure effects when samples are unavailable</h3><p>Temperature observations from mines and wells indicate increasing heat with depth. Pressure reflects the weight of overlying material. Density describes how much mass occupies a given volume. Together these observations help narrow down conditions inside Earth. They do not justify extending a shallow temperature trend unchanged all the way to the centre.</p><p>Meteorites provide material for comparison with the substances that formed planetary bodies. They are real objects we can handle, but they are not samples drilled from Earth's core. Their use in reconstructing Earth's interior is therefore indirect. Holding a meteorite does not make it a sample from inside Earth.</p><h3>Gravity and magnetism reveal uneven material</h3><p>Gravity measurements vary across Earth's surface. Part of that variation follows known geographical factors. A difference between a measured value and the expected value is a gravity anomaly. It can indicate differences in the distribution of mass below the surface.</p><p>Magnetic surveys respond to magnetic materials. Their patterns help infer where such materials occur within crustal rocks. Scientists use the measured magnetic pattern to work out where magnetic material lies.</p><h3>Waves carry information through inaccessible places</h3><p>Earthquake waves travel through Earth and arrive at recording stations. Their speeds and directions change when they encounter different material properties. Some kinds of wave cannot pass through certain states of matter. Arrival times, bending and missing direct arrivals therefore reveal internal structure.</p><p>S waves cannot cross liquid. Their absence along paths through the outer core helps identify that region as liquid.</p><h3>An everyday comparison with a boundary</h3><p>Tapping a closed vessel can reveal whether its contents differ from another vessel's contents. The sound changes because the system transmitting it changes. This illustrates inference from a signal. It cannot identify Earth's layers by ear or replace calibrated seismic measurements. The analogy explains why indirect evidence can still be useful.</p><h3>How to classify an evidence question</h3><p>Identify actual Earth samples first. Mine rocks are direct evidence; meteorites, gravity readings and seismic waves are indirect evidence.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 18-19, distinguishes direct and indirect sources. NIOS Geography, Earth's Interior and Its Material, pages 15-19, explains observational limits and changing internal conditions.</p>",
+  "summary": [
+   "Mine and drilling samples provide direct material from limited depths.",
+   "Meteorites, gravity, magnetism and waves support indirect inference.",
+   "An indirect measurement needs a physical explanation linking signal to structure."
+  ],
+  "rows": [
+   [
+    "Mine sample",
+    "Actual rock is available from its sampled depth."
+   ],
+   [
+    "Gravity anomaly",
+    "Unexpected gravity helps infer uneven subsurface mass distribution."
+   ],
+   [
+    "Seismic record",
+    "Wave behaviour narrows down inaccessible material and internal boundaries."
+   ]
+  ],
+  "trap": "A meteorite is tangible, which tempts you to call it direct evidence from Earth's core. Ask where it came from: comparison material is different from a sample collected inside Earth.",
+  "worked": "Question: Consider these sources. 1. Rock recovered from a mine. 2. A gravity anomaly. 3. A meteorite used for comparison. Which provides direct sampled Earth material? (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) All three. Step 1: The mine supplies actual material from a known Earth location. Step 2: Gravity is a measured effect interpreted through mass distribution. Step 3: The meteorite comes from outside Earth and supports comparison. Answer (a). Why the others fail: (b) treats a signal as a sample; (c) selects two indirect sources; (d) ignores the different origins and roles of the evidence.",
+  "tryq": "Why is erupted volcanic material direct evidence even when its source depth remains uncertain?",
+  "answer": "The material itself is available for analysis, while the uncertainty concerns its original location rather than whether a sample exists.",
+  "revision": "Direct means sampled Earth material; indirect means inference from comparisons or measured effects. Both require stated limits.",
+  "te": "భూమి మధ్యకు వెళ్లకపోయినా లోపలి గురించి తెలుసుకోవచ్చు. గనిలో దొరికిన రాయిని చేతిలో పట్టుకుని పరీక్షించవచ్చు. అది ప్రత్యక్ష నమూనా. కానీ గురుత్వంలో తేడా కనిపిస్తే లోపల పదార్థం ఎలా ఉందో ఊహించడానికి నియమాలు వాడాలి. అంతరిక్షం నుంచి వచ్చిన రాయి చేతిలో ఉన్నా అది భూమి కేంద్రం నుంచి తీసింది కాదు. కాబట్టి ఏ వస్తువు ఉందన్నదే కాదు, అది ఎక్కడి నుంచి వచ్చిందో కూడా చూడాలి.",
+  "sources": [
+   "F01",
+   "F02"
+  ]
+ },
+ {
+  "id": "u02-earthquakes",
+  "title": "Earthquakes: locked rocks, sudden slip and different measures",
+  "mustAnswer": [
+   "How does a locked fault release energy?",
+   "How do focus and epicentre differ?",
+   "What are the different earthquake types?",
+   "What separates magnitude from intensity?",
+   "Why is a tsunami not the earthquake itself?"
+  ],
+  "body": "<h3>Why can apparently stationary ground suddenly move?</h3><p>Forces push neighbouring rock blocks. Friction, the resistance between touching surfaces, can hold them in place. The rocks bend or change shape as the force builds. When they overcome friction, they suddenly slip. Energy released during that slip travels away as waves, producing the shaking we call an earthquake.</p><h3>Name the break and the starting point</h3><p>A fault is a break along which rock movement can occur. The point where earthquake energy begins to be released is the focus, also called the hypocentre. It lies within Earth. The epicentre is the surface point vertically above that source. These terms describe related locations, not interchangeable names for one point.</p><p>Draw a surface line and place the focus below it. Draw a vertical line upwards to the epicentre. Wave paths spread outward from the source in different directions. This construction prevents the common mistake of placing the epicentre deep underground because its name sounds more central.</p>{{V02}}<h3>Different triggers can produce shaking</h3><p>Tectonic earthquakes arise from rock movement along faults. Volcanic earthquakes are associated with active volcanic settings. Collapse earthquakes can occur when underground mine roofs fail. Explosion earthquakes result from explosive activity. Reservoir-induced earthquakes are associated with large reservoirs and changes caused by their presence.</p><p>These names identify different causes. A mine-roof collapse and movement along a fault can both cause shaking.</p><h3>Recording is different from describing damage</h3><p>A seismograph records arriving earthquake waves. The record provides information about motion over time. The Richter scale measures magnitude. The Mercalli scale measures intensity. Magnitude describes the earthquake's size; intensity describes effects experienced at a particular place.</p><p>Mercalli intensity uses observed shaking and damage and has twelve grades. Different places affected by the same earthquake can experience different intensities. Distance, local ground conditions and buildings influence what people observe. Thus a report of severe damage at one place does not mean every affected place experienced equal damage.</p><p>Mercalli intensity has grades from 1 to 12. It describes effects at a place, rather than the earthquake’s overall size.</p><h3>Follow the chain from shaking to secondary hazards</h3><p>Shaking can damage structures and displace the ground. Slopes can fail as landslides or avalanches. Liquefaction means wet ground loses strength during shaking. Buildings can lose their firm support. Dam or embankment failure can cause flooding. Fires can follow damaged infrastructure even after the original shaking stops.</p><p>A tsunami is a water-wave hazard associated with suitable disturbances of a large water body. It is not another name for the earthquake. An earthquake below the sea does not automatically produce a tsunami. The disturbance must transfer suitable displacement to the water. Keep the triggering event and the resulting hazard separate.</p><h3>A practical comparison</h3><p>A jammed drawer resists pulling until it suddenly slips. That illustrates stored effort followed by abrupt movement. Real fault systems involve rock deformation, friction and much larger forces. The drawer comparison explains the sequence without implying identical materials or a predictable moment of release.</p><h3>How to answer a location-and-scale question</h3><p>Place the focus underground and the epicentre directly above it. Richter measures magnitude; Mercalli measures local intensity. A tsunami is a possible water-wave hazard, not another name for an earthquake.</p><h3>Memory hook</h3><p>Focus below; epicentre above</p><ul><li>Focus: energy release begins inside the Earth</li><li>Epicentre: surface point lies vertically above the source</li></ul><p>Draw the vertical connection before choosing a location label in an earthquake question.</p><p>The hook locates the source but does not predict damage everywhere.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 19-21, explains fault movement, earthquake types, recording, measurement and effects. The distinctions preserve its basic framework without treating simplified ranges as absolute physical limits.</p>",
+  "summary": [
+   "Focus is the source inside Earth; epicentre lies directly above it.",
+   "Magnitude describes event size; intensity describes effects at a place.",
+   "Earthquakes can trigger additional hazards without making those hazards identical."
+  ],
+  "rows": [
+   [
+    "Focus",
+    "Underground point where energy release begins during the earthquake."
+   ],
+   [
+    "Epicentre",
+    "Surface location vertically above the underground earthquake source."
+   ],
+   [
+    "Intensity",
+    "Observed effects can differ between places during one event."
+   ]
+  ],
+  "trap": "Severe damage tempts you to treat intensity as one fixed number for the whole earthquake. Check whether the description concerns the event's size or the effects at a particular place.",
+  "worked": "Question: Consider these claims. 1. The epicentre lies vertically above the focus. 2. Mercalli describes local effects. 3. Every submarine earthquake produces a tsunami. Which hold? (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) All three. Step 1: Draw the underground source and its surface projection. Step 2: Separate observed damage from source size. Step 3: A water-wave hazard needs suitable water displacement, so underwater location alone is insufficient. Answer (b). Why the others fail: (a) omits the correct intensity statement; (c) accepts the universal tsunami claim; (d) also includes that unsupported guarantee. Compare the measurement being requested before using the observed damage to select a scale.",
+  "tryq": "Can two towns report different Mercalli intensities for the same earthquake?",
+  "answer": "Yes. Intensity describes local effects, which vary with location and ground or building conditions even when the source event is shared.",
+  "revision": "Fault slip releases energy; focus locates the source, epicentre its surface projection, and intensity records local consequences.",
+  "te": "రాళ్లు కదలాలని బలం ఉన్నా రాపిడి వల్ల కొంతకాలం ఆగిపోవచ్చు. ఒక్కసారిగా జారితే శక్తి తరంగాలుగా బయటకు వెళుతుంది. శక్తి మొదలైన లోపలి చోటు focus. దానికి నేరుగా పైన నేలపై ఉన్నది epicentre. ఒకే భూకంపానికి రెండు ఊళ్లలో నష్టం వేరుగా ఉండవచ్చు. అందుకే సంఘటన పరిమాణం, స్థానిక ప్రభావం వేరు. సముద్రం కింద భూకంపం వచ్చిందంటే తప్పనిసరిగా సునామీ వస్తుందని అనుకోకూడదు.",
+  "sources": [
+   "F03",
+   "F04",
+   "F05"
+  ]
+ },
+ {
+  "id": "u03-waves",
+  "title": "Seismic waves and the shadow of the liquid core",
+  "mustAnswer": [
+   "How does particle motion differ in P and S waves?",
+   "Which materials transmit P and S waves?",
+   "Where are the P and S shadow zones?",
+   "Why can P waves return beyond their shadow?",
+   "What does missing direct S transmission indicate?"
+  ],
+  "body": "<h3>Why does a missing arrival tell us something?</h3><p>Suppose a signal normally travels through a material but disappears when its path crosses another material. That pattern may reveal a barrier or a change in transmission. Earthquake waves provide such evidence about Earth's interior. Their absence becomes informative when compared with known physical behaviour and recordings from many stations.</p><h3>Compression and sideways motion</h3><p>P waves alternately compress and expand material in the direction the wave travels. Particles move back and forth along the direction in which the wave travels. These waves are the faster body waves and usually arrive first. They can pass through solids, liquids and gases because compression can travel through those materials.</p><p>S waves move particles sideways, across the wave’s travel direction. This sideways change of shape is called shear. They pass through solids but do not travel through liquids as direct S waves. That distinction is central to interpreting the outer core.</p><p>Body waves travel through Earth's interior. Surface waves travel along the surface and can produce destructive ground motion. Arrival order does not measure destructive power directly. Arriving first does not mean causing the most damage.</p>{{V03}}<h3>Boundaries change wave paths</h3><p>When waves meet materials with different properties, they may reflect or refract. Reflection sends energy back from a boundary. Refraction changes the direction of travel through the new medium. These effects mean earthquake waves do not simply follow straight lines through a uniform planet.</p><p>A bent path can leave a region without a particular direct arrival even when the wave can cross the material. Therefore the P-wave shadow does not prove that liquids cannot transmit P waves. It reflects changes in wave paths associated with the core boundary and contrasting material properties.</p><h3>Read the shadow-zone angles correctly</h3><p>Measure angular distance from the epicentre along Earth's surface. In this simplified model, stations within 105 degrees receive both P and S waves. Between 105 and 145 degrees, direct P arrivals are absent. Beyond 145 degrees, P waves appear again.</p><p>The direct S-wave shadow extends beyond 105 degrees. S waves do not simply reappear in the same way after 145 degrees. Their inability to cross the liquid outer core explains the broad missing region. P and S shadows therefore have different extents and different immediate explanations.</p><p>The P-wave shadow covers an interval of 40 degrees: 145 minus 105. This is an angular width, not kilometres or a depth. Converting it to a physical arc distance would require additional geometric information. Do not silently treat degrees as a linear measurement.</p><h3>What the result supports</h3><p>The contrast between P and S transmission supports a liquid outer core. It does not establish that the whole mantle is liquid. S waves travel through solid parts of the interior before encountering the relevant barrier. Their observed paths therefore narrow down where the liquid region can lie.</p><p>The shadow-zone diagram shows the main direct arrivals. A shadow for one wave type does not mean every kind of wave is absent.</p><h3>A comparison using a rope and a spring</h3><p>A stretched spring can demonstrate compressions moving along its length. A rope moved sideways demonstrates a transverse disturbance. These models clarify particle direction relative to wave direction. Neither reproduces Earth's pressure, temperature or layered composition. Use them to identify motion, then use seismic evidence to infer Earth structure.</p><h3>How to answer a shadow-zone option</h3><p>Check the wave and its distance from the epicentre. P waves bend, producing the 105–145 degree shadow. Liquid blocks direct S waves beyond 105 degrees.</p><h3>Memory hook</h3><p>P compresses; S shears</p><ul><li>P compresses: particles move along the wave direction; P waves can cross liquid.</li><li>S shears: particles move sideways; direct S waves cannot cross liquid.</li></ul><p>Separate the reason for each shadow before selecting an explanation about the core.</p><p>Real records include complex paths beyond the simplified diagram.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 19-21, explains wave propagation and shadow zones. Figure 3.2 gives the simplified angular limits. The interval measures angular separation along the surface, not core thickness.</p>",
+  "summary": [
+   "P waves compress; S waves shear and cannot cross liquid directly.",
+   "The P-wave shadow spans 105 to 145 degrees from the epicentre.",
+   "The wider direct S shadow supports a liquid outer core."
+  ],
+  "rows": [
+   [
+    "P waves",
+    "Compression travels through solids and liquids as well as gases."
+   ],
+   [
+    "S waves",
+    "Transverse body waves cannot pass directly through liquid."
+   ],
+   [
+    "P shadow",
+    "Refraction produces missing direct arrivals within the angular band."
+   ]
+  ],
+  "trap": "A missing P arrival tempts you to conclude that P waves cannot travel through liquid. Check the full pattern: their return beyond the shadow supports bending, while S transmission remains blocked.",
+  "worked": "Question: A station lies beyond 145 degrees in the simplified diagram. Which direct-wave pattern is expected? (a) S only (b) Neither P nor S anywhere beyond that angle (c) P but not S (d) Both must arrive. Step 1: The P shadow ends at the far boundary. Step 2: Refraction permits P arrivals beyond that band. Step 3: Liquid outer core still prevents direct S transmission. Answer (c). Why the others fail: (a) reverses material behaviour; (b) extends the P shadow indefinitely; (d) treats liquid as able to transmit direct shear waves just like compression.",
+  "tryq": "Does the absence of direct S waves beyond 105 degrees prove that the entire Earth is liquid?",
+  "answer": "No. It indicates a liquid barrier along relevant paths; observed S travel through other regions is consistent with solid material there.",
+  "revision": "P shadow comes from refraction; direct S shadow comes from liquid blocking shear. Read angles as angular distance from the epicentre.",
+  "te": "ఒక తరంగం కనిపించలేదంటే కారణం ఏదో తెలుసుకోవాలి. P తరంగం ద్రవంలో వెళ్లగలదు; దారి వంగడం వల్ల కొన్ని చోట్ల నేరుగా చేరదు. S తరంగం మాత్రం ద్రవంలో నేరుగా వెళ్లదు. అందుకే రెండింటి నీడ ప్రాంతాలు ఒకేలా ఉండవు. 105, 145 అన్నవి లోతులు కాదు; భూకంప కేంద్రానికి సంబంధించిన కోణ దూరాలు. ఈ తేడా గుర్తుంటే బయటి కేంద్రం ద్రవమని ఎలా తెలిసిందో అర్థమవుతుంది.",
+  "sources": [
+   "F06",
+   "F07"
+  ]
+ },
+ {
+  "id": "u04-structure",
+  "title": "Crust, mantle and core: composition and strength are different maps",
+  "mustAnswer": [
+   "How do oceanic and continental crust differ?",
+   "What does the Moho separate?",
+   "How does lithosphere differ from crust?",
+   "Where is the asthenosphere located?",
+   "Which core portion is liquid and which is solid?",
+   "Why do crustal thickness averages differ?"
+  ],
+  "body": "<h3>Does every solid outer layer mean the crust?</h3><p>We can group Earth’s layers by what they contain. We can also group them by how rigid they are. Crust, mantle and core describe major internal divisions. Lithosphere identifies the relatively rigid outer shell, including more than the crust alone. Rigid means resisting changes of shape.</p><h3>The thin outer crust</h3><p>The crust forms Earth's outermost solid layer. It is comparatively thin beneath oceans and thicker beneath continents. Mean crustal thickness is about 5 kilometres beneath oceans and around 30 kilometres beneath continents. Beneath the Himalayas, it can reach about 70 kilometres.</p><p>These are approximate figures. An average continental thickness of 30 kilometres does not mean every place has that thickness.</p><h3>A boundary is not a broad layer</h3><p>The Moho is the discontinuity separating crust from mantle. A discontinuity is a boundary across which measured properties change. Where the crust is thicker, the Moho lies deeper.</p><p>The mantle extends below the crust to about 2900 kilometres depth. That depth marks its lower boundary against the core. Depth is measured from the surface. Thickness is measured between the top and bottom of a layer.</p>{{V04}}<h3>Rigid shell over a weaker region</h3><p>The lithosphere includes crust and the uppermost mantle. Its thickness ranges broadly from 10-200 kilometres. It behaves as the rigid outer shell divided into tectonic plates. Thus a plate is not simply a continent's visible land surface, and lithosphere is not another name for crust.</p><p>The asthenosphere is a weaker zone within the upper mantle. It extends to about 400 kilometres. Weak does not mean that the entire mantle is an open ocean of liquid. Material can deform over long times while remaining predominantly solid. The mechanical contrast helps explain movement of the overlying plates.</p><p>Do not identify the asthenosphere with the Moho. The asthenosphere is a weak region. The Moho is the boundary between crust and mantle.</p><p>Imagine tracing a path downward from the crust into the uppermost mantle. Crossing the Moho changes the material layer from crust to mantle. Yet this does not immediately take you outside the lithosphere, because the rigid shell includes both. The lithosphere continues below the Moho into the uppermost mantle.</p><h3>Core: similar dominant elements, different states</h3><p>The core begins beneath the mantle at approximately 2900 kilometres depth. It is dominated by iron and nickel, reflected in the term nife. Its outer portion is liquid, while its inner portion is solid. The state difference is essential for interpreting seismic transmission.</p><p>High temperature alone does not require all material to be molten. Pressure and material properties also influence state. Pressure increases under the weight of overlying material. The solid inner core shows why temperature alone cannot tell us whether material is liquid.</p><h3>A layered-food analogy and its limit</h3><p>Cutting a layered food shows different materials arranged above one another. That helps picture composition.</p><h3>How to answer a structure comparison</h3><p>Place crust above mantle and mantle above core. Lithosphere includes crust and uppermost mantle; the asthenosphere is a weak upper-mantle region. The outer core is liquid, and the inner core is solid.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 22-23, provides these divisions and approximate depths. NIOS Geography, pages 17-19, discusses pressure.</p>",
+  "summary": [
+   "Crust is thinner beneath oceans and thicker beneath major mountains.",
+   "Lithosphere includes crust and uppermost mantle above the weaker asthenosphere.",
+   "The iron-nickel core has a liquid outer and solid inner portion."
+  ],
+  "rows": [
+   [
+    "Moho",
+    "Boundary separates crust from the underlying mantle material."
+   ],
+   [
+    "Lithosphere",
+    "Rigid shell contains crust plus the uppermost mantle."
+   ],
+   [
+    "Asthenosphere",
+    "Weaker upper-mantle zone differs from the crust-mantle boundary."
+   ]
+  ],
+  "trap": "A familiar outer-layer name tempts you to equate lithosphere with crust. Check its lower part: the uppermost mantle belongs to the lithosphere. Moho marks a compositional boundary inside that broader shell.",
+  "worked": "Question: Consider these statements. 1. Lithosphere contains uppermost mantle. 2. Moho is another name for asthenosphere. 3. Outer core is liquid. Which hold? (a) 1 and 2 (b) 2 only (c) All three (d) 1 and 3. Step 1: Separate mechanical shell from crust alone. Step 2: A boundary cannot be substituted for the weaker mantle zone described here. Step 3: Recall the seismic distinction between liquid outer and solid inner core. Answer (d). Why the others fail: (a) accepts the boundary-zone confusion; (b) retains only that false claim; (c) includes the same incorrect identification. Temperature alone cannot settle the answer because pressure also affects whether material remains solid.",
+  "tryq": "Why should a 30-kilometre continental average not be used as the thickness beneath every mountain?",
+  "answer": "Crustal thickness varies by setting, and crust beneath the Himalayas is much thicker than the general continental average.",
+  "revision": "Keep three questions separate: material layer, mechanical behaviour and boundary depth. Lithosphere exceeds crust; Moho is not asthenosphere.",
+  "te": "భూమి పొరలను రెండు రకాలుగా చూడాలి. ఏ పదార్థం ఉందో ఒక ప్రశ్న; అది ఎంత గట్టిగా ప్రవర్తిస్తుందో మరో ప్రశ్న. lithosphereలో భూపటలంతో పాటు mantle పైభాగం కూడా ఉంటుంది. Moho ఒక సరిహద్దు; asthenosphere బలహీనమైన ప్రాంతం. రెండూ ఒకటి కాదు. బయటి కేంద్రం ద్రవం, లోపలి కేంద్రం ఘనం. లోపల వేడి ఎక్కువ కాబట్టి అంతా కరిగిపోయిందని అనుకోకు; పీడనం కూడా ముఖ్యం.",
+  "sources": [
+   "F08",
+   "F09",
+   "F10"
+  ]
+ },
+ {
+  "id": "u05-volcanoes",
+  "title": "Volcanoes: fluidity, fragments and the landforms they build",
+  "mustAnswer": [
+   "How do magma and lava differ?",
+   "Why are shield volcanoes broad?",
+   "What makes a composite volcano composite?",
+   "How does a caldera differ from a cone?",
+   "Why do flood basalts spread widely?",
+   "Which volcanic setting produces new ocean-floor material?"
+  ],
+  "body": "<h3>Why does one eruption build a hill while another spreads across a landscape?</h3><p>Molten rock does not always behave like the same liquid. Some lava flows readily; other lava resists movement. Escaping gases and erupted fragments add further differences. Flowing lava spreads; thicker lava and fragments build up nearer the opening.</p><h3>Material below and above the surface</h3><p>Molten rock below Earth's surface is called magma. When it reaches the surface, it is called lava. Eruptions can also release gases, ash and larger fragments. A volcano is therefore more than a stream of glowing liquid. Different mixtures and eruption conditions produce different deposits.</p><p>Viscosity describes resistance to flow. Fluid basaltic lava can travel readily across the ground. More viscous lava tends to move less easily and accumulate nearer its outlet. Gas and water also affect how an eruption behaves.</p>{{V05}}<h3>Broad shields from flowing basalt</h3><p>Shield volcanoes commonly develop broad, gently sloping forms from mobile basaltic lava. Successive flows spread rather than remaining as a steep pile immediately around the opening. Hawaiian volcanoes are familiar examples.</p><p>The usual association is relatively low explosivity. However, interaction with water can produce explosive behaviour. A shield volcano can erupt explosively when water enters its vent. A vent is the opening through which material escapes.</p><h3>Composite cones accumulate different materials</h3><p>Composite volcanoes develop through accumulated lava and fragmental deposits. Their lava is generally more viscous than the fluid basalt emphasised for shields. Ash and other erupted material can settle around the vent, while lava forms additional layers. The layered construction explains the name composite.</p><p>A composite volcano contains layers of both lava and broken material. A shield mainly grows through spreading basaltic flows.</p><h3>Collapse produces a depression</h3><p>A caldera is a large collapse depression associated with major volcanic activity. Instead of simply adding height, the system can collapse as underlying support changes after eruption. Collapse leaves a depression instead of building a hill.</p><p>Calderas occur in highly explosive volcanic settings. For identification, the decisive landform clue is collapse depression. Calling every volcanic hollow a caldera without examining its origin would lose that process-based distinction.</p><h3>Extensive flows produce flood-basalt landscapes</h3><p>Highly fluid basalt can spread across large areas through repeated outpourings. The accumulated flows build a flood-basalt province rather than one isolated steep cone. India's Deccan Traps provide an example, prominently covering the Maharashtra plateau.</p><p>The present exposed extent need not equal the original extent of the flows. Erosion and subsequent geological change modify what remains visible. Thus a modern outline is not automatically a complete map of the original volcanic event.</p><h3>Volcanism beneath ocean water</h3><p>Mid-ocean ridges are submarine mountain systems associated with spreading. Volcanic material supplied along the ridge helps form new oceanic crust. The presence of seawater does not prevent volcanic construction. It changes the setting in which the molten material cools and becomes part of the ocean floor.</p><h3>A kitchen comparison, used carefully</h3><p>A thin batter spreads farther on a flat surface than a thick paste. This illustrates resistance to flow and resulting shape. It does not reproduce volcanic gases, temperature, pressure or explosive fragmentation. Use the comparison to understand mobility, then return to the actual geological evidence.</p><h3>How to identify the landform</h3><p>Match gentle basalt slopes with shields and mixed lava-fragment layers with composite volcanoes. Match collapse with calderas and extensive flows with flood basalt. New oceanic crust forms at submarine ridges.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 23-24, describes eruption materials and volcanic types. NIOS Geography, Earth's Interior and Its Material, page 20, distinguishes magma below ground from lava at the surface.</p>",
+  "summary": [
+   "Fluid basalt spreads widely and commonly builds gentle volcanic slopes.",
+   "Composite volcanoes accumulate both lava and fragmental deposits.",
+   "Calderas reflect collapse; Deccan Traps exemplify extensive flood-basalt flows."
+  ],
+  "rows": [
+   [
+    "Shield",
+    "Mobile basaltic flows construct a broad gently sloping volcano."
+   ],
+   [
+    "Composite",
+    "Lava and fragmental material accumulate in successive deposits."
+   ],
+   [
+    "Caldera",
+    "Collapse produces a depression rather than simply adding height."
+   ]
+  ],
+  "trap": "The familiar steep-cone picture tempts you to identify every volcano by that shape. Begin with lava mobility and collapse: volcanic processes also produce broad shields, extensive flows and large depressions.",
+  "worked": "Question: Match processes mentally. 1. Mobile basalt spreads across a vast region. 2. Lava and fragments accumulate in layers. 3. A volcanic structure collapses into a depression. Which sequence fits? (a) Shield—caldera—composite (b) Flood basalt—composite—caldera (c) Caldera—flood basalt—shield (d) Composite—shield—flood basalt. Step 1: Large regional outpourings identify flood basalt. Step 2: Mixed accumulated layers explain composite construction. Step 3: Collapse identifies the depression. Answer (b). Why the others fail: (a) swaps layering and collapse; (c) begins with collapse where spreading is described; (d) assigns all three processes to unsuitable outcomes.",
+  "tryq": "Why is the statement that shield volcanoes can never erupt explosively too strong?",
+  "answer": "Water entering the volcanic system can produce explosive behaviour. Fluid lava therefore does not guarantee harmless eruptions.",
+  "revision": "Explain mobility and deposits before naming shapes: spreading, layering and collapse produce different volcanic landscapes.",
+  "te": "పలుచని ద్రవం దూరంగా పారుతుంది; చిక్కని పదార్థం దగ్గరే పేరుకుంటుంది. లావా విషయంలో కూడా ప్రవాహ స్వభావం ఆకారాన్ని మార్చుతుంది. అందుకే ప్రతి అగ్నిపర్వతం ఎత్తైన శంకువులా ఉండదు. కొన్ని వెడల్పుగా ఉంటాయి; కొన్ని ప్రవాహాలు పెద్ద ప్రాంతాన్ని కప్పేస్తాయి. కూలిపోతే గుంట ఏర్పడుతుంది. దక్కన్ ట్రాప్స్‌ను ఒక్క కొండగా ఊహించకూడదు. అక్కడ విస్తారంగా పారిన లావా పొరల గురించి ఆలోచించాలి.",
+  "sources": [
+   "F11",
+   "F12",
+   "F13"
+  ]
+ },
+ {
+  "id": "u06-intrusions",
+  "title": "Intrusive forms: magma follows the available space",
+  "mustAnswer": [
+   "How can underground magma later appear at the surface?",
+   "How do batholith and laccolith differ?",
+   "What distinguishes lopolith from phacolith?",
+   "How does a sill differ from a dyke?",
+   "Why is intrusive geometry different from rock-family classification?"
+  ],
+  "body": "<h3>Must molten material erupt before becoming rock?</h3><p>Magma can enter cracks and spaces within the crust without reaching the open surface. If it cools there, it solidifies underground. The resulting rock body is an intrusion. Its shape depends on the spaces it occupies and the surrounding rock structure.</p><h3>Cooling location and later exposure are different events</h3><p>An intrusive body forms below the surface. Later erosion can remove the rocks above it and expose the body. Finding it in today's landscape therefore does not prove that it originally cooled in the open air. Look at the surrounding rock layers to work out where it formed.</p><p>This distinction matters when a photograph shows a large granitic hill. The visible hill can be the exposed part of a formerly buried body. Erosion reveals material; it does not change an originally intrusive cooling history into an extrusive one.</p>{{V06}}<h3>Large masses and smaller domed bodies</h3><p>A batholith is a large body of magma that cooled at depth, commonly producing granitic rock. These extensive masses are cooled portions of magma chambers. Their present exposure can follow removal of overlying material.</p><p>A laccolith is a dome-shaped intrusion with a relatively level base. A conduit is a passage carrying magma. The magma spreads and pushes the covering rocks upwards into a dome. A laccolith has a dome shape; a batholith is a large, irregular mass. Both remain intrusive bodies.</p><h3>Saucers and folded positions</h3><p>A lopolith has a saucer-like form, concave upwards. The direction of curvature matters. A dome arches upwards, while a saucer's centre lies lower than its margins. An option that calls both simply rounded has removed the useful distinction.</p><p>A phacolith occupies appropriate crests or troughs within folded rocks. An anticline is an upward arch in a fold; a syncline is a downward trough. The intrusive material follows the available folded arrangement. Fold crests and troughs identify a phacolith. A saucer shape identifies a lopolith.</p><p>Alternative spellings are lacolith and lapolith. Laccolith and lopolith are the spellings used here for the same described forms. Both spellings refer to the same shapes.</p><h3>Following layers or cutting across them</h3><p>A sill follows an existing layer boundary, commonly forming a near-horizontal sheet. A dyke cuts across the surrounding layers and commonly forms a steep wall-like body. The relation to surrounding rock is more useful than assuming all present-day examples remain perfectly horizontal or vertical.</p><p>Rock bodies can be tilted after their formation. A sill may then appear inclined while still following its surrounding rock layers. A dyke remains cross-cutting even if later deformation changes its visible angle. Thus the words along and across protect the distinction better than an unqualified orientation rule.</p><p>Dykes in western Maharashtra served as feeders associated with the Deccan flows. A conduit can supply an eruption while some magma solidifies underground along its path. The intrusive feeder and the surface flow are different parts of a connected volcanic system.</p><h3>A wall-crack comparison</h3><p>Material entering gaps in a layered wall can spread along a joint or cut through a crossing crack. The available space controls its shape. This resembles the contrast between sill and dyke geometry. However, building filler does not reproduce magma's heat or the deformation of surrounding rock.</p><h3>Do not invent an extra rock family</h3><p>Batholith, laccolith, lopolith, phacolith, sill and dyke name forms of intrusion. They do not add new families beside igneous, sedimentary and metamorphic rocks. A granitic batholith describes both material and geometry. Granite names the rock; batholith names the shape of the underground body.</p><h3>How to solve an intrusive-form match</h3><p>Match a deep mass with batholith, a dome with laccolith, and a saucer with lopolith. Fold crests or troughs identify phacoliths. Sills follow layers; dykes cut across them.</p><h3>Memory hook</h3><p>Sill follows; dyke cuts</p><ul><li>Sill: molten material follows the host rock layering</li><li>Dyke: molten material cuts across the surrounding layers</li></ul><p>For a sill-or-dyke question, check whether the intrusion follows or crosses the surrounding rock layers.</p><p>The hook distinguishes sheets and walls, not every intrusive form.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 3, pages 24-25 and figure 3.4, describes intrusive forms. NIOS Geography, Earth's Interior and Its Material, page 21, contrasts sills and dykes.</p>",
+  "summary": [
+   "Intrusions cool underground and can later be exposed by erosion.",
+   "Laccoliths dome upwards; lopoliths resemble upward-facing saucers.",
+   "Sills follow surrounding rock layers while dykes cut across them."
+  ],
+  "rows": [
+   [
+    "Batholith",
+    "Large deep intrusive mass commonly consists of granitic rock."
+   ],
+   [
+    "Phacolith",
+    "Intrusive material occupies crests or troughs in folded rocks."
+   ],
+   [
+    "Dyke",
+    "Cross-cutting intrusion commonly forms a steep wall-like body."
+   ]
+  ],
+  "trap": "Horizontal equals sill is tempting but incomplete because later tilting can change visible orientation. Inspect the surrounding rock layers: following them identifies a sill, while cutting across them identifies a dyke.",
+  "worked": "Question: A solidified body follows tilted sedimentary layers, while another cuts across those layers. Which identification is best? (a) First dyke, second sill (b) Both batholiths because underground (c) First sill, second dyke (d) Both calderas because inclined. Step 1: Formation below ground establishes intrusion but not its specific shape. Step 2: Following the surrounding rock layers identifies the sill even after tilting. Step 3: Cross-cutting geometry identifies the dyke. Answer (c). Why the others fail: (a) reverses the structural relations; (b) ignores the sheet-like relationships; (d) confuses underground bodies with volcanic collapse depressions.",
+  "tryq": "Can an exposed granitic body still be intrusive in origin?",
+  "answer": "Yes. It may have cooled beneath the surface before erosion removed the covering rocks and revealed the formerly buried body.",
+  "revision": "Cooling location establishes intrusion; shape and host-rock relationship distinguish its form; erosion can expose what originally formed underground.",
+  "te": "మాగ్మా బయటకు రాకుండానే లోపల చల్లబడి రాయిగా మారవచ్చు. తరువాత పై రాళ్లు తొలగితే అది బయట కనిపిస్తుంది. ఇప్పుడు కనిపిస్తోందని మొదటే బయట ఏర్పడిందనకూడదు. పొరల వెంట పరుచుకుంటే sill, పొరలను అడ్డంగా కోస్తే dyke. తరువాత పొరలు వంగినా ఈ సంబంధం చూడాలి. గిన్నెలా కిందకు వంగిన రూపం, గుమ్మటంలా పైకి ఉబ్బిన రూపం కూడా వేర్వేరు.",
+  "sources": [
+   "F14",
+   "F15",
+   "F28"
+  ]
+ },
+ {
+  "id": "u07-drift",
+  "title": "Continental drift: evidence of connection and the missing force",
+  "mustAnswer": [
+   "What did Wegener propose in 1912?",
+   "How do Pangaea and Panthalassa differ?",
+   "Which evidence connects separated continents?",
+   "What do tillite and Mesosaurus contribute?",
+   "Why were Wegener's proposed forces criticised?"
+  ],
+  "body": "<h3>Why do facing Atlantic margins look as though they could fit?</h3><p>A map places South America and Africa on opposite sides of an ocean. Their facing margins suggest that their present separation may not be permanent. A resemblance alone cannot settle the history, but it creates a testable question. Other evidence must show whether the landmasses once shared geological and biological conditions.</p><h3>One landmass, one surrounding ocean</h3><p>Alfred Wegener proposed continental drift in 1912. His reconstruction joined the continents into Pangaea, the supercontinent. Panthalassa named the surrounding ocean. These similar-looking names refer to different parts of the reconstruction, so they are a natural matching-question trap.</p><p>Breakup began around 200 million years ago. Pangaea separated into northern Laurasia and southern Gondwanaland before further fragmentation. Breakup happened in stages. Today’s continents did not all separate at once.</p>{{V07}}<h3>A fit needs more than a modern shoreline</h3><p>Continental margins provide a stronger comparison than assuming every modern beach preserves the original edge. Erosion, deposition and sea-level change modify shorelines. The jigsaw idea concerns reconstructing former adjacency while allowing for those changes.</p><p>Matching rocks provide another line of evidence. Similar formations and geological histories on separated coasts can be compared. A match in rock history is more informative when combined with geographical fit. Neither should be accepted merely because two isolated rocks happen to have similar colours.</p><h3>Ice leaves evidence of an earlier climate</h3><p>Tillite is rock formed from consolidated glacial deposits. Related glacial deposits across separated southern landmasses suggest a shared earlier history. Their distribution becomes easier to explain when those landmasses are reconstructed together in suitable former positions.</p><p>Tillite records past ice, even where the climate is warm today. A warm present location can preserve evidence of earlier glaciation. Therefore a statement rejecting ancient ice because the modern place is warm confuses two different times.</p><h3>Gold and fossils connect the argument</h3><p>Placer gold on the Ghana coast is linked with source rocks in Brazil. A placer is a concentration of transported valuable material. The proposed former connection helps explain a deposit whose nearby present source is inadequate.</p><p>Mesosaurus fossils provide a biological comparison across southern Africa and Brazil. Finding corresponding remains on now-separated landmasses raises a question about their former relationship. The argument does not require the animal to cross today's full ocean. Reconstructing adjacency offers an alternative explanation for the distribution.</p><p>Each clue answers part of the problem: shape, rock history, climate record, transported material or organism distribution. Their agreement strengthens the reconstruction. A single clue should not be described as containing every detail of the later tectonic explanation.</p><h3>Evidence of movement is not the driving mechanism</h3><p>Wegener proposed pole-fleeing force linked to Earth’s rotation. He also proposed tidal force from the Sun and Moon’s attraction. Contemporary criticism held these forces inadequate for the movement he proposed. This was a weakness in the mechanism, even when some evidence of former connection was persuasive.</p><p>The matching fossils and rocks supported former connections. Wegener’s proposed forces were too weak to explain the movement.</p><h3>A torn-pattern comparison</h3><p>Pieces of a patterned cloth can be matched using both their edges and a design crossing the tear. Matching the pattern strengthens the edge fit. Yet the fit does not reveal what force tore the cloth. Similarly, geological matches and proposed driving forces must be evaluated separately.</p><h3>How to answer a drift question</h3><p>Pangaea was land; Panthalassa was ocean. Tillite records ice, while matching fossils and rocks support former continental connections. Wegener’s proposed forces were too weak.</p><h3>Memory hook</h3><p>Pangaea land; Panthalassa ocean</p><ul><li>Pangaea: the single landmass containing the joined continents.</li><li>Panthalassa: the ocean surrounding that landmass.</li></ul><p>Reject a statement that correctly names the reconstruction but swaps land and water.</p><p>These names do not explain the physical force driving movement.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, pages 27-28, describes continental drift, its evidence and proposed forces. NIOS Geography, Dynamic Surface of the Earth, pages 49-52, supplies a second discussion of reconstruction and later evidence.</p>",
+  "summary": [
+   "Pangaea names the supercontinent; Panthalassa names its surrounding ocean.",
+   "Matching rocks, glacial deposits and fossils support former continental connections.",
+   "Wegener's proposed forces were criticised separately from the evidence of connection."
+  ],
+  "rows": [
+   [
+    "Tillite",
+    "Consolidated glacial deposits preserve evidence of earlier icy conditions."
+   ],
+   [
+    "Mesosaurus",
+    "Related fossils occur across now-separated southern African and Brazilian localities."
+   ],
+   [
+    "Pole-fleeing force",
+    "Wegener connected this proposed force with Earth's rotation."
+   ]
+  ],
+  "trap": "A criticism of Wegener's force tempts you to dismiss every observation supporting former connection. Separate the evidence from the mechanism: an inadequate explanation of movement does not make matching geological records disappear.",
+  "worked": "Question: Consider three claims. 1. Panthalassa was the supercontinent. 2. Tillite records glacial deposition. 3. Wegener's suggested forces were judged inadequate. Which hold? (a) 1 and 2 (b) 1 only (c) All three (d) 2 and 3. Step 1: Assign Pangaea to land and Panthalassa to ocean. Step 2: Connect tillite with consolidated glacial material rather than current climate. Step 3: Separate the proposed mechanism from supporting observations. Answer (d). Why the others fail: (a) includes the land-ocean swap; (b) retains only that error; (c) also accepts the incorrect name assignment. Matching evidence supports the reconstruction, while the proposed mechanism requires its own physical justification.",
+  "tryq": "Why can matching fossils support former connection without proving Wegener's proposed tidal mechanism?",
+  "answer": "Fossil distribution narrows down past geographical relationships, while the strength and operation of a driving force require a separate physical explanation.",
+  "revision": "Match continents with several independent clues, then evaluate the force separately. Pangaea is land; Panthalassa is ocean.",
+  "te": "చిరిగిన బట్ట ముక్కలు కలిపేటప్పుడు అంచులే కాదు, వాటిపై బొమ్మ కూడా సరిపోతుందో చూస్తాం. ఖండాల విషయంలో రాళ్లు, శిలాజాలు, మంచు గుర్తులు కూడా అలాగే ఆధారాలు. కానీ ముక్కలు కలుస్తున్నాయని తెలిసినా ఎవరు ఎలా చింపారో వెంటనే తెలియదు. ఖండాలు ఒకప్పుడు కలిసున్నాయనే ఆధారం వేరు; వాటిని కదిలించిన బలం వేరు. వెగెనర్ చెప్పిన బలం బలహీనమని విమర్శ వచ్చినా అన్ని ఆధారాలూ తప్పు కావు.",
+  "sources": [
+   "F16",
+   "F17",
+   "F18"
+  ]
+ },
+ {
+  "id": "u08-spreading",
+  "title": "Sea-floor spreading: the ocean floor records its own construction",
+  "mustAnswer": [
+   "What did ocean-floor mapping reveal?",
+   "Why are ridge rocks younger than rocks farther away?",
+   "How do matching magnetic bands support spreading?",
+   "What happens to older crust at trenches?",
+   "How did Hess's explanation differ from evidence collected only on continents?"
+  ],
+  "body": "<h3>If continents move, what happens to the ocean floor between them?</h3><p>Wegener's evidence largely concerned continents. Later investigations examined the submerged ground itself. The ocean floor turned out to contain mountain systems, plains and deep trenches rather than a featureless basin. Those landforms and their rocks supplied a record of ongoing construction and consumption.</p><h3>Map the relief before explaining the motion</h3><p>Mid-ocean ridges form connected submarine mountain systems. Their crests include zones of volcanic activity. Abyssal plains occupy extensive deeper areas, while trenches form especially deep elongated depressions. These features are different parts of the ocean floor, not alternative names for one uniformly deep surface.</p><p>The distribution of earthquakes also supplies clues. Ridge earthquakes are generally shallow. Subduction settings associated with trenches can contain deep earthquake sources. The difference suggests that the processes operating beneath ridges and trenches are not identical.</p>{{V08}}<h3>New rock appears at the ridge</h3><p>Molten material reaches the spreading zone and cools into new oceanic crust. As separation continues, previously formed crust moves away from the crest. New material then occupies the space between the diverging sides. Repetition produces a progressively wider arrangement of crust around the ridge.</p><p>This mechanism predicts an age pattern. Rock near the active crest should be younger, while rock farther away should generally be older. Rocks at equivalent distances on opposite sides have matching ages and chemical properties. Those paired observations fit construction at a central spreading zone.</p><h3>Magnetic properties provide a second pattern</h3><p>Magnetic minerals in cooling rock preserve information about Earth's magnetic field at formation. Changes in field direction become recorded in successive bands of crust. Corresponding patterns on opposite sides of a spreading ridge provide evidence that both sides developed through a linked history.</p><p>The matching bands lie on opposite sides of the ridge. Matching ages provide another clue that both sides formed together.</p><h3>Where does the older floor go?</h3><p>Continuous creation without any consumption would leave an incomplete explanation of Earth's surface. Hess proposed that older oceanic crust sinks at trenches and is consumed into the interior. This process is subduction. It connects ridge construction with destruction or recycling elsewhere.</p><p>Oceanic crust is generally young compared with ancient continental formations. Recycling helps explain why the ocean floor does not simply preserve the entire history of Earth as an unchanged basement. Sediment cover also differs from what would be expected on an indefinitely ancient stationary floor.</p><h3>Name and date of the proposal</h3><p>Hess proposed sea-floor spreading in 1961. The explanation combines volcanism, age patterns, magnetic evidence and crustal consumption. His explanation connected new crust at ridges with sinking crust at trenches.</p><h3>A moving-belt comparison</h3><p>Imagine fresh material emerging between two belts moving apart. Material placed earlier lies farther from the centre. This illustrates the age-distance relationship. If material is also removed at the far ends, the system can continue operating without unlimited accumulation.</p><p>The comparison does not imply literal mechanical belts beneath the ocean. Real plates and mantle interact through geological forces, and spreading rates need not be identical everywhere. The model isolates construction, movement and recycling so their relationship is easy to redraw.</p><h3>How to answer a spreading question</h3><p>Ridge rocks are youngest near the crest and older farther away. Opposite sides show matching magnetic patterns. Older oceanic crust sinks at trenches.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, pages 28-31, explains mapping, ridge observations and Hess's proposal. NIOS Geography, Dynamic Surface of the Earth, page 52, discusses magnetic evidence and spreading as later developments.</p>",
+  "summary": [
+   "Ocean-floor mapping revealed ridges, abyssal plains and deep trenches.",
+   "New ridge crust becomes progressively older as it moves away.",
+   "Paired magnetic patterns and crustal recycling support sea-floor spreading."
+  ],
+  "rows": [
+   [
+    "Ridge crest",
+    "New volcanic material cools into relatively young oceanic crust."
+   ],
+   [
+    "Opposite ridge flanks",
+    "Equivalent positions show related ages and magnetic histories."
+   ],
+   [
+    "Trench setting",
+    "Subduction carries older oceanic lithosphere into the interior."
+   ]
+  ],
+  "trap": "The phrase spreading ocean tempts you to imagine continents sliding across an unchanged floor. Follow the material itself: new oceanic crust forms at ridges and older material moves away and can be subducted.",
+  "worked": "Question: Which evidence most directly supports construction at a spreading ridge? (a) Matched ages and magnetic bands on opposite flanks (b) Only a modern coastline resemblance (c) A single fossil found on land (d) A constant age across every ocean-floor position. Step 1: Construction at the crest predicts younger material there. Step 2: Outward movement predicts paired histories across the ridge. Step 3: Ages and magnetic bands test both predictions together. Answer (a). Why the others fail: (b) concerns continental shape alone; (c) lacks the required ocean-floor pattern; (d) contradicts progressive age change away from the crest.",
+  "tryq": "Why does a spreading explanation need a process that consumes older oceanic crust?",
+  "answer": "Creation alone leaves the surface balance unexplained. Subduction at trenches provides a pathway for older oceanic material to return inward.",
+  "revision": "Ridges create, flanks move, magnetic patterns record, and trenches recycle. Ocean-floor evidence explains more than a coastline fit.",
+  "te": "సముద్రపు అడుగు ఒకే గుంత కాదు. మధ్యలో కొండల వరుసలు, పక్కన మైదానాలు, లోతైన కందకాలు ఉంటాయి. మధ్య వరుస దగ్గర కొత్త రాయి ఏర్పడితే పాతది పక్కకు వెళుతుంది. అందుకే మధ్యకు దగ్గరగా కొత్తది, దూరంగా పాతది కనిపిస్తుంది. రెండు వైపులా వయసు, అయస్కాంత గుర్తులు సరిపోవడం ఆధారం. కొత్తది ఏర్పడటమే కాదు; పాతది లోపలికి వెళ్లే మార్గం కూడా ఉండాలి.",
+  "sources": [
+   "F19",
+   "F20"
+  ]
+ },
+ {
+  "id": "u09-plates",
+  "title": "Plate tectonics: separating, approaching and sliding boundaries",
+  "mustAnswer": [
+   "What material does a tectonic plate include?",
+   "Can one plate contain ocean and continent?",
+   "What are the seven major plates?",
+   "How do the three boundary types differ?",
+   "Are all plate movements equally fast?",
+   "How does mantle heat connect with movement?"
+  ],
+  "body": "<h3>Does a continent move alone like a loose boat?</h3><p>A tectonic plate is a large rigid part of the lithosphere. It includes crust and uppermost mantle. It can contain continental and oceanic portions together. Thus the moving object is larger than the visible coastline, and a political border does not define its edge.</p><h3>Major plates and smaller neighbours</h3><p>The seven major plates are listed below.</p><ul><li>Antarctic</li><li>North American</li><li>South American</li><li>Pacific</li><li>India-Australia-New Zealand</li><li>African</li><li>Eurasian</li></ul><p> This is the seven-major-plate grouping. A plate described as mainly oceanic can still contain some land, and a mainly continental plate can include oceanic portions.</p><p>Minor examples include Cocos, Nazca, Arabian, Philippine and Caroline plates. Minor plates are smaller. Their boundaries can still move and produce earthquakes.</p>{{V09}}<h3>Moving apart creates space</h3><p>At a divergent boundary, neighbouring plates separate. Material rises into the opening and cools, contributing new crust. Mid-ocean ridges supply the familiar oceanic example. The word constructive describes this addition of crust, rather than a judgement that the process has no hazards.</p><p>Watch the gap between neighbouring plates. If that gap opens, their boundary is divergent.</p><h3>Approaching plates interact according to their material</h3><p>At a convergent boundary, plates approach one another. Oceanic lithosphere can descend beneath another plate through subduction. Ocean-continent and ocean-ocean convergence therefore differ in the materials on either side while sharing an approaching relationship.</p><p>Continent-continent convergence can thicken and deform crust, producing mountain building. The India-Eurasia collision provides the Himalayan example. It should not be described as the same surface process as two plates moving apart at a ridge. Compression and crustal thickening answer a different geometrical problem.</p><h3>Sliding past preserves the boundary's basic crust balance</h3><p>At a transform boundary, neighbouring plates slide past one another. The motion does not systematically create new crust or consume it as the defining process. This is sometimes described as conservative movement. Conservative does not mean motionless or harmless: friction and sudden slip can still generate earthquakes.</p><p>A fault's existence alone does not prove divergence. Determine whether movement separates, approaches or slides laterally. These are relative-motion categories, so the arrows in a diagram are more useful than a familiar boundary name without context.</p><h3>Movement rates vary</h3><p>Arctic Ridge movement is below 2.5 centimetres per year. East Pacific Rise movement near Easter Island exceeds 15 centimetres per year. These examples show that plates move at different speeds.</p><p>Centimetres per year express distance divided by time. A small yearly displacement can accumulate over geological intervals. However, multiplying a present rate across all past time assumes constancy that the observation does not establish. Use rate calculations only with the interval and assumptions explicitly given.</p><h3>Heat supplies a physical connection</h3><p>Mantle heat and radioactive decay contribute to thermal differences. Hotter material can rise while cooler material descends in convection. Holmes discussed mantle convection in the 1930s. Slow mantle movement is linked with movement of the overlying rigid plates.</p><p>A heated cooking liquid can illustrate rising and sinking circulation. The mantle is not simply a pot of freely boiling liquid. Its long-term deformation and interaction with plates are more complex. The comparison explains circulation without replacing the geological mechanism with kitchen-scale behaviour.</p><h3>How to answer a boundary question</h3><p>Divergent boundaries move apart and form crust. Convergent boundaries bring plates together. Transform boundaries slide past each other without creating or destroying crust as their main process.</p><h3>Memory hook</h3><p>Diverge apart; converge towards; transform past</p><ul><li>Apart: divergence opens space for new crust formation</li><li>Towards: convergence brings neighbouring plates into interaction</li><li>Past: transform movement displaces plates laterally without systematic crust creation</li></ul><p>Draw relative arrows before choosing the boundary or its expected geological consequence.</p><p>The arrows alone do not specify every local hazard or landform.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, pages 32-34, describes plates, boundaries, rates and forces. NIOS Geography, Dynamic Surface of the Earth, pages 53-56, provides a second boundary comparison.</p>",
+  "summary": [
+   "Plates contain crust and uppermost mantle, often spanning land and ocean.",
+   "Divergence separates, convergence approaches, and transform motion slides laterally.",
+   "Movement rates vary; slow mantle motion connects internal heat with plate movement."
+  ],
+  "rows": [
+   [
+    "Divergent",
+    "Relative separation creates space where new crust can form."
+   ],
+   [
+    "Convergent",
+    "Relative approach produces subduction or continental collision and thickening."
+   ],
+   [
+    "Transform",
+    "Lateral sliding does not systematically create or consume crust."
+   ]
+  ],
+  "trap": "Conservative boundary sounds inactive, tempting you to exclude earthquakes. It refers to the absence of systematic crust creation or destruction. Lateral motion and friction can still release seismic energy.",
+  "worked": "Question: A boundary shows lateral sliding without systematic new crust formation. Which statement follows? (a) It must be divergent (b) It is transform and may generate earthquakes (c) It cannot move because crust is preserved (d) It must be continent-continent collision. Step 1: Identify the relative arrows as sideways rather than apart or together. Step 2: Match that relation with transform movement. Step 3: Friction can still resist and release slip. Answer (b). Why the others fail: (a) requires separation; (c) mistakes preserved crust for absence of motion; (d) substitutes approaching continental bodies for lateral sliding.",
+  "tryq": "Why can a plate described as mainly oceanic still include some land?",
+  "answer": "The label describes its dominant portion. A lithospheric plate can contain continental and oceanic material within the same moving body.",
+  "revision": "Identify the whole lithospheric plate and its relative arrows; boundary names follow movement, not coastlines or political borders.",
+  "te": "ఖండం కనిపించే నేల మాత్రమే కదలడం కాదు. దాని కింద గట్టి పొర, పక్క సముద్రపు భాగం కూడా ఒకే ఫలకంలో ఉండవచ్చు. రెండు భాగాలు దూరమైతే కొత్త పదార్థానికి స్థలం వస్తుంది. దగ్గరైతే ఢీకొనవచ్చు లేదా ఒకటి కిందకు వెళ్లవచ్చు. పక్కపక్కన జారితే కొత్త పొర తయారవకపోయినా భూకంపం రావచ్చు. కాబట్టి పదార్థం అలాగే ఉందంటే కదలిక లేదని అనుకోకూడదు.",
+  "sources": [
+   "F21",
+   "F22",
+   "F23",
+   "F25"
+  ]
+ },
+ {
+  "id": "u10-india",
+  "title": "The Indian plate: northward travel and Himalayan collision",
+  "mustAnswer": [
+   "Where was India before its northward journey?",
+   "What separated India from Asia?",
+   "Which event preceded Himalayan collision?",
+   "What kind of boundary formed the Himalayas?",
+   "Why must these dates be treated as approximations?",
+   "Does the Indian plate stop at India's coastline?"
+  ],
+  "body": "<h3>Why do high mountains stand where an ocean once separated landmasses?</h3><p>Present geography is the result of movement over long intervals. The Indian landmass did not remain fixed in its current position throughout Earth's history. Its northward movement brought continental material towards Asia. As the intervening oceanic region narrowed and collision followed, the resulting deformation helped build the Himalayas.</p><h3>Begin with India's earlier position</h3><p>The Indian subcontinent was near 50 degrees south about 140 million years ago. Its account describes a northward journey across the region associated with the Tethys Sea. The Tethys separated the approaching continental areas before collision.</p><p>These positions and dates are approximate. They show the order of India’s northward movement.</p>{{V10}}<h3>Read ages backwards from the present</h3><p>A position dated 140 million years before the present is relatively older. An event dated 60 million years is younger. Both numbers count backwards. Therefore descending ages can describe movement forward through geological history. This convention differs from reading an ordinary modern calendar year sequence.</p><p>Major Deccan outpourings occurred around 60 million years ago while India was near the equator. Collision with Asia followed around 40-50 million years ago. These are rounded dates in a simplified reconstruction, not exact determinations.</p><p>The order is southern position, northward travel, Deccan eruptions near the equator, then collision with Asia. It does not imply that volcanic activity itself pushed India north. A sequence of events is not automatically a chain in which each event caused the next.</p><h3>Why collision raises mountains</h3><p>Continental material approaching another continent is compressed and deformed. Crust can shorten and thicken rather than simply opening a gap. Himalayan uplift is associated with this continent-continent convergence. The mountain belt is therefore linked to approaching motion, not the separation that creates a spreading ridge.</p><p>The collision involves crust and uppermost mantle. It is more than two coastlines meeting.</p><h3>The boundary is part of a larger moving body</h3><p>This simplified classification groups Indian and Australian continental portions within a broader plate description. A plate also includes oceanic lithosphere beyond visible land. The Indian plate therefore cannot be drawn by tracing India's modern political boundary or coastline.</p><p>The Himalayan margin represents one interaction along a larger system. Describing that collision does not assign the same kind of boundary to every edge of the plate. Different margins can have different relative movements, so a single plate name cannot replace analysis of the particular boundary.</p><h3>Movement did not end when mountains appeared</h3><p>Himalayan uplift continues. Mountain formation is a process extending through time rather than a completed event on one dated day. Present tectonic activity is consistent with continuing interaction. The existence of mountains does not mean the boundary became permanently locked and inactive.</p><p>The plates continue approaching, and Himalayan uplift continues.</p><h3>A compressed-cloth comparison</h3><p>Push the ends of a cloth towards one another on a table. It wrinkles and thickens locally instead of leaving an opening. This illustrates shortening under compression. Real continental collision involves strong rocks, deep structures and geological timescales, so the cloth does not reproduce the full mechanism.</p><h3>How to answer an Indian-plate chronology</h3><p>Arrange the ages from oldest to youngest: 140 million, 60 million, then 40–50 million years ago. These mark India’s southern position, Deccan eruptions, and collision with Asia. The Himalayas formed through continent-continent convergence.</p><h3>Where these facts come from</h3><p>NCERT XI, Fundamentals of Physical Geography, chapter 4, page 34 and figure 4.6, presents the Indian-plate movement. Pages 32-33 define the broader plate and boundary framework. The dates here are explicitly the textbook's rounded reconstruction.</p>",
+  "summary": [
+   "India lay far south before its northward travel towards Asia.",
+   "Its rounded sequence places Deccan volcanism before the Himalayan collision stage.",
+   "Himalayan mountain building reflects continuing continent-continent convergence."
+  ],
+  "rows": [
+   [
+    "Tethys",
+    "The intervening oceanic region separated approaching continental areas."
+   ],
+   [
+    "Deccan stage",
+    "Outpourings occurred near the equator before collision."
+   ],
+   [
+    "Himalayan boundary",
+    "Continental convergence shortens and deforms the interacting crust."
+   ]
+  ],
+  "trap": "A correct sequence can tempt you to invent a cause, such as Deccan lava pushing India into Asia. Separate chronology from mechanism: plate convergence explains collision, while the eruption is another event along that history.",
+  "worked": "Question: In this simplified reconstruction, which sequence is appropriate? (a) Collision—southern position—Deccan flows (b) Deccan flows—southern position—collision (c) Southern position—Deccan flows—collision (d) Collision—Deccan flows—southern position. Step 1: The southern position at about 140 million years is the oldest listed stage. Step 2: The volcanic stage around 60 million years follows. Step 3: Its collision range around 40-50 million years is younger. Answer (c). Why the others fail: (a) starts with the later collision; (b) reverses the southern and volcanic stages; (d) reads ages before present in the wrong direction.",
+  "tryq": "Why is India's modern coastline insufficient for drawing the full tectonic plate?",
+  "answer": "A plate includes lithosphere beneath continental and oceanic areas. Its geological boundaries extend beyond the visible land and political borders.",
+  "revision": "Read these ages as approximations: south, northward travel, equatorial volcanism, then continental collision and continuing Himalayan uplift.",
+  "te": "భారత భూభాగం ఎప్పుడూ ఇప్పటి చోటే లేదు. దక్షిణం నుంచి ఉత్తరంగా కదిలి ఆసియాను చేరింది. మధ్యలో టెథిస్ ప్రాంతం ఉండేది. రెండు ఖండ భాగాలు దగ్గరపడితే పొరలు ముడుచుకుని మందమవుతాయి; అదే హిమాలయ నిర్మాణానికి సంబంధం. పాత కాలాన్ని ఇప్పటికి ముందు సంవత్సరాలుగా చెబితే పెద్ద సంఖ్య పాతది. దక్కన్ లావా ముందుగా వచ్చిందని అది భారతాన్ని తోసిందని మాత్రం అనుకోకూడదు.",
+  "sources": [
+   "F24",
+   "F25",
+   "F22"
+  ]
+ },
+ {
+  "id": "u11-minerals",
+  "title": "Minerals and igneous rocks: ingredients, crystals and cooling",
+  "mustAnswer": [
+   "How does a mineral differ from a rock?",
+   "Can a mineral contain a single element?",
+   "Which common minerals occur in granite?",
+   "How do streak, hardness and cleavage differ?",
+   "Why does slow cooling produce larger crystals?",
+   "How do granite and basalt differ in formation setting?"
+  ],
+  "body": "<h3>Is a granite slab one substance or several ingredients together?</h3><p>A rock can contain several mineral constituents. Granite commonly contains quartz, feldspar and mica. These constituents can differ in appearance and properties while remaining joined within one rock. A rock therefore need not have the fixed composition associated with an individual mineral.</p><h3>Define the ingredient before the mixture</h3><p>A mineral has a characteristic chemical composition. Its particles follow an orderly arrangement. A rock is a mass made from one or more minerals. Some minerals contain several elements, while native gold, silver and graphite illustrate single-element examples. The statement that every mineral requires multiple elements is therefore too strong.</p><p>Petrology is the study of rocks. Composition means what a rock contains. Texture means its grain size and arrangement.</p><h3>Common constituents and useful properties</h3><p>Common rock-forming minerals include feldspar, quartz, pyroxenes, amphiboles, mica and olivine. Compare their properties rather than relying only on colour.</p><p>Colour is the appearance of the specimen. Streak is the colour of its powder. These need not be identical. Lustre describes how the surface reflects light, such as a metallic or non-metallic appearance. Transparency concerns whether light passes through and how clearly objects can be seen beyond it.</p><p>Cleavage is a tendency to split along particular planes related to internal structure. Fracture describes breaking without those preferred cleavage planes. These are breaking patterns, while hardness describes resistance to scratching. A hard mineral can still break; scratch resistance is not the same as indestructibility.</p><p>The Mohs hardness scale runs from talc at 1 to diamond at 10, with quartz at 7. The numbers rank scratch resistance. A score of 10 does not mean ten times the hardness of a score of 1.</p>{{V11}}<h3>Cooling creates igneous rock</h3><p>When molten material cools and solidifies, it forms igneous rock. Magma below the surface can cool within the crust. Lava can cool after reaching the surface. Both routes belong to the same rock family because the defining process is solidification from melt.</p><p>Slow cooling at depth gives mineral crystals more time to grow. The resulting rock commonly has larger visible grains. Rapid cooling at the surface allows less time for crystal growth and commonly produces finer grains. Texture therefore contains information about cooling conditions.</p><h3>Granite and basalt as a comparison</h3><p>Granite is the familiar intrusive example: magma solidifies beneath the surface and can develop coarse grains. Basalt is the familiar extrusive example: lava cools at the surface and commonly has fine grains. More cooling time allows larger crystals to grow.</p><p>An intrusive rock can later be exposed through erosion. Present location on the surface does not erase the earlier underground cooling history. Likewise, dark colour alone does not prove a particular cooling rate. Use the combination of composition, texture and geological setting described in the question.</p><h3>An everyday crystallisation comparison</h3><p>Crystals growing from a solution need suitable conditions and time to develop. This helps explain why crystal size can record the growth environment. A household crystallisation example does not reproduce the chemistry of magma. The useful connection is between growth opportunity and visible texture.</p><h3>How to solve a rock-and-mineral question</h3><p>Distinguish minerals from rocks that contain them. Streak tests powder colour; hardness tests scratching; cleavage describes splitting along planes. Slow underground cooling allows large crystals, as in granite.</p><h3>Where these facts come from</h3><p>NCERT XI, Minerals and Rocks, chapter 5 in the 2019-20 edition, pages 40-42, explains properties and igneous formation. NIOS Geography, Earth's Interior and Its Material, pages 19-21, lists common minerals and granite constituents. NCERT VII, pages 8-9, contrasts granite and basalt.</p>",
+  "summary": [
+   "Minerals are constituents; rocks aggregate one or more mineral substances.",
+   "Hardness tests scratching, streak tests powder colour, and cleavage tests splitting.",
+   "Slow underground cooling commonly gives larger crystals than rapid surface cooling."
+  ],
+  "rows": [
+   [
+    "Streak",
+    "Powder colour may differ from the intact specimen's colour."
+   ],
+   [
+    "Hardness",
+    "Relative scratch resistance is distinct from resistance to breaking."
+   ],
+   [
+    "Granite and basalt",
+    "Both are igneous but illustrate different cooling settings."
+   ]
+  ],
+  "trap": "A hard specimen tempts you to assume it cannot break or must have a particular colour. Hardness tests resistance to scratching; cleavage, fracture and colour describe separate properties that need separate observations.",
+  "worked": "Question: Consider these claims. 1. Granite can contain quartz, feldspar and mica. 2. Every mineral contains multiple elements. 3. Slow cooling generally permits larger crystals. Which hold? (a) 1 and 2 (b) 2 only (c) All three (d) 1 and 3. Step 1: Separate the rock aggregate from its mineral ingredients. Step 2: Native gold and graphite defeat the universal multiple-element claim. Step 3: More time for crystal growth explains the cooling relationship. Answer (d). Why the others fail: (a) accepts the universal error; (b) selects only that error; (c) includes it despite the valid granite and cooling statements. Identify the formation process before comparing the resulting crystal sizes.",
+  "tryq": "Why cannot a rock's current exposure prove that it cooled as surface lava?",
+  "answer": "Erosion can expose rock that crystallised underground. Infer its formation setting from texture and geological relationships, rather than present visibility.",
+  "revision": "Identify ingredient versus aggregate, then property versus process. Igneous texture records cooling opportunity; exposure today does not establish formation at the surface.",
+  "te": "గ్రానైట్ ఒకే పదార్థం కాదు; దానిలో వేర్వేరు ఖనిజాలు కలిసుంటాయి. రాయి రంగు, పొడి రంగు, గీత పడే స్వభావం వేర్వేరు పరీక్షలు. గట్టిగా ఉందంటే ఎప్పటికీ విరగదని కాదు. మాగ్మా లోపల నెమ్మదిగా చల్లబడితే స్ఫటికాలు పెరగడానికి సమయం ఉంటుంది. బయట త్వరగా చల్లబడితే చిన్న ధాన్యాలు ఏర్పడతాయి. ఇప్పుడు బయట కనిపించే గ్రానైట్ మొదట లోపల ఏర్పడి ఉండవచ్చు.",
+  "sources": [
+   "F26",
+   "F27",
+   "F28",
+   "F14"
+  ]
+ },
+ {
+  "id": "u12-rock-cycle",
+  "title": "Sedimentary and metamorphic rocks: different paths through the rock cycle",
+  "mustAnswer": [
+   "How do loose sediments become rock?",
+   "Can sediments come from any older rock family?",
+   "How does metamorphism differ from complete melting?",
+   "What separates contact from regional metamorphism?",
+   "Which parent rocks become marble and quartzite?",
+   "Must every rock follow the same cycle order?"
+  ],
+  "body": "<h3>How can loose grains become a solid layer?</h3><p>Weathering means rock breaking down at or near the surface. Moving water, wind or ice can transport the fragments elsewhere. When transport weakens, material is deposited. Burial, squeezing and binding can turn the loose material into sedimentary rock.</p><h3>Deposition is not the whole process</h3><p>Compaction presses grains together under overlying material. Cementation binds grains as mineral material occupies spaces between them. Lithification is the transformation of sediment into rock through such processes. Depositing a pile of sand and producing sandstone are therefore connected but distinct stages.</p><p>Sandstone and shale are familiar sedimentary examples. Layering can preserve successive episodes of deposition. Fossils may also be preserved, providing evidence of earlier organisms or environments. Not every sedimentary rock contains visible fossils.</p><h3>Fragments are not the only route</h3><p>Sedimentary rocks form through mechanical, chemical and organic routes. Mechanical deposits contain transported fragments. In chemical deposition, dissolved material separates from water as a solid. Organic contributions involve biological material or activity. The family is broader than sand simply squeezed into stone.</p><p>Sediments can come from igneous, metamorphic or older sedimentary rocks. Once an older sedimentary rock is broken and transported again, its fragments can form another sedimentary deposit. There is no rule requiring all sediments to come directly from freshly cooled lava.</p>{{V12}}<h3>Changing solid rock without starting again as melt</h3><p>Heat, pressure and deformation can reorganise existing rock and its minerals. This produces metamorphic change. The original rock remains the starting material, but its texture and mineral arrangement can change. Complete melting is not required for metamorphism.</p><p>If rock melts completely and later solidifies, the resulting formation process is igneous. Thus heat appears in both stories but produces different outcomes depending on whether melting occurs. A question mentioning heat alone does not provide enough information to classify the final rock.</p><h3>Contact and regional settings</h3><p>Contact metamorphism affects rock heated beside an intrusion. The nearby hot body changes surrounding material. Regional metamorphism affects broader areas associated with tectonic deformation and pressure-temperature changes. Both processes produce metamorphic rocks, but they affect different areas.</p><p>Minerals may become aligned into foliation. Contrasting mineral groups may form bands. Such arrangements can help identify metamorphic textures, but not every metamorphic rock displays obvious foliation. The family includes both foliated and non-foliated examples.</p><h3>Parent and product pairs</h3><p>Limestone can change into marble. Sandstone can change into quartzite. Clay-rich rock can change into slate. These pairs connect the earlier material with its transformed product. Reversing a pair changes the geological story rather than merely changing word order.</p><p>Marble is therefore a useful trap when an option lists sedimentary rocks. Its limestone parent is sedimentary, but the transformed product is metamorphic. Classify the material actually named, not the family of an earlier stage in its history.</p><h3>The cycle is a network of possible paths</h3><p>Igneous rock can weather into sediment or undergo metamorphism. Sedimentary rock can be reworked, metamorphosed or eventually melted. Metamorphic rock can also weather or melt. Solidification from melt produces igneous rock again. The diagram connects processes without requiring every sample to visit every category.</p><p>A cycle drawing is therefore not a compulsory timetable. A rock may remain in one setting for a long interval or follow a shorter route. The available heat, pressure, exposure and transport conditions determine what happens next. Arrows describe possible transformations, not an obligation imposed by the diagram.</p><h3>A reuse comparison and its limit</h3><p>Building material can be broken, moved and combined into a new structure. That resembles recycling fragments through sedimentary processes. Reheating and changing material internally illustrates another kind of transformation. Neither household comparison supplies the mineral reactions or geological pressures needed for actual metamorphism.</p><h3>How to distinguish the families in options</h3><p>Cooling from molten material makes igneous rock; compacting and binding sediment makes sedimentary rock. Heat and pressure change solid rock into metamorphic rock. The rock cycle has several possible routes.</p><h3>Memory hook</h3><p>Cool, cement, change</p><ul><li>Cool: molten material becomes solid igneous rock.</li><li>Cement: mineral material binds deposited grains into sedimentary rock.</li><li>Change: heat and pressure transform existing solid rock into metamorphic rock.</li></ul><p>Classify the final named rock by its formation process rather than its parent's category.</p><p>Sedimentary rocks also have chemical and organic routes beyond cemented fragments.</p><h3>Where these facts come from</h3><p>NCERT XI, Minerals and Rocks, 2019-20 edition, pages 42-43, explains sedimentary and metamorphic formation and the cycle. NCERT VII, Inside Our Earth, page 9, provides introductory transformation examples. NIOS Geography, pages 22-24, adds sedimentation and metamorphic comparisons.</p>",
+  "summary": [
+   "Sedimentary formation combines deposition with later lithification processes.",
+   "Metamorphism transforms existing rock without requiring complete melting.",
+   "The rock cycle permits several pathways instead of one compulsory sequence."
+  ],
+  "rows": [
+   [
+    "Limestone to marble",
+    "A sedimentary parent changes into a metamorphic product."
+   ],
+   [
+    "Sandstone to quartzite",
+    "Transformation changes the original sedimentary rock's texture and structure."
+   ],
+   [
+    "Melting then cooling",
+    "Complete melting followed by solidification produces igneous rock."
+   ]
+  ],
+  "trap": "Limestone's sedimentary origin tempts you to classify marble the same way. Follow the final process: metamorphism changes the parent into a product belonging to a different rock family.",
+  "worked": "Question: A sandstone is heated and compressed without complete melting, producing quartzite. Which statement is correct? (a) The product is metamorphic (b) It must remain sedimentary because its parent was sandstone (c) It is igneous whenever heat is mentioned (d) It must first become marble. Step 1: Identify the original rock but do not stop there. Step 2: Observe solid-state transformation rather than complete melting. Step 3: Match quartzite with the metamorphic product. Answer (a). Why the others fail: (b) ignores transformation; (c) confuses heat with melting; (d) imposes an unrelated limestone-marble pathway.",
+  "tryq": "Can an older sedimentary rock supply fragments for a new sedimentary rock without becoming magma first?",
+  "answer": "Yes. Weathering, transport, deposition and lithification can recycle those fragments directly, so melting is not a compulsory intermediate stage.",
+  "revision": "Cooling creates igneous rock; deposition and lithification create sedimentary rock; solid-state transformation creates metamorphic rock. Follow processes, not a compulsory loop.",
+  "te": "ఇసుక పడటం ఒక్కటే రాయి కావడం కాదు. పై బరువుతో కుదిగి, మధ్య ఖాళీల్లో పదార్థం బంధిస్తే గట్టి రాయి అవుతుంది. మరో రాయి వేడి, పీడనం వల్ల పూర్తిగా కరగకుండానే మారవచ్చు. సున్నపురాయి పాలరాయిగా మారితే పాత వర్గాన్నే కొత్తదానికి పెట్టకూడదు. రాతి చక్రంలో ప్రతి రాయి అన్ని దశలూ తప్పకుండా తిరగాల్సిన పని లేదు. పరిస్థితిని బట్టి వేర్వేరు మార్గాలు ఉంటాయి.",
+  "sources": [
+   "F29",
+   "F30",
+   "F31",
+   "F28"
+  ]
+ }
 ]

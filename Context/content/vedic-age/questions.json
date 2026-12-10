@@ -1,11 +1,11 @@
 [
  {
   "id": "vedic-age.q01",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u01-sources",
   "qtype": "DIRECT",
-  "difficulty": "L2",
+  "difficulty": "L1",
   "stem": "Which external record invokes Mitra, Varuna, Indra and the Nasatyas?",
   "stemTelugu": "మిత్రుడు, వరుణుడు, ఇంద్రుడు, నాసత్యుల పేర్లు కనిపించే బయటి ఆధారం ఏది?",
   "options": [
@@ -24,12 +24,12 @@
   "explanation": {
    "correct": "The Boghazkoi treaty invokes Mitra, Varuna, Indra and the Nasatyas. It gives external evidence for divine names familiar from Vedic tradition.",
    "perOption": [
-    "The hymn presents a cosmic account of social orders.",
-    "The treaty invokes deities as witnesses in an external setting.",
-    "An excavated bowl establishes a material tradition instead.",
-    "This prose text explains rites within the Vedic tradition."
+    "Purusha Sukta describes four social orders, not an external treaty.",
+    "Boghazkoi is the treaty invoking all four named gods.",
+    "A PGW bowl is pottery, not a record naming gods.",
+    "Shatapatha Brahmana explains rituals; it is not the external treaty."
    ],
-   "fastestValidMethod": "Look for a diplomatic document rather than a composition or vessel.",
+   "fastestValidMethod": "Recognise Boghazkoi as the external treaty naming these gods.",
    "commonTrap": "A Vedic divine name can occur outside a Vedic book.",
    "teluguReasoning": "దేవతల పేర్లు ఉన్నాయంటే అది తప్పకుండా వేదమంత్రం కావాలని లేదు. ఇక్కడ కావలసింది విదేశీ ఒడంబడికలో కనిపించే సాక్ష్యం."
   },
@@ -46,13 +46,13 @@
  },
  {
   "id": "vedic-age.q02",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u01-sources",
   "qtype": "STATEMENT",
   "difficulty": "L2",
-  "stem": "Assess the history of a Rigvedic manuscript.\n1. Its date can be later than the composition it preserves.\n2. The date of its paper fixes the date of every hymn copied on it.",
-  "stemTelugu": "ఋగ్వేద ప్రతికి సంబంధించి ఏది సరైనది?\n1. అందులోని సూక్తం కంటే ప్రతి తర్వాతి కాలానిది కావచ్చు.\n2. ప్రతి తయారైన తేదీయే అందులోని అన్ని సూక్తాల రచన కాలం.",
+  "stem": "Consider the following statements about Vedic sources:\n1. The Boghazkoi treaty names Mitra, Varuna, Indra and the Nasatyas.\n2. Painted Grey Ware is a collection of sacrificial formulae.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "వేదకాల ఆధారాల గురించి కింది వాక్యాలను పరిశీలించండి:\n1. బొగజ్‌కోయి ఒడంబడికలో మిత్రుడు, వరుణుడు, ఇంద్రుడు, నాసత్యుల పేర్లు ఉన్నాయి.\n2. Painted Grey Ware అనేది యజ్ఞ మంత్రాల సంకలనం.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -67,20 +67,21 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "The hymns were taught orally before being written down. A later physical copy can therefore preserve a much older composition.",
+   "correct": "Boghazkoi names all four divine names listed. Painted Grey Ware is pottery, not a collection of sacrificial formulae.",
    "perOption": [
-    "Earlier recitation makes a later surviving manuscript entirely possible.",
-    "Paper dates the copy rather than every composition.",
-    "The second statement ignores the period of oral preservation.",
-    "Rejecting both would deny the possibility of later copying."
+    "The treaty names are correct; the pottery description is false.",
+    "PGW consists of pottery, not sacrificial formulae.",
+    "Statement 2 wrongly treats pottery as a text.",
+    "Statement 1 correctly lists the Boghazkoi divine names."
    ],
-   "fastestValidMethod": "Put composition, oral learning and copying in their historical order.",
-   "commonTrap": "The earliest surviving copy need not mark the first performance.",
-   "teluguReasoning": "మంత్రం ముందే నోటిమాటగా వచ్చి ఉండవచ్చు. ఆ తర్వాత రాసిన ప్రతికి తెలిసిన తేదీతో అసలు కూర్పు కాలాన్ని ఖచ్చితంగా చెప్పలేం."
+   "fastestValidMethod": "Separate the treaty from the pottery before testing the statements.",
+   "commonTrap": "The word Ware refers to pottery, not a Vedic collection.",
+   "teluguReasoning": "మిత్రుడు, వరుణుడు, ఇంద్రుడు, నాసత్యులు బొగజ్‌కోయి ఒడంబడికలో ఉన్న పేర్లు. Painted Grey Ware అంటే చిత్రాలున్న బూడిదరంగు పాత్రలు. అది మంత్రాల గ్రంథం కాదు. మొదటి వాక్యమే సరైనది."
   },
   "factIds": [
-   "F24",
-   "F25"
+   "F08",
+   "F09",
+   "F40"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -92,37 +93,37 @@
  },
  {
   "id": "vedic-age.q03",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u01-sources",
   "qtype": "CASE",
-  "difficulty": "L2",
-  "stem": "A painted grey bowl occurs beside a hearth in a recorded layer. Which inference fits that evidence?",
-  "stemTelugu": "ఒక తవ్వకపు పొరలో పొయ్యి పక్కన బూడిదరంగు చిత్రిత గిన్నె దొరికింది. దానివల్ల ఏది చెప్పవచ్చు?",
+  "difficulty": "L1",
+  "stem": "An excavator identifies fine grey bowls and plates with painted designs. What is this pottery called?",
+  "stemTelugu": "తవ్వకంలో చిత్రాలున్న సన్నని బూడిదరంగు గిన్నెలు, పళ్లాలు దొరికాయి. ఈ పాత్రల రకం పేరు ఏమిటి?",
   "options": [
-   "The potter belonged to a named jana",
-   "The owner composed a Rigvedic hymn",
-   "The vessel belongs to a material settlement context",
-   "The hearth dates every hymn"
+   "Boghazkoi treaty",
+   "Shatapatha Brahmana",
+   "Painted Grey Ware",
+   "Rigveda"
   ],
   "optionsTelugu": [
-   "కుమ్మరిది ఒక నిర్దిష్ట జన సమూహం",
-   "యజమాని ఋగ్వేద సూక్తం రచించాడు",
-   "ఆవాసపు భౌతిక సందర్భంలో పాత్ర ఉంది",
-   "పొయ్యితో ప్రతి మంత్రం కాలం తెలుస్తుంది"
+   "బొగజ్‌కోయి ఒడంబడిక",
+   "శతపథ బ్రాహ్మణం",
+   "Painted Grey Ware",
+   "ఋగ్వేదం"
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "The bowl and hearth belong to a recorded settlement layer. Their association provides material context, but gives no name or language for the owner.",
+   "correct": "Painted Grey Ware consists of fine grey pottery with painted designs. Its forms include plates and bowls.",
    "perOption": [
-    "The bowl bears no identified tribal membership.",
-    "Authorship cannot be assigned from a vessel's colour.",
-    "Recording the layer links objects within a settlement context.",
-    "A hearth cannot date an entire oral collection."
+    "Boghazkoi is a treaty record, not this pottery.",
+    "Shatapatha Brahmana is a ritual text, not pottery.",
+    "The grey colour, painted designs and vessel forms identify PGW.",
+    "Rigveda is a collection of hymns, not pottery."
    ],
-   "fastestValidMethod": "Keep the interpretation within what the excavator actually observed.",
-   "commonTrap": "A pottery tradition does not identify every user's social background.",
-   "teluguReasoning": "గిన్నె ఎక్కడ దొరికిందో పొర ద్వారా తెలుస్తుంది. దాన్ని చేసినవాడు ఏ జనానికి చెందినవాడో లేదా ఏ సూక్తం రచించాడో తెలిసినట్టు కాదు."
+   "fastestValidMethod": "Use the colour and painted decoration to identify the pottery.",
+   "commonTrap": "An excavated vessel must be distinguished from a written text.",
+   "teluguReasoning": "బూడిదరంగు, చిత్రాలు, గిన్నెలు లేదా పళ్లాలు అనే గుర్తులు Painted Grey Ware‌కు సరిపోతాయి. మిగిలినవి ఒడంబడిక లేదా గ్రంథాల పేర్లు."
   },
   "factIds": [
    "F09",
@@ -138,13 +139,13 @@
  },
  {
   "id": "vedic-age.q04",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u01-sources",
   "qtype": "ASSERTION_REASON",
   "difficulty": "L2",
-  "stem": "Assertion (A): The crossing hymn can illuminate which animals its audience valued.\nReason (R): Vishvamitra uses familiar horses and cows to describe the rivers.",
-  "stemTelugu": "వాదన (A): నదులు దాటే సూక్తంతో అప్పటి ప్రజలు విలువిచ్చిన జంతువుల గురించి తెలుసుకోవచ్చు.\nకారణం (R): విశ్వామిత్రుడు గుర్రాలు, ఆవుల పోలికలతో నదులను వర్ణిస్తాడు.",
+  "stem": "Assertion (A): The Rigveda was preserved orally before being written down.\nReason (R): Teachers and pupils passed its hymns on through careful recitation and memorisation.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): ఋగ్వేదం రాతకు ముందు నోటిమాటగా నిలిచింది.\nకారణం (R): గురువులు, శిష్యులు మంత్రాలను జాగ్రత్తగా పలుకుతూ కంఠస్థం చేసి అందించారు.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -159,20 +160,20 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Vishvamitra compares the rivers with horses and cows. These familiar animal images help reveal what the audience valued.",
+   "correct": "Recitation and memorisation preserved Rigvedic hymns before writing. This method explains their oral transmission.",
    "perOption": [
-    "The audience must recognise the animals for the comparisons to work.",
-    "The imagery supplies the basis of the inference itself.",
-    "The poet actually does employ both animal comparisons.",
-    "The named imagery supports the limited inference in A."
+    "Recitation and memorisation explain how the hymns survived orally.",
+    "The reason directly describes the method of oral preservation.",
+    "Teachers and pupils did use recitation and memorisation.",
+    "The Rigveda did have oral transmission before writing."
    ],
-   "fastestValidMethod": "Ask why the poet expected these particular comparisons to communicate.",
-   "commonTrap": "A comparison reveals familiarity without counting actual herd sizes.",
-   "teluguReasoning": "నదిని ఆవుతో గుర్రంతో పోలిస్తే వినేవారికి ఆ పోలిక అర్థమవుతుందని కవి భావించాడు. ఆ జంతువుల విలువను గ్రహించడానికి ఇదే ఆధారం."
+   "fastestValidMethod": "Identify the method used to preserve the hymns before manuscripts.",
+   "commonTrap": "A later written copy does not mark the beginning of the hymn.",
+   "teluguReasoning": "గురువు చెప్పిన మంత్రాన్ని శిష్యుడు విని, పలికి, గుర్తుంచుకునేవాడు. అదే మంత్రాన్ని తర్వాతి వారికి నేర్పేవాడు. ఈ పద్ధతివల్ల రాతకు ముందే ఋగ్వేదం నిలిచింది."
   },
   "factIds": [
-   "F26",
-   "F27"
+   "F24",
+   "F25"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -184,11 +185,11 @@
  },
  {
   "id": "vedic-age.q05",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u01-sources",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. The older family books are mandalas 2–7.\n2. Books 1 and 10 contain later additions.\n3. The Rigveda was transmitted orally before being written down.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. పాత కుటుంబ మండలాలు 2–7.\n2. 1, 10 మండలాల్లో తర్వాతి చేర్పులు ఉన్నాయి.\n3. ఋగ్వేదం రాతకు ముందు నోటిమాటగా ప్రసారమైంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -205,14 +206,14 @@
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "The older family books are mandalas 2–7. Books 1 and 10 contain later additions. The Rigveda was transmitted orally before being written down. ",
+   "correct": "The older family books are mandalas 2–7. Books 1 and 10 contain later additions. The Rigveda was transmitted orally before being written down.",
    "perOption": [
-    "This omits later additions and oral transmission.",
+    "This omits later additions and the correct oral-transmission statement.",
     "This omits the older family books and oral transmission.",
-    "This drops the true statement about oral preservation.",
-    "All three facts distinguish composition, collection and transmission."
+    "This omits statement 3: hymns were preserved orally before writing.",
+    "All three statements correctly describe the books and their transmission."
    ],
-   "fastestValidMethod": "Separate the older books, additions and transmission method.",
+   "fastestValidMethod": "Check the family books, later additions and oral transmission separately.",
    "commonTrap": "A single collection need not have a single composition date.",
    "teluguReasoning": "2–7 పాత కుటుంబ మండలాలు. 1, 10లో తర్వాతి చేర్పులు ఉన్నాయి. మంత్రాలు ముందు నోటిమాటగా నేర్పారు. మూడు వాక్యాలూ సరైనవే."
   },
@@ -231,11 +232,11 @@
  },
  {
   "id": "vedic-age.q06",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u02-literature",
   "qtype": "DIRECT",
-  "difficulty": "L2",
+  "difficulty": "L1",
   "stem": "Which collection arranges many Rigvedic verses for melodic use?",
   "stemTelugu": "ఋగ్వేదంలోని అనేక మంత్రాలను గానం కోసం అమర్చిన సంకలనం ఏది?",
   "options": [
@@ -254,12 +255,12 @@
   "explanation": {
    "correct": "The Samaveda arranges verses for singing. Many of those verses also occur in the Rigveda.",
    "perOption": [
-    "Charms and protection distinguish the Atharvaveda's contents.",
-    "Sacrificial formulae and procedure distinguish the Yajurveda.",
-    "The melodic arrangement is the Samaveda's defining clue.",
-    "Forest treatises concern interpretation rather than this collection of melodies."
+    "Atharvaveda includes charms and healing concerns, not this arrangement for singing.",
+    "Yajurveda supplies sacrificial formulae rather than this collection for singing.",
+    "Samaveda arranges many Rigvedic verses for singing.",
+    "Aranyakas reflect on rituals rather than arranging Rigvedic verses for singing."
    ],
-   "fastestValidMethod": "Follow the intended performance of the verses to the collection.",
+   "fastestValidMethod": "The arrangement for singing identifies Samaveda.",
    "commonTrap": "Borrowed words do not make the two collections identical in function.",
    "teluguReasoning": "మంత్రం ఏ గ్రంథం నుంచి వచ్చిందన్నది ఒక ప్రశ్న. అదే మంత్రాన్ని పాడటానికి అమర్చిన సంకలనం ఏదన్నప్పుడు సామవేదం జవాబు."
   },
@@ -277,13 +278,13 @@
  },
  {
   "id": "vedic-age.q07",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u02-literature",
   "qtype": "MATCH",
   "difficulty": "L3",
-  "stem": "Match the texts and functions.\nList I: A. Yajurveda B. Atharvaveda C. Brahmanas\nList II: i. Ritual explanations in prose ii. Formulae accompanying offerings iii. Protective charms",
-  "stemTelugu": "గ్రంథాలను వాటి విషయాలతో జతపరచండి.\nజాబితా I: A. యజుర్వేదం B. అథర్వవేదం C. బ్రాహ్మణాలు\nజాబితా II: i. కర్మలకు గద్య వివరణ ii. ఆహుతుల వెంట మంత్రాలు iii. రక్షణ కోసం మంత్రాలు",
+  "stem": "Match List I (Vedic text) with List II (its main content):\nList I:\nA. Yajurveda\nB. Atharvaveda\nC. Brahmanas\nList II:\ni. Ritual explanations in prose\nii. Formulae accompanying offerings\niii. Protective charms",
+  "stemTelugu": "జాబితా Iలోని వేద గ్రంథాలను జాబితా IIలోని ప్రధాన విషయాలతో జతపరచండి:\nజాబితా I:\nA. యజుర్వేదం\nB. అథర్వవేదం\nC. బ్రాహ్మణాలు\nజాబితా II:\ni. కర్మలకు గద్య వివరణ\nii. ఆహుతుల వెంట మంత్రాలు\niii. రక్షణ కోసం మంత్రాలు",
   "options": [
    "A-i, B-iii, C-ii",
    "A-ii, B-iii, C-i",
@@ -300,12 +301,12 @@
   "explanation": {
    "correct": "Yajurveda supplies sacrificial formulae, Atharvaveda includes protective charms, and Brahmanas explain ritual in prose. A formula tells the performer what to recite; a prose explanation discusses the rite’s meaning.",
    "perOption": [
-    "This exchanges the offering formulae and the prose explanations.",
-    "All three assignments preserve the differences of literary function.",
-    "This assigns protective charms to the wrong collection.",
-    "The prose explanation belongs to Brahmanas rather than Atharvaveda."
+    "Yajurveda supplies formulae; Brahmanas supply prose explanations. These roles are swapped.",
+    "Yajurveda–formulae, Atharvaveda–charms and Brahmanas–prose explanations are all correct.",
+    "Protective charms belong to Atharvaveda, not Yajurveda.",
+    "Brahmanas explain rituals in prose; Atharvaveda contains protective charms."
    ],
-   "fastestValidMethod": "Fix the charm collection before distinguishing performance from explanation.",
+   "fastestValidMethod": "Match charms to Atharvaveda, then separate formulae from explanations.",
    "commonTrap": "Two texts concerning sacrifice may still serve different purposes.",
    "teluguReasoning": "రెండు గ్రంథాల్లో యజ్ఞం ప్రస్తావన ఉన్నా పని ఒకటే కాదు. యజుర్వేదంలో చర్య వెంట మంత్రం, బ్రాహ్మణాల్లో దానికి వివరణ వస్తుంది."
   },
@@ -324,13 +325,13 @@
  },
  {
   "id": "vedic-age.q08",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u02-literature",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Which statements distinguish shruti from smriti?\n1. Shruti denotes revelation understood as heard.\n2. A remembered normative text can belong to smriti even when read aloud.",
-  "stemTelugu": "శ్రుతి, స్మృతి తేడాపై ఏవి సరైనవి?\n1. శ్రుతి అంటే విన్న దైవజ్ఞానంగా భావించే సంప్రదాయం.\n2. స్మృతి గ్రంథాన్ని బిగ్గరగా చదివినా దాని వర్గం మారదు.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about Shruti and Smriti:\n1. Shruti means sacred revelation understood as heard.\n2. Manusmriti belongs to remembered tradition called Smriti.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "శ్రుతి, స్మృతి గురించి కింది వాక్యాలను పరిశీలించండి:\n1. శ్రుతి అంటే విన్న దైవజ్ఞానంగా భావించే సంప్రదాయం.\n2. మనుస్మృతి గుర్తుంచుకున్న సంప్రదాయమైన స్మృతికి చెందుతుంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -345,16 +346,16 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Shruti means revelation understood as heard. Smriti means remembered tradition; reading a Smriti work aloud does not change its traditional category.",
+   "correct": "Shruti is revelation understood as heard. Smriti is remembered tradition, and Manusmriti belongs to it.",
    "perOption": [
-    "The definition fits but omits the valid second distinction.",
-    "Reading aloud leaves the first definition equally valid.",
-    "Traditional status resolves both statements without changing genre.",
-    "Neither distinction depends on owning a written manuscript."
+    "This omits the correct classification of Manusmriti as Smriti.",
+    "This omits the correct meaning of Shruti.",
+    "Both the meaning and the named example are correct.",
+    "Both statements give correct traditional classifications of knowledge."
    ],
-   "fastestValidMethod": "Distinguish hearing as traditional authority from hearing someone's reading voice.",
-   "commonTrap": "Oral transmission occurs beyond the category called shruti.",
-   "teluguReasoning": "శ్రుతి అన్న పేరు సంప్రదాయం ఆ జ్ఞానానికి ఇచ్చిన స్థానం చెబుతుంది. స్మృతిని ఎవరైనా గట్టిగా చదివితే విన్నంత మాత్రాన అది శ్రుతి కాదు."
+   "fastestValidMethod": "Match heard revelation with Shruti and Manusmriti with remembered tradition.",
+   "commonTrap": "Do not place Manusmriti in Shruti simply because it is a sacred text.",
+   "teluguReasoning": "విన్న దైవజ్ఞానంగా భావించేది శ్రుతి. గుర్తుంచుకున్న సంప్రదాయం స్మృతి. మనుస్మృతి రెండో వర్గానికి చెందుతుంది. రెండు వాక్యాలూ సరైనవే."
   },
   "factIds": [
    "F49",
@@ -370,11 +371,11 @@
  },
  {
   "id": "vedic-age.q09",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u02-literature",
   "qtype": "DIRECT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Which two Vedangas deal with word meaning and pronunciation, respectively?",
   "stemTelugu": "పదార్థ వివరణనూ సరైన ఉచ్చారణనూ వరుసగా తెలిపే వేదాంగాల జత ఏది?",
   "options": [
@@ -393,12 +394,12 @@
   "explanation": {
    "correct": "Nirukta explains words and their meanings. Shiksha teaches pronunciation, so reversing the two gives the wrong pairing.",
    "perOption": [
-    "The order matches interpretation first and sound second.",
-    "Metre and ritual procedure answer different questions here.",
-    "Grammar and calendrical timing do not supply this pairing.",
-    "Both names belong here but their order is reversed."
+    "Nirukta explains meaning and shiksha teaches pronunciation, in the requested order.",
+    "Chandas deals with metre and kalpa with ritual procedure.",
+    "Vyakarana deals with grammar and jyotisha with ritual timing.",
+    "The names are reversed: shiksha teaches pronunciation, while nirukta explains meaning."
    ],
-   "fastestValidMethod": "Attach meaning to nirukta before checking the sound discipline.",
+   "fastestValidMethod": "Match meaning with nirukta and pronunciation with shiksha.",
    "commonTrap": "Reading the requested functions backwards leads to the reversed pair.",
    "teluguReasoning": "పదం అర్థం ఏమిటో వివరించేది నిరుక్తం. దాన్ని ఎలా పలకాలో చెప్పేది శిక్ష. ప్రశ్నలో వరుస మారితే సరైన జత కూడా తిరుగుతుంది."
   },
@@ -415,13 +416,13 @@
  },
  {
   "id": "vedic-age.q10",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u02-literature",
   "qtype": "ASSERTION_REASON",
-  "difficulty": "L3",
-  "stem": "Assertion (A): A later Rigvedic hymn can belong to the oldest Vedic collection.\nReason (R): Every mandala was composed at the same time.",
-  "stemTelugu": "వాదన (A): అత్యంత పాత వేద సంకలనంలోనే తర్వాతి కాలంలో చేరిన సూక్తం ఉండవచ్చు.\nకారణం (R): అన్ని మండలాలూ ఒకేసారి రచించారు.",
+  "difficulty": "L2",
+  "stem": "Assertion (A): Rigvedic mandalas 2–7 are called the older family books.\nReason (R): Books 1 and 10 were composed entirely before those family books.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): ఋగ్వేదంలోని 2–7 మండలాలను పాత కుటుంబ మండలాలు అంటారు.\nకారణం (R): 1, 10 మండలాలు పూర్తిగా ఆ కుటుంబ మండలాల కంటే ముందే రచించారు.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -436,20 +437,19 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "The oldest collection contains compositions from different times. Mandalas 2–7 are older family books, while books 1 and 10 include later additions.",
+   "correct": "Mandalas 2–7 are the older family books. Books 1 and 10 contain later additions, so the reason is false.",
    "perOption": [
-    "The reason contradicts the differences between textual layers.",
-    "Both could be true only if the chronological distinction disappeared.",
-    "The collection can be oldest while its internal layers differ.",
-    "This rejects the correct distinction and accepts uniform dating."
+    "The reason is false because books 1 and 10 contain later additions.",
+    "This also accepts the false dating in the reason.",
+    "The family-book identification is true, but the reason reverses the order.",
+    "This rejects the true family-book fact and accepts the false dating."
    ],
-   "fastestValidMethod": "Compare a collection's relative age with its internal sequence.",
-   "commonTrap": "A label for the oldest collection need not date each component.",
-   "teluguReasoning": "మొత్తం సంకలనం ఇతర వేదాల కంటే పాతది కావచ్చు. అందులోనూ పాత, తర్వాతి కూర్పులుంటాయి. అన్ని మండలాలు ఒకేసారి వచ్చాయన్న కారణం సరిపోదు."
+   "fastestValidMethod": "Recall mandalas 2–7 as older, then test the claim about books 1 and 10.",
+   "commonTrap": "The collection’s oldest status does not make all its hymns equally old.",
+   "teluguReasoning": "2–7 పాత కుటుంబ మండలాలు. 1, 10లో తర్వాతి చేర్పులు ఉన్నాయి. అవన్నీ ముందే రచించారన్న కారణం తప్పు. వాదన సరైనది, కారణం తప్పు."
   },
   "factIds": [
-   "F48",
-   "F49"
+   "F48"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -461,11 +461,11 @@
  },
  {
   "id": "vedic-age.q11",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u03-geography",
   "qtype": "DIRECT",
-  "difficulty": "L2",
+  "difficulty": "L1",
   "stem": "Which modern river corresponds to Parushni in the battle account?",
   "stemTelugu": "పది రాజుల యుద్ధ వర్ణనలోని పరుష్ణి ఇప్పటి ఏ నది?",
   "options": [
@@ -484,10 +484,10 @@
   "explanation": {
    "correct": "Parushni is the Ravi. Sudas of the Bharatas won the Battle of Ten Kings on this river.",
    "perOption": [
-    "Beas corresponds to Vipash in the river list.",
-    "Jhelum supplies the modern name for Vitasta.",
-    "The battle river and this modern identification coincide.",
-    "Chenab corresponds to Asikni rather than Parushni."
+    "Beas was called Vipash, whereas the battle river was Parushni.",
+    "Jhelum was called Vitasta, not the Parushni of the battle.",
+    "Ravi was called Parushni, the river of Sudas’s victory.",
+    "Chenab was called Asikni, not the Parushni of the battle."
    ],
    "fastestValidMethod": "Connect the name of the battle river with Sudas.",
    "commonTrap": "The river-crossing hymn involves different rivers from the battle account.",
@@ -507,13 +507,13 @@
  },
  {
   "id": "vedic-age.q12",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u03-geography",
   "qtype": "MATCH",
   "difficulty": "L3",
-  "stem": "Match the river names.\nList I: A. Vitasta B. Asikni C. Vipash\nList II: i. Chenab ii. Beas iii. Jhelum",
-  "stemTelugu": "నదుల పాత పేర్లను నేటి పేర్లతో జతపరచండి.\nజాబితా I: A. వితస్త B. అసిక్ని C. విపాశ్\nజాబితా II: i. చీనాబ్ ii. బియాస్ iii. జీలం",
+  "stem": "Match List I (Rigvedic river name) with List II (modern river name):\nList I:\nA. Vitasta\nB. Asikni\nC. Vipash\nList II:\ni. Chenab\nii. Beas\niii. Jhelum",
+  "stemTelugu": "జాబితా Iలోని ఋగ్వేద నది పేర్లను జాబితా IIలోని నేటి పేర్లతో జతపరచండి:\nజాబితా I:\nA. వితస్త\nB. అసిక్ని\nC. విపాశ్\nజాబితా II:\ni. చీనాబ్\nii. బియాస్\niii. జీలం",
   "options": [
    "A-i, B-iii, C-ii",
    "A-iii, B-ii, C-i",
@@ -530,10 +530,10 @@
   "explanation": {
    "correct": "Vitasta corresponds to Jhelum, Asikni to Chenab and Vipash to Beas. The correct code preserves all three pairs.",
    "perOption": [
-    "This exchanges the first two river correspondences.",
-    "Beas belongs with Vipash rather than Asikni.",
-    "The Jhelum is paired with Vitasta rather than Vipash.",
-    "Each modern river follows its corresponding ancient name."
+    "Vitasta is Jhelum and Asikni is Chenab; this code swaps them.",
+    "Asikni is Chenab and Vipash is Beas; this code swaps them.",
+    "Vitasta is Jhelum and Vipash is Beas, not the reverse.",
+    "Vitasta–Jhelum, Asikni–Chenab and Vipash–Beas are all correctly matched."
    ],
    "fastestValidMethod": "Fix Vipash using the Beas and Sutlej crossing account.",
    "commonTrap": "Asikni and Vitasta can be swapped while the last river looks right.",
@@ -552,13 +552,13 @@
  },
  {
   "id": "vedic-age.q13",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u03-geography",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Consider the geographical horizon.\n1. Videha is the name for the whole early seven-river region.\n2. The upper Ganga–Yamuna doab figures prominently in Later Vedic accounts.",
-  "stemTelugu": "భౌగోళిక పరిధిపై ఏది సరైనది?\n1. తొలి సప్తసింధు ప్రాంతం మొత్తానికీ విదేహ అనే పేరు.\n2. తర్వాతి కాలంలో గంగా యమున ఎగువ నడిమి ప్రాంతానికి ప్రాధాన్యం ఉంది.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about Vedic geography:\n1. Videha is the name for the whole early seven-river region.\n2. The upper Ganga–Yamuna doab figures prominently in Later Vedic accounts.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "వేదకాల భౌగోళిక ప్రాంతాల గురించి కింది వాక్యాలను పరిశీలించండి:\n1. తొలి సప్తసింధు ప్రాంతం మొత్తానికీ విదేహ అనే పేరు.\n2. తర్వాతి కాలంలో గంగా యమున ఎగువ నడిమి ప్రాంతానికి ప్రాధాన్యం ఉంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -575,12 +575,12 @@
   "explanation": {
    "correct": "Kuru-Panchala belongs to the upper Gangetic region. Videha lies farther east in north Bihar, outside the early seven-river region.",
    "perOption": [
-    "Videha belongs farther east in the later geographical discussion.",
-    "The doab statement correctly identifies a later centre.",
-    "Only the second region has been properly identified.",
-    "Rejecting both would erase the later doab association."
+    "Videha was in north Bihar, not the northwestern seven-river region.",
+    "Only statement 2 correctly identifies the importance of the upper doab.",
+    "Statement 1 wrongly equates eastern Videha with Sapta Sindhu.",
+    "Statement 2 correctly identifies the upper doab as important later."
    ],
-   "fastestValidMethod": "Locate Videha in north Bihar before testing the first statement.",
+   "fastestValidMethod": "Place Videha in north Bihar and the later centre in the upper doab.",
    "commonTrap": "An eastern place name cannot replace the northwestern collective river name.",
    "teluguReasoning": "విదేహం ఉత్తర బిహార్ వైపున ఉంది. సప్తసింధు వాయవ్య ప్రాంతం. తర్వాతి దశలో ఎగువ దోయాబ్ ప్రాధాన్యం సరైన విషయం."
   },
@@ -599,7 +599,7 @@
  },
  {
   "id": "vedic-age.q14",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u03-geography",
   "qtype": "STATEMENT",
@@ -622,10 +622,10 @@
   "explanation": {
    "correct": "Early Vedic communities centred on the Indus and its tributaries. The Later Vedic phase is conventionally dated 1000–600 BCE. Videha lies in north Bihar.",
    "perOption": [
-    "Both the early region and later date range are correct.",
-    "This omits the correct later date range.",
-    "This places eastern Videha in the early northwestern region.",
-    "The first two statements are true, but the Videha claim is false."
+    "Both the Indus region and the 1000–600 BCE range are correct.",
+    "Statement 2 also gives the correct Later Vedic date range.",
+    "Statement 3 wrongly places Videha in the early seven-river region.",
+    "Videha was in north Bihar, making statement 3 false."
    ],
    "fastestValidMethod": "Place Videha in north Bihar before checking the dates.",
    "commonTrap": "Do not transfer a later eastern region into the early northwestern map.",
@@ -647,13 +647,13 @@
  },
  {
   "id": "vedic-age.q15",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u03-geography",
   "qtype": "ASSERTION_REASON",
   "difficulty": "L2",
-  "stem": "Assertion (A): Related words alone cannot pinpoint the original home of Vedic speakers.\nReason (R): A linguistic correspondence identifies affinity without giving a unique geographical coordinate.",
-  "stemTelugu": "వాదన (A): పోలిక ఉన్న పదాలతోనే వేద భాష మాట్లాడినవారి పూర్వ నివాసాన్ని కచ్చితంగా తేల్చలేం.\nకారణం (R): పదాల పోలిక భాషా బంధం చూపుతుంది కానీ ఒక నిర్దిష్ట ప్రదేశాన్ని ఇవ్వదు.",
+  "stem": "Assertion (A): Vishvamitra’s crossing hymn addresses the Beas and Sutlej.\nReason (R): The Vipash and Shutudri named in that hymn are the Beas and Sutlej.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): విశ్వామిత్రుడి నదుల దాటవేత సూక్తం బియాస్, సట్లెజ్‌లను ఉద్దేశిస్తుంది.\nకారణం (R): ఆ సూక్తంలోని విపాశ్, శుతుద్రి పేర్లు బియాస్, సట్లెజ్‌లను సూచిస్తాయి.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -668,19 +668,20 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Related words establish a linguistic connection. A shared word does not give a unique birthplace or migration date.",
+   "correct": "Vipash means Beas and Shutudri means Sutlej. These name pairs identify the rivers addressed in Vishvamitra’s crossing hymn.",
    "perOption": [
-    "The reason identifies the missing geographical information directly.",
-    "The reason explains precisely why the inference is limited.",
-    "Linguistic affinity alone really does lack a unique location.",
-    "The caution about identifying a homeland is warranted here."
+    "Both statements are true; the name pairs identify the rivers.",
+    "The ancient-to-modern name pairs directly explain the identification.",
+    "Both river pairs in the reason are correct.",
+    "The assertion correctly identifies the two rivers addressed."
    ],
-   "fastestValidMethod": "Separate evidence for language kinship from evidence for location.",
-   "commonTrap": "A word shared across languages does not plot a migration route.",
-   "teluguReasoning": "రెండు భాషల్లో అమ్మ అనే పదానికి పోలిక ఉండటం భాషా బంధానికి ఆధారం. ఆ ఒక్క పోలికతోనే మొదటి నివాసం ఏ గ్రామమో చెప్పలేం."
+   "fastestValidMethod": "Match Vipash–Beas and Shutudri–Sutlej, then check whether those pairs explain A.",
+   "commonTrap": "Parushni–Ravi belongs to the battle account, not this crossing.",
+   "teluguReasoning": "విపాశ్ అంటే బియాస్. శుతుద్రి అంటే సట్లెజ్. సూక్తంలో ఉన్న పేర్లను ఇప్పటి పేర్లతో కలిపితే వాదన ఎందుకు సరైనదో తెలుస్తుంది. కారణం వాదనను వివరిస్తుంది."
   },
   "factIds": [
-   "F53"
+   "F26",
+   "F52"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -692,11 +693,11 @@
  },
  {
   "id": "vedic-age.q16",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u04-political",
   "qtype": "DIRECT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Which combination identifies the victor, people and river in the Battle of Ten Kings?",
   "stemTelugu": "పది రాజుల యుద్ధంలో విజేత, అతని జనం, యుద్ధం జరిగిన నది సరైన వరుస ఏది?",
   "options": [
@@ -715,12 +716,12 @@
   "explanation": {
    "correct": "Sudas led the Bharatas to victory on the Parushni, now called Ravi. Each part of the combination must match.",
    "perOption": [
-    "This changes both the victor's people and the river.",
-    "Vasishtha supported the ruler in a priestly role.",
-    "The Sutlej belongs to a different geographical identification.",
-    "The ruler, people and modern river all fit the account."
+    "Sudas led Bharatas on the Ravi, not Purus on the Beas.",
+    "Vasishtha was a priest supporting the ruler; Sudas was the victor.",
+    "The battle occurred on the Ravi, not the Sutlej.",
+    "Sudas, the Bharatas and the Ravi correctly identify all three details."
    ],
-   "fastestValidMethod": "Eliminate the priest before checking the competing river names.",
+   "fastestValidMethod": "Choose Sudas first, then check Bharatas and Ravi.",
    "commonTrap": "A priest who supports a ruler is not the victorious ruler.",
    "teluguReasoning": "గెలిచిన రాజు సుదాసుడు. భరతులు అతని జనం. వసిష్ఠుడు పురోహితుడిగా కనిపిస్తాడు. పరుష్ణి నేటి రావి అని కలిపితే మూడు గుర్తులూ సరిపోతాయి."
   },
@@ -737,13 +738,13 @@
  },
  {
   "id": "vedic-age.q17",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u04-political",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Which statements fit early chiefly offices?\n1. The purohita supplied priestly support.\n2. The senani could lead a temporary muster.",
-  "stemTelugu": "తొలి కాలపు పదవుల గురించి ఏవి సరైనవి?\n1. పురోహితుడు ఆచారపరంగా రాజుకు తోడుగా ఉన్నాడు.\n2. అవసరానికి సమీకరించిన యోధులకు సేనాని నాయకత్వం వహించవచ్చు.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about officials of the Early Vedic chief:\n1. The purohita performed rituals and prayers for the chief.\n2. The senani led fighters gathered when needed.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "తొలి వేదకాల నాయకుడి అధికారుల గురించి కింది వాక్యాలను పరిశీలించండి:\n1. పురోహితుడు నాయకుడి కోసం యజ్ఞాలు, ప్రార్థనలు నిర్వహించేవాడు.\n2. అవసరానికి సమీకరించిన యోధులకు సేనాని నాయకత్వం వహించవచ్చు.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -760,12 +761,12 @@
   "explanation": {
    "correct": "The purohita performed priestly duties and the senani led fighters. Fighters could assemble for war without forming a standing army.",
    "perOption": [
-    "This retains the priest yet drops the valid military function.",
-    "This acknowledges fighters but needlessly excludes the priest.",
-    "The two functions can coexist without permanent military employment.",
-    "The account provides evidence for both of these offices."
+    "This omits the senani’s correct role of leading fighters.",
+    "This omits the purohita’s correct role of priestly support.",
+    "Purohita served as priest and senani led fighters; both are correct.",
+    "Both named offices and their stated functions are correct."
    ],
-   "fastestValidMethod": "Assign each office its own activity before inferring institutional scale.",
+   "fastestValidMethod": "Match purohita with priestly work and senani with fighters.",
    "commonTrap": "A military title by itself cannot prove a permanent army.",
    "teluguReasoning": "పురోహితుడు యజ్ఞంలోనూ ప్రార్థనలోనూ తోడుంటాడు. సేనాని యోధులను నడిపిస్తాడు. సేనాని ఉన్నాడని ఏడాది పొడవునా శాశ్వత సైన్యం ఉందని తేలదు."
   },
@@ -783,13 +784,13 @@
  },
  {
   "id": "vedic-age.q18",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u04-political",
   "qtype": "STATEMENT",
   "difficulty": "L3",
   "stem": "Consider the following statements:\n1. Samiti is associated with acceptance or selection of the chief.\n2. Kulapa headed a family.\n3. Gramani always meant the priest conducting sacrifices.\nWhich of the statements given above are correct?",
-  "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. సమితికి నాయకుడి ఎంపిక లేదా ఆమోదంతో సంబంధం ఉంది.\n2. Kulapa కుటుంబ పెద్ద.\n3. Gramani ఎప్పుడూ యజ్ఞం నిర్వహించే పురోహితుడినే సూచించేది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
+  "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. సమితికి నాయకుడి ఎంపిక లేదా ఆమోదంతో సంబంధం ఉంది.\n2. కులప కుటుంబ పెద్ద.\n3. గ్రామణి ఎప్పుడూ యజ్ఞం నిర్వహించే పురోహితుడినే సూచించేది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "1 and 2 only",
@@ -806,14 +807,14 @@
   "explanation": {
    "correct": "Samiti is associated with acceptance or selection of the chief. Kulapa headed a family. Gramani headed a fighting group and later a village.",
    "perOption": [
-    "This omits the correct role of the family head.",
-    "Both assembly function and family leadership are correctly identified.",
-    "This substitutes priestly work for the gramani’s fighting-group role.",
-    "The priestly identification in statement 3 is incorrect."
+    "Statement 2 is also correct: kulapa headed a family.",
+    "Samiti’s role and kulapa’s family leadership are both correctly stated.",
+    "Statement 3 wrongly assigns priestly duties to gramani.",
+    "Gramani led a fighting group and later a village, not sacrifices."
    ],
    "fastestValidMethod": "Distinguish the assembly, family head and fighting-group head.",
    "commonTrap": "Gramani led a fighting group; purohita supplied priestly support to the chief.",
-   "teluguReasoning": "సమితి నాయకుడి ఆమోదంతో సంబంధం ఉన్న సమావేశం. Kulapa కుటుంబ పెద్ద. Gramani చిన్న పోరాట బృందానికి నాయకుడు; పురోహితుడు కాదు."
+   "teluguReasoning": "సమితి నాయకుడి ఆమోదంతో సంబంధం ఉన్న సమావేశం. కులప కుటుంబ పెద్ద. గ్రామణి చిన్న పోరాట బృందానికి నాయకుడు; పురోహితుడు కాదు."
   },
   "factIds": [
    "F13",
@@ -830,42 +831,41 @@
  },
  {
   "id": "vedic-age.q19",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u04-political",
   "qtype": "CASE",
   "difficulty": "L2",
-  "stem": "Chiefship could remain within a family while acceptance by followers also mattered. Which conclusion follows?",
-  "stemTelugu": "ప్రజల ఆమోదమూ వారసత్వ ధోరణీ రెండూ ఉన్నాయని వర్ణన చెబుతోంది. రెండింటికీ సరిపడే తీర్మానం ఏది?",
+  "stem": "An Early Vedic official supervises pasture grounds and leads family or fighting-group heads into battle. Which title fits?",
+  "stemTelugu": "తొలి వేదకాలంలో పచ్చిక భూముల బాధ్యత చూసి, కుటుంబ లేదా పోరాట బృందాల పెద్దలను యుద్ధానికి నడిపిన పదవి ఏది?",
   "options": [
-   "Every chief served a fixed elected term",
-   "Every son succeeded automatically",
-   "Chiefly succession cannot be reduced to either universal rule",
-   "There were no chiefs"
+   "Kulapa",
+   "Purohita",
+   "Vrajapati",
+   "Gramani"
   ],
   "optionsTelugu": [
-   "ప్రతి నాయకుడికీ నిర్ణీత ఎన్నిక కాలం",
-   "ప్రతి కొడుకూ తప్పకుండా రాజయ్యాడు",
-   "అన్ని సందర్భాలకూ ఒకే వారసత్వ నియమం చెప్పలేం",
-   "నాయకులే లేరు"
+   "కులప",
+   "పురోహితుడు",
+   "వ్రజపతి",
+   "గ్రామణి"
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Chiefship could remain within a family while acceptance by followers also mattered. Neither automatic succession nor a fixed elected term applies universally.",
+   "correct": "Vrajapati supervised pasture grounds and led family or fighting-group heads into battle. Kulapa headed a family.",
    "perOption": [
-    "Selection does not establish fixed terms or modern elections.",
-    "Hereditary tendencies fall short of automatic succession everywhere.",
-    "This preserves both recognition and the possibility of family succession.",
-    "Disagreement over succession presupposes the existence of chiefs."
+    "Kulapa headed a family; the pasture role belongs to vrajapati.",
+    "Purohita performed priestly duties rather than supervising pasture grounds.",
+    "Vrajapati combines the pasture responsibility and leadership described.",
+    "Gramani headed a fighting group and later a village."
    ],
-   "fastestValidMethod": "Read tendency and automatic as claims of different strength.",
-   "commonTrap": "Evidence for acceptance does not specify a modern election procedure.",
-   "teluguReasoning": "కొడుకు తరువాత నాయకుడు కావచ్చు. అందుకే ప్రతి కొడుకూ తప్పకుండా రాజవుతాడనలేం. ఆమోదం ఉందంటే ఇప్పటి తరహా ఎన్నిక జరిగినట్టూ కాదు."
+   "fastestValidMethod": "Use supervision of pasture to distinguish vrajapati from the other leaders.",
+   "commonTrap": "Several officials led people, but pasture responsibility identifies vrajapati.",
+   "teluguReasoning": "పచ్చిక భూముల బాధ్యత అనే గుర్తుతో వ్రజపతిని ఎంచుకోవాలి. కులప కుటుంబ పెద్ద. గ్రామణి చిన్న పోరాట బృందానికి, తర్వాత గ్రామానికి పెద్ద. పురోహితుడు యజ్ఞాలు నిర్వహించేవాడు."
   },
   "factIds": [
-   "F29",
-   "F30",
-   "F56"
+   "F13",
+   "F74"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -877,13 +877,13 @@
  },
  {
   "id": "vedic-age.q20",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u04-political",
   "qtype": "ASSERTION_REASON",
-  "difficulty": "L4",
-  "stem": "Assertion (A): War gains could help finance sacrifices.\nReason (R): Sudas is associated with a victory on the Ravi.",
-  "stemTelugu": "వాదన (A): యుద్ధంలో వచ్చిన సంపదలో కొంత యజ్ఞానికి ఉపయోగపడవచ్చు.\nకారణం (R): రావి నదిపై విజయంతో సుదాసుడికి సంబంధం ఉంది.",
+  "difficulty": "L3",
+  "stem": "Assertion (A): War gains could help finance sacrifices.\nReason (R): Sudas is associated with a victory on the Ravi.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): యుద్ధంలో వచ్చిన సంపదలో కొంత యజ్ఞానికి ఉపయోగపడవచ్చు.\nకారణం (R): రావి నదిపై విజయంతో సుదాసుడికి సంబంధం ఉంది.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -900,12 +900,12 @@
   "explanation": {
    "correct": "War gains could be distributed to priests and used for sacrifices. The location of Sudas’s victory is true but does not explain this use of wealth.",
    "perOption": [
-    "A place and victor do not explain how wealth was allocated.",
-    "Both claims hold but the reason supplies no distribution rule.",
-    "The river and victorious ruler are correctly associated.",
-    "The use of some captured wealth for sacrifice is attested."
+    "The location of a victory does not explain the distribution of captured wealth.",
+    "Both are true, but naming Sudas’s battle does not explain sacrificial funding.",
+    "Sudas’s victory on the Ravi is true, so R is not false.",
+    "Captured wealth did help finance sacrifices, so A is not false."
    ],
-   "fastestValidMethod": "Look for a mechanism connecting battle gains with sacrifice.",
+   "fastestValidMethod": "Ask whether the battle location explains how captured wealth was spent.",
    "commonTrap": "Two facts about conflict need not explain each other.",
    "teluguReasoning": "రావి దగ్గర ఎవరు గెలిచారో కారణం చెబుతోంది. యుద్ధంలో వచ్చిన సంపదను ఎలా పంచారో అది చెప్పదు. రెండు మాటలు నిజమైనా ఒకటి మరొకదానికి వివరణ కాదు."
   },
@@ -923,13 +923,13 @@
  },
  {
   "id": "vedic-age.q21",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u05-social",
   "qtype": "STATEMENT",
   "difficulty": "L3",
-  "stem": "Consider the following statements:\n1. Apala and Ghosha were women hymn composers.\n2. Ushas was the woman poet who led the Bharatas in battle.\n3. The Purusha Sukta belongs to mandala ten.\nWhich of the statements given above are correct?",
-  "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. అపాల, ఘోష స్త్రీ మంత్రకర్తలు.\n2. ఉషస్సు భరతులను యుద్ధంలో నడిపించిన స్త్రీ కవయిత్రి.\n3. పురుషసూక్తం పదో మండలంలో ఉంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
+  "stem": "Consider the following statements:\n1. Apala and Ghosha were women hymn composers.\n2. Ushas was a woman who composed Rigvedic hymns.\n3. The Purusha Sukta belongs to mandala ten.\nWhich of the statements given above are correct?",
+  "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. అపాల, ఘోష స్త్రీ మంత్రకర్తలు.\n2. ఉషస్సు ఋగ్వేద మంత్రాలు రచించిన స్త్రీ.\n3. పురుషసూక్తం పదో మండలంలో ఉంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 and 3 only",
    "1 and 2 only",
@@ -946,14 +946,14 @@
   "explanation": {
    "correct": "Apala and Ghosha were women hymn composers. The Purusha Sukta belongs to mandala ten. Ushas personifies dawn.",
    "perOption": [
-    "The women composers and the hymn’s location are both correct.",
-    "This accepts the false identification of Ushas.",
-    "This omits the women composers and accepts the false battle claim.",
-    "Ushas is dawn personified, not the Bharata battle leader."
+    "The women composers and the tenth-mandala location are both correct.",
+    "Statement 2 wrongly treats the dawn goddess as a woman poet.",
+    "Ushas was the dawn goddess; the battle-leader claim is false.",
+    "Statement 2 is false because Ushas personifies dawn."
    ],
-   "fastestValidMethod": "Separate a woman composer from a goddess before locating the hymn.",
+   "fastestValidMethod": "Distinguish Ushas the goddess from women poets; then locate the Purusha Sukta.",
    "commonTrap": "A female deity is not evidence that she composed a hymn.",
-   "teluguReasoning": "అపాల, ఘోష మంత్రాలు రచించిన స్త్రీలు. ఉషస్సు ఉదయానికి దేవతా రూపం. భరతులను నడిపింది సుదాసుడు. పురుషసూక్తం పదో మండలంలో ఉంది."
+   "teluguReasoning": "అపాల, ఘోష మంత్రాలు రచించిన స్త్రీలు. ఉషస్సు ఉదయానికి దేవత; మంత్రకర్త కాదు. పురుషసూక్తం పదో మండలంలో ఉంది. మొదటి, మూడో వాక్యాలు సరైనవి."
   },
   "factIds": [
    "F23",
@@ -971,13 +971,13 @@
  },
  {
   "id": "vedic-age.q22",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u05-social",
   "qtype": "STATEMENT",
   "difficulty": "L2",
-  "stem": "Consider the Purusha Sukta.\n1. It belongs to mandalas two through seven.\n2. Its fourfold social image occurs in the tenth mandala.",
-  "stemTelugu": "పురుషసూక్తం గురించి పరిశీలించండి.\n1. అది రెండు నుంచి ఏడు మండలాల్లో ఉంది.\n2. నాలుగు సామాజిక వర్గాల వర్ణన పదో మండలంలో ఉంది.",
+  "stem": "Consider the following statements about the Purusha Sukta:\n1. It belongs to Rigvedic mandalas 2–7.\n2. It links the Rajanya with the arms of the cosmic being.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "పురుషసూక్తం గురించి కింది వాక్యాలను పరిశీలించండి:\n1. అది ఋగ్వేదంలోని 2–7 మండలాల్లో ఉంది.\n2. అది రాజన్యుడిని విశ్వపురుషుని చేతులతో కలుపుతుంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -992,16 +992,16 @@
   ],
   "correctOptionIndex": 1,
   "explanation": {
-   "correct": "The Purusha Sukta is Rigveda 10.90. It belongs to mandala ten, outside the older family books numbered 2–7.",
+   "correct": "The Purusha Sukta is in mandala ten. It links Rajanya with the arms, so only statement 2 is correct.",
    "perOption": [
-    "The family books do not contain the cited hymn.",
-    "The tenth mandala gives the required textual location.",
-    "The same hymn cannot occupy both locations as claimed.",
-    "The reference to mandala ten is explicitly supported."
+    "The hymn is in mandala ten, not mandalas 2–7.",
+    "Rajanya is correctly linked with the arms in the hymn.",
+    "Statement 1 incorrectly places the hymn in the older family books.",
+    "Statement 2 correctly identifies the Rajanya–arms pairing."
    ],
-   "fastestValidMethod": "Read the first number of the hymn citation as the mandala.",
-   "commonTrap": "The oldest collection still includes relatively late textual layers.",
-   "teluguReasoning": "సూక్తం సంఖ్య ముందు వచ్చే సంఖ్య మండలం చెబుతుంది. పురుషసూక్తం పదో మండలంలో ఉంది. దాన్ని తొలినాటి కుటుంబ మండలాల్లో పెట్టకూడదు."
+   "fastestValidMethod": "Locate the hymn in mandala ten, then check the body-part pair.",
+   "commonTrap": "Do not confuse the older family books with the tenth mandala.",
+   "teluguReasoning": "పురుషసూక్తం పదో మండలంలో ఉంది. అందులో రాజన్యుడికి చేతులను జతచేస్తారు. మొదటి వాక్యం తప్పు; రెండో వాక్యం సరైనది."
   },
   "factIds": [
    "F23",
@@ -1017,40 +1017,41 @@
  },
  {
   "id": "vedic-age.q23",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u05-social",
   "qtype": "CASE",
   "difficulty": "L2",
-  "stem": "A Rigvedic speaker composes poems, his father heals and his mother grinds grain. What can this example establish?",
-  "stemTelugu": "ఋగ్వేద వర్ణనలో కొడుకు కవి, తండ్రి వైద్యుడు, తల్లి ధాన్యం విసురుతుంది. దీనితో ఏది చెప్పవచ్చు?",
+  "stem": "A list is being prepared of Rigvedic women hymn composers. Which group belongs in it?",
+  "stemTelugu": "ఋగ్వేద మంత్రాలు రచించిన స్త్రీల జాబితాలో ఏ సమూహాన్ని చేర్చాలి?",
   "options": [
-   "Every household had these three jobs",
-   "No differences of status existed",
-   "All priests farmed their own land",
-   "Occupations could differ within a household"
+   "Apala, Ghosha, Ushas and Lopamudra",
+   "Apala, Vishvavara, Ushas and Soma",
+   "Ghosha, Lopamudra, Ushas and Pushan",
+   "Apala, Ghosha, Vishvavara and Lopamudra"
   ],
   "optionsTelugu": [
-   "ప్రతి ఇంట్లో ఈ మూడు పనులే",
-   "స్థాయి తేడాలే లేవు",
-   "పురోహితులందరూ సొంత భూమి సాగు చేశారు",
-   "ఒకే ఇంట్లో వృత్తులు వేరుగా ఉండవచ్చు"
+   "అపాల, ఘోష, ఉషస్సు, లోపాముద్ర",
+   "అపాల, విశ్వవార, ఉషస్సు, సోముడు",
+   "ఘోష, లోపాముద్ర, ఉషస్సు, పూషణుడు",
+   "అపాల, ఘోష, విశ్వవార, లోపాముద్ర"
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "The poet, his father and his mother did different work. This example shows occupational variety within one family, not the occupations of every household.",
+   "correct": "Apala, Ghosha, Vishvavara and Lopamudra were women hymn composers. Ushas, Soma and Pushan are divine figures.",
    "perOption": [
-    "One household cannot establish a universal occupational pattern.",
-    "Different occupations do not remove all status inequalities.",
-    "The verse gives no landholding information about priests.",
-    "Different work within this family is directly demonstrated."
+    "Ushas is the dawn goddess, not a woman hymn composer.",
+    "Ushas and Soma are deities, not women composers.",
+    "Ushas and Pushan are deities, not women composers.",
+    "All four names belong to women hymn composers."
    ],
-   "fastestValidMethod": "Count the specific occupations and preserve the limited scope.",
-   "commonTrap": "One counterexample to uniform work does not prove absolute equality.",
-   "teluguReasoning": "ఇక్కడ మూడు పనులూ ఒకే కుటుంబంలో కనిపిస్తున్నాయి. అన్ని ఇళ్లూ అచ్చంగా ఇలాగే ఉన్నాయని లేదా ఎక్కడా అసమానత లేదని ఈ వాక్యం చెప్పదు."
+   "fastestValidMethod": "Remove groups containing a deity instead of a woman composer.",
+   "commonTrap": "A goddess praised in a hymn is not its woman author.",
+   "teluguReasoning": "అపాల, ఘోష, విశ్వవార, లోపాముద్ర మంత్రకర్తలు. ఉషస్సు ఉదయానికి దేవత. సోముడు, పూషణుడు కూడా దేవతల పేర్లు. కవయిత్రుల పేర్లున్న నాలుగో జాబితానే సరైనది."
   },
   "factIds": [
-   "F59"
+   "F71",
+   "F61"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -1062,11 +1063,11 @@
  },
  {
   "id": "vedic-age.q24",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u05-social",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. Dicing, music and dancing were recreations.\n2. Horse and chariot races were known.\n3. Every early chariot race was a royal consecration.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. పాచికలు, సంగీతం, నృత్యం వినోదాలుగా ఉండేవి.\n2. గుర్రపు పందేలు, రథపందేలు ఉండేవి.\n3. తొలి కాలంలోని ప్రతి రథపందెం రాజు అభిషేకమే.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -1085,12 +1086,12 @@
   "explanation": {
    "correct": "Dicing, music and dancing were recreations. Horse and chariot races were known. Recreation and royal consecration have different purposes.",
    "perOption": [
-    "This omits the correct statement about races.",
-    "Both recreation statements are true; the universal consecration claim is false.",
-    "This wrongly makes every race a royal consecration.",
-    "Statement 3 confuses everyday recreation with royal ritual."
+    "Statement 2 is also true: horse and chariot races were known.",
+    "Both recreation statements are correct; not every race was royal consecration.",
+    "Statement 3 wrongly turns every chariot race into a consecration.",
+    "Statement 3 is false: ordinary racing and royal consecration had different purposes."
    ],
-   "fastestValidMethod": "Check recreation separately from the purpose of a royal rite.",
+   "fastestValidMethod": "Separate ordinary recreation from royal ceremonies.",
    "commonTrap": "Vajapeya’s race does not turn all racing into consecration.",
    "teluguReasoning": "పాచికలు, సంగీతం, నృత్యం, పందేలు వినోదాలు. వాజపేయంలో రథపందెం ఉందని ప్రతి పందెమూ రాజు అభిషేకమని చెప్పలేం."
   },
@@ -1108,13 +1109,13 @@
  },
  {
   "id": "vedic-age.q25",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u05-social",
   "qtype": "ASSERTION_REASON",
-  "difficulty": "L3",
-  "stem": "Assertion (A): Early household patriarchy could coexist with women composing hymns.\nReason (R): A pattern of household authority does not exclude every form of women's intellectual participation.",
-  "stemTelugu": "వాదన (A): పురుషాధిక్య కుటుంబ వ్యవస్థలోనూ స్త్రీలు సూక్తాలు రచించి ఉండవచ్చు.\nకారణం (R): ఇంటి అధికారం ఎవరిదన్నది స్త్రీల మేధోపాత్రలన్నింటినీ నిర్ణయించదు.",
+  "difficulty": "L2",
+  "stem": "Assertion (A): Ushas belongs in a list of Rigvedic deities, not women hymn composers.\nReason (R): Ushas personifies dawn in Rigvedic worship.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): ఉషస్సును ఋగ్వేద దేవతల జాబితాలో చేర్చాలి; స్త్రీ మంత్రకర్తల జాబితాలో కాదు.\nకారణం (R): ఋగ్వేద ఆరాధనలో ఉషస్సు ఉదయానికి దేవతా రూపం.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -1129,20 +1130,19 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Household authority commonly rested with men, while some women composed hymns. Intellectual participation and equal household authority are different claims.",
+   "correct": "Ushas personifies dawn and is a deity. This explains why Ushas differs from women composers such as Apala.",
    "perOption": [
-    "The reason separates two dimensions that the sources document together.",
-    "The distinction directly explains how the observations can coexist.",
-    "Household authority does not determine every composer's identity.",
-    "Named examples support the possibility expressed in the assertion."
+    "The dawn deity identification directly explains the classification.",
+    "The reason explains why Ushas belongs among deities.",
+    "Ushas does personify dawn, making the reason true.",
+    "The assertion correctly separates a deity from women composers."
    ],
-   "fastestValidMethod": "Distinguish evidence about authorship from evidence about family power.",
-   "commonTrap": "Acknowledging a woman poet need not imply equal political authority.",
-   "teluguReasoning": "ఇంటి నిర్ణయం ఎవరు తీసుకున్నారన్నదీ మంత్రం ఎవరు రచించారన్నదీ వేరు ప్రశ్నలు. అందుకే పురుషాధిక్యం, స్త్రీ రచనలు రెండూ ఒకేచోట కనిపించవచ్చు."
+   "fastestValidMethod": "Identify whether Ushas is the composer or the deity praised.",
+   "commonTrap": "Do not confuse a female deity with a woman poet.",
+   "teluguReasoning": "ఉషస్సు తెల్లవారుజామును దేవతగా చూపే పేరు. అందుకే దేవతల జాబితాలో ఉంటుంది. అపాల వంటి మంత్రకర్త కాదు. కారణం ఈ తేడాను వివరిస్తుంది."
   },
   "factIds": [
-   "F28",
-   "F60",
+   "F61",
    "F71"
   ],
   "conceptIds": [
@@ -1155,11 +1155,11 @@
  },
  {
   "id": "vedic-age.q26",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u06-economic",
   "qtype": "DIRECT",
-  "difficulty": "L2",
+  "difficulty": "L1",
   "stem": "Which Rigvedic expression links a search for cattle with conflict?",
   "stemTelugu": "పశువుల అన్వేషణకీ పోరాటానికీ సంబంధాన్ని చూపే ఋగ్వేద పదం ఏది?",
   "options": [
@@ -1178,14 +1178,14 @@
   "explanation": {
    "correct": "Gavishti means a search for cattle and could denote conflict. Herds were valuable resources that groups sought to protect or capture.",
    "perOption": [
-    "Vrihi is the later textual name for rice.",
-    "Gotra came to denote a grouping by descent.",
-    "Cattle seeking and conflict meet in this expression.",
-    "Grihastha designates the householder stage of life."
+    "Vrihi means rice, rather than a search for cattle.",
+    "Gotra concerns common descent, rather than cattle seeking or battle.",
+    "Gavishti means searching for cattle and could refer to conflict.",
+    "Grihastha is household life, rather than a cattle-searching activity."
    ],
-   "fastestValidMethod": "Recall the term's literal connection with searching for cows.",
+   "fastestValidMethod": "Recall gavishti as cattle seeking and conflict.",
    "commonTrap": "A cattle-related origin of another word does not make it a battle term.",
-   "teluguReasoning": "గోవులను వెతకడం అనే భావం నుంచి పశువుల కోసం పోరాటం గుర్తుకు వస్తుంది. గోత్రం అనే పదానికి పశువులతో సంబంధం ఉన్నా సమాధానం గవిష్టి."
+   "teluguReasoning": "గవిష్టి అంటే గోవులను వెతకడం. పశువుల కోసం జరిగే పోరాటానికీ ఆ పదం వాడారు. గోత్రం వంశానికి, గృహస్థం జీవిత దశకు, వ్రీహి వరికి సంబంధించినవి."
   },
   "factIds": [
    "F57"
@@ -1200,13 +1200,13 @@
  },
  {
   "id": "vedic-age.q27",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u06-economic",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Evaluate two economic claims.\n1. Cattle figured in exchanges and gifts.\n2. Knowledge of yava is compatible with pastoral predominance.",
-  "stemTelugu": "తొలి ఆర్థిక జీవనంపై ఏవి సరైనవి?\n1. పశువులు మార్పిడిలోనూ కానుకల్లోనూ కనిపిస్తాయి.\n2. యవ పంట తెలిసినా పశుపోషణ ప్రధానంగా ఉండవచ్చు.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about the Early Vedic economy:\n1. Cattle were used in exchanges and gifts.\n2. Small-scale cultivation supplemented herding.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "తొలి వేదకాల ఆర్థిక జీవనం గురించి కింది వాక్యాలను పరిశీలించండి:\n1. పశువులను మార్పిడిలోనూ కానుకల్లోనూ ఉపయోగించారు.\n2. పశుపోషణకు తోడుగా కొంత వ్యవసాయం సాగింది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -1221,16 +1221,16 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Cattle served in exchanges and gifts, while small-scale cultivation supplemented herding. Yava therefore fits a mainly pastoral economy.",
+   "correct": "Cattle were used in exchanges and gifts. Small-scale cultivation also supplied food alongside herding.",
    "perOption": [
-    "This overlooks the evidence for supplementary farming.",
-    "This leaves out the attested role of cattle in transfers.",
-    "The livestock and crop observations are mutually compatible.",
-    "Both claims rest on specific economic examples."
+    "This omits statement 2: small-scale farming supplemented herding.",
+    "This omits statement 1: cattle were used in gifts and exchange.",
+    "Both cattle exchange and supplementary cultivation were present.",
+    "Both statements correctly describe activities in the early economy."
    ],
-   "fastestValidMethod": "Separate the leading occupation from the range of known activities.",
+   "fastestValidMethod": "Check cattle exchange and supplementary farming separately.",
    "commonTrap": "Knowing how to cultivate does not establish agricultural predominance.",
-   "teluguReasoning": "పశువులే ప్రధాన సంపద అయినా కొంత సాగు ఉండవచ్చు. యవ పంట ప్రస్తావన పశుపోషణ అంతరించిందని చెప్పదు. రెండూ కలిపి చదవాలి."
+   "teluguReasoning": "పశువులను ఇచ్చిపుచ్చుకునేవారు, కానుకలుగానూ ఇచ్చేవారు. కొంత వ్యవసాయం కూడా ఉండేది. పశుపోషణ ప్రధానమైనా సాగు తెలియదని కాదు. రెండు వాక్యాలూ సరైనవి."
   },
   "factIds": [
    "F16",
@@ -1246,35 +1246,35 @@
  },
  {
   "id": "vedic-age.q28",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u06-economic",
   "qtype": "DIRECT",
-  "difficulty": "L3",
-  "stem": "Which interpretation of ayas best fits the chronological evidence?",
-  "stemTelugu": "అయస్ అనే పదానికి కాలాన్ని బట్టి సరైన అర్థ వివరణ ఏది?",
+  "difficulty": "L2",
+  "stem": "What did early ayas and later krishna ayas usually refer to, respectively?",
+  "stemTelugu": "తొలి అయస్, తర్వాతి కృష్ణ అయస్ సాధారణంగా వరుసగా ఏ లోహాలను సూచించాయి?",
   "options": [
-   "Early copper or bronze, later dark ayas as iron",
-   "Early iron only, later wood",
-   "Always silver",
-   "Always a particular coin"
+   "Copper or bronze; iron",
+   "Iron; wood",
+   "Silver; silver",
+   "A coin; a coin"
   ],
   "optionsTelugu": [
-   "మొదట రాగి లేదా కంచు, తర్వాత నల్ల అయస్ అంటే ఇనుము",
-   "మొదట ఇనుమే, తర్వాత చెక్క",
-   "ఎప్పుడూ వెండే",
-   "ఎప్పుడూ ఒక నాణెమే"
+   "రాగి లేదా కంచు; ఇనుము",
+   "ఇనుము; చెక్క",
+   "వెండి; వెండి",
+   "ఒక నాణెం; ఒక నాణెం"
   ],
   "correctOptionIndex": 0,
   "explanation": {
    "correct": "Early ayas usually means copper or bronze. Later krishna ayas and shyama ayas refer to dark metal identified as iron.",
    "perOption": [
-    "This preserves the difference made by period and adjective.",
-    "Early ayas and later dark ayas do not support this reversed metal sequence.",
-    "Silver cannot stand for every occurrence of the term.",
-    "The word names metal rather than a fixed coin denomination."
+    "Early ayas usually means copper or bronze; later dark ayas means iron.",
+    "The early term does not mean only iron, and later ayas does not mean wood.",
+    "Early ayas usually meant copper or bronze; later krishna ayas meant iron, not silver.",
+    "Ayas names metal, not a particular denomination of coin."
    ],
-   "fastestValidMethod": "Check the modifying adjective before naming the metal.",
+   "fastestValidMethod": "Read both the period and the complete metal expression.",
    "commonTrap": "The later iron identification cannot automatically be read into earlier passages.",
    "teluguReasoning": "అయస్ ఒక్కటే వస్తే తొలిదశలో రాగి లేదా కంచు గుర్తుంచుకో. కృష్ణ అనే విశేషణంతో తర్వాతి కాలంలో వస్తే ఇనుము అని వేరు చేయాలి."
   },
@@ -1292,40 +1292,42 @@
  },
  {
   "id": "vedic-age.q29",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u06-economic",
   "qtype": "CASE",
-  "difficulty": "L2",
-  "stem": "Cattle provide a measure for exchanging goods. Which further conclusion would require independent evidence?",
-  "stemTelugu": "వస్తువుల విలువను పశువుల లెక్కలో చెబుతున్నారు. ఇంకా వేరే ఆధారం అవసరమైన తీర్మానం ఏది?",
+  "difficulty": "L1",
+  "stem": "A Rigvedic description calls a man wealthy because he owns many cattle. Which term describes him?",
+  "stemTelugu": "ఋగ్వేద వర్ణనలో ఎన్నో పశువులు ఉన్నందుకు ఒక వ్యక్తిని సంపన్నుడిగా పేర్కొన్నారు. అతనిని సూచించే పదం ఏది?",
   "options": [
-   "Livestock could express relative value",
-   "Goods could change hands",
-   "Herds could constitute wealth",
-   "A mint issued standard coins for transactions"
+   "Gavishti",
+   "Yava",
+   "Vrihi",
+   "Gomat"
   ],
   "optionsTelugu": [
-   "పశువులతో తులనాత్మక విలువ చెప్పవచ్చు",
-   "వస్తువులు మార్పిడి కావచ్చు",
-   "మందలు సంపద కావచ్చు",
-   "ప్రామాణిక నాణేలు ముద్రించే కేంద్రం ఉంది"
+   "గవిష్టి",
+   "యవ",
+   "వ్రీహి",
+   "గోమత్"
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "Cattle could serve as a measure or medium of exchange. That practice does not establish a mint or standard coin issue.",
+   "correct": "Gomat describes a cattle-rich person. Gavishti means searching for cattle and could refer to conflict.",
    "perOption": [
-    "A value expressed in cattle supports this limited inference.",
-    "Direct exchange provides a route for transferring goods.",
-    "Livestock can serve as wealth in the account.",
-    "No coin production is established by a cattle valuation."
+    "Gavishti names cattle seeking or conflict, not the wealthy person.",
+    "Yava usually means barley, not a cattle owner.",
+    "Vrihi means rice, not a wealthy cattle owner.",
+    "Gomat describes wealth through possession of many cattle."
    ],
-   "fastestValidMethod": "Separate the way value is measured from the means of payment.",
-   "commonTrap": "A common measure of worth does not itself establish coinage.",
-   "teluguReasoning": "పశువుల విలువలో ధర పోల్చారంటే నాణేలు ముద్రించారని కాదు. ముద్రణ కేంద్రం గురించి చెప్పాలంటే దానికి ప్రత్యేక ఆధారం కావాలి."
+   "fastestValidMethod": "Distinguish the cattle owner from the activity of seeking cattle.",
+   "commonTrap": "Gomat and gavishti both concern cattle but have different meanings.",
+   "teluguReasoning": "పశువులు ఎక్కువగా ఉన్న వ్యక్తి గోమత్. వాటిని వెతకడం లేదా వాటి కోసం పోరు గవిష్టి. యవ బార్లీ, వ్రీహి వరి. వ్యక్తిని అడిగారు కాబట్టి గోమత్ ఎంచుకోవాలి."
   },
   "factIds": [
-   "F58"
+   "F57",
+   "F58",
+   "F62"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -1337,13 +1339,13 @@
  },
  {
   "id": "vedic-age.q30",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u06-economic",
   "qtype": "MATCH",
   "difficulty": "L3",
-  "stem": "Match the economic clues.\nList I: A. Gomat B. Yava C. Gavishti\nList II: i. Barley ii. Cattle-rich iii. Search for cows",
-  "stemTelugu": "ఆర్థిక పదాలను జతపరచండి.\nజాబితా I: A. గోమత్ B. యవ C. గవిష్టి\nజాబితా II: i. బార్లీ ii. పశుసంపన్నుడు iii. గోవుల అన్వేషణ",
+  "stem": "Match List I (Early Vedic economic term) with List II (meaning):\nList I:\nA. Gomat\nB. Yava\nC. Gavishti\nList II:\ni. Barley\nii. Cattle-rich\niii. Search for cows",
+  "stemTelugu": "జాబితా Iలోని తొలి వేదకాల ఆర్థిక పదాలను జాబితా IIలోని అర్థాలతో జతపరచండి:\nజాబితా I:\nA. గోమత్\nB. యవ\nC. గవిష్టి\nజాబితా II:\ni. బార్లీ\nii. పశుసంపన్నుడు\niii. గోవుల అన్వేషణ",
   "options": [
    "A-iii, B-i, C-ii",
    "A-ii, B-i, C-iii",
@@ -1360,12 +1362,12 @@
   "explanation": {
    "correct": "Gomat describes a cattle-rich person, yava conventionally means barley, and gavishti means a search for cattle.",
    "perOption": [
-    "The person possessing cows is exchanged with the search.",
-    "The person, crop and activity each receive the proper meaning.",
-    "The cereal is wrongly assigned to a description of wealth.",
-    "This moves the cereal meaning from yava to gavishti."
+    "Gomat is cattle-rich; gavishti is cattle seeking. These meanings are swapped.",
+    "Gomat–cattle-rich, yava–barley and gavishti–cattle seeking are all correct.",
+    "Yava means barley, while gomat describes a cattle-rich person.",
+    "Yava is barley and gavishti is cattle seeking, not the reverse."
    ],
-   "fastestValidMethod": "Resolve the crop first, then distinguish possession from pursuit.",
+   "fastestValidMethod": "Match yava with barley, then separate cattle wealth from cattle seeking.",
    "commonTrap": "Two expressions mentioning cattle describe different economic relationships.",
    "teluguReasoning": "గోమత్ అంటే పశువులు కలిగినవాడు. గవిష్టి అంటే వాటి కోసం వెతకడం. మధ్యలో యవ పంట పేరు. వ్యక్తి, పంట, చర్య వేరుగా చూడు."
   },
@@ -1383,11 +1385,11 @@
  },
  {
   "id": "vedic-age.q31",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u07-religious-cultural",
   "qtype": "DIRECT",
-  "difficulty": "L2",
+  "difficulty": "L1",
   "stem": "Which deity guards rita in the Rigvedic account?",
   "stemTelugu": "ఋగ్వేద వర్ణనలో ఋతం అనే విశ్వక్రమాన్ని కాపాడే దేవుడు ఎవరు?",
   "options": [
@@ -1406,12 +1408,12 @@
   "explanation": {
    "correct": "Varuna guards rita, the ordered course of the cosmos. Agni’s different role concerns fire and sacrificial offerings.",
    "perOption": [
-    "Soma is associated with the pressed ritual drink.",
-    "Varuna's function here is the maintenance of order.",
-    "Pushan is especially linked with herdsmen and paths.",
-    "Agni mediates between worshippers and the gods."
+    "Soma is linked with ritual juice, not guarding rita.",
+    "Varuna is the deity associated with guarding rita.",
+    "Pushan protects paths and herds, rather than guarding rita.",
+    "Agni carries offerings, while the rita clue identifies Varuna."
    ],
-   "fastestValidMethod": "Distinguish cosmic order from the transmission of an offering.",
+   "fastestValidMethod": "The rita clue identifies Varuna.",
    "commonTrap": "Several gods concern natural forces but their particular roles differ.",
    "teluguReasoning": "ఋతం అంటే క్రమం. దాన్ని కాపాడేవాడిగా వరుణుడిని గుర్తించాలి. ఆహుతి చేరవేసే దేవుడెవరు అని అడిగితే అప్పుడు అగ్ని సమాధానం."
   },
@@ -1428,13 +1430,13 @@
  },
  {
   "id": "vedic-age.q32",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u07-religious-cultural",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Which descriptions apply to Soma?\n1. The name occurs for a deity.\n2. The name also denotes juice prepared for sacrifice.",
-  "stemTelugu": "సోమం గురించి ఏ వివరణలు సరైనవి?\n1. దేవత పేరుగా వస్తుంది.\n2. యజ్ఞానికి సిద్ధం చేసే రసానికీ అదే పేరు.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about Soma:\n1. The name occurs for a deity.\n2. The name also denotes juice prepared for sacrifice.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "సోమం గురించి కింది వాక్యాలను పరిశీలించండి:\n1. దేవత పేరుగా వస్తుంది.\n2. యజ్ఞానికి సిద్ధం చేసే రసానికీ అదే పేరు.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -1451,12 +1453,12 @@
   "explanation": {
    "correct": "Soma names both a deity and the pressed juice used in ritual. The same name can describe the divine figure and the offering.",
    "perOption": [
-    "This leaves out the liquid prepared during ritual.",
-    "This drops the divine figure invoked in hymns.",
-    "Both meanings are attested in the religious account.",
-    "Rejecting both contradicts the preparation and praise evidence."
+    "This omits Soma’s other meaning: pressed ritual juice.",
+    "This omits the deity Soma, who is praised in hymns.",
+    "Soma names both the deity and the pressed ritual juice.",
+    "Both meanings are correct, so rejecting both is incorrect."
    ],
-   "fastestValidMethod": "Read praising and pressing as clues to two related meanings.",
+   "fastestValidMethod": "Recall Soma as both a deity and pressed juice.",
    "commonTrap": "An uncertain modern plant identity does not erase ancient preparation evidence.",
    "teluguReasoning": "స్తుతించే చోట సోముడు దేవత. రసం తీసే చోట పానీయం గురించి తెలుస్తుంది. ఇప్పటి ఏ మొక్కో ఖచ్చితంగా తెలియకున్నా ఈ రెండు అర్థాలూ ఉంటాయి."
   },
@@ -1474,13 +1476,13 @@
  },
  {
   "id": "vedic-age.q33",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u07-religious-cultural",
   "qtype": "MATCH",
   "difficulty": "L3",
-  "stem": "Match the divine roles.\nList I: A. Indra B. Agni C. Ushas\nList II: i. Dawn ii. Carries offerings iii. Thunderbolt and victory",
-  "stemTelugu": "దేవతలను లక్షణాలతో జతపరచండి.\nజాబితా I: A. ఇంద్రుడు B. అగ్ని C. ఉషస్సు\nజాబితా II: i. తెల్లవారుజాము ii. ఆహుతులు చేరవేయడం iii. వజ్రం, విజయం",
+  "stem": "Match List I (Rigvedic deity) with List II (role):\nList I:\nA. Indra\nB. Agni\nC. Ushas\nList II:\ni. Dawn\nii. Carries offerings\niii. Thunderbolt and victory",
+  "stemTelugu": "జాబితా Iలోని ఋగ్వేద దేవతలను జాబితా IIలోని పాత్రలతో జతపరచండి:\nజాబితా I:\nA. ఇంద్రుడు\nB. అగ్ని\nC. ఉషస్సు\nజాబితా II:\ni. తెల్లవారుజాము\nii. ఆహుతులు చేరవేయడం\niii. వజ్రం, విజయం",
   "options": [
    "A-ii, B-iii, C-i",
    "A-iii, B-i, C-ii",
@@ -1497,12 +1499,12 @@
   "explanation": {
    "correct": "Indra is associated with thunderbolt and victory, Agni carries offerings, and Ushas personifies dawn. The correct code keeps these three functions separate instead of exchanging fire and dawn.",
    "perOption": [
-    "The thunderbolt and the offering route are exchanged.",
-    "Agni does not supply the dawn identification here.",
-    "Indra's battle role has been transferred to Ushas.",
-    "The martial, sacrificial and dawn clues all align."
+    "Indra has the thunderbolt; Agni carries offerings. This code swaps them.",
+    "Agni carries offerings and Ushas represents dawn, not the reverse.",
+    "Indra is linked with victory, while Ushas represents dawn.",
+    "Indra–victory, Agni–offerings and Ushas–dawn are all correctly matched."
    ],
-   "fastestValidMethod": "Fix dawn to Ushas, then follow the offering through fire.",
+   "fastestValidMethod": "Fix Ushas as dawn, then match Indra and Agni.",
    "commonTrap": "A natural phenomenon alone is too broad to identify the deity.",
    "teluguReasoning": "ఉషస్సుకు తెల్లవారుజాము అనే గుర్తు స్థిరపరచు. ఆహుతిని తీసుకెళ్లేది అగ్ని. మిగిలిన వజ్రం, విజయం ఇంద్రుడికి సరిపోతాయి."
   },
@@ -1519,13 +1521,13 @@
  },
  {
   "id": "vedic-age.q34",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u07-religious-cultural",
   "qtype": "ASSERTION_REASON",
   "difficulty": "L2",
-  "stem": "Assertion (A): Prayers for cattle illuminate economic priorities.\nReason (R): Repeated requests reveal which gains the composers and patrons hoped to secure.",
-  "stemTelugu": "వాదన (A): పశువుల కోసం ప్రార్థనలు ఆర్థిక ప్రాధాన్యాన్ని చూపుతాయి.\nకారణం (R): పదేపదే కోరిన ఫలాలు కవులు, ఆశ్రయదాతలు దేనికి విలువిచ్చారో తెలుపుతాయి.",
+  "stem": "Assertion (A): Pushan is associated with herding and travel in Rigvedic worship.\nReason (R): Pushan protects herdsmen, cattle and paths.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): ఋగ్వేద ఆరాధనలో పూషణుడికి పశువుల సంరక్షణ, ప్రయాణంతో సంబంధం ఉంది.\nకారణం (R): పూషణుడు పశువుల కాపరులను, పశువులను, దారులను రక్షిస్తాడు.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -1540,20 +1542,19 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Repeated prayers for cattle show that worshippers wanted herds. This desired reward connects religious poetry with the pastoral economy.",
+   "correct": "Pushan protects herdsmen, cattle and paths. These roles explain his connection with herding and travel.",
    "perOption": [
-    "Repeatedly desired livestock identifies a valued economic resource.",
-    "The reason states the mechanism behind the inference.",
-    "The requested gains do reveal priorities of the speakers.",
-    "The assertion is supported by the pattern of requests."
+    "Protection of cattle and paths explains both associations.",
+    "The stated protections directly explain herding and travel.",
+    "The reason correctly lists the roles assigned to Pushan.",
+    "Pushan’s listed roles make the assertion true too."
    ],
-   "fastestValidMethod": "Distinguish a desired benefit from proof it was obtained.",
-   "commonTrap": "Requests for cattle cannot supply an actual livestock census.",
-   "teluguReasoning": "ఆవులు కావాలని మళ్లీ మళ్లీ కోరితే పశుసంపదకు ఉన్న విలువ తెలుస్తుంది. కానీ నిజంగా ఎన్ని ఆవులు లభించాయో ఆ ప్రార్థనతో లెక్కించలేం."
+   "fastestValidMethod": "Connect cattle with herding and paths with travel.",
+   "commonTrap": "Ushas represents dawn; that role does not belong to Pushan.",
+   "teluguReasoning": "పశువులు, వాటి కాపరులు పశుపోషణకు సంబంధించినవారు. దారులు ప్రయాణానికి సంబంధించినవి. పూషణుడి రక్షణ పాత్రలే వాదనను వివరిస్తున్నాయి. ఉదయం మాత్రం ఉషస్సుకు సంబంధించినది."
   },
   "factIds": [
-   "F21",
-   "F27"
+   "F61"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -1565,7 +1566,7 @@
  },
  {
   "id": "vedic-age.q35",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u07-religious-cultural",
   "qtype": "STATEMENT",
@@ -1588,12 +1589,12 @@
   "explanation": {
    "correct": "Agni carried sacrificial offerings to the gods. Varuna guarded rita. Ushas, not Pushan, personifies dawn.",
    "perOption": [
-    "This omits Varuna’s correct association with rita.",
-    "This replaces Agni’s valid role with the incorrect Pushan pairing.",
-    "Agni and Varuna are correctly paired; dawn belongs to Ushas.",
-    "Pushan guards herds and paths, while Ushas personifies dawn."
+    "Statement 2 is also correct: Varuna guards rita.",
+    "Statement 3 wrongly gives Ushas’s dawn role to Pushan.",
+    "Agni carries offerings and Varuna guards rita; both are correct.",
+    "Pushan protects paths and herds, so the dawn statement is false."
    ],
-   "fastestValidMethod": "Test the dawn pair first, then separate fire from cosmic order.",
+   "fastestValidMethod": "Reject Pushan–dawn, then check Agni and Varuna.",
    "commonTrap": "Pushan protects herds and paths; Ushas personifies the dawn.",
    "teluguReasoning": "అగ్ని సమర్పణలను చేరవేస్తాడు. వరుణుడు ఋతాన్ని కాపాడతాడు. పూషణుడు పశువులు, దారులతో సంబంధం ఉన్నవాడు; ఉదయం ఉషస్సుకు సంబంధించినది."
   },
@@ -1610,11 +1611,11 @@
  },
  {
   "id": "vedic-age.q36",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u08-later-political",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. Rajasuya concerned royal consecration.\n2. Vajapeya included a race arranged for royal victory.\n3. Stopping the ashvamedha horse challenged the sponsoring ruler.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. రాజసూయం రాజు అభిషేకానికి సంబంధించినది.\n2. వాజపేయంలో రాజు గెలిచేలా రథపందెం ఏర్పాటు చేసేవారు.\n3. అశ్వమేధ గుర్రాన్ని అడ్డుకోవడం యజ్ఞం చేయించే రాజును సవాలు చేయడమే.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -1631,14 +1632,14 @@
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "Rajasuya concerned royal consecration. Vajapeya included a race arranged for royal victory. Stopping the ashvamedha horse challenged the sponsoring ruler. ",
+   "correct": "Rajasuya concerned royal consecration. Vajapeya included a race arranged for royal victory. Stopping the ashvamedha horse challenged the sponsoring ruler.",
    "perOption": [
-    "This leaves out two correctly identified royal actions.",
-    "This omits the correct consecration and horse-test statements.",
-    "This drops the correct meaning of stopping the horse.",
-    "All three actions identify their respective royal rites."
+    "This omits the true race and horse-challenge statements.",
+    "This omits the true consecration and horse-challenge statements.",
+    "Statement 3 is also true: stopping the horse challenged the sponsor.",
+    "Consecration, arranged race and horse challenge are all correctly assigned."
    ],
-   "fastestValidMethod": "Use consecration, staged race and guarded horse as three separate clues.",
+   "fastestValidMethod": "Match each rite with consecration, race or wandering horse.",
    "commonTrap": "A chariot race and a wandering horse are not interchangeable symbols.",
    "teluguReasoning": "రాజసూయానికి అభిషేకం, వాజపేయానికి రాజు గెలిచే రథపందెం గుర్తులు. అశ్వమేధ గుర్రాన్ని అడ్డుకుంటే రాజు ఆధిక్యాన్ని సవాలు చేసినట్లే."
   },
@@ -1656,13 +1657,13 @@
  },
  {
   "id": "vedic-age.q37",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u08-later-political",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Consider bali across the two phases.\n1. An earlier offering could develop into more regular tribute.\n2. Identical vocabulary proves an unchanged degree of obligation.",
-  "stemTelugu": "రెండు దశల్లో బలి గురించి ఏది సరైనది?\n1. తొలి కానుక తర్వాత క్రమమైన కప్పంగా మారవచ్చు.\n2. పదం ఒక్కటే కాబట్టి చెల్లింపు బాధ్యతా యథాతథమే.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about bali in the Vedic period:\n1. Early bali was generally a voluntary contribution to the chief.\n2. Later bali remained entirely voluntary and did not become regular tribute.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "వేదకాలంలో బలి గురించి కింది వాక్యాలను పరిశీలించండి:\n1. తొలి బలి సాధారణంగా నాయకుడికి ఇష్టపూర్వకంగా ఇచ్చే కానుక.\n2. తర్వాతి బలి పూర్తిగా ఇష్టపూర్వకంగానే ఉండి క్రమమైన కప్పంగా మారలేదు.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -1679,12 +1680,12 @@
   "explanation": {
    "correct": "Early bali was generally voluntary, while later tribute became more regular. The same word can survive a change in obligation.",
    "perOption": [
-    "The historical shift preserves the name while changing obligation.",
-    "Word continuity cannot prove an unchanged payment relationship.",
-    "The second inference overlooks precisely the change under discussion.",
-    "The proposed development from contributions is supported by the text."
+    "Early bali was generally voluntary; later tribute became more regular.",
+    "Later bali did become more regular, making statement 2 false.",
+    "Statement 2 wrongly denies the later growth of regular tribute.",
+    "Statement 1 correctly describes early bali as generally voluntary."
    ],
-   "fastestValidMethod": "Ask who could claim the payment and how regularly.",
+   "fastestValidMethod": "Compare generally voluntary early bali with more regular later tribute.",
    "commonTrap": "Reading a later tax back into each early gift distorts chiefship.",
    "teluguReasoning": "బలి పదం రెండు కాలాల్లోనూ ఉన్నా తొలినాటి కానుకకీ తర్వాత క్రమంగా ఇచ్చే కప్పానికీ తేడా ఉంది. పేరు ఒకటే అంటే బాధ్యత ఒకటే కాదు."
   },
@@ -1702,7 +1703,7 @@
  },
  {
   "id": "vedic-age.q38",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u08-later-political",
   "qtype": "CASE",
@@ -1725,12 +1726,12 @@
   "explanation": {
    "correct": "Stopping the guarded horse challenged the sponsoring ruler’s supremacy. Letting it pass could acknowledge his strength.",
    "perOption": [
-    "Stopping the animal signals opposition rather than acceptance.",
-    "The action contests the authority asserted through the horse's passage.",
-    "A contested passage is different from a ceremonial race.",
-    "The challenger acquires no priestly office by this act."
+    "Stopping the horse challenged the sponsor rather than accepting his supremacy.",
+    "The stopped horse signalled a challenge to the sponsoring ruler.",
+    "Vajapeya involved a race; this event belongs to ashvamedha.",
+    "Stopping a horse did not make the challenger a priest."
    ],
-   "fastestValidMethod": "Read the neighbour's action within the territorial claim being tested.",
+   "fastestValidMethod": "Stopping the horse challenges the sponsoring ruler.",
    "commonTrap": "A horse ceremony need not be a competition for racing speed.",
    "teluguReasoning": "గుర్రాన్ని వెళ్లనివ్వడం ఒక అర్థం. అడ్డుకోవడం అంటే యజ్ఞం చేయించే రాజు చెప్పుకున్న ఆధిపత్యాన్ని ప్రశ్నించడం. ఇది రథపందెం ఫలితం కాదు."
   },
@@ -1749,7 +1750,7 @@
  },
  {
   "id": "vedic-age.q39",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u08-later-political",
   "qtype": "STATEMENT",
@@ -1772,12 +1773,12 @@
   "explanation": {
    "correct": "Ratnins included the priest, military leader and principal queen. Bali became more regular tribute in the later phase. Ratnins were participants, not assemblies.",
    "perOption": [
-    "This omits the correct change in bali.",
-    "This wrongly equates consecration participants with assemblies.",
-    "Both the participant list and the tribute change are correct.",
-    "Statement 2 confuses participants with collective assemblies."
+    "Statement 3 is also correct: later bali became more regular.",
+    "Statement 2 wrongly equates ritual participants with assemblies.",
+    "The ratnin list and the later change in bali are correct.",
+    "Ratnins were people, not another name for sabha and samiti."
    ],
-   "fastestValidMethod": "Separate people at consecration from assemblies and revenue.",
+   "fastestValidMethod": "Separate ratnins as people from sabha and samiti as assemblies.",
    "commonTrap": "Ratnins identifies participants, not a meeting of the tribe.",
    "teluguReasoning": "రత్నిన్లు రాజు అభిషేకంలో పాత్ర ఉన్న వ్యక్తులు. సభ, సమితి సమావేశాలు. బలి తర్వాత మరింత క్రమంగా చెల్లించే కప్పంగా మారింది."
   },
@@ -1795,13 +1796,13 @@
  },
  {
   "id": "vedic-age.q40",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u09-later-social",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Evaluate these statements on ashramas.\n1. Samnyasa was equally established in every early account of life stages.\n2. The completed scheme places vanaprastha after grihastha.",
-  "stemTelugu": "ఆశ్రమాల గురించి ఏది సరైనది?\n1. ప్రతి తొలి వర్ణనలోనూ సన్యాసం సమానంగా స్థిరపడింది.\n2. పూర్తి క్రమంలో గృహస్థం తర్వాత వానప్రస్థం వస్తుంది.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about the stages of life called ashramas:\n1. Samnyasa was equally established in every early account of life stages.\n2. The completed scheme places vanaprastha after grihastha.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "ఆశ్రమాలనే జీవిత దశల గురించి కింది వాక్యాలను పరిశీలించండి:\n1. ప్రతి తొలి వర్ణనలోనూ సన్యాసం సమానంగా స్థిరపడింది.\n2. పూర్తి క్రమంలో గృహస్థం తర్వాత వానప్రస్థం వస్తుంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -1818,12 +1819,12 @@
   "explanation": {
    "correct": "Brahmacharya, grihastha and vanaprastha were clearer in the earlier scheme. Samnyasa became established later; vanaprastha follows household life.",
    "perOption": [
-    "The claim of equal early establishment overstates the evidence.",
-    "The sequence correctly follows household life with withdrawal.",
-    "Only the chronological overstatement prevents both from holding.",
-    "The order in the completed scheme is well attested."
+    "Samnyasa became established later, so statement 1 overstates its early position.",
+    "Vanaprastha follows grihastha in the completed sequence of life stages.",
+    "Statement 1 wrongly makes samnyasa equally established in every early account.",
+    "Statement 2 correctly places vanaprastha after household life."
    ],
-   "fastestValidMethod": "Separate the final sequence from the history of its formation.",
+   "fastestValidMethod": "Recall that vanaprastha follows grihastha; samnyasa became established later.",
    "commonTrap": "Knowing four names does not date their equal establishment.",
    "teluguReasoning": "నాలుగు పేర్లు తెలుసుకోవడం ఒకటి. నాలుగో దశ ఎప్పటికి పూర్తిగా స్థిరపడిందో చెప్పడం వేరు. గృహస్థం తర్వాత వానప్రస్థం అనే వరుస సరైనది."
   },
@@ -1840,11 +1841,11 @@
  },
  {
   "id": "vedic-age.q41",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u09-later-social",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. Gotra exogamy required marriage outside one’s gotra.\n2. Brahmacharya was the student stage.\n3. Vanaprastha was the first stage before student life.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. సొంత గోత్రం వెలుపల వివాహం చేసుకోవడం గోత్ర నియమం.\n2. బ్రహ్మచర్యం విద్యార్థి దశ.\n3. వానప్రస్థం విద్యార్థి జీవితానికి ముందున్న మొదటి దశ.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -1863,12 +1864,12 @@
   "explanation": {
    "correct": "Gotra exogamy required marriage outside one’s gotra. Brahmacharya was the student stage. Vanaprastha follows household life.",
    "perOption": [
-    "Both the marriage boundary and student stage are correct.",
-    "This omits the correct student-stage identification.",
-    "This incorrectly puts retirement before education.",
-    "Vanaprastha follows household life, so statement 3 is false."
+    "Marriage outside the gotra and brahmacharya as study are both correct.",
+    "Statement 2 also correctly identifies brahmacharya as student life.",
+    "Statement 3 wrongly places vanaprastha before the student stage.",
+    "Vanaprastha follows household life, making statement 3 false."
    ],
-   "fastestValidMethod": "Classify descent first, then put the life stages in order.",
+   "fastestValidMethod": "Match brahmacharya with study and vanaprastha with withdrawal after household life.",
    "commonTrap": "Gotra identifies shared descent, while ashrama identifies a stage of life.",
    "teluguReasoning": "గోత్రం వంశానికి సంబంధించినది. బ్రహ్మచర్యం విద్యార్థి దశ. గృహస్థ దశ తర్వాత వానప్రస్థం వస్తుంది; చదువుకు ముందు కాదు."
   },
@@ -1886,13 +1887,13 @@
  },
  {
   "id": "vedic-age.q42",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u09-later-social",
   "qtype": "ASSERTION_REASON",
-  "difficulty": "L3",
-  "stem": "Assertion (A): Gargi's participation is evidence against the claim that no woman joined philosophical debate.\nReason (R): One woman participating establishes unrestricted education for all women.",
-  "stemTelugu": "వాదన (A): ఏ స్త్రీ తాత్విక చర్చలో పాల్గొనలేదనే మాటకు గార్గి ఉదాహరణ విరుద్ధం.\nకారణం (R): ఒక స్త్రీ పాల్గొంటే అందరికీ అడ్డులేని విద్య ఉందని తేలుతుంది.",
+  "difficulty": "L2",
+  "stem": "Assertion (A): Gargi participated in philosophical debate in royal courts.\nReason (R): Gargi was the military leader who commanded Sudas’s Bharata forces.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): గార్గి రాజసభల్లో తాత్విక చర్చల్లో పాల్గొంది.\nకారణం (R): సుదాసుడి భరత సైన్యాలకు నాయకత్వం వహించిన సైన్యాధికారి గార్గి.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -1907,21 +1908,20 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Gargi took part in philosophical debate. This disproves complete exclusion, but does not establish unrestricted education for all women.",
+   "correct": "Gargi is known for philosophical debate. Sudas led the Bharatas in the Battle of Ten Kings; Gargi was not that commander.",
    "perOption": [
-    "The second proposition turns a particular example into universal access.",
-    "A true reason is required for this combination.",
-    "Gargi defeats the absolute exclusion but establishes no universal privilege.",
-    "This reverses the evidentiary status of both propositions."
+    "The reason wrongly assigns military command to Gargi.",
+    "Both cannot be true because the military identification is wrong.",
+    "The debate participation is true; the military role is false.",
+    "This rejects Gargi’s known participation and accepts a false military role."
    ],
-   "fastestValidMethod": "Test the words no woman and all women separately.",
-   "commonTrap": "Refuting universal exclusion does not demonstrate universal inclusion.",
-   "teluguReasoning": "గార్గి చర్చలో పాల్గొందంటే ఒక్క స్త్రీ కూడా పాల్గొనలేదన్న మాట తప్పుతుంది. కానీ ప్రతి స్త్రీకి అన్ని అవకాశాలూ ఉన్నాయని ఆ ఒక్క ఉదాహరణ చెప్పదు."
+   "fastestValidMethod": "Identify Gargi’s role before checking the unrelated battle claim.",
+   "commonTrap": "A learned participant in a royal court is not necessarily a military official.",
+   "teluguReasoning": "గార్గి తాత్విక చర్చల్లో పాల్గొన్న పండితురాలు. భరతులను యుద్ధంలో నడిపిన సుదాసుడి కథతో ఆమెను కలపకూడదు. వాదన నిజం; సైన్యాధికారి అన్న కారణం తప్పు."
   },
   "factIds": [
    "F20",
-   "F43",
-   "F68"
+   "F54"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -1933,11 +1933,11 @@
  },
  {
   "id": "vedic-age.q43",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u09-later-social",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. Upanayana was generally open to the three higher varnas.\n2. Gargi participated in philosophical debate.\n3. The first three life stages were clearer before full renunciation became established.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. ఉపనయనానికి సాధారణంగా పై మూడు వర్ణాలు అర్హులు.\n2. గార్గి తాత్విక చర్చల్లో పాల్గొంది.\n3. పూర్తి సన్యాసం స్థిరపడకముందే తొలి మూడు ఆశ్రమ దశలు స్పష్టంగా ఉండేవి.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -1954,14 +1954,14 @@
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "Upanayana was generally open to the three higher varnas. Gargi participated in philosophical debate. The first three life stages were clearer before full renunciation became established. ",
+   "correct": "Upanayana was generally open to the three higher varnas. Gargi participated in philosophical debate. The first three life stages were clearer before full renunciation became established.",
    "perOption": [
-    "This omits both the named thinker and life-stage development.",
-    "This leaves out initiation eligibility and the stage sequence.",
-    "This omits the correct historical development of renunciation.",
-    "All three statements preserve the rule, exception and sequence."
+    "This omits Gargi’s participation and the development of life stages.",
+    "This omits initiation eligibility and the later establishment of renunciation.",
+    "Statement 3 is also true: full renunciation became established later.",
+    "All three facts about initiation, Gargi and life stages are correct."
    ],
-   "fastestValidMethod": "Check initiation, the named woman and life-stage development independently.",
+   "fastestValidMethod": "Check initiation, Gargi and the development of renunciation separately.",
    "commonTrap": "One learned woman does not erase wider restrictions.",
    "teluguReasoning": "ఉపనయనం పై మూడు వర్ణాలకు సాధారణ హక్కు. గార్గి చర్చల్లో పాల్గొంది. తొలి మూడు ఆశ్రమాల తర్వాత పూర్తి సన్యాస దశ స్థిరపడింది."
   },
@@ -1980,13 +1980,13 @@
  },
  {
   "id": "vedic-age.q44",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u10-later-economic",
   "qtype": "MATCH",
   "difficulty": "L3",
-  "stem": "Match evidence concerning later production.\nList I: A. Vrihi B. Krishna ayas C. Shatapatha Brahmana\nList II: i. Rice ii. Ploughing rites iii. Iron",
-  "stemTelugu": "తర్వాతి ఉత్పత్తి ఆధారాలను జతపరచండి.\nజాబితా I: A. వ్రీహి B. కృష్ణ అయస్ C. శతపథ బ్రాహ్మణం\nజాబితా II: i. వరి ii. దున్నటానికి సంబంధించిన కర్మలు iii. ఇనుము",
+  "stem": "Match List I (Later Vedic term or text) with List II (meaning or subject):\nList I:\nA. Vrihi\nB. Krishna ayas\nC. Shatapatha Brahmana\nList II:\ni. Rice\nii. Ploughing rites\niii. Iron",
+  "stemTelugu": "జాబితా Iలోని తర్వాతి వేదకాల పదం లేదా గ్రంథాన్ని జాబితా IIలోని అర్థం లేదా విషయంతో జతపరచండి:\nజాబితా I:\nA. వ్రీహి\nB. కృష్ణ అయస్\nC. శతపథ బ్రాహ్మణం\nజాబితా II:\ni. వరి\nii. దున్నటానికి సంబంధించిన కర్మలు\niii. ఇనుము",
   "options": [
    "A-ii, B-iii, C-i",
    "A-iii, B-i, C-ii",
@@ -2003,12 +2003,12 @@
   "explanation": {
    "correct": "Vrihi means rice, krishna ayas refers to iron, and the Shatapatha Brahmana describes ploughing rites.",
    "perOption": [
-    "Vrihi denotes the crop itself rather than ploughing rites.",
-    "This interchanges the crop and the dark metal.",
-    "The crop, metal and ritual text receive their proper matches.",
-    "The iron term cannot designate a ploughing ceremony."
+    "Vrihi means rice, while Shatapatha Brahmana describes ploughing rites.",
+    "Vrihi is rice and krishna ayas is iron, not the reverse.",
+    "Rice, iron and ploughing rites are all assigned correctly.",
+    "Krishna ayas is iron; Shatapatha Brahmana describes ploughing rites."
    ],
-   "fastestValidMethod": "Separate a crop name from a metal name before assigning the text.",
+   "fastestValidMethod": "Match vrihi to rice and krishna ayas to iron first.",
    "commonTrap": "A text mentioning farming is a different kind of clue from grain remains.",
    "teluguReasoning": "వ్రీహి పంట పేరు. కృష్ణ అయస్ లోహం పేరు. పొలం దున్నే కర్మను వివరించే గ్రంథం శతపథ బ్రాహ్మణం. ఈ మూడు ఆధారాలు ఒకే రకం కావు."
   },
@@ -2026,37 +2026,37 @@
  },
  {
   "id": "vedic-age.q45",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u10-later-economic",
   "qtype": "CASE",
   "difficulty": "L2",
-  "stem": "Iron weapons and few iron agricultural implements occur among early finds. Which conclusion follows?",
-  "stemTelugu": "తొలి లభ్యాల్లో ఇనుప ఆయుధాలు ఉన్నాయి. ఇనుప వ్యవసాయ పరికరాలు తక్కువ. ఏ తీర్మానం సమంజసం?",
+  "stem": "Which combination correctly describes early Later Vedic iron finds and ploughshares?",
+  "stemTelugu": "తర్వాతి వేదకాలపు తొలి ఇనుప లభ్యాలు, నాగలి భాగాల గురించి ఏ కలయిక సరైనది?",
   "options": [
-   "Iron was known, but universal iron plough use is unproved",
-   "All ploughshares were iron",
-   "The settlements had no farmers",
-   "Copper had disappeared"
+   "Iron weapons; fewer iron farming tools; continued wooden ploughshares",
+   "Iron farming tools only; no weapons; continued wooden ploughshares",
+   "Iron weapons; all ploughshares made of iron",
+   "Copper disappeared; all ploughshares made of iron"
   ],
   "optionsTelugu": [
-   "ఇనుము తెలుసు, కానీ అందరూ ఇనుప నాగలి వాడారని తేలదు",
-   "అన్ని నాగళ్లూ ఇనుపవే",
-   "ఆవాసాల్లో రైతులే లేరు",
-   "రాగి మాయమైంది"
+   "ఇనుప ఆయుధాలు; తక్కువ ఇనుప వ్యవసాయ పరికరాలు; చెక్క నాగలి భాగాల కొనసాగింపు",
+   "ఇనుప వ్యవసాయ పరికరాలే; ఆయుధాలు లేవు; చెక్క నాగలి భాగాల కొనసాగింపు",
+   "ఇనుప ఆయుధాలు; అన్ని నాగలి భాగాలూ ఇనుపవే",
+   "రాగి మాయమైంది; అన్ని నాగలి భాగాలూ ఇనుపవే"
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Iron weapons show that iron was known. Sparse iron agricultural finds and continued wooden ploughshares do not support universal iron plough use.",
+   "correct": "Early iron finds include weapons, with fewer agricultural implements. Wooden ploughshares continued in use, and copper did not disappear.",
    "perOption": [
-    "This distinguishes knowledge of metal from universal tool adoption.",
-    "The excavated evidence cannot support such complete uniformity.",
-    "Crop remains and ploughing references provide independent farming evidence.",
-    "Iron objects do not imply that older metals vanished. "
+    "All three details match the evidence for tools and materials.",
+    "Iron weapons were found, so denying weapons is incorrect.",
+    "Wooden ploughshares continued; all ploughshares were not iron.",
+    "Copper continued, and wooden ploughshares remained in use."
    ],
-   "fastestValidMethod": "Distinguish the function of the recovered object from another possible use.",
-   "commonTrap": "A plentiful weapon type cannot serve as a census of ploughshares.",
-   "teluguReasoning": "ఆయుధం ఇనుముతో ఉందంటే లోహం తెలిసినట్టు. ప్రతి రైతు నాగలి కూడా ఇనుముతోనే ఉందని అది నిరూపించదు. పరికరం ఏ పనికి వాడారో చూడాలి."
+   "fastestValidMethod": "Recall both the early weapons and the continued wooden ploughshares.",
+   "commonTrap": "Knowing iron did not mean that every tool became iron.",
+   "teluguReasoning": "తొలి ఇనుప లభ్యాల్లో ఆయుధాలు ఉన్నాయి. వ్యవసాయ పరికరాలు తక్కువగా దొరికాయి. చెక్క నాగలి భాగాలు కూడా వాడారు. రాగి వెంటనే మాయంకాలేదు. ఈ వివరాలన్నీ మొదటి ఎంపికలో సరిపోతాయి."
   },
   "factIds": [
    "F63"
@@ -2071,11 +2071,11 @@
  },
  {
   "id": "vedic-age.q46",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u10-later-economic",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. Vrihi denotes rice.\n2. Rice remains were found at Hastinapura.\n3. The Shatapatha Brahmana discusses ploughing rites.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. వ్రీహి అంటే వరి.\n2. హస్తినాపురంలో వరి అవశేషాలు దొరికాయి.\n3. శతపథ బ్రాహ్మణం దున్నే పనికి సంబంధించిన ఆచారాలను వివరిస్తుంది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -2092,14 +2092,14 @@
   ],
   "correctOptionIndex": 1,
   "explanation": {
-   "correct": "Vrihi denotes rice. Rice remains were found at Hastinapura. The Shatapatha Brahmana discusses ploughing rites. ",
+   "correct": "Vrihi denotes rice. Rice remains were found at Hastinapura. The Shatapatha Brahmana discusses ploughing rites.",
    "perOption": [
-    "This keeps the crop name but omits two other valid pieces of evidence.",
-    "The name, excavated remains and ritual text are all correctly matched.",
-    "This omits the correct ploughing-rite reference.",
-    "This omits the correct identification of vrihi."
+    "This omits the true Hastinapura and ploughing-rite statements.",
+    "Vrihi, Hastinapura rice and the ploughing-rite text are all correctly identified.",
+    "Statement 3 is also true: Shatapatha Brahmana discusses ploughing rites.",
+    "Statement 1 is also true: vrihi means rice."
    ],
-   "fastestValidMethod": "Match the crop name, site and ritual reference separately.",
+   "fastestValidMethod": "Check the name vrihi, the site Hastinapura and the ploughing-rite text.",
    "commonTrap": "An excavated grain and a written crop name are different kinds of evidence.",
    "teluguReasoning": "వ్రీహి వరి పేరు. హస్తినాపురంలోని వరి అవశేషాలు వస్తు ఆధారం. శతపథ బ్రాహ్మణంలోని దున్నే ఆచారం గ్రంథ ఆధారం. మూడు జతలూ సరైనవే."
   },
@@ -2116,13 +2116,13 @@
  },
  {
   "id": "vedic-age.q47",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u10-later-economic",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Which statements about PGW settlements are defensible?\n1. Domestic features and grains can support an inference of settled life.\n2. Distinctive pottery need not be the most frequently used ware.",
-  "stemTelugu": "చిత్రిత బూడిద పాత్రల ఆవాసాలపై ఏవి సరైనవి?\n1. ఇళ్ల జాడలు, ధాన్యం స్థిర నివాసానికి ఆధారం కావచ్చు.\n2. కాలాన్ని గుర్తించే ప్రత్యేక పాత్రలే ఎక్కువ వాడినవని తప్పనిసరి కాదు.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about Painted Grey Ware sites:\n1. Hastinapura and Atranjikhera are PGW sites.\n2. Noh is also a PGW site.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "Painted Grey Ware స్థలాల గురించి కింది వాక్యాలను పరిశీలించండి:\n1. హస్తినాపురం, అత్రంజిఖేరా PGW స్థలాలు.\n2. నోహ్ కూడా PGW స్థలం.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -2137,20 +2137,19 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Houses, hearths and grains reveal settled life. Distinctive grey pottery helps identify a layer even when other pottery was more common.",
+   "correct": "Hastinapura, Atranjikhera and Noh are all PGW sites. Both statements correctly identify sites associated with this pottery.",
    "perOption": [
-    "This loses the distinction between diagnostic and most common pottery.",
-    "This accepts the pottery distinction but omits valid settlement evidence.",
-    "Both observations respect the different archaeological questions involved.",
-    "The archaeological account supplies evidence supporting both propositions."
+    "This omits Noh, which is also a PGW site.",
+    "This omits the correctly named Hastinapura and Atranjikhera sites.",
+    "All three named settlements are associated with PGW.",
+    "Both statements correctly name sites where PGW occurs."
    ],
-   "fastestValidMethod": "Compare what identifies a layer with what dominated its assemblage.",
-   "commonTrap": "An easily recognised pottery design need not be the majority find.",
-   "teluguReasoning": "ఒక పాత్రను చూసి కాలపు పొరను గుర్తించొచ్చు. అలాంటి పాత్రలే ప్రతి ఇంట్లో ఎక్కువగా ఉన్నాయని దానితో తేలదు. ధాన్యం, ఇళ్ల జాడలు నివాసాన్ని చెబుతాయి."
+   "fastestValidMethod": "Recall Hastinapura, Atranjikhera and Noh as one site list.",
+   "commonTrap": "Noh belongs with the better-known Hastinapura and Atranjikhera.",
+   "teluguReasoning": "హస్తినాపురం, అత్రంజిఖేరా, నోహ్ మూడు చోట్లా PGW ఆధారాలు ఉన్నాయి. నోహ్ పేరు తక్కువగా గుర్తున్నా దాన్ని తీసేయకూడదు. రెండు వాక్యాలూ సరైనవి."
   },
   "factIds": [
-   "F63",
-   "F65"
+   "F63"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -2162,11 +2161,11 @@
  },
  {
   "id": "vedic-age.q48",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u11-later-religion",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. The yajamana sponsored the sacrifice.\n2. Dakshina was a gift received by the officiating priest.\n3. Prajapati gained prominence as creator.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. యజమానుడు యజ్ఞం చేయించేవాడు.\n2. యజ్ఞం నిర్వహించే పురోహితుడికి అందే కానుక దక్షిణ.\n3. ప్రజాపతి సృష్టికర్తగా ప్రాధాన్యం పొందాడు.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -2183,14 +2182,14 @@
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "The yajamana sponsored the sacrifice. Dakshina was a gift received by the officiating priest. Prajapati gained prominence as creator. ",
+   "correct": "The yajamana sponsored the sacrifice. Dakshina was a gift received by the officiating priest. Prajapati gained prominence as creator.",
    "perOption": [
-    "This omits the correct payment and deity identifications.",
-    "This omits the correct sponsor and creator identifications.",
-    "This leaves out Prajapati’s correct association with creation.",
-    "All three terms have their correct roles."
+    "This omits the correct dakshina and Prajapati statements.",
+    "This omits the correct sponsor and creator statements.",
+    "Statement 3 is also true: Prajapati gained prominence as creator.",
+    "The sponsor, priest’s gift and creator are all correctly identified."
    ],
-   "fastestValidMethod": "Separate sponsor, payment and deity before choosing the combination.",
+   "fastestValidMethod": "Identify the sponsor, the gift and the creator separately.",
    "commonTrap": "Dakshina names a gift, not the person sponsoring the rite.",
    "teluguReasoning": "యజ్ఞం చేయించేవాడు యజమానుడు. పురోహితుడి కానుక దక్షిణ. ప్రజాపతి సృష్టికర్తగా ప్రాధాన్యం పొందాడు. వ్యక్తి, కానుక, దేవత పేర్లను విడిగా చూడాలి."
   },
@@ -2207,13 +2206,13 @@
  },
  {
   "id": "vedic-age.q49",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u11-later-religion",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Assess later divine prominence.\n1. Rudra and Vishnu gained greater significance.\n2. Their later prominence proves their names were wholly absent earlier.",
-  "stemTelugu": "తర్వాతి వేదకాల దేవతల గురించి ఏది సరైనది?\n1. రుద్రుడు, విష్ణువు ప్రాధాన్యం పెరిగింది.\n2. తర్వాత ప్రాధాన్యం వచ్చిందంటే ముందు వారి పేర్లే లేవు.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about Later Vedic gods:\n1. Rudra and Vishnu gained greater importance.\n2. Prajapati personified dawn.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "తర్వాతి వేదకాల దేవతల గురించి కింది వాక్యాలను పరిశీలించండి:\n1. రుద్రుడు, విష్ణువు ప్రాధాన్యం పెరిగింది.\n2. ప్రజాపతి ఉదయానికి దేవతా రూపం.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -2228,16 +2227,16 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Rudra and Vishnu gained prominence in the later phase. Greater later importance does not mean their names were absent earlier.",
+   "correct": "Rudra and Vishnu gained importance. Prajapati was associated with creation; Ushas personified dawn.",
    "perOption": [
-    "Increasing importance fits the change described in the sources.",
-    "Earlier presence is compatible with reduced earlier prominence.",
-    "The absence claim conflicts with the comparative account.",
-    "The rise in their standing is explicitly documented."
+    "The rise of Rudra and Vishnu is correct; the dawn pairing is wrong.",
+    "Prajapati is associated with creation, while Ushas represents dawn.",
+    "Statement 2 wrongly gives Ushas’s role to Prajapati.",
+    "Statement 1 correctly describes Rudra and Vishnu’s growing importance."
    ],
-   "fastestValidMethod": "Compare relative prominence before making any claim about first appearance.",
-   "commonTrap": "A later leading deity need not have been previously unknown.",
-   "teluguReasoning": "ముందు తక్కువ ప్రాధాన్యం ఉండటం, అసలు లేకపోవడం వేరు. రుద్రుడు, విష్ణువు తర్వాత ముఖ్యమైనవారయ్యారని చదివి ముందు పేర్లే లేవని చెప్పకూడదు."
+   "fastestValidMethod": "Distinguish Prajapati the creator from Ushas the dawn deity.",
+   "commonTrap": "Greater importance is different from being a newly appearing deity.",
+   "teluguReasoning": "రుద్రుడు, విష్ణువు తర్వాతి కాలంలో ఎక్కువ ప్రాధాన్యం పొందారు. ప్రజాపతి సృష్టికర్త. ఉదయానికి దేవత ఉషస్సు. మొదటి వాక్యం సరైనది; రెండోది పాత్రలను తారుమారు చేసింది."
   },
   "factIds": [
    "F61",
@@ -2253,13 +2252,13 @@
  },
  {
   "id": "vedic-age.q50",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u11-later-religion",
   "qtype": "ASSERTION_REASON",
-  "difficulty": "L3",
-  "stem": "Assertion (A): Moksha concerns release from rebirth.\nReason (R): Royal patrons could reward priests with dakshina.",
-  "stemTelugu": "వాదన (A): మోక్షం పునర్జన్మ చక్రం నుంచి విడుదలకు సంబంధించినది.\nకారణం (R): రాజులు పురోహితులకు దక్షిణ ఇవ్వగలిగేవారు.",
+  "difficulty": "L2",
+  "stem": "Assertion (A): Moksha concerns release from rebirth.\nReason (R): Royal patrons could reward priests with dakshina.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): మోక్షం పునర్జన్మ చక్రం నుంచి విడుదలకు సంబంధించినది.\nకారణం (R): రాజులు పురోహితులకు దక్షిణ ఇవ్వగలిగేవారు.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -2276,12 +2275,12 @@
   "explanation": {
    "correct": "Moksha means release from rebirth. Dakshina is a priestly gift; paying it does not explain the meaning of liberation.",
    "perOption": [
-    "Payment to a priest does not define release from birth.",
-    "Both observations hold but they concern different questions.",
-    "Dakshina is indeed documented as a priestly reward.",
-    "The definition of liberation in the assertion is supported."
+    "A gift to a priest does not explain release from rebirth.",
+    "Both are true, but priestly gifts do not explain the meaning of moksha.",
+    "Priests did receive dakshina, so the reason is true.",
+    "Moksha does mean release from rebirth, so the assertion is true."
    ],
-   "fastestValidMethod": "Ask whether the gift explains what liberation actually means.",
+   "fastestValidMethod": "A gift to a priest does not define release from rebirth.",
    "commonTrap": "Ideas and institutions in one period need not be causally linked.",
    "teluguReasoning": "మోక్షం అంటే పునర్జన్మ నుంచి విడుదల. దక్షిణ ఇచ్చారన్నది కూడా నిజమే కానీ ఆ కానుక మోక్షం అనే భావనకు వివరణ ఇవ్వదు."
   },
@@ -2299,11 +2298,11 @@
  },
  {
   "id": "vedic-age.q51",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u11-later-religion",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
+  "difficulty": "L2",
   "stem": "Consider the following statements:\n1. Atman concerns the self.\n2. Brahman concerns ultimate reality.\n3. Moksha means release from rebirth.\nWhich of the statements given above are correct?",
   "stemTelugu": "కింది వాక్యాలను పరిశీలించండి:\n1. ఆత్మ స్వయానికి సంబంధించిన భావన.\n2. బ్రహ్మం అంతిమ సత్యానికి సంబంధించినది.\n3. మోక్షం పునర్జన్మ నుంచి విడుదల.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
@@ -2320,14 +2319,14 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Atman concerns the self. Brahman concerns ultimate reality. Moksha means release from rebirth.  These meanings distinguish the self, ultimate reality and liberation from repeated birth.",
+   "correct": "Atman means the self. Brahman means ultimate reality, and moksha means release from rebirth. All three statements are correct.",
    "perOption": [
     "This omits the correct meanings of brahman and moksha.",
-    "This omits the self and liberation concepts.",
-    "All three philosophical terms are correctly explained.",
-    "This drops the correct account of liberation."
+    "This omits the correct meanings of atman and moksha.",
+    "Self, ultimate reality and release from rebirth are all correctly matched.",
+    "Statement 3 is also correct: moksha means release from rebirth."
    ],
-   "fastestValidMethod": "Match self with atman, ultimate reality with brahman, and liberation with moksha.",
+   "fastestValidMethod": "Match atman–self, brahman–ultimate reality and moksha–release.",
    "commonTrap": "Brahman is not the name for a priestly payment.",
    "teluguReasoning": "ఆత్మ అంటే స్వయం గురించి ప్రశ్న. బ్రహ్మం అంతిమ సత్యం. మోక్షం పునర్జన్మ చక్రం నుంచి విడుదల. మూడు అర్థాలూ సరైనవే."
   },
@@ -2345,13 +2344,13 @@
  },
  {
   "id": "vedic-age.q52",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u12-significance",
   "qtype": "STATEMENT",
-  "difficulty": "L3",
-  "stem": "Which comparisons preserve economic continuity?\n1. Settled cultivation gained weight without ending herding.\n2. Later rice use need not imply that barley disappeared.",
-  "stemTelugu": "ఆర్థిక మార్పుతో పాటు కొనసాగింపును చూపేవి ఏవి?\n1. పశుపోషణ అంతరించకుండానే స్థిర సాగు పెరగవచ్చు.\n2. తర్వాత వరి వాడారంటే యవ పంట పోయిందని కాదు.",
+  "difficulty": "L2",
+  "stem": "Consider the following statements about Vedic political terms:\n1. Jana referred to a people.\n2. Janapada referred to the land where a people settled.\nWhich of the statements given above is/are correct?",
+  "stemTelugu": "వేదకాల రాజకీయ పదాల గురించి కింది వాక్యాలను పరిశీలించండి:\n1. జన అనే పదం ప్రజా సమూహాన్ని సూచించింది.\n2. జనపదం ఆ ప్రజలు స్థిరపడిన భూభాగాన్ని సూచించింది.\nపై వాక్యాల్లో ఏవి సరైనవి?",
   "options": [
    "1 only",
    "2 only",
@@ -2366,21 +2365,20 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Settled cultivation expanded while herding continued. Rice became important without displacing every older cereal, including barley.",
+   "correct": "Jana referred to a people. Janapada meant the land where that people settled, showing a growing territorial focus.",
    "perOption": [
-    "The herding qualification works but so does the cereal qualification.",
-    "The rice qualification works without excluding continued herding.",
-    "Both statements distinguish changing weight from complete replacement.",
-    "Neither observation conflicts with the later economic evidence."
+    "This omits the correct territorial meaning of janapada.",
+    "This omits the correct meaning of jana as a people.",
+    "Both the people and their settled land are correctly identified.",
+    "Both definitions are correct, so rejecting both is wrong."
    ],
-   "fastestValidMethod": "Ask whether prominence requires the earlier activity to cease.",
-   "commonTrap": "A comparison of main occupations should allow secondary activities.",
-   "teluguReasoning": "పొలాలు పెరిగినా పశువుల పని మిగులుతుంది. వరి సాగు వచ్చినా యవ పంట ఉండవచ్చు. ప్రధానమైన పని మారడానికీ పాతది పోవడానికీ తేడా ఉంది."
+   "fastestValidMethod": "Separate the people from the land they settled.",
+   "commonTrap": "Jana and janapada are related terms with different meanings.",
+   "teluguReasoning": "జన అంటే ప్రజల సమూహం. ఆ ప్రజలు స్థిరపడిన నేలను జనపదం అంటారు. ఒకటి ప్రజలను, మరొకటి భూభాగాన్ని సూచిస్తుంది. అందుకే రెండు వాక్యాలూ సరైనవి."
   },
   "factIds": [
-   "F16",
-   "F17",
-   "F62"
+   "F12",
+   "F37"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -2392,7 +2390,7 @@
  },
  {
   "id": "vedic-age.q53",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u12-significance",
   "qtype": "STATEMENT",
@@ -2415,12 +2413,12 @@
   "explanation": {
    "correct": "Panchala changed from a people’s name into a territorial name. Later Vedic rulers still mustered tribal groups for war. Herding continued alongside farming.",
    "perOption": [
-    "Both territorial naming and tribal musters fit the later phase.",
-    "This accepts the false disappearance of herding.",
-    "This omits the territorial change and accepts the false herding claim.",
-    "The complete disappearance asserted in statement 2 is incorrect."
+    "The territorial use of Panchala and continued tribal musters are both correct.",
+    "Statement 2 wrongly claims that farming completely removed herding.",
+    "Statement 2 is false because herding continued alongside farming.",
+    "Herding continued, making the complete-disappearance claim in statement 2 false."
    ],
-   "fastestValidMethod": "Test territorial change without assuming every older practice ended.",
+   "fastestValidMethod": "Remember that farming grew while herding and tribal war groups continued.",
    "commonTrap": "Stronger kingship does not automatically mean a standing army.",
    "teluguReasoning": "పాంచాల పేరు భూభాగానికీ వర్తించింది. సాగు పెరిగినా పశుపోషణ కొనసాగింది. రాజులు యుద్ధానికి తెగల బృందాలను సమీకరించేవారు."
   },
@@ -2439,13 +2437,13 @@
  },
  {
   "id": "vedic-age.q54",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u12-significance",
   "qtype": "ASSERTION_REASON",
   "difficulty": "L2",
-  "stem": "Assertion (A): Agricultural surplus could support specialists in later settlements.\nReason (R): Food beyond a producer's immediate needs could maintain people spending time on other work.",
-  "stemTelugu": "వాదన (A): మిగులు పంట ఇతర వృత్తులవారిని పోషించగలదు.\nకారణం (R): రైతు ఇంటి తక్షణ అవసరానికి మించిన ఆహారం వేరే పని చేసేవారికి అందవచ్చు.",
+  "stem": "Assertion (A): Leading social groups gained control of the sabha in the Later Vedic period.\nReason (R): The later sabha became dominated by nobles and Brahmanas.\nChoose the correct answer about A and R.",
+  "stemTelugu": "వాదన (A): తర్వాతి వేదకాలంలో సమాజంలోని ప్రముఖ వర్గాలు సభపై ఆధిపత్యం సాధించాయి.\nకారణం (R): తర్వాతి సభలో ప్రభువులు, బ్రాహ్మణుల ఆధిపత్యం పెరిగింది.\nవాదన, కారణం గురించి సరైన సమాధానాన్ని ఎంచుకోండి.",
   "options": [
    "Both true; R explains A",
    "Both true; R does not explain A",
@@ -2460,20 +2458,19 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "A surplus is food beyond immediate household needs. It can maintain people occupied in crafts or other specialised work.",
+   "correct": "Nobles and Brahmanas dominated the later sabha. Their dominance explains the growing control of leading social groups.",
    "perOption": [
-    "The transfer of extra food supports specialised labour directly.",
-    "The reason supplies exactly the connection the assertion requires.",
-    "Extra output can indeed be available to other workers.",
-    "The limited possibility claimed in A is supported here."
+    "The named groups directly explain who gained control.",
+    "Nobles and Brahmanas identify the leading groups in A.",
+    "The reason correctly names the groups dominating the later sabha.",
+    "The assertion correctly describes the change in assembly control."
    ],
-   "fastestValidMethod": "Trace the food from a producing household to another occupation.",
-   "commonTrap": "Surplus permits specialisation without proving every settlement became a city.",
-   "teluguReasoning": "తన ఇంటికి సరిపోయాక ధాన్యం మిగిలితే రోజంతా కుండలు చేసేవారికి ఇవ్వొచ్చు. అలా వృత్తులు నిలబడవచ్చు. అందువల్ల ప్రతి ఊరూ పట్టణమైందని మాత్రం కాదు."
+   "fastestValidMethod": "Recall who dominated the later sabha, then relate those groups to A.",
+   "commonTrap": "A continuing assembly name does not mean unchanged participation.",
+   "teluguReasoning": "తర్వాతి సభలో ప్రభువులు, బ్రాహ్మణుల మాట బలపడింది. వీరే వాదనలో చెప్పిన ప్రముఖ వర్గాలు. కారణం ఎవరి ఆధిపత్యం పెరిగిందో స్పష్టంగా చెబుతోంది."
   },
   "factIds": [
-   "F17",
-   "F65"
+   "F75"
   ],
   "conceptIds": [
    "concept.ind.history.vedic"
@@ -2485,7 +2482,7 @@
  },
  {
   "id": "vedic-age.q55",
-  "version": 3,
+  "version": 4,
   "status": "APPROVED",
   "lessonBlockId": "u12-significance",
   "qtype": "STATEMENT",
@@ -2508,12 +2505,12 @@
   "explanation": {
    "correct": "Later vrihi refers to rice. Krishna ayas identifies dark metal associated with iron. Early ayas generally denotes copper or bronze.",
    "perOption": [
-    "This omits the correct later metal identification.",
-    "Both the crop and qualified metal term are correct.",
-    "This incorrectly projects later iron into every early ayas reference.",
-    "Early ayas usually means copper or bronze, making statement 3 false."
+    "Statement 2 also correctly identifies krishna ayas with iron.",
+    "Vrihi–rice and krishna ayas–iron are both correct.",
+    "Statement 3 wrongly makes every early ayas reference mean iron.",
+    "Early ayas usually meant copper or bronze, so statement 3 is false."
    ],
-   "fastestValidMethod": "Pair the later terms, then check the early metal separately.",
+   "fastestValidMethod": "Check the two later terms, then reject early ayas as always iron.",
    "commonTrap": "The adjective and period matter when identifying ayas.",
    "teluguReasoning": "వ్రీహి వరి. కృష్ణ అయస్ ఇనుము. తొలి అయస్ సాధారణంగా రాగి లేదా కంచును సూచించింది; ప్రతి చోటా ఇనుము కాదు."
   },

@@ -1,109 +1,107 @@
 [
-  {
-    "id": "M01",
-    "unitId": "family-b02",
-    "title": "Put a ring around each couple",
-    "hook": "Sketch rings for couples before writing a total for residents.",
-    "parts": [
-      "One ring → parents and their children may form a nuclear family.",
-      "Linked rings → married brothers sharing a household supply an extended example."
-    ],
-    "use": "Use the rings to compare households containing the same number of people.",
-    "limit": "A shared meal alone does not establish shared residence.",
-    "te": "తలలు లెక్కించకు. దంపతుల జతలను గుండ్రంగా చుట్టి ఎవరు కలిసుంటున్నారో చూడు.",
-    "sources": [
-      "F02",
-      "F03"
-    ]
-  },
-  {
-    "id": "M02",
-    "unitId": "family-b03",
-    "title": "Door, branch, decision",
-    "hook": "Imagine a doorway, a family tree and a decision about land.",
-    "parts": [
-      "Door → locate the spouses after the wedding.",
-      "Branch → trace a child's membership through a parent.",
-      "Decision → find who exercises control over the land."
-    ],
-    "use": "Match each clue to its picture before accepting a claim about maternal authority.",
-    "limit": "A woman's name on a branch cannot decide who manages property.",
-    "te": "ఇంటి గుమ్మం చిరునామా చెబుతుంది. వంశవృక్షం బంధం చెబుతుంది. నిర్ణయం తీసుకునేవారిని విడిగా వెతుకు.",
-    "sources": [
-      "F05",
-      "F08",
-      "F21",
-      "F22"
-    ]
-  },
-  {
-    "id": "M03",
-    "unitId": "family-b06",
-    "title": "Whose sibling follows the loss?",
-    "hook": "మరిది → దివంగత భర్త తమ్ముడితో వివాహం గుర్తు. భార్య సోదరి → సొరొరేట్ గుర్తు.",
-    "parts": [
-      "Lost husband → his brother marries the widow in levirate.",
-      "Lost wife → her sister marries the widower in sororate."
-    ],
-    "use": "Eliminate the answer that goes sideways from the survivor instead of the deceased.",
-    "limit": "This pairing needs a specific sibling connection after bereavement.",
-    "te": "విధవరాలి వైపు నుంచి చూస్తే భర్త తమ్ముడు మరిది. అతనితో పెళ్లి లెవిరేట్ ఉదాహరణ. భర్త అన్న కూడా నిర్వచనంలోకి వస్తాడు. విధురుడు దివంగత భార్య సోదరిని పెళ్లాడితే సొరొరేట్.",
-    "sources": [
-      "F46"
-    ]
-  },
-  {
-    "id": "M04",
-    "unitId": "family-b07",
-    "title": "Walk the links with a finger",
-    "hook": "మేనమామ, మేనత్త పిల్లలు → క్రాస్ కజిన్లు. పెదనాన్న, చిన్నాన్న పిల్లలు → సమాంతర బంధువులు.",
-    "parts": [
-      "One move → reach a parent, child, spouse or sibling.",
-      "Two moves → reach the mother's brother through the mother.",
-      "Three moves → reach a spouse's brother's child if no shorter path exists."
-    ],
-    "use": "Count finger movements when an option counts the people instead.",
-    "limit": "Another closer relationship can shorten the path in a particular family.",
-    "te": "రవి అమ్మ సోదరుడి పిల్లలు, నాన్న సోదరి పిల్లలు క్రాస్ కజిన్లు. మేనరికం అంటే అలాంటి బంధువుల మధ్య వివాహం. ప్రతి కుటుంబం దాన్ని అనుసరిస్తుందని భావించవద్దు. పిలుపులు వయసు, ప్రాంతంతో మారవచ్చు.",
-    "sources": [
-      "F13",
-      "F17"
-    ]
-  },
-  {
-    "id": "M05",
-    "unitId": "family-b09",
-    "title": "Turn left at mother, right at father",
-    "hook": "Draw two routes from the child and name the special relative at each end.",
-    "parts": [
-      "Mother then brother → avunculate concerns the maternal uncle's special position.",
-      "Father then sister → amitate concerns the paternal aunt's special position."
-    ],
-    "use": "Use both turns to eliminate an uncle or aunt from the wrong side.",
-    "limit": "An ordinary visit does not establish a customary role.",
-    "te": "అమ్మ నుంచి ఆమె అన్నదమ్ముల వైపు, నాన్న నుంచి ఆయన అక్కచెల్లెళ్ల వైపు గీతలు గీయి.",
-    "sources": [
-      "F52"
-    ]
-  },
-  {
-    "id": "M06",
-    "unitId": "family-b11",
-    "title": "Track three journeys",
-    "hook": "Follow the person, the money and the care on separate lines.",
-    "parts": [
-      "Person moves → the household roster can change.",
-      "Money travels → earnings may support relatives living elsewhere.",
-      "Care travels → grandparents can move in to help working parents."
-    ],
-    "use": "When a migrant moves away, check which obligations still cross the distance.",
-    "limit": "A transfer alone does not reveal who controls every decision.",
-    "te": "ఎవరు వెళ్లారు, డబ్బు ఎటు వచ్చింది, పిల్లల్ని ఎవరు చూసుకున్నారు అని మూడు గీతల్లో చూడు.",
-    "sources": [
-      "F09",
-      "F37",
-      "F39",
-      "F42"
-    ]
-  }
+ {
+  "id": "M01",
+  "unitId": "family-b02",
+  "title": "Put a ring around each couple",
+  "hook": "Circle each couple and place their children below them.",
+  "parts": [
+   "One ring → parents and their children may form a nuclear family.",
+   "Linked rings → married brothers sharing a household supply an extended example."
+  ],
+  "use": "Use the rings to compare households containing the same number of people.",
+  "limit": "A shared meal alone does not establish shared residence.",
+  "te": "రవి అమ్మానాన్నల జతను గుండ్రంగా చుట్టు. పిల్లల్ని కింద పెట్టు. చిన్నాన్న కుటుంబమూ కలిసుంటే మరో జత చేరుతుంది. సభ్యుల సంఖ్య ఒక్కటే కుటుంబ రకాన్ని చెప్పదు.",
+  "sources": [
+   "F02",
+   "F03"
+  ]
+ },
+ {
+  "id": "M02",
+  "unitId": "family-b03",
+  "title": "Door, branch, decision",
+  "hook": "Imagine a doorway, a family tree and a decision about land.",
+  "parts": [
+   "Door → locate the spouses after the wedding.",
+   "Branch → trace a child's membership through a parent.",
+   "Decision → find who exercises control over the land."
+  ],
+  "use": "Match home to residence, ancestry to descent, and control to authority.",
+  "limit": "A woman's name on a branch cannot decide who manages property.",
+  "te": "ఇంటి గుమ్మం చిరునామా చెబుతుంది. వంశవృక్షం బంధం చెబుతుంది. నిర్ణయం తీసుకునేవారిని విడిగా వెతుకు.",
+  "sources": [
+   "F05",
+   "F08",
+   "F21",
+   "F22"
+  ]
+ },
+ {
+  "id": "M03",
+  "unitId": "family-b06",
+  "title": "Whose sibling follows the loss?",
+  "hook": "మరిది → దివంగత భర్త తమ్ముడితో వివాహం గుర్తు. భార్య సోదరి → sororate గుర్తు.",
+  "parts": [
+   "Lost husband → his brother marries the widow in levirate.",
+   "Lost wife → her sister marries the widower in sororate."
+  ],
+  "use": "For levirate, identify the late husband’s brother. For sororate, identify the late wife’s sister.",
+  "limit": "This pairing needs a specific sibling connection after bereavement.",
+  "te": "విధవరాలి వైపు నుంచి చూస్తే భర్త తమ్ముడు మరిది. అతనితో పెళ్లి levirate ఉదాహరణ. భర్త అన్న కూడా నిర్వచనంలోకి వస్తాడు. విధురుడు దివంగత భార్య సోదరిని పెళ్లాడితే sororate.",
+  "sources": [
+   "F46"
+  ]
+ },
+ {
+  "id": "M04",
+  "unitId": "family-b07",
+  "title": "అమ్మ తోబుట్టువులు, నాన్న తోబుట్టువులు",
+  "hook": "మేనమామ, మేనత్త పిల్లలు → cross-cousins; నాన్న సోదరుడు, అమ్మ సోదరి పిల్లలు → parallel cousins.",
+  "parts": [
+   "Mother’s brother or father’s sister → their children are cross-cousins.",
+   "Father’s brother or mother’s sister → their children are parallel cousins."
+  ],
+  "use": "Identify the parent’s sibling first. Then name the cousin type.",
+  "limit": "The cousins’ own sexes do not decide the type. This classification does not establish permission to marry.",
+  "te": "రవి మేనమామ, మేనత్త పిల్లలు cross-cousins. చిన్నాన్న, పెదనాన్న పిల్లలు, అమ్మ అక్కచెల్లెళ్ల పిల్లలు parallel cousins. పిల్లలు అమ్మాయిలా అబ్బాయిలా అన్నది చూడకు. వాళ్ల తల్లిదండ్రుల బంధం చూడు.",
+  "sources": [
+   "F17"
+  ]
+ },
+ {
+  "id": "M05",
+  "unitId": "family-b09",
+  "title": "Turn left at mother, right at father",
+  "hook": "Draw two routes from the child and name the special relative at each end.",
+  "parts": [
+   "Mother then brother → avunculate concerns the maternal uncle's special position.",
+   "Father then sister → amitate concerns the paternal aunt's special position."
+  ],
+  "use": "Use both turns to eliminate an uncle or aunt from the wrong side.",
+  "limit": "An ordinary visit does not establish a customary role.",
+  "te": "అమ్మ నుంచి ఆమె అన్నదమ్ముల వైపు, నాన్న నుంచి ఆయన అక్కచెల్లెళ్ల వైపు గీతలు గీయి.",
+  "sources": [
+   "F52"
+  ]
+ },
+ {
+  "id": "M06",
+  "unitId": "family-b11",
+  "title": "Track three journeys",
+  "hook": "Follow the person, the money and the care on separate lines.",
+  "parts": [
+   "Person moves → who lives in the household can change.",
+   "Money travels → earnings may support relatives living elsewhere.",
+   "Care travels → grandparents can move in to help working parents."
+  ],
+  "use": "When a migrant moves away, check which obligations still cross the distance.",
+  "limit": "A transfer alone does not reveal who controls every decision.",
+  "te": "ఎవరు వెళ్లారు, డబ్బు ఎటు వచ్చింది, పిల్లల్ని ఎవరు చూసుకున్నారు అని మూడు గీతల్లో చూడు.",
+  "sources": [
+   "F09",
+   "F37",
+   "F39",
+   "F42"
+  ]
+ }
 ]

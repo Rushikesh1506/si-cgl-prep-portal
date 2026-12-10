@@ -1,104 +1,104 @@
 [
-  {
-    "id": "M01",
-    "unitId": "u02-earthquakes",
-    "title": "Below and above",
-    "hook": "Focus below; epicentre above",
-    "parts": [
-      "Focus: energy release begins inside the Earth",
-      "Epicentre: surface point lies vertically above the source"
-    ],
-    "use": "Draw the vertical connection before choosing a location label in an earthquake question.",
-    "limit": "The hook locates the source but does not predict damage everywhere.",
-    "te": "లోపలి ప్రారంభ చోటు focus; దానికి నేరుగా పైన epicentre అని గీత గీయి.",
-    "sources": [
-      "F03"
-    ]
-  },
-  {
-    "id": "M02",
-    "unitId": "u03-waves",
-    "title": "Compression crosses; shear stops",
-    "hook": "P compresses; S shears",
-    "parts": [
-      "P: compression can travel through the liquid outer core",
-      "S: direct shear cannot pass through that liquid region"
-    ],
-    "use": "Separate the reason for each shadow before selecting an explanation about the core.",
-    "limit": "Real records include complex paths beyond the simplified diagram.",
-    "te": "P ద్రవంలో వెళ్లి వంగవచ్చు; S నేరుగా ద్రవాన్ని దాటదు అని గుర్తుంచుకో.",
-    "sources": [
-      "F06",
-      "F07"
-    ]
-  },
-  {
-    "id": "M03",
-    "unitId": "u06-intrusions",
-    "title": "Along or across",
-    "hook": "Sill follows; dyke cuts",
-    "parts": [
-      "Sill: molten material follows the host rock layering",
-      "Dyke: molten material cuts across the surrounding layers"
-    ],
-    "use": "Use host-layer relationships even when later tilting changes the visible angle.",
-    "limit": "The hook distinguishes sheets and walls, not every intrusive form.",
-    "te": "పొర వెంట పరుచుకుంటే sill; పొరను కోస్తే dyke అని సంబంధం చూడు.",
-    "sources": [
-      "F15"
-    ]
-  },
-  {
-    "id": "M04",
-    "unitId": "u07-drift",
-    "title": "Land and water names",
-    "hook": "Pangaea land; Panthalassa ocean",
-    "parts": [
-      "Pangaea: the reconstructed continental mass joins the landmasses",
-      "Panthalassa: the surrounding ocean belongs outside that landmass"
-    ],
-    "use": "Reject a statement that correctly names the reconstruction but swaps land and water.",
-    "limit": "These names do not explain the physical force driving movement.",
-    "te": "పాంజియా నేల, పాంథలాసా నీరు అని రెండు పేర్ల పనిని వేరు చెయ్యి.",
-    "sources": [
-      "F16"
-    ]
-  },
-  {
-    "id": "M05",
-    "unitId": "u09-plates",
-    "title": "Apart, towards, past",
-    "hook": "Diverge apart; converge towards; transform past",
-    "parts": [
-      "Apart: divergence opens space for new crust formation",
-      "Towards: convergence brings neighbouring plates into interaction",
-      "Past: transform movement displaces plates laterally without systematic crust creation"
-    ],
-    "use": "Draw relative arrows before choosing the boundary or its expected geological consequence.",
-    "limit": "The arrows alone do not specify every local hazard or landform.",
-    "te": "దూరం, దగ్గర, పక్కగా జారడం అని మూడు కదలికలు ముందుగా గీయి.",
-    "sources": [
-      "F22"
-    ]
-  },
-  {
-    "id": "M06",
-    "unitId": "u12-rock-cycle",
-    "title": "Last process decides",
-    "hook": "Cool, cement, change",
-    "parts": [
-      "Cool: molten material solidifies into the igneous family",
-      "Cement: deposited grains become coherent sedimentary rock",
-      "Change: existing solid rock transforms through metamorphic conditions"
-    ],
-    "use": "Classify the final named rock by its formation process rather than its parent's category.",
-    "limit": "Sedimentary rocks also have chemical and organic routes beyond cemented fragments.",
-    "te": "చివర ఏ ప్రక్రియ జరిగిందో చూడు; పాత రాయి వర్గాన్నే కొత్తదానికి పెట్టకు.",
-    "sources": [
-      "F28",
-      "F29",
-      "F30",
-      "F31"
-    ]
-  }
+ {
+  "id": "M01",
+  "unitId": "u02-earthquakes",
+  "title": "Below and above",
+  "hook": "Focus below; epicentre above",
+  "parts": [
+   "Focus: energy release begins inside the Earth",
+   "Epicentre: surface point lies vertically above the source"
+  ],
+  "use": "Draw the vertical connection before choosing a location label in an earthquake question.",
+  "limit": "The hook locates the source but does not predict damage everywhere.",
+  "te": "లోపలి ప్రారంభ చోటు focus; దానికి నేరుగా పైన epicentre అని గీత గీయి.",
+  "sources": [
+   "F03"
+  ]
+ },
+ {
+  "id": "M02",
+  "unitId": "u03-waves",
+  "title": "Compression crosses; shear stops",
+  "hook": "P compresses; S shears",
+  "parts": [
+   "P compresses: particles move along the wave direction; P waves can cross liquid.",
+   "S shears: particles move sideways; direct S waves cannot cross liquid."
+  ],
+  "use": "Separate the reason for each shadow before selecting an explanation about the core.",
+  "limit": "Real records include complex paths beyond the simplified diagram.",
+  "te": "P ద్రవంలో వెళ్లి వంగవచ్చు; S నేరుగా ద్రవాన్ని దాటదు అని గుర్తుంచుకో.",
+  "sources": [
+   "F06",
+   "F07"
+  ]
+ },
+ {
+  "id": "M03",
+  "unitId": "u06-intrusions",
+  "title": "Along or across",
+  "hook": "Sill follows; dyke cuts",
+  "parts": [
+   "Sill: molten material follows the host rock layering",
+   "Dyke: molten material cuts across the surrounding layers"
+  ],
+  "use": "For a sill-or-dyke question, check whether the intrusion follows or crosses the surrounding rock layers.",
+  "limit": "The hook distinguishes sheets and walls, not every intrusive form.",
+  "te": "పొర వెంట పరుచుకుంటే sill; పొరను కోస్తే dyke అని సంబంధం చూడు.",
+  "sources": [
+   "F15"
+  ]
+ },
+ {
+  "id": "M04",
+  "unitId": "u07-drift",
+  "title": "Land and water names",
+  "hook": "Pangaea land; Panthalassa ocean",
+  "parts": [
+   "Pangaea: the single landmass containing the joined continents.",
+   "Panthalassa: the ocean surrounding that landmass."
+  ],
+  "use": "Reject a statement that correctly names the reconstruction but swaps land and water.",
+  "limit": "These names do not explain the physical force driving movement.",
+  "te": "పాంజియా నేల, పాంథలాసా నీరు అని రెండు పేర్ల పనిని వేరు చెయ్యి.",
+  "sources": [
+   "F16"
+  ]
+ },
+ {
+  "id": "M05",
+  "unitId": "u09-plates",
+  "title": "Apart, towards, past",
+  "hook": "Diverge apart; converge towards; transform past",
+  "parts": [
+   "Apart: divergence opens space for new crust formation",
+   "Towards: convergence brings neighbouring plates into interaction",
+   "Past: transform movement displaces plates laterally without systematic crust creation"
+  ],
+  "use": "Draw relative arrows before choosing the boundary or its expected geological consequence.",
+  "limit": "The arrows alone do not specify every local hazard or landform.",
+  "te": "దూరం, దగ్గర, పక్కగా జారడం అని మూడు కదలికలు ముందుగా గీయి.",
+  "sources": [
+   "F22"
+  ]
+ },
+ {
+  "id": "M06",
+  "unitId": "u12-rock-cycle",
+  "title": "Last process decides",
+  "hook": "Cool, cement, change",
+  "parts": [
+   "Cool: molten material becomes solid igneous rock.",
+   "Cement: mineral material binds deposited grains into sedimentary rock.",
+   "Change: heat and pressure transform existing solid rock into metamorphic rock."
+  ],
+  "use": "Classify the final named rock by its formation process rather than its parent's category.",
+  "limit": "Sedimentary rocks also have chemical and organic routes beyond cemented fragments.",
+  "te": "చివర ఏ ప్రక్రియ జరిగిందో చూడు; పాత రాయి వర్గాన్నే కొత్తదానికి పెట్టకు.",
+  "sources": [
+   "F28",
+   "F29",
+   "F30",
+   "F31"
+  ]
+ }
 ]

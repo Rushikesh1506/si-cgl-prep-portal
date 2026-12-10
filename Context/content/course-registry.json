@@ -204,7 +204,7 @@
       "incompatibleFields": [],
       "sectionCount": 12,
       "questionCount": 55,
-      "contentHash": "f8743450e85f746b70ad30fdd6fb08dfec0e742af3df54cfde1feefdd22d66f4",
+      "contentHash": "9736dc9ed3586ee5805fbff70dda63638f76913d9f61e5324caa701fd9c527e2",
       "files": {
         "teaching": "Context/content/indian-society-family/teaching-content.json",
         "questions": "Context/content/indian-society-family/questions.json",
@@ -234,7 +234,7 @@
       "incompatibleFields": [],
       "sectionCount": 12,
       "questionCount": 55,
-      "contentHash": "12e9a777e6c2add6c948c0686b74bc8a8c95b1f9d1e8377789a3baab5008ff3d",
+      "contentHash": "14cc381e71310921a474dfe959df1f5dfab71d5d3925a6ee811a972ed7ca2c6f",
       "files": {
         "teaching": "Context/content/interior-rocks-tectonics/teaching-content.json",
         "questions": "Context/content/interior-rocks-tectonics/questions.json",
@@ -354,7 +354,7 @@
       "incompatibleFields": [],
       "sectionCount": 12,
       "questionCount": 55,
-      "contentHash": "56826b6f843e1b2d5aea842515a184db7a870a2f7c041322574d30997b615d9f",
+      "contentHash": "ab2a00d2054c073d0630ef6dfa843fe8cc95f43fded29b5a531aafd347fab080",
       "files": {
         "teaching": "Context/content/solar-earth/teaching-content.json",
         "questions": "Context/content/solar-earth/questions.json",
@@ -384,7 +384,7 @@
       "incompatibleFields": [],
       "sectionCount": 12,
       "questionCount": 55,
-      "contentHash": "274412f97b870fa5707b4be7d8042ea99452378a3507ed37c09118615d3d858f",
+      "contentHash": "eecf91634bbf9247e77dc32c190155d7f2ca67604962f49d7594757245f2b2ce",
       "files": {
         "teaching": "Context/content/vedic-age/teaching-content.json",
         "questions": "Context/content/vedic-age/questions.json",
