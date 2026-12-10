@@ -160,7 +160,7 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Recitation and memorisation preserved Rigvedic hymns before writing. This method explains their oral transmission.",
+   "correct": "Both statements are true, and the reason explains the assertion: careful recitation and memorisation by teachers and pupils is exactly how the hymns survived orally before writing.",
    "perOption": [
     "Recitation and memorisation explain how the hymns survived orally.",
     "The reason directly describes the method of oral preservation.",
@@ -260,7 +260,7 @@
     "Samaveda arranges many Rigvedic verses for singing.",
     "Aranyakas reflect on rituals rather than arranging Rigvedic verses for singing."
    ],
-   "fastestValidMethod": "The arrangement for singing identifies Samaveda.",
+   "fastestValidMethod": "Spot the clue about arranging verses for singing, which points to Samaveda.",
    "commonTrap": "Borrowed words do not make the two collections identical in function.",
    "teluguReasoning": "మంత్రం ఏ గ్రంథం నుంచి వచ్చిందన్నది ఒక ప్రశ్న. అదే మంత్రాన్ని పాడటానికి అమర్చిన సంకలనం ఏదన్నప్పుడు సామవేదం జవాబు."
   },
@@ -1091,7 +1091,7 @@
     "Statement 3 wrongly turns every chariot race into a consecration.",
     "Statement 3 is false: ordinary racing and royal consecration had different purposes."
    ],
-   "fastestValidMethod": "Separate ordinary recreation from royal ceremonies.",
+   "fastestValidMethod": "Separate ordinary recreation from royal ceremonies, then test statement three against that difference.",
    "commonTrap": "Vajapeya’s race does not turn all racing into consecration.",
    "teluguReasoning": "పాచికలు, సంగీతం, నృత్యం, పందేలు వినోదాలు. వాజపేయంలో రథపందెం ఉందని ప్రతి పందెమూ రాజు అభిషేకమని చెప్పలేం."
   },
@@ -1183,7 +1183,7 @@
     "Gavishti means searching for cattle and could refer to conflict.",
     "Grihastha is household life, rather than a cattle-searching activity."
    ],
-   "fastestValidMethod": "Recall gavishti as cattle seeking and conflict.",
+   "fastestValidMethod": "Recall gavishti as the word for a cattle search that could mean conflict.",
    "commonTrap": "A cattle-related origin of another word does not make it a battle term.",
    "teluguReasoning": "గవిష్టి అంటే గోవులను వెతకడం. పశువుల కోసం జరిగే పోరాటానికీ ఆ పదం వాడారు. గోత్రం వంశానికి, గృహస్థం జీవిత దశకు, వ్రీహి వరికి సంబంధించినవి."
   },
@@ -1221,14 +1221,14 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Cattle were used in exchanges and gifts. Small-scale cultivation also supplied food alongside herding.",
+   "correct": "Both statements are correct: cattle were used in exchanges and gifts, and small-scale cultivation also supplied food alongside herding, so both activities existed together.",
    "perOption": [
     "This omits statement 2: small-scale farming supplemented herding.",
     "This omits statement 1: cattle were used in gifts and exchange.",
     "Both cattle exchange and supplementary cultivation were present.",
     "Both statements correctly describe activities in the early economy."
    ],
-   "fastestValidMethod": "Check cattle exchange and supplementary farming separately.",
+   "fastestValidMethod": "Check cattle exchange and supplementary farming separately, then see that both statements hold.",
    "commonTrap": "Knowing how to cultivate does not establish agricultural predominance.",
    "teluguReasoning": "పశువులను ఇచ్చిపుచ్చుకునేవారు, కానుకలుగానూ ఇచ్చేవారు. కొంత వ్యవసాయం కూడా ఉండేది. పశుపోషణ ప్రధానమైనా సాగు తెలియదని కాదు. రెండు వాక్యాలూ సరైనవి."
   },
@@ -1413,7 +1413,7 @@
     "Pushan protects paths and herds, rather than guarding rita.",
     "Agni carries offerings, while the rita clue identifies Varuna."
    ],
-   "fastestValidMethod": "The rita clue identifies Varuna.",
+   "fastestValidMethod": "Read the rita clue first, because guarding cosmic order identifies Varuna among the four gods.",
    "commonTrap": "Several gods concern natural forces but their particular roles differ.",
    "teluguReasoning": "ఋతం అంటే క్రమం. దాన్ని కాపాడేవాడిగా వరుణుడిని గుర్తించాలి. ఆహుతి చేరవేసే దేవుడెవరు అని అడిగితే అప్పుడు అగ్ని సమాధానం."
   },
@@ -1594,7 +1594,7 @@
     "Agni carries offerings and Varuna guards rita; both are correct.",
     "Pushan protects paths and herds, so the dawn statement is false."
    ],
-   "fastestValidMethod": "Reject Pushan–dawn, then check Agni and Varuna.",
+   "fastestValidMethod": "Reject the Pushan and dawn pairing first, then confirm the Agni and Varuna statements.",
    "commonTrap": "Pushan protects herds and paths; Ushas personifies the dawn.",
    "teluguReasoning": "అగ్ని సమర్పణలను చేరవేస్తాడు. వరుణుడు ఋతాన్ని కాపాడతాడు. పూషణుడు పశువులు, దారులతో సంబంధం ఉన్నవాడు; ఉదయం ఉషస్సుకు సంబంధించినది."
   },
@@ -1731,7 +1731,7 @@
     "Vajapeya involved a race; this event belongs to ashvamedha.",
     "Stopping a horse did not make the challenger a priest."
    ],
-   "fastestValidMethod": "Stopping the horse challenges the sponsoring ruler.",
+   "fastestValidMethod": "Link stopping the guarded horse with a challenge to the sponsoring ruler in ashvamedha.",
    "commonTrap": "A horse ceremony need not be a competition for racing speed.",
    "teluguReasoning": "గుర్రాన్ని వెళ్లనివ్వడం ఒక అర్థం. అడ్డుకోవడం అంటే యజ్ఞం చేయించే రాజు చెప్పుకున్న ఆధిపత్యాన్ని ప్రశ్నించడం. ఇది రథపందెం ఫలితం కాదు."
   },
@@ -2227,7 +2227,7 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Rudra and Vishnu gained importance. Prajapati was associated with creation; Ushas personified dawn.",
+   "correct": "Only statement 1 is correct: Rudra and Vishnu gained greater importance later, while Prajapati was associated with creation and it was Ushas who personified dawn.",
    "perOption": [
     "The rise of Rudra and Vishnu is correct; the dawn pairing is wrong.",
     "Prajapati is associated with creation, while Ushas represents dawn.",
@@ -2326,7 +2326,7 @@
     "Self, ultimate reality and release from rebirth are all correctly matched.",
     "Statement 3 is also correct: moksha means release from rebirth."
    ],
-   "fastestValidMethod": "Match atman–self, brahman–ultimate reality and moksha–release.",
+   "fastestValidMethod": "Match atman with self, brahman with ultimate reality and moksha with release from rebirth.",
    "commonTrap": "Brahman is not the name for a priestly payment.",
    "teluguReasoning": "ఆత్మ అంటే స్వయం గురించి ప్రశ్న. బ్రహ్మం అంతిమ సత్యం. మోక్షం పునర్జన్మ చక్రం నుంచి విడుదల. మూడు అర్థాలూ సరైనవే."
   },

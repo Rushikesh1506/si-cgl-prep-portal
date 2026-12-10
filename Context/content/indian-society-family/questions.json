@@ -114,7 +114,7 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "The conflict approach examines who bears family work and who receives resources and opportunities.",
+   "correct": "The conflict approach examines who bears family work and who receives resources and opportunities, so unequal sharing inside a family points to it.",
    "perOption": [
     "Conflict analysis examines unequal burdens and benefits within families.",
     "Functionalism stresses how cooperation and divided tasks help society continue.",
@@ -443,8 +443,8 @@
     "Grandparents moving in brings relatives together rather than separating everyone.",
     "The additional generation helps working parents care for their children."
    ],
-   "fastestValidMethod": "Recall who joins the working parents’ home.",
-   "commonTrap": "Paid employment does not always separate generations.",
+   "fastestValidMethod": "Ask which older relative joins the working parents to mind the children.",
+   "commonTrap": "Paid employment does not always separate the generations; it can bring them together.",
    "teluguReasoning": "అమ్మానాన్నల పని ఆలస్యమైతే పిల్లలను ఎవరో చూసుకోవాలి. అమ్మమ్మ వచ్చి ఉంటే మూడు తరాలు కలుస్తాయి. ఉద్యోగం వల్ల కుటుంబం తప్పకుండా చిన్నదవుతుందని అనుకోకూడదు."
   },
   "factIds": [
@@ -928,7 +928,7 @@
   "qtype": "DIRECT",
   "difficulty": "L2",
   "stem": "Which distinction separates serial monogamy from polygamy?",
-  "stemTelugu": "Serial monogamy, polygamy మధ్య నిర్ణాయక తేడా ఏది?",
+  "stemTelugu": "వరుస ఏకభార్యత్వాన్ని (serial monogamy) బహుభార్యత్వం నుంచి (polygamy) వేరు చేసే ముఖ్యమైన తేడా ఏది?",
   "options": [
    "Residence with the husband's parents",
    "Number of marriage ceremonies over a lifetime",
@@ -1080,7 +1080,7 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Fraternal polyandry means a woman’s simultaneous husbands are brothers.",
+   "correct": "Fraternal polyandry means a woman has several husbands at the same time and these co-husbands are brothers, so brotherhood is the extra condition.",
    "perOption": [
     "Brotherhood between the co-husbands supplies the defining additional condition.",
     "Sisters sharing a husband would illustrate sororal polygyny.",
@@ -1179,7 +1179,7 @@
     "The rules refer to different groups and can operate together.",
     "Both statements correctly identify their respective marriage boundaries."
    ],
-   "fastestValidMethod": "Attach each rule to its named group.",
+   "fastestValidMethod": "Match each rule to its own named group: caste or gotra.",
    "commonTrap": "Outside one’s gotra need not mean outside one’s caste.",
    "teluguReasoning": "కులం ఒక హద్దు; గోత్రం మరో హద్దు. ఒకే కులంలో వేర్వేరు గోత్రాలు ఉండవచ్చు. అందుకే రెండు నియమాలూ ఒకే పెళ్లికి వర్తించవచ్చు."
   },
@@ -1638,7 +1638,7 @@
     "This reverses the two definitions in the question.",
     "Phratry groups clans; moiety is one of society’s two divisions."
    ],
-   "fastestValidMethod": "Known links identify the lineage first.",
+   "fastestValidMethod": "Ask whether every link to the ancestor can be traced.",
    "commonTrap": "A clan need not demonstrate every ancestral connection.",
    "teluguReasoning": "ప్రతి తరంలో కలిపే వ్యక్తులు తెలిస్తే lineage. ఉమ్మడి పూర్వీకుడిని అంగీకరించినా మధ్య బంధాలన్నీ తెలియకపోతే clan."
   },
@@ -1680,10 +1680,10 @@
    "perOption": [
     "Statement 1 is correct; statement 2 wrongly describes a household.",
     "A phratry groups related clans, not one set of parents and children.",
-    "Statement 2 is false although statement 1 is true.",
+    "Statement 1 holds true, but the household definition in statement 2 wrongly describes a phratry.",
     "Statement 1 correctly defines a moiety, so rejecting both is wrong."
    ],
-   "fastestValidMethod": "Recall that a phratry contains related clans.",
+   "fastestValidMethod": "Remember that a phratry is a group of related clans.",
    "commonTrap": "A grouping of clans is larger than one nuclear household.",
    "teluguReasoning": "Moiety అంటే సమాజాన్ని రెండుగా విభజిస్తే ఒక భాగం. Phratryలో సంబంధిత clans ఉంటాయి. ఒక ఇంట్లో అమ్మానాన్నలు, పిల్లలు ఉండటం దాని నిర్వచనం కాదు."
   },
@@ -1706,7 +1706,7 @@
   "qtype": "DIRECT",
   "difficulty": "L2",
   "stem": "Which distinction between phratry and moiety is correct?",
-  "stemTelugu": "phratryకీ moietyకీ మధ్య సరైన తేడా ఏది?",
+  "stemTelugu": "వంశ సమూహం (phratry) మరియు సమాజ విభాగం (moiety) మధ్య సరైన తేడా ఏది?",
   "options": [
    "Grouped related clans versus one of two complementary divisions",
    "Two halves versus any family of birth",
@@ -1903,7 +1903,7 @@
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "A joking relationship gives particular relatives customary freedom to tease each other.",
+   "correct": "A joking relationship gives particular relatives a customary freedom to tease each other, unlike avoidance, naming a parent after a child, or birth observances.",
    "perOption": [
     "Restraint between specified relatives describes avoidance, not permitted teasing.",
     "Using a child’s name to address a parent is teknonymy.",
@@ -1996,14 +1996,14 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Avunculate gives the mother’s brother special duties or rights towards his sister’s children.",
+   "correct": "Avunculate gives the mother's brother, the maternal uncle, special duties or rights towards his sister's children in the kin system.",
    "perOption": [
     "The father’s brother is on the wrong parental side.",
     "The father’s sister has the special role in amitate.",
     "The mother’s brother is the relative identified by avunculate.",
     "The mother’s sister is not the relative defining avunculate."
    ],
-   "fastestValidMethod": "Follow mother, then her brother.",
+   "fastestValidMethod": "Start from the mother and then move to her brother.",
    "commonTrap": "Amitate concerns the paternal aunt; avunculate concerns the maternal uncle.",
    "teluguReasoning": "రవి అమ్మ సోదరుడు మేనమామ. ఆయనకు మేనల్లుడి పట్ల ఆచారం ఇచ్చిన ప్రత్యేక స్థానం ఉంటే avunculate. మేనత్త ప్రత్యేక స్థానం amitate."
   },
@@ -2048,7 +2048,7 @@
     "Statement 1 gives the definition; statement 2 makes it too broad.",
     "Statement 1 correctly describes the father’s customary birth observances."
    ],
-   "fastestValidMethod": "Check for a prescribed birth observance.",
+   "fastestValidMethod": "Look for a customary, prescribed observance by the father.",
    "commonTrap": "Taking leave to cook may be practical help without a custom.",
    "teluguReasoning": "తండ్రి వంట చేయడం సహాయం కావచ్చు. పుట్టుక సమయంలో ఆచారం విధించిన నియమాలు పాటిస్తే couvade. రెండింటినీ ఒకటిగా చూడకూడదు."
   },
@@ -2276,7 +2276,7 @@
     "The child marriage law does not supply the dowry definition."
    ],
    "fastestValidMethod": "Fix sapinda to the Hindu Marriage Act first.",
-   "commonTrap": "Different marriage laws answer different legal questions.",
+   "commonTrap": "Different marriage laws cover different legal questions, so do not mix their provisions.",
    "teluguReasoning": "సపిండ బంధం హిందూ వివాహ చట్టంలో ఉంటుంది. పౌర వివాహ షరతులు ప్రత్యేక వివాహ చట్టంలో ఉంటాయి. వరకట్నం, బాల్యవివాహ రద్దు మిగిలిన రెండు చట్టాలకు చెందుతాయి."
   },
   "factIds": [
@@ -2324,7 +2324,7 @@
     "Women can manage households while their migrant husbands are alive."
    ],
    "fastestValidMethod": "Connect male migration with responsibility left at home.",
-   "commonTrap": "Female headship does not prove matriarchy.",
+   "commonTrap": "Women heading households does not prove that society is matriarchal.",
    "teluguReasoning": "నాన్న పని కోసం దూరంగా వెళ్తే అమ్మ ఇంటి వ్యవహారాలు చూసుకోవచ్చు. భర్త బతికే ఉన్నా స్త్రీ ఇంటి బాధ్యత వహించవచ్చు. వంశ నియమం మారాల్సిన అవసరం లేదు."
   },
   "factIds": [
@@ -2367,10 +2367,10 @@
    "perOption": [
     "Statement 1 recognises both paid and unpaid work.",
     "Statement 2 wrongly treats a wage as proof of equal childcare.",
-    "Statement 2 is false although statement 1 is true.",
+    "Statement 1 is true, but a wage does not prove childcare is equally shared, so statement 2 fails.",
     "Statement 1 correctly recognises women’s continuing domestic responsibilities."
    ],
-   "fastestValidMethod": "Count paid work and unpaid care separately.",
+   "fastestValidMethod": "Count paid work and unpaid care work as two separate things.",
    "commonTrap": "An employed woman may still carry most unpaid care.",
    "teluguReasoning": "అమ్మ ఉద్యోగం చేస్తూ పిల్లలను కూడా చూసుకోవచ్చు. జీతం వస్తోందని ఇంటిపని సమంగా పంచుకున్నట్టు కాదు. రెండు పనులనూ లెక్కలోకి తీసుకోవాలి."
   },
@@ -2508,7 +2508,7 @@
     "All three observations match their respective family processes.",
     "B specifically describes childcare; C describes obligations across homes."
    ],
-   "fastestValidMethod": "Match earnings sent home to remittances first.",
+   "fastestValidMethod": "Match money sent home to remittances first, then the rest.",
    "commonTrap": "Family support includes both money and direct care.",
    "teluguReasoning": "నాన్న పంపిన సంపాదన remittance. అమ్మమ్మ పిల్లలను చూసుకోవడం సంరక్షణ. చిన్నాన్న వేరు ఇంట్లో ఉన్నా సాయం చేస్తే కుటుంబ బాధ్యత కొనసాగుతోంది."
   },

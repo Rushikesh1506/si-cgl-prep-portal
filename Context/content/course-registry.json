@@ -234,7 +234,7 @@
       "incompatibleFields": [],
       "sectionCount": 12,
       "questionCount": 55,
-      "contentHash": "14cc381e71310921a474dfe959df1f5dfab71d5d3925a6ee811a972ed7ca2c6f",
+      "contentHash": "7ebee2eb53c653e82802d0d565b8c3e47e00fe8351f69e68129fe4880ad1786e",
       "files": {
         "teaching": "Context/content/interior-rocks-tectonics/teaching-content.json",
         "questions": "Context/content/interior-rocks-tectonics/questions.json",
@@ -384,7 +384,7 @@
       "incompatibleFields": [],
       "sectionCount": 12,
       "questionCount": 55,
-      "contentHash": "eecf91634bbf9247e77dc32c190155d7f2ca67604962f49d7594757245f2b2ce",
+      "contentHash": "a156e93c7c6feb3dd70595737eaf1e95311af24874b47a0de9c4d4239d2b9b35",
       "files": {
         "teaching": "Context/content/vedic-age/teaching-content.json",
         "questions": "Context/content/vedic-age/questions.json",

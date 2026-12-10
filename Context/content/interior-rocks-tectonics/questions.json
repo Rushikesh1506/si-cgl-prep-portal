@@ -175,14 +175,14 @@
   ],
   "correctOptionIndex": 2,
   "explanation": {
-   "correct": "Drilling provides actual rock from inside Earth. The other methods provide indirect evidence.",
+   "correct": "Drilling brings out actual rock from inside Earth, so we can handle and test it. Meteorites, gravity and magnetic surveys give only indirect evidence.",
    "perOption": [
     "Meteorites come from space, rather than being sampled inside Earth.",
     "Gravity anomalies measure differences in gravity rather than collecting rock.",
     "Correct: drilling brings actual underground rock out for examination.",
     "Magnetic surveys measure magnetic effects rather than recover underground rock."
    ],
-   "fastestValidMethod": "Look for material collected from within Earth.",
+   "fastestValidMethod": "Pick the option where real Earth material is physically collected.",
    "commonTrap": "A meteorite can be handled, but it was not collected inside Earth.",
    "teluguReasoning": "బోరు నుంచి తీసిన రాయి భూమి లోపలిదే. గురుత్వం, అయస్కాంత కొలతలు సంకేతాలు మాత్రమే. అంతరిక్ష రాయి భూమి నుంచి తీసిన నమూనా కాదు."
   },
@@ -1204,14 +1204,14 @@
   ],
   "correctOptionIndex": 1,
   "explanation": {
-   "correct": "Composite volcanoes build up through layers of lava and erupted fragments.",
+   "correct": "Composite volcanoes build up through alternating layers of lava and erupted fragments such as ash, which is why they are called composite.",
    "perOption": [
     "Shield volcanoes mainly build broad, gentle slopes from fluid basalt.",
     "Correct: mixed lava and fragmental layers define composite construction.",
     "A caldera is a collapse depression, not this layered volcanic type.",
     "Flood-basalt provinces consist of extensive flows rather than this composite cone."
    ],
-   "fastestValidMethod": "Match mixed lava-fragment layers with composite volcanoes.",
+   "fastestValidMethod": "Match mixed lava and fragment layers with the composite volcano.",
    "commonTrap": "Do not confuse spreading basalt flows with mixed layers around a volcanic vent.",
    "teluguReasoning": "లావాతో పాటు బూడిద, ముక్కలు కూడా పొరలుగా పేరుకుంటే సంయుక్త అగ్నిపర్వతం. షీల్డ్‌లో సులభంగా పారే బసాల్ట్ ప్రధానంగా ఉంటుంది. కాల్డెరా కూలి ఏర్పడిన గుంట."
   },
@@ -1925,7 +1925,7 @@
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "Oceanic crust descends at trenches. New crust forms at spreading ridges.",
+   "correct": "Oceanic crust descends at trenches, where older ocean floor sinks and is consumed. New crust forms at spreading ridges, which is the opposite process.",
    "perOption": [
     "Ridge crests form new crust rather than consume it.",
     "Transform boundaries mainly allow plates to slide past each other.",
@@ -2138,7 +2138,7 @@
     "Descent below another plate is subduction at a convergent boundary.",
     "Correct: lateral sliding defines transform motion without requiring crust creation or destruction."
    ],
-   "fastestValidMethod": "Match transform with sideways sliding.",
+   "fastestValidMethod": "Match transform with plates sliding sideways past each other.",
    "commonTrap": "Preserving crust does not mean the boundary cannot move or cause earthquakes.",
    "teluguReasoning": "పక్కపక్కగా జారడం ట్రాన్స్‌ఫార్మ్ లక్షణం. దూరమై కొత్త పొర ఏర్పడితే అపసరణ. దగ్గరై ఒకటి కిందకు దిగితే అభిసరణ. జారే చోట కూడా భూకంపం రావచ్చు."
   },
@@ -2337,14 +2337,14 @@
   ],
   "correctOptionIndex": 3,
   "explanation": {
-   "correct": "The Indian and Eurasian continental plates collided. Continued convergence is associated with Himalayan uplift.",
+   "correct": "The Indian plate moved north and collided with the Eurasian plate. Continued convergence of these two continental plates is associated with Himalayan uplift.",
    "perOption": [
     "The Himalayan collision involved India and Eurasia, not Africa and South America.",
     "Pacific and North American plates are not the pair forming the Himalayas.",
     "India collided with Eurasia to the north, not Antarctica.",
     "Correct: Indian–Eurasian continental collision produced the Himalayan mountain-building setting."
    ],
-   "fastestValidMethod": "Connect India’s northward movement with Eurasia.",
+   "fastestValidMethod": "Connect India's northward movement with collision against Eurasia.",
    "commonTrap": "Do not use a nearby plate name without checking the direction of collision.",
    "teluguReasoning": "భారత ఫలకం ఉత్తరం వైపు కదిలి యురేషియా ఫలకాన్ని ఢీకొంది. రెండు ఖండ భాగాలు దగ్గరపడటంతో భూపటలం కుదిసి మందమైంది. హిమాలయాల పెరుగుదల ఈ కదలికతో సంబంధం కలిగి ఉంది."
   },
@@ -2549,7 +2549,7 @@
     "Sandstone forms from deposited sediment that becomes solid rock.",
     "Correct: granite is an intrusive igneous rock formed through underground cooling."
    ],
-   "fastestValidMethod": "Compare intrusive granite with extrusive basalt.",
+   "fastestValidMethod": "Compare slow underground cooling, granite, with fast surface cooling, basalt.",
    "commonTrap": "Both granite and basalt are igneous; their typical cooling settings differ.",
    "teluguReasoning": "లోపల నెమ్మదిగా చల్లబడితే స్ఫటికాలు పెరగడానికి సమయం ఉంటుంది. గ్రానైట్ అలా ఏర్పడుతుంది. బయట త్వరగా చల్లబడే బసాల్ట్‌లో సాధారణంగా చిన్న స్ఫటికాలు ఉంటాయి."
   },
@@ -2602,7 +2602,7 @@
     "Statement 2 is false because basalt commonly has smaller crystals than granite.",
     "Statement 2 reverses the size relationship and this option rejects true statement 1."
    ],
-   "fastestValidMethod": "Link longer cooling time with larger crystals.",
+   "fastestValidMethod": "Link longer cooling time with larger crystals, then test statement two.",
    "commonTrap": "Do not reverse the typical crystal sizes of granite and basalt.",
    "teluguReasoning": "గ్రానైట్ లోపల నెమ్మదిగా చల్లబడుతుంది కాబట్టి స్ఫటికాలు పెరుగుతాయి. బసాల్ట్ బయట త్వరగా చల్లబడుతుంది. అందుకే రెండో వాక్యంలో స్ఫటిక పరిమాణాల పోలిక తారుమారైంది."
   },
@@ -2646,7 +2646,7 @@
   ],
   "correctOptionIndex": 0,
   "explanation": {
-   "correct": "Limestone becomes marble through metamorphism. Sandstone becomes quartzite, while clay-rich rock can become slate.",
+   "correct": "Limestone becomes marble through metamorphism. Sandstone becomes quartzite, while clay-rich rock can become slate, so the other pairs are mismatched.",
    "perOption": [
     "Correct: limestone changes into marble through metamorphism.",
     "Sandstone becomes quartzite; slate is linked with clay-rich material.",
